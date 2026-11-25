@@ -241,7 +241,7 @@ const settle = (page, ms) => page.waitForTimeout(ms);
     await page.evaluate(() => { const r = document.querySelector('.secrow[data-sid="c01-s01"]'); r.closest('details').open = true; r.click(); });   // a click made by script: no permission to play
     await settle(page, 1500);
     let p = await page.evaluate(probe);
-    check('when the browser wants a tap first, the card says so and waits', p.view === 'study' && /Tap Play/.test(p.note || '') && /Play/.test(p.btn) && (p.paused === true || p.paused === null), { note: p.note, btn: (p.btn || '').trim(), paused: p.paused });
+    check('when the browser wants a tap first, the card says so and waits', p.view === 'study' && /Tap anywhere/.test(p.note || '') && /Play/.test(p.btn) && (p.paused === true || p.paused === null), { note: p.note, btn: (p.btn || '').trim(), paused: p.paused });
     await page.click('#dock [data-act="play"]');
     await settle(page, 1500);
     p = await page.evaluate(probe);

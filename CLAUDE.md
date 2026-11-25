@@ -108,13 +108,37 @@ plays that everywhere. A card starts reading when it opens. Do not remove this.
   15-second limit (no data from the file, no data from the fetched copy), so a dead connection ends in a note
   and another voice, never in silence.
   If the viewer turned reading aloud off (`not_granted`), nothing speaks unless they pick the recording themselves.
+- **A browser that wants a tap for every start of sound** (WebKit: Safari, DuckDuckGo, every iPhone browser).
+  On 2026-11-25 the user, on DuckDuckGo for Mac (the field log's `ua`), had "Keep going to the next card" on.
+  Card 1, started by a click, was read to the end. The page opened card 2 one millisecond later (the saved
+  times show it) and the card stayed silent: "it wasnt reading". Chromium never refuses a start once the page
+  was clicked, so no test had seen this. What the page does now (`recLoad`, `audioUp`, `needTap`):
+  - Every tap starts or wakes one Web Audio context (`audioUp`). A context started inside a tap may play at any
+    time afterwards, which the audio element may not. It rests half a minute after the voice stops (`acRest`).
+  - When the audio element will not start without a tap, the recording is fetched, decoded and played through
+    Web Audio instead (`Rec.mode === 'buf'`). Four refusals are recognised: `play()` rejected with
+    `NotAllowedError`, three seconds of silence with the file loaded (`rec_el_silent`), `AbortError` on a start
+    nobody paused (`rec_el_cut_short`), and a start the browser pauses within four seconds (`rec_el_taken_back`).
+  - After the first refusal (`Rec.strict`) the page does not ask the element again when it moves on by itself,
+    and it decodes the next card ahead of time (`recAhead`), so the voice goes on without a gap.
+  - In Web Audio the page keeps its own record of what was played (`Rec.spans`) and a timer moves the highlight
+    where no animation frame runs, so "Listened" works there too. Speed changes the pitch in that mode.
+  - If not even Web Audio may play, the card says so and a tap anywhere on it starts the voice (`Reader.blocked`).
+  `tools/browser/gesture.js` puts these rules on Chromium (nine scenarios, 31 checks). `tools/browser/webkit.sh`
+  runs the page in a real WebKit engine (WebKitGTK 2.52 through its WebDriver, real clicks, the sound recorded
+  from a PulseAudio null sink; it is not part of `run.sh`, its top says what to install). Seen there on
+  2026-11-25: stock WebKit lets the same audio element start the next card by itself, and with `play()` turned
+  down outside a click the next card is read through Web Audio with real sound. **Not run in the student's
+  browser (DuckDuckGo for Mac): why it refused is not known.** The field log counts `rec_ok`, `rec_ok_webaudio`, `rec_el_refused`,
+  `rec_el_silent`, `rec_el_cut_short`, `rec_el_taken_back`, `rec_by_itself`, `rec_needs_tap`, `tap_resume`,
+  `rec_ahead`, `ac_made`: read them after the user's next session to see which of these their browser does.
 - **After changing the reader or the storage code** in `app/template.html`:
   `python3 tools/build.py && node tools/check_join.js && node tools/check_sync.js && tools/browser/run.sh`
   (the rules for joining two copies of the progress against random histories; the tries, pauses and looks of
-  the saving code on a simulated clock, half a minute; then six suites in real Chromium, about 15 minutes: the
+  the saving code on a simulated clock, half a minute; then seven suites in real Chromium, about 20 minutes: the
   recorded voice and its fallbacks, a stand-in for the live Claude voice, stalled and dead connections, progress
-  saved across devices and tabs, the day streak over a moved calendar). It needs the Chapter 1 recordings in
-  `dist/audio`. This container's machine restarts now and then and kills whatever is running: run long tests
+  saved across devices and tabs, the day streak over a moved calendar, a browser that wants a tap for every
+  start of sound). It needs the Chapter 1 recordings in `dist/audio`. This container's machine restarts now and then and kills whatever is running: run long tests
   in the background with their output in a file, and commit what is tested.
   Browser tests load the page over http (`tools/browser/serve.js`), never from a `file://` address: Chromium
   sometimes hands a reloaded `file://` page an empty localStorage, and a saving test then fails at random.
@@ -202,8 +226,9 @@ plays that everywhere. A card starts reading when it opens. Do not remove this.
 - `content/narration.json`: timing of the recorded narration (written by `tools/narrate.py`, read by the build).
 - `tools/narrate.py`: records the narration and holds the pronunciation rules. `dist/audio/*.mp3` is its output (not in git).
 - `tools/check_narration.js`: the page and `narrate.py` must split every card into the same sentences and words.
-- `tools/browser/`: browser tests of the reader and of saved progress (`run.sh` runs all six; each file says
-  what it covers). `progress.js` is the one for saving and the day streak.
+- `tools/browser/`: browser tests of the reader and of saved progress (`run.sh` runs all seven; each file says
+  what it covers). `progress.js` is the one for saving and the day streak, `gesture.js` the one for browsers
+  that refuse sound without a tap. `webkit.sh` + `webkit.js`: the same question in a real WebKit engine (optional).
 - `tools/check_join.js`: the rules for joining two copies of the saved progress (`joinProfiles` in the page).
 - `tools/check_sync.js`: the saving code on a simulated clock (outages, lost answers, late writes, a clock set
   back, the pace of the looks, the field log). `SYNC_SRC=<file>` tests another copy of the page.

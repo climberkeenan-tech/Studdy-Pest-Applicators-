@@ -1,6 +1,7 @@
 #!/bin/bash
 # Browser tests of the reader and of saved progress: the recorded voice, the live Claude voice (a stand-in for
-# it), bad connections, progress saved across devices and tabs, and the day streak over a moved calendar. Run them after any change to the reader or the storage code in app/template.html:
+# it), bad connections, progress saved across devices and tabs, the day streak over a moved calendar, and a browser
+# that lets sound start only inside a tap. Run them after any change to the reader or the storage code in app/template.html:
 #
 #     python3 tools/build.py && tools/browser/run.sh
 #
@@ -32,5 +33,6 @@ run "stalled and dead connections"      tools/browser/cold.js "$site"
 run "saved progress, taps before load"  tools/browser/sync.js "$site/pest-study.html"
 run "saved progress, failed first read" tools/browser/sync2.js "$site/pest-study.html"
 run "progress across devices, day streak" tools/browser/progress.js "$site"
+run "a browser that wants a tap for sound" tools/browser/gesture.js "$site"
 if [ $fail -eq 0 ]; then echo "all browser tests passed"; rm -rf "$site"; else echo "FAILED (site kept: $site)"; fi
 exit $fail

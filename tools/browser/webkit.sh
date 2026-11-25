@@ -5,7 +5,7 @@
 # Once per container (about 250 MB, not installed by this script):
 #   apt-get update && apt-get install -y --no-install-recommends webkit2gtk-driver libwebkit2gtk-4.1-0 \
 #     gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-libav \
-#     gstreamer1.0-pulseaudio pulseaudio pulseaudio-utils dbus-x11
+#     gstreamer1.0-pulseaudio pulseaudio pulseaudio-utils dbus-x11 openbox
 cd "$(dirname "$0")/../.." || exit 1
 for b in WebKitWebDriver pulseaudio pactl parec xvfb-run; do
   command -v $b > /dev/null || { echo "SKIP: $b is not installed (see the top of tools/browser/webkit.sh)"; exit 3; }
@@ -21,4 +21,6 @@ pactl set-default-sink auto_null
 # No GPU, no user namespaces and no accessibility bus in a container.
 export WEBKIT_DISABLE_SANDBOX_THIS_IS_DANGEROUS=1 WEBKIT_DISABLE_COMPOSITING_MODE=1 WEBKIT_DISABLE_DMABUF_RENDERER=1
 export LIBGL_ALWAYS_SOFTWARE=1 NO_AT_BRIDGE=1 GTK_A11Y=none
-exec xvfb-run -a -s "-screen 0 1280x1100x24" node tools/browser/webkit.js "$@"
+# A window manager, so that a window can be minimised (that is how the test puts the page in the background).
+WM=$(command -v openbox || true)
+exec xvfb-run -a -s "-screen 0 1280x1100x24" bash -c '[ -n "$0" ] && { "$0" > /dev/null 2>&1 & sleep 1; }; exec node tools/browser/webkit.js "$@"' "$WM" "$@"

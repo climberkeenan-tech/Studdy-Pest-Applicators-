@@ -124,14 +124,33 @@ plays that everywhere. A card starts reading when it opens. Do not remove this.
   - In Web Audio the page keeps its own record of what was played (`Rec.spans`) and a timer moves the highlight
     where no animation frame runs, so "Listened" works there too. Speed changes the pitch in that mode.
   - If not even Web Audio may play, the card says so and a tap anywhere on it starts the voice (`Reader.blocked`).
-  `tools/browser/gesture.js` puts these rules on Chromium (nine scenarios, 31 checks). `tools/browser/webkit.sh`
+  `tools/browser/gesture.js` puts these rules on Chromium (eleven scenarios, 42 checks). `tools/browser/webkit.sh`
   runs the page in a real WebKit engine (WebKitGTK 2.52 through its WebDriver, real clicks, the sound recorded
-  from a PulseAudio null sink; it is not part of `run.sh`, its top says what to install). Seen there on
-  2026-11-25: stock WebKit lets the same audio element start the next card by itself, and with `play()` turned
-  down outside a click the next card is read through Web Audio with real sound. **Not run in the student's
-  browser (DuckDuckGo for Mac): why it refused is not known.** The field log counts `rec_ok`, `rec_ok_webaudio`, `rec_el_refused`,
-  `rec_el_silent`, `rec_el_cut_short`, `rec_el_taken_back`, `rec_by_itself`, `rec_needs_tap`, `tap_resume`,
-  `rec_ahead`, `ac_made`: read them after the user's next session to see which of these their browser does.
+  from a PulseAudio null sink; it is not part of `run.sh`, its top says what to install). **Not run in the
+  student's browser (DuckDuckGo for Mac): it is stricter than stock WebKit, and how exactly is not known.**
+  The field log counts `rec_ok`, `rec_ok_webaudio`, `rec_el_refused`, `rec_el_silent`, `rec_el_cut_short`,
+  `rec_el_taken_back`, `rec_el_stuck`, `rec_by_itself`, `rec_quiet_start`, `alone_hidden`, `alone_ac_<state>`
+  (the Web Audio context at a start nobody tapped for), `rec_needs_tap`, `tap_resume`, `rec_ahead`, `ac_made`:
+  read them after the user's next session to see which of these their browser does.
+- **The page in the background** (second report, same day, Version 34). The student looked at another tab while
+  the second card was read (the log was stored 15 seconds into that card, the moment the page was hidden). The
+  third card was opened by the page two minutes later, in the background, and stayed silent. The log shows
+  `rec_by_itself` and nothing else: the browser gave **no answer** to that start of the audio element, neither
+  sound nor a refusal, and a page in the background gets its timers late or never, so no time limit helped.
+  WebKit's source has a rule for exactly this (starting audible playback while the document is hidden wants a
+  gesture). WebKitGTK 2.52 still starts the next card there, the student's browser does not. Since Version 35:
+  - In a WebKit browser (`WEBKIT`, told from the user agent: there is no way to ask a browser for its rules) a
+    start nobody tapped for does not ask the audio element at all when the page is hidden or the speed is 1. It
+    goes to Web Audio, which is already running, with the card decoded ahead of time (`recAhead` runs in WebKit
+    whenever "Keep going" is on). Nothing on that path needs a timer or passes a gate of the browser.
+    At another speed and on screen the element is tried first (Web Audio changes the pitch with the speed).
+  - A start of the element that was begun in the background and has no answer is dropped when the page comes
+    back on screen, and the card starts again (`rec_el_stuck`). No dead card that says "Pause" and is silent.
+  - Each start of the shared audio element has a number (`Rec.elGen`): an old one that never got its answer
+    cannot pause or fail a newer one.
+  `gesture.js` has the case as `background-tab` (the audio element gives no answer in a hidden page, and the
+  page's timers stand still there: Version 34 fails it exactly as in the field) and `background-tab-stuck`.
+  `webkit.js` has `keep-going-hidden` and `keep-going-hidden-long` (window minimised for more than four minutes).
 - **After changing the reader or the storage code** in `app/template.html`:
   `python3 tools/build.py && node tools/check_join.js && node tools/check_sync.js && tools/browser/run.sh`
   (the rules for joining two copies of the progress against random histories; the tries, pauses and looks of

@@ -42,6 +42,8 @@ function session(sid) {
     click: async sel => call('POST', p + '/element/' + await B.find(sel) + '/click', {}),
     frame: async sel => call('POST', p + '/frame', { id: sel ? { [ELEM]: await B.find(sel) } : null }),
     size: (w, h) => call('POST', p + '/window/rect', { width: w, height: h }).catch(() => {}),
+    minimize: () => call('POST', p + '/window/minimize', {}),          // needs a window manager: the page is then hidden
+    restore: () => call('POST', p + '/window/rect', { width: 460, height: 980 }),
     close: () => call('DELETE', p).catch(() => {}),
   };
   return B;
@@ -85,6 +87,7 @@ const INSTRUMENT = `
   const t0 = performance.now(), note = s => { window.__ev.push(Math.round(performance.now() - t0) + ' ' + s); };
   for (const ev of ['pointerdown', 'pointerup', 'mousedown', 'mouseup', 'click', 'keydown', 'keyup', 'touchend', 'change'])
     window.addEventListener(ev, e => { if (!e.isTrusted) return; gesture = true; setTimeout(() => { gesture = false; }, 0); }, true);
+  document.addEventListener('visibilitychange', () => note('page ' + document.visibilityState));
   const A = window.Audio;
   window.Audio = function () {
     const el = new A(); window.__audios.push(el);
@@ -172,7 +175,6 @@ const INSTRUMENT = `
     const b = await B.until(x => x.line > Math.max(0, a.line) || WAITS.test(x.note), 25000);      // a first sentence can take many seconds
     check('the second card is read with no click: the voice speaks, the highlight moves on, nothing asks for a tap', a.sid === 'c01-s02' && /Pause/.test(b.btn) && b.line > Math.max(0, a.line) && b.clock !== a.clock && !WAITS.test(b.note), { btn: b.btn, lines: [a.line, b.line], clocks: [a.clock, b.clock], note: b.note, toast: b.toast });
     check('... and sound really leaves the browser on the second card', s.rms > LOUD, s);
-    if (o.refuse) check('... through Web Audio, because the audio element was turned down', b.refused >= 1 && b.ac.includes('running'), { refused: b.refused, contexts: b.ac });
     if (more) {
       p = await B.until(x => x.sid === 'c01-s03', 170000);            // the whole second card, with no click at all
       await sleep(3000);
@@ -183,7 +185,7 @@ const INSTRUMENT = `
     }
     await B.storeLog(); await sleep(300);
     const z = await B.see();
-    info('what the page counted', z.log);
+    check('the card the page moved on to by itself went through Web Audio, and the audio element was not asked for it', z.log.rec_ok_webaudio >= 1 && z.log.rec_quiet_start >= 1 && !z.log.rec_el_refused && !z.log.rec_needs_tap, z.log);
     if (z.ev.length) info('what the engine did (last events)', z.ev);
     return z;
   };
@@ -194,9 +196,66 @@ const INSTRUMENT = `
   await run('keep-going-framed', keep => keepGoing(keep, { framed: true }));
   await run('keep-going-refused', async keep => {
     const z = await keepGoing(keep, { refuse: true }, true);
-    check('the field log shows it: a refusal, cards read through Web Audio, no tap asked for', z.log.rec_el_refused >= 1 && z.log.rec_ok_webaudio >= 2 && !z.log.rec_needs_tap, z.log);
+    check('the field log shows it: both cards read through Web Audio, no tap asked for', z.log.rec_ok_webaudio >= 2 && !z.log.rec_needs_tap, z.log);
   });
   await run('keep-going-refused-framed', keep => keepGoing(keep, { refuse: true, framed: true }));
+
+  /* The student's case of 2026-11-25, third card: the page is a background tab when the card ends. The next card
+     must be read all the same, with sound, while the page stays in the background. */
+  await run('keep-going-hidden', async keep => {
+    const B = await open({ watch: true }); keep(B);
+    info('engine', { webkitgtk: B.version });
+    await B.openCard('c01-s01');
+    await B.until(x => x.line >= 0 && /Pause/.test(x.btn), 8000);
+    await B.click('#chk-chain');
+    await B.nearEnd('c01-s01', 12);
+    const t0 = Date.now();
+    await B.minimize();                                           // the study page is in the background from here on
+    await sleep(Math.max(0, 24000 - (Date.now() - t0)));          // the first card ended about 18 s after the click
+    const s1 = await heard(3000);
+    await sleep(15000);
+    const s2 = await heard(3000);
+    const p = await B.see();                                      // scripts still run in a hidden page
+    await B.restore(); await sleep(1200);
+    const hiddenAt = p.ev.findIndex(x => / page hidden/.test(x)), endedAt = p.ev.findIndex(x => / el ended/.test(x));
+    check('the page was in the background when the first card ended', hiddenAt >= 0 && endedAt > hiddenAt, p.ev.filter(x => / page | el ended/.test(x)));
+    check('the second card is read in the background: sound leaves the browser 6 seconds after the first card ended', p.sid === 'c01-s02' && s1.rms > LOUD, { sid: p.sid, sound: s1 });
+    check('... and still 20 seconds later', s2.rms > LOUD, s2);
+    await sleep(1500);
+    const a = await B.see(), s3 = await heard(2000), b = await B.until(x => x.line > Math.max(0, a.line) || WAITS.test(x.note), 20000);
+    check('back on the page: the second card is being read, nothing asks for a tap', /Pause/.test(b.btn) && b.line > Math.max(0, a.line) && !WAITS.test(b.note) && s3.rms > LOUD, { btn: b.btn, lines: [a.line, b.line], note: b.note, sound: s3 });
+    await B.storeLog(); await sleep(300);
+    const z = await B.see();
+    info('what the page counted', z.log);
+    info('what the engine did', z.ev);
+  });
+
+  /* The same with whole cards: the page goes to the background seconds into the first card and stays there for
+     more than four minutes. The second and the third card must both be read there. */
+  await run('keep-going-hidden-long', async keep => {
+    const B = await open({ watch: true }); keep(B);
+    await B.openCard('c01-s01');
+    await B.until(x => x.line >= 0 && /Pause/.test(x.btn), 8000);
+    await B.click('#chk-chain');
+    const s0 = await heard(2500);                                  // the voice is really on before the page goes away
+    const t0 = Date.now() - 4000;
+    await B.minimize();
+    await sleep(Math.max(0, 141300 + 6000 - (Date.now() - t0)));    // the first card is 141.3 s long
+    check('the first card was sounding when the page went to the background', s0.rms > LOUD, s0);
+    const s1 = await heard(3000), p1 = await B.see();
+    check('after a whole card in the background, the second card is read there, with sound', p1.sid === 'c01-s02' && s1.rms > LOUD, { sid: p1.sid, sound: s1, btn: p1.btn, note: p1.note });
+    await sleep(134600 + 2000);                                    // the second card is 134.6 s long
+    const s2 = await heard(3000), p2 = await B.see();
+    check('... and after the whole second card the third one, still in the background, with sound', p2.sid === 'c01-s03' && s2.rms > LOUD, { sid: p2.sid, sound: s2, btn: p2.btn, note: p2.note });
+    check('... the second card counts as listened', p2.listened.includes('c01-s02'), p2.listened);
+    await B.restore(); await sleep(1500);
+    const a = await B.see(), b = await B.until(x => x.line > Math.max(0, a.line) || WAITS.test(x.note), 20000);
+    check('back on the page: it is reading the third card, nothing asks for a tap', b.sid === 'c01-s03' && /Pause/.test(b.btn) && b.line > Math.max(0, a.line) && !WAITS.test(b.note), { btn: b.btn, lines: [a.line, b.line], note: b.note });
+    await B.storeLog(); await sleep(300);
+    const z = await B.see();
+    info('what the page counted', z.log);
+    info('what the engine did', z.ev.filter(x => !/ el (waiting|stalled|canplay|loadstart)/.test(x)));
+  });
 
   /* Neither the audio element nor Web Audio may start by itself: the card must say so, and one click anywhere on
      it must start the voice. */

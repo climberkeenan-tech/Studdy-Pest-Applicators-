@@ -1029,6 +1029,13 @@ function audioUp() {
   } catch (e) {}
 }
 const acRuns = () => { try { return !!AC && AC.state === 'running'; } catch (e) { return false; } };
+/* The page is not on screen (another tab, a covered or minimised window). */
+const pageHidden = () => { try { return document.visibilityState === 'hidden'; } catch (e) { return false; } };
+/* A WebKit browser (Safari, DuckDuckGo, every iPhone browser). Its rules for sound that nobody tapped for are
+   stricter than any test here can show: on 2026-11-25 the student's browser, with the page in the background, gave
+   no answer at all to a start of the audio element (no sound, no refusal). There is no way to ask a browser for
+   these rules, so the engine is told from its name. */
+const WEBKIT = (() => { try { const u = navigator.userAgent || ''; return /AppleWebKit\//.test(u) && !/Chrome\/|Chromium\//.test(u); } catch (e) { return false; } })();
 /* A context that runs keeps the sound hardware awake. Half a minute after the last tap it is put to rest, unless
    a card is being read: reading on to the next card may need it at once. The next tap wakes it. */
 function acRest() {
@@ -1218,6 +1225,8 @@ const Rec = { el: null, gen: 0, sid: null, n: null, mode: null, loading: false, 
   buf: null, bsrc: null, boff: 0, bt0: 0, brate: 1, brun: false,
   strict: false,           // this browser has refused to start the audio element without a tap
   aloneAt: 0,              // when the audio element last started without a tap (0: it did not)
+  alone: 0,                // when the load now running was begun without a tap (0: somebody tapped)
+  elGen: 0,                // counts the starts asked of the audio element: an older one must not act on a newer one
   pre: null,               // the next card, decoded ahead for Web Audio: { sid, p (promise of the buffer, or of null) }
   spans: [], span0: 0,     // what Web Audio really played of this card, in seconds of the recording: [from, to]
   iv: 0 };
@@ -1312,15 +1321,20 @@ Rec.setRate = () => {
 };
 /* Play a source in the audio element from second `at`. Resolves 'ok' (sound started), 'gesture' (the browser
    wants a tap first), 'abort' (something newer took over) or 'fail'. */
-function elPlay(src, at) {
+function elPlay(src, at, alone) {
   return new Promise(done => {
-    const el = recEl();
+    const el = recEl(), my = ++Rec.elGen;
     let settled = false;
     const fin = v => { if (settled) return; settled = true; el.removeEventListener('error', onErr); clearTimeout(tm); clearInterval(wd); done(v); };
-    const onErr = () => { Rec.why = 'this browser could not play the file'; Rec.code = 'media error ' + (el.error ? el.error.code : '?'); fin('fail'); };
+    const onErr = () => { if (my !== Rec.elGen) return fin('abort'); Rec.why = 'this browser could not play the file'; Rec.code = 'media error ' + (el.error ? el.error.code : '?'); fin('fail'); };
     // Nothing arrived in 15 seconds: give up on this request, and cancel it so it cannot start playing later.
     const tm = setTimeout(() => {
-      if (el.readyState >= 2) return;
+      if (my !== Rec.elGen) return fin('abort');      // the element was given another start since: this one is over
+      if (el.readyState >= 2) {
+        // Data is there, nobody tapped for this start, and it still has no answer: a refusal without a word.
+        if (alone && (el.paused || el.currentTime < at + 0.05)) { logNote('rec_el_silent'); fin('gesture'); try { el.pause(); } catch (e) {} }
+        return;
+      }
       Rec.why = 'the connection is too slow'; Rec.code = 'timeout'; fin('fail');
       try { el.pause(); el.removeAttribute('src'); el.load(); } catch (e) {}
     }, 15000);
@@ -1330,6 +1344,7 @@ function elPlay(src, at) {
     let quiet = 0;
     const wd = setInterval(() => {
       if (settled) return clearInterval(wd);
+      if (my !== Rec.elGen) return fin('abort');
       quiet = el.readyState >= 3 && el.currentTime < at + 0.05 ? quiet + 1 : 0;
       if (quiet >= 3) { logNote('rec_el_silent'); fin('gesture'); try { el.pause(); } catch (e) {} }
     }, 1000);
@@ -1373,17 +1388,32 @@ async function recDecode(url) {
   return bufOf(got.blob);
 }
 /* In a browser that refuses the audio element without a tap, reading on to the next card goes through Web Audio.
-   That card is fetched and decoded while this one is being read, so the voice goes on without a gap. One card
-   ahead, and only once the browser has shown that it refuses. */
+   That card is fetched and decoded while this one is being read, so the voice goes on without a gap and nothing
+   has to be fetched at the moment the page moves on. One card ahead: in WebKit always, elsewhere only once the
+   browser has shown that it refuses. */
 function recAhead() {
   try {
-    if (!P.settings.chain || !Rec.strict || !acRuns() || S.view !== 'study') return;
+    if (!P.settings.chain || !(Rec.strict || WEBKIT) || !acRuns() || S.view !== 'study') return;
     const nx = nextCardId(S.sid), n = nx && narr(nx);
     if (!n || recBad(nx) || (Rec.pre && Rec.pre.sid === nx)) return;
     logNote('rec_ahead');
     Rec.pre = { sid: nx, p: recDecode(recUrl(nx, n)).catch(() => null) };
   } catch (e) {}
 }
+/* Back on screen. A start of the audio element asked for while the page was in the background can still be
+   waiting for an answer that never comes (the student's third card, 2026-11-25). Drop it and start the card
+   again, now that the page may sound: through Web Audio if that runs, else the element once more. */
+document.addEventListener('visibilitychange', () => {
+  try {
+    if (pageHidden() || Reader.engine !== 'rec' || !Rec.loading || !Rec.alone || Rec.mode !== 'el' || Reader.state !== 'speaking') return;
+    if (Date.now() - Rec.alone < 1500) return;
+    const el = Rec.el; if (el && !el.paused && el.currentTime > Rec.at0 + 0.05) return;      // it is sounding after all
+    const sid = Rec.sid, n = Rec.n, from = Math.max(0, Rec.li);
+    if (!sid || !n) return;
+    logNote('rec_el_stuck'); Rec.strict = true;
+    recLoad(sid, n, from, true);
+  } catch (e) {}
+});
 /* No sound may start without a tap, and nobody tapped. Say so where the student looks, and let a tap anywhere on
    the card start the reading (the click handler), not only the Play button. `alone`: the page was moving on by itself. */
 function needTap(from, alone) {
@@ -1398,21 +1428,30 @@ async function recLoad(sid, n, from, alone) {
   const gen = ++Rec.gen, live = () => gen === Rec.gen && Reader.engine === 'rec';
   const at = lineStart(n, from), url = recUrl(sid, n);
   Rec.loading = true; Rec.sid = sid; Rec.n = n; Rec.mode = 'el'; Rec.why = ''; Rec.code = ''; Rec.buf = null; Rec.shown = ''; Rec.spans = [];
+  Rec.alone = alone ? Date.now() : 0;
   if (Rec.blob) { try { URL.revokeObjectURL(Rec.blob); } catch (e) {} Rec.blob = null; }
   const pre = Rec.pre && Rec.pre.sid === sid ? Rec.pre.p : null; Rec.pre = null;      // this card, decoded ahead (or nothing)
   const viaBuf = buf => { Rec.buf = buf; Rec.mode = 'buf'; Rec.boff = at; Rec.brun = false; return Rec.resume(); };
   let elHas = false;        // the audio element holds this card's file (loaded or loading)
-  let r;
-  if (alone && Rec.strict && acRuns()) r = 'gesture';      // this browser has refused the element without a tap before: do not ask it again
-  else {
-    // 1. Straight from the file: starts quickest, and keeps the voice's pitch at any speed.
-    r = await elPlay(url, at);
-    if (!live()) return;
-    elHas = r !== 'fail';
+  // 1. Straight from the file: starts quickest, and keeps the voice's pitch at any speed.
+  const askEl = async () => {
+    let x = await elPlay(url, at, alone);
+    if (!live()) return x;
+    elHas = x !== 'fail';
     // Nobody tapped and nobody paused, and yet the start was cut short: a browser can end an unasked start that way too.
-    if (r === 'abort' && alone && Reader.state === 'speaking') { logNote('rec_el_cut_short'); r = 'gesture'; }
-    if (r === 'gesture') { Rec.strict = true; logNote('rec_el_refused'); }
-  }
+    if (x === 'abort' && alone && Reader.state === 'speaking') { logNote('rec_el_cut_short'); x = 'gesture'; }
+    if (x === 'gesture') { Rec.strict = true; logNote('rec_el_refused'); }
+    return x;
+  };
+  if (alone) { logNote('alone_ac_' + (AC ? String(AC.state) : 'none')); if (pageHidden()) logNote('alone_hidden'); }
+  /* Nobody tapped for this start. The audio element is not asked at all where it has refused before, and in WebKit
+     when the page is in the background or the speed is normal: Web Audio is already running there (every tap wakes
+     it), and a sound started on it passes no gate. At another speed WebKit's element is tried first while the page
+     is on screen, because Web Audio changes the pitch with the speed. */
+  const quietly = !!alone && acRuns() && (Rec.strict || (WEBKIT && (pageHidden() || rate() === 1)));
+  let r;
+  if (quietly) { r = 'gesture'; logNote('rec_quiet_start'); }
+  else { r = await askEl(); if (!live()) return; }
   if (r === 'gesture' && acRuns()) {
     // 1b. The browser wants a tap before the audio element may sound, and nobody tapped: the page moved on by
     //     itself, or the start came after a wait. Web Audio needs no tap once its context runs, so the file is
@@ -1424,7 +1463,7 @@ async function recLoad(sid, n, from, alone) {
       try { r = await viaBuf(buf); } catch (e) { r = 'gesture'; }
       if (!live()) return;
       if (r === 'ok' && elHas) { elHas = false; try { const el = Rec.el; el.pause(); el.removeAttribute('src'); el.load(); } catch (e) {} }      // the element is not needed: stop it loading the same file
-    }
+    } else if (quietly) { r = await askEl(); if (!live()) return; }      // Web Audio got no file to play: the audio element after all
   } else if (r === 'fail') {
     // 2. The same file fetched by script and played from memory.
     let blob = null;
@@ -1439,7 +1478,7 @@ async function recLoad(sid, n, from, alone) {
     if (!live()) return;
     if (blob && blob.size > 1000) {
       Rec.blob = URL.createObjectURL(blob);
-      r = await elPlay(Rec.blob, at);
+      r = await elPlay(Rec.blob, at, alone);
       if (!live()) return;
       elHas = r !== 'fail';
       if (r === 'gesture') { Rec.strict = true; logNote('rec_el_refused'); }      // the fetch took the start out of the tap
@@ -1455,7 +1494,7 @@ async function recLoad(sid, n, from, alone) {
       }
     }
   }
-  Rec.loading = false;
+  Rec.loading = false; Rec.alone = 0;
   if (r === 'ok') {
     delete Rec.bad[sid]; Rec.fails[sid] = 0;
     logNote(Rec.mode === 'buf' ? 'rec_ok_webaudio' : Rec.blob ? 'rec_ok_fetched' : 'rec_ok');
@@ -1514,7 +1553,7 @@ function recPlay(sid, from, alone) {
 }
 function recStop() {
   if (Rec.loading) Rec.sid = null;          // the load did not finish: this card is not loaded
-  Rec.gen++; Rec.loading = false;
+  Rec.gen++; Rec.loading = false; Rec.alone = 0;
   cancelAnimationFrame(Rec.raf); clearInterval(Rec.iv); Rec.iv = 0;
   try { Rec.pause(); } catch (e) {}
 }
@@ -2243,7 +2282,7 @@ document.addEventListener('change', e => {
     if (Reader.engine === 'rec') Rec.setRate();
   }
   if (id === 'chk-auto') { P.settings.autoplay = e.target.checked; saveSettings(); }
-  if (id === 'chk-chain') { P.settings.chain = e.target.checked; saveSettings(); if (Reader.state === 'idle') { renderVoiceBar(); renderDock(); } else recAhead(); }
+  if (id === 'chk-chain') { P.settings.chain = e.target.checked; saveSettings(); if (!P.settings.chain) Rec.pre = null; if (Reader.state === 'idle') { renderVoiceBar(); renderDock(); } else recAhead(); }
 });
 document.addEventListener('keydown', e => {
   if (e.metaKey || e.ctrlKey || e.altKey) return;

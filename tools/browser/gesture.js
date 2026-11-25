@@ -18,12 +18,30 @@ const check = (name, ok, detail) => { results.push(!!ok); console.log((ok ? 'PAS
 // Runs in the page before its own script. o: { strict, K (Web Audio runs K times faster, so a card ends in seconds), noWebAudio, noFrames }
 const inPage = o => {
   let gesture = false;        // true while a real tap, click or key is being handled, and for the rest of that task
+  const st0 = window.setTimeout.bind(window);      // the browser's own timer: the page's timers may be held back below
   for (const ev of ['pointerdown', 'pointerup', 'mousedown', 'mouseup', 'click', 'keydown', 'keyup', 'touchend', 'change'])
-    window.addEventListener(ev, e => { if (!e.isTrusted) return; gesture = true; setTimeout(() => { gesture = false; }, 0); }, true);
+    window.addEventListener(ev, e => { if (!e.isTrusted) return; gesture = true; st0(() => { gesture = false; }, 0); }, true);
   window.__refused = 0;       // starts of sound the browser turned down
   window.__audios = [];
   const A = window.Audio;
   window.Audio = function () { const el = new A(); window.__audios.push(el); return el; };
+  window.__hung = 0;          // starts of the audio element that got no answer at all
+  if (o.hiddenHang) {
+    // The student's browser on 2026-11-25: asked to start the audio element while the page was in the background,
+    // with no click, it neither played nor refused. On screen it plays.
+    const play0 = HTMLMediaElement.prototype.play;
+    HTMLMediaElement.prototype.play = function () {
+      if (gesture || document.visibilityState !== 'hidden') return play0.call(this);
+      window.__hung++; return new Promise(() => {});
+    };
+    // A page in the background gets its timers late or not at all (Safari holds them back for minutes): here they
+    // stand still until the page is on screen again. Whatever reads on in the background must not need one.
+    const st = window.setTimeout.bind(window), ct = window.clearTimeout.bind(window), si = window.setInterval.bind(window);
+    const away = () => document.visibilityState === 'hidden', cur = new Map(); let seq = 1e9;
+    window.setTimeout = (fn, ms, ...a) => { const id = ++seq; const tick = () => { if (away()) cur.set(id, st(tick, 250)); else { cur.delete(id); if (typeof fn === 'function') fn(...a); } }; cur.set(id, st(tick, ms)); return id; };
+    window.clearTimeout = id => { if (cur.has(id)) { ct(cur.get(id)); cur.delete(id); } else ct(id); };
+    window.setInterval = (fn, ms, ...a) => si(() => { if (!away()) fn(...a); }, ms);
+  }
   if (o.strict) {
     const play = HTMLMediaElement.prototype.play;
     // Other ways a browser can turn an unasked start down: 'silent' leaves the promise of play() open and plays nothing,
@@ -71,7 +89,7 @@ const probe = () => {
   return { view: document.body.dataset.view, sid: dq && dq.dataset ? dq.dataset.sid : null, line: on ? +on.dataset.i : -1, lines: document.querySelectorAll('#reading .sent').length,
     el: a ? { paused: a.paused, t: +a.currentTime.toFixed(2), src: a.currentSrc.replace(/^.*\//, '').slice(0, 24) } : null,
     btn: ((document.querySelector('#dock [data-act="play"]') || {}).textContent || '').trim(), clock: (document.querySelector('#dock-time') || {}).textContent || '',
-    note: (document.querySelector('#voicenote') || {}).textContent || '', refused: window.__refused, bufStarts: (window.__bufStarts || []).filter(x => x.ok).length, bufSilent: (window.__bufStarts || []).filter(x => !x.ok).length,
+    note: (document.querySelector('#voicenote') || {}).textContent || '', refused: window.__refused, hung: window.__hung, bufStarts: (window.__bufStarts || []).filter(x => x.ok).length, bufSilent: (window.__bufStarts || []).filter(x => !x.ok).length,
     ac: ac ? ac.state : null, listened: prof && prof.read ? Object.keys(prof.read) : [], toast: (document.querySelector('#toast') || {}).textContent || '',
     log: (() => { try { return (JSON.parse(localStorage.getItem('pas-fieldlog-v1') || '{}').n) || {}; } catch (e) { return {}; } })() };
 };
@@ -81,7 +99,7 @@ const probe = () => {
   const url = base + 'pest-study.html';
   const browser = await chromium.launch();
   const open = async o => {
-    const ctx = await browser.newContext({ viewport: { width: 420, height: 900 } });
+    const ctx = await browser.newContext(Object.assign({ viewport: { width: 420, height: 900 } }, o.ua ? { userAgent: o.ua } : {}));
     const page = await ctx.newPage(); const errs = [];
     page.on('pageerror', e => errs.push(e.message));
     await page.addInitScript(inPage, o);
@@ -96,6 +114,14 @@ const probe = () => {
   const see = page => page.evaluate(probe);
   const until = async (page, fn, ms) => { const end = Date.now() + ms; let p; for (;;) { p = await see(page); if (fn(p) || Date.now() > end) return p; await page.waitForTimeout(150); } };
   const nearEnd = page => page.evaluate(() => { const a = window.__audios[0]; a.currentTime = Math.max(0, a.duration - 1.0); });      // the first card: jump to its last second
+  // The page goes to the background (another tab) or comes back: what the page can see of it, and no animation frames there.
+  const hide = (page, hidden) => page.evaluate(h => {
+    Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => h ? 'hidden' : 'visible' });
+    Object.defineProperty(document, 'hidden', { configurable: true, get: () => h });
+    if (h) { window.__raf = window.__raf || window.requestAnimationFrame; window.requestAnimationFrame = () => 0; } else if (window.__raf) window.requestAnimationFrame = window.__raf;
+    document.dispatchEvent(new Event('visibilitychange'));
+  }, hidden);
+  const DDG = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15 Ddg/26.6.2';      // the student's browser
   const run = async (name, fn) => { if (ONLY && ONLY !== name) return; console.log('\n== ' + name); try { await fn(); } catch (e) { check(name + ': the scenario ran', false, String(e && e.stack || e).slice(0, 500)); } };
 
   await run('keep-going', async () => {
@@ -208,6 +234,50 @@ const probe = () => {
     const again = (await see(page)).ac;
     check('the Web Audio context is started by the first click, rests half a minute after the voice stops, and the next click wakes it', up === 'running' && idle === 'suspended' && again === 'running', { up, idle, again });
     check('no page errors (rest)', errs.length === 0, errs.slice(0, 3));
+    await ctx.close();
+  });
+
+  await run('background-tab', async () => {
+    const { ctx, page, errs } = await open({ hiddenHang: true, K: 20, ua: DDG });
+    await openCard(page, 'c01-s01'); await until(page, x => x.el && !x.el.paused && x.el.t > 0.3, 6000);
+    await page.check('#chk-chain');
+    await page.waitForTimeout(2000);                               // the next card is fetched and decoded meanwhile
+    await hide(page, true);                                        // the student looks at another tab
+    await nearEnd(page);
+    let p = await until(page, x => x.sid === 'c01-s02' && x.bufStarts > 0, 6000);
+    check('the page is in the background when the first card ends: the second card starts all the same, through Web Audio', p.sid === 'c01-s02' && p.bufStarts >= 1, { sid: p.sid, bufStarts: p.bufStarts, note: p.note });
+    check('... and the audio element is not even asked (in that browser it would give no answer)', p.hung === 0 && p.refused === 0, { hung: p.hung });
+    p = await until(page, x => x.sid === 'c01-s03' && x.bufStarts > 1, 30000);
+    check('... the third card too, still in the background', p.sid === 'c01-s03' && p.bufStarts >= 2 && p.hung === 0, { sid: p.sid, bufStarts: p.bufStarts, hung: p.hung });
+    check('... the second card, heard in the background from start to finish, counts as listened', p.listened.includes('c01-s02'), p.listened);
+    await hide(page, false);                                       // back on the page
+    await page.waitForTimeout(700);
+    const a = await see(page); await page.waitForTimeout(900); const b = await see(page);
+    check('back on the page: it is reading, the highlight moves, nothing asks for a tap', /Pause/.test(a.btn) && b.line > a.line && !WAITS.test(b.note), { btn: a.btn, lines: [a.line, b.line], note: b.note });
+    await hide(page, true);                                        // leaving stores the log
+    const log = (await see(page)).log;
+    check('the field log has counted it: starts in the background, taken straight to Web Audio', log.alone_hidden >= 2 && log.rec_quiet_start >= 2 && log.rec_ok_webaudio >= 2 && log.alone_ac_running >= 2 && !log.rec_needs_tap, log);
+    check('no page errors (background tab)', errs.length === 0, errs.slice(0, 3));
+    await ctx.close();
+  });
+
+  await run('background-tab-stuck', async () => {
+    const { ctx, page, errs } = await open({ hiddenHang: true, noWebAudio: true, ua: DDG });
+    await openCard(page, 'c01-s01'); await until(page, x => x.el && !x.el.paused && x.el.t > 0.3, 6000);
+    await page.check('#chk-chain');
+    await hide(page, true);
+    await nearEnd(page);
+    let p = await until(page, x => x.sid === 'c01-s02' && x.hung > 0, 6000);
+    await page.waitForTimeout(2500);
+    p = await see(page);
+    check('no Web Audio, page in the background: the audio element is asked and gives no answer (nothing plays)', p.sid === 'c01-s02' && p.hung >= 1 && p.el && (p.el.paused || p.el.t < 0.1), { hung: p.hung, el: p.el, btn: p.btn });
+    await hide(page, false);                                       // the student comes back to a silent card
+    p = await until(page, x => x.el && !x.el.paused && /c01-s02/.test(x.el.src) && x.el.t > 0.3, 5000);
+    check('back on the page, the card starts by itself at once: no dead card, no tap', p.el && !p.el.paused && /c01-s02/.test(p.el.src) && p.el.t > 0.3 && /Pause/.test(p.btn) && !WAITS.test(p.note), { el: p.el, btn: p.btn, note: p.note });
+    await hide(page, true);
+    const log = (await see(page)).log;
+    check('the field log has counted the start that got no answer', log.rec_el_stuck === 1 && log.alone_hidden >= 1 && log.alone_ac_none >= 1, log);
+    check('no page errors (background tab, stuck)', errs.length === 0, errs.slice(0, 3));
     await ctx.close();
   });
 

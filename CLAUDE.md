@@ -64,10 +64,11 @@ every figure was looked at, and Chapter 1 was compared with its page photos.
 - Explanations may be two short sentences. Do not merge them into one long sentence.
 
 **Open checks. These need the manual pages, which only the user has. Ask for these photos, then settle each:**
-1. **Appendix A (p. 171 and the page after it).** Re-read every answer letter against
-   `content/answer-key.json`. Chapter 8 question 4 matters most: the key is C ("Store metal pesticide
-   containers on the higher shelves to prevent rusting"), but the card text supports choice A better.
-   Also needs the Chapter 8 review page and pp. 126–128 (any sentence about metal containers, shelves, rust).
+1. **Appendix A: settled on 2026-12-01.** The user sent photos of p. 171 and the page after it. All 93
+   letters match `content/answer-key.json`, Chapter 8 question 4 included (C, as printed). Still open for that
+   one question: the card text supports choice A better than C ("Store metal pesticide containers on the higher
+   shelves to prevent rusting"), so it needs the Chapter 8 review page and pp. 126–128 (any sentence about
+   metal containers, shelves, rust).
 2. **Chapter 10, pp. 148–149**, "Cleaning and Disposing of Pesticide Containers": any sentence about
    puncturing rinsed containers, or disposing of containers under current regulations (`c10-s08-r1`
    cannot rule out choice A from the card text).
@@ -245,9 +246,9 @@ plays that everywhere. A card starts reading when it opens. Do not remove this.
 - `content/narration.json`: timing of the recorded narration (written by `tools/narrate.py`, read by the build).
 - `tools/narrate.py`: records the narration and holds the pronunciation rules. `dist/audio/*.mp3` is its output (not in git).
 - `tools/check_narration.js`: the page and `narrate.py` must split every card into the same sentences and words.
-- `tools/browser/`: browser tests of the reader and of saved progress (`run.sh` runs all seven; each file says
+- `tools/browser/`: browser tests of the reader and of saved progress (`run.sh` runs all eight; each file says
   what it covers). `progress.js` is the one for saving and the day streak, `gesture.js` the one for browsers
-  that refuse sound without a tap. `webkit.sh` + `webkit.js`: the same question in a real WebKit engine (optional).
+  that refuse sound without a tap, `book.js` the one for the book test. `webkit.sh` + `webkit.js`: the same question in a real WebKit engine (optional).
 - `tools/check_join.js`: the rules for joining two copies of the saved progress (`joinProfiles` in the page).
 - `tools/check_sync.js`: the saving code on a simulated clock (outages, lost answers, late writes, a clock set
   back, the pace of the looks, the field log). `SYNC_SRC=<file>` tests another copy of the page.
@@ -417,3 +418,13 @@ plays that everywhere. A card starts reading when it opens. Do not remove this.
   streak "really work". They were asked whether listening should count for the streak: do not change that
   rule until they answer.
 - Session: 5-question rapid round from studied cards (open misses first), next card, quiz, summary.
+- **Book test** (since 2026-12-01, the user asked for it: "most of the questions in the book are actually on
+  the test"). A panel on the home page. Only the manual's 93 review questions, in the manual's order (chapter,
+  then question number), each asked once (a miss does not come back inside the test), with the choices in the
+  manual's A, B, C order, so the letters match Appendix A. One score at the end, a line per chapter, the misses
+  listed, and the score set against the state exam's 70%. Quiz mode `'book'` in `app/template.html`
+  (`BOOK`, `startBook`, `bookKeep`). Every answer is saved like any other answer (question records, weak list,
+  the day's count, XP). The place in the test is kept on the device (`pas-booktest-v1`), so it survives a
+  reload or "Leave the test". The scores are `P.attempts['@book']` (`n`, `best`, `last`, `at`): the join of two
+  copies treats that like a card's attempts, so no join rule changed. It is not a card: nothing that walks the
+  cards looks at that key. `tools/browser/book.js` tests it, including that earlier progress is untouched.

@@ -233,6 +233,11 @@ p{margin:0}
 .stamp.ok{color:var(--ok)} .stamp.bad{color:var(--bad)}
 @keyframes stamp{0%{transform:rotate(-5deg) scale(1.8);opacity:0}100%{transform:rotate(-5deg) scale(1);opacity:1}}
 .bigscore{font-family:var(--f-display);font-weight:800;font-size:40px;line-height:1;font-variant-numeric:tabular-nums}
+.bookby{width:100%;border-collapse:collapse;font-size:15px}
+.bookby td{padding:7px 4px;border-bottom:1px solid var(--line);text-align:left}
+.bookby td:last-child{text-align:right;white-space:nowrap}
+.bookby tr.bad td:last-child{color:var(--bad);font-weight:700}
+.bookby tr.ok td:last-child{color:var(--ok);font-weight:700}
 .misslist{display:flex;flex-direction:column;gap:10px;width:100%;margin:0;padding:0;list-style:none}
 .misslist li{border:1px solid var(--line);border-left:5px solid var(--bad);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:4px;background:var(--paper)}
 .misslist .src{font-family:var(--f-mono);font-size:13px;color:var(--muted)}
@@ -812,6 +817,34 @@ function startQuiz(mode, sid, ids) {
   prepCur();
   go('quiz');
 }
+/* The book test: the manual's own review questions and nothing else, all of them, in the manual's order, each
+   asked once, with the choices in the manual's A, B, C order (the letters match Appendix A). One score at the
+   end. Every answer is saved like any other answer. The place in the test is kept on this device (BOOK_KEY), so
+   the test can be left and taken up again. The scores are in P.attempts['@book'] (n, best, last), which the
+   join of two copies already handles like a card's attempts. */
+const BOOK_KEY = 'pas-booktest-v1', BOOK_AT = '@book', BOOK_PASS = 70;
+const lsDel = k => { try { localStorage.removeItem(k); } catch (e) {} };
+const bookNo = q => { const m = /Review question (\d+)/.exec(q.ref || '') || /-r(\d+)$/.exec(q.id); return m ? +m[1] : 0; };
+const bookCh = q => { const m = /^c(\d+)-/.exec(q.id); return m ? +m[1] : 0; };
+const BOOK = (() => { const all = []; for (const s of REAL) for (const q of s.questions || []) if (q.src === 'review' && q.kind === 'mc') all.push(q); return all.sort((a, b) => bookCh(a) - bookCh(b) || bookNo(a) - bookNo(b)).map(q => q.id); })();
+function bookSaved() {
+  const d = lsGet(BOOK_KEY);
+  return isMap(d) && d.n === BOOK.length && Number.isInteger(d.i) && d.i > 0 && d.i <= BOOK.length && isMap(d.first) ? d : null;
+}
+function bookKeep() {
+  const quiz = S.quiz; if (!quiz || quiz.mode !== 'book') return;
+  lsSet(BOOK_KEY, { n: BOOK.length, i: quiz.i + (quiz.cur && quiz.cur.result ? 1 : 0), first: quiz.first });
+}
+function startBook(fresh) {
+  if (!BOOK.length) { toast('No review questions loaded yet.'); return; }
+  if (fresh) lsDel(BOOK_KEY);
+  const d = fresh ? null : bookSaved();
+  startQuiz('book', null, BOOK);
+  if (!d || !S.quiz) return;
+  for (const id of BOOK.slice(0, d.i)) S.quiz.first[id] = d.first[id] === true;
+  if (d.i >= BOOK.length) return finishQuiz();
+  S.quiz.i = d.i; prepCur(); render();
+}
 function sectionQuizIds(s) {
   const qsx = s.questions || [];
   return [...qsx.filter(q => q.src === 'review').map(q => q.id), ...shuffle(qsx.filter(q => q.src !== 'review')).map(q => q.id)];
@@ -820,7 +853,7 @@ function prepCur() {
   const it = S.quiz.items[S.quiz.i];
   const q = Q[it.id];
   let order = null;
-  if (q.kind === 'mc') { order = q.choices.map((_, k) => k); if (!q.fixed) order = shuffle(order); }
+  if (q.kind === 'mc') { order = q.choices.map((_, k) => k); if (!q.fixed && S.quiz.mode !== 'book') order = shuffle(order); }      // the book test keeps the manual's A, B, C
   S.quiz.cur = { id: it.id, retry: it.retry, order, picked: null, typed: '', result: null, grading: false };
 }
 function record(ok, extra) {
@@ -841,11 +874,12 @@ function record(ok, extra) {
     save();
   }
   if (!cur.retry && quiz.first[cur.id] === undefined) quiz.first[cur.id] = ok;
-  if (!ok) {
+  if (!ok && quiz.mode !== 'book') {      // the book test asks each question once
     const n = quiz.reins[cur.id] || 0;
     if (n < 3) { quiz.reins[cur.id] = n + 1; const pos = Math.min(quiz.items.length, quiz.i + 4); quiz.items.splice(pos, 0, { id: cur.id, retry: true }); }
   }
   cur.result = Object.assign({ ok, gain, cleared, broke, practice }, extra || {});
+  if (quiz.mode === 'book') bookKeep();
   beep(ok ? 'ok' : 'bad');
   render();
   bumpChips();
@@ -889,6 +923,18 @@ function finishQuiz() {
       if (!P.passed[sid]) { P.passed[sid] = { at: Date.now(), tries: at.n }; P.xp += 50; today().xp += 50; if (S.sess) S.sess.xp += 50; res.firstPass = true; }
       if (S.sess && !S.sess.passed.includes(sid)) S.sess.passed.push(sid);
     } else if (S.sess && !S.sess.failed.includes(sid)) S.sess.failed.push(sid);
+    save();
+  }
+  if (quiz.mode === 'book') {
+    const at = P.attempts[BOOK_AT] || (P.attempts[BOOK_AT] = { n: 0, best: 0, last: 0 });
+    at.n++; at.best = Math.max(at.best, score); at.last = score; at.at = Date.now();
+    const by = {};
+    for (const id of BOOK) { const c = bookCh(Q[id]), x = by[c] || (by[c] = { ch: c, title: (SEC[Q[id].sid] || {}).chapter || 'Chapter ' + c, right: 0, total: 0 }); x.total++; if (quiz.first[id]) x.right++; }
+    res.byCh = Object.values(by).sort((a, b) => a.ch - b.ch);
+    res.right = BOOK.filter(id => quiz.first[id]).length; res.total = BOOK.length; res.score = pct(res.right, res.total);
+    res.missed = BOOK.filter(id => !quiz.first[id]);
+    at.best = Math.max(at.best, res.score); at.last = res.score;
+    lsDel(BOOK_KEY);
     save();
   }
   if (quiz.mode === 'rapid') {
@@ -1911,6 +1957,12 @@ function viewHome() {
     <p class="muted" style="font-size:15px">${esc(mp.text)}${mp.total || (C.manual && C.manual.complete) ? (C.manual && C.manual.chapters ? ' across ' + C.manual.chapters + ' chapters.' : '.') : '. Total manual size not set yet.'}</p>
   </section>
 
+  ${BOOK.length ? (() => { const at = P.attempts[BOOK_AT], sv = bookSaved(); return `<section class="panel" id="book-panel">
+    <div class="row" style="justify-content:space-between"><h2>Book test</h2>${at && at.n ? `<span class="mono">best ${at.best}% · last ${at.last}%</span>` : ''}</div>
+    <p class="muted" style="font-size:15px">Only the manual's own review questions: all ${BOOK.length}, chapter by chapter, each asked once, with the choices in the book's A, B, C order. One score at the end.</p>
+    <div class="row"><button class="btn primary" data-act="book-test">${sv ? (sv.i >= BOOK.length ? 'See your score' : 'Continue at question ' + (sv.i + 1) + ' of ' + BOOK.length) : at && at.n ? 'Take the book test again' : 'Start the book test'}</button>${sv ? '<button class="btn" data-act="book-fresh">Start over</button>' : ''}</div>
+  </section>`; })() : ''}
+
   ${misses.length ? `<section class="panel">
     <div class="row" style="justify-content:space-between"><h2>Weak spots</h2><span class="pill weak">${misses.length} open</span></div>
     <ul class="weaklist">${misses.slice(0, 5).map(id => `<li>${md(Q[id].q)}</li>`).join('')}</ul>
@@ -2104,7 +2156,7 @@ function removeDock() { const d = $('#dock'); if (d) d.remove(); }
 function viewQuiz() {
   const quiz = S.quiz; if (!quiz) return viewHome();
   const cur = quiz.cur, q = Q[cur.id], s = SEC[q.sid];
-  const title = quiz.mode === 'rapid' ? 'Rapid round' : quiz.mode === 'drill' ? 'Weak-spot drill' : 'Card quiz';
+  const title = quiz.mode === 'book' ? 'Book test · Chapter ' + bookCh(q) + ', question ' + bookNo(q) : quiz.mode === 'rapid' ? 'Rapid round' : quiz.mode === 'drill' ? 'Weak-spot drill' : 'Card quiz';
   const done = quiz.i + (cur.result ? 1 : 0);
   const tags = [];
   if (q.src === 'review') tags.push('<span class="pill review">Manual review question</span>');
@@ -2143,7 +2195,7 @@ function viewQuiz() {
       ${q.why ? `<p>${md(q.why)}</p>` : ''}
       <p class="src">Source: ${esc(q.ref || 'not given')}${s && s.pages && !s.practice ? ' · ' + esc(pagesLabel(s)) : ''}</p>
       ${!R.ok && R.broke >= 3 ? `<p><b>Streak broken at ${R.broke}.</b></p>` : ''}
-      ${!R.ok && !R.practice ? '<p class="hint">This one comes back later. Get it right twice in a row to clear it.</p>' : ''}
+      ${!R.ok && !R.practice ? `<p class="hint">${quiz.mode === 'book' ? 'It is on your weak list now. Get it right twice in a row there to clear it.' : 'This one comes back later. Get it right twice in a row to clear it.'}</p>` : ''}
       ${R.by === 'match' && q.kind === 'short' && !R.ok ? '<p class="hint">Graded by matching key words because Claude grading is not available in this view.</p>' : ''}
     </div>
     <button class="btn primary big" data-act="next" id="btn-next">${quiz.i + 1 >= quiz.items.length ? 'See results' : 'Next'} ${ICON.arrow}</button>
@@ -2159,7 +2211,7 @@ function viewQuiz() {
     ${fb}
     ${!R && !cur.grading && q.kind !== 'short' ? `<span class="hint">${q.kind === 'mc' ? 'Keys A to ' + LET[q.choices.length - 1] + ' work too.' : 'Keys T and F work too.'}</span>` : ''}
   </section>
-  <div class="row"><button class="btn small" data-act="quit-quiz">${ICON.back} Leave quiz</button></div>
+  <div class="row"><button class="btn small" data-act="quit-quiz">${ICON.back} ${quiz.mode === 'book' ? 'Leave the test (your place is kept)' : 'Leave quiz'}</button></div>
 </div>`;
 }
 
@@ -2189,6 +2241,22 @@ function viewResult() {
       </div>
       ${s && s.practice ? '<p class="hint" id="practice-note">This was the practice card. Nothing on it counts toward progress, XP or your day streak.</p>' : `<p class="hint" id="saved-line">${esc(syncText())}</p>`}
       ${pass ? nextBtn : (nx && nx.id !== r.sid ? `<button class="btn" data-act="next-section">Move on for now (stays failed)</button>` : '')}
+      ${endBtn}
+    </section></div>`;
+  }
+  if (r.mode === 'book') {
+    const pass = r.score >= BOOK_PASS, at = P.attempts[BOOK_AT] || {};
+    return `<div class="view"><section class="result" id="book-result">
+      <span class="eyebrow">Book test · the manual's ${r.total} review questions</span>
+      <div class="stamp ${pass ? 'ok' : 'bad'}">${pass ? 'Above the pass mark' : 'Below the pass mark'}</div>
+      <div class="bigscore">${r.right} / ${r.total} · ${r.score}%</div>
+      <p>${pass ? 'The state exam needs ' + BOOK_PASS + '%. You are over it on the book questions.' + (r.score < 90 ? ' That is not a safe margin yet: aim for 90%.' : '') : 'The state exam needs ' + BOOK_PASS + '%. On this score you would fail it. Study the misses below and take the test again.'}</p>
+      <table class="bookby"><tbody>${(r.byCh || []).map(x => `<tr class="${x.right === x.total ? 'ok' : pct(x.right, x.total) < BOOK_PASS ? 'bad' : ''}"><td>${esc(x.title)}</td><td class="mono">${x.right} / ${x.total}</td></tr>`).join('')}</tbody></table>
+      ${at.n > 1 ? `<p class="hint">Taken ${at.n} times. Best ${at.best}%.</p>` : ''}
+      ${r.missed.length ? missList(r.missed) : '<p>No misses.</p>'}
+      <p class="hint" id="saved-line">${esc(syncText())}</p>
+      <button class="btn primary big" data-act="book-fresh">Take the book test again</button>
+      ${openMisses().length ? `<button class="btn" data-act="drill">Drill weak spots ${ICON.arrow}</button>` : ''}
       ${endBtn}
     </section></div>`;
   }
@@ -2243,7 +2311,9 @@ const ACT = {
   pick: b => pick(parseInt(b.dataset.k, 10)),
   tf: b => pick(b.dataset.v === 'true'),
   next: () => nextQ(),
-  'quit-quiz': () => { S.quiz = null; go('home'); },
+  'quit-quiz': () => { const book = S.quiz && S.quiz.mode === 'book' && bookSaved(); S.quiz = null; go('home'); if (book) toast('Your place in the book test is kept on this device.'); },
+  'book-test': () => startBook(false),
+  'book-fresh': () => startBook(true),
   'next-section': () => goNext(),
   drill: () => startQuiz('drill', null, openMisses().slice(0, 15)),
   play: () => playToggle(),

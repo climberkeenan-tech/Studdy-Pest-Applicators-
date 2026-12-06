@@ -233,6 +233,13 @@ p{margin:0}
 .stamp.ok{color:var(--ok)} .stamp.bad{color:var(--bad)}
 @keyframes stamp{0%{transform:rotate(-5deg) scale(1.8);opacity:0}100%{transform:rotate(-5deg) scale(1);opacity:1}}
 .bigscore{font-family:var(--f-display);font-weight:800;font-size:40px;line-height:1;font-variant-numeric:tabular-nums}
+.flashbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.flashbar select{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--card);min-width:0;max-width:100%;flex:1 1 200px}
+.flashcard{min-height:230px;justify-content:center;cursor:pointer;text-align:center}
+.flashcard .qtext{font-size:30px}
+.flashcard.back{text-align:left;justify-content:flex-start}
+.flashdef{font-size:20px;line-height:1.4;margin:0}
+.flashquote{margin:0;border-left:4px solid var(--line);padding:4px 0 4px 12px;font-size:15px}
 .bookby{width:100%;border-collapse:collapse;font-size:15px}
 .bookby td{padding:7px 4px;border-bottom:1px solid var(--line);text-align:left}
 .bookby td:last-child{text-align:right;white-space:nowrap}
@@ -844,6 +851,158 @@ function startBook(fresh) {
   for (const id of BOOK.slice(0, d.i)) S.quiz.first[id] = d.first[id] === true;
   if (d.i >= BOOK.length) return finishQuiz();
   S.quiz.i = d.i; prepCur(); render();
+}
+/* ================= flashcards =================
+   The basic terms (content/flashcards.json): a term on the front, its meaning on the back, and a button that turns
+   the cards into 4-choice questions (the term, four meanings to pick from). A wrong pick is answered with the
+   right meaning, the term whose meaning was picked instead, and the card's own sentences. A missed term comes
+   back a few cards later. Two right answers in a row mark a term learned.
+   What is kept: P.attempts['@' + card id] = { n: answers, best: right answers, last: right in a row now }. That is
+   the shape of a card's attempts, so the join of two copies already handles it and no rule for saving or joining
+   changed (the book test does the same with '@book'). Flashcards give no XP and are not a study day. */
+const FLASH = (C.flash || []).filter(c => SEC[c.sid]);
+const FL = Object.fromEntries(FLASH.map(c => [c.id, c]));
+const FLASH_KEY = 'pas-flash-v1';
+const flashCh = c => c.sid.slice(1, 3);
+const flashSt = id => (isMap(P.attempts['@' + id]) ? P.attempts['@' + id] : { n: 0, best: 0, last: 0 });
+const flashLearned = id => num(flashSt(id).last) >= 2;
+const flashIn = ch => FLASH.filter(c => ch === 'all' || flashCh(c) === ch);
+function flashChapters() {
+  const out = [], seen = {};
+  for (const c of FLASH) { const k = flashCh(c); if (!seen[k]) { seen[k] = { ch: k, label: SEC[c.sid].chapter || 'Chapter ' + parseInt(k, 10), n: 0 }; out.push(seen[k]); } seen[k].n++; }
+  return out;
+}
+/* The deck: in the manual's order as flashcards, and as questions the terms not learned yet first. */
+function flashDeck(ch, mode, first) {
+  const ids = flashIn(ch).map(c => c.id);
+  if (mode !== 'mc') return ids;
+  const rest = ids.filter(id => id !== first);
+  return [...(first ? [first] : []), ...shuffle(rest.filter(id => !flashLearned(id))), ...shuffle(rest.filter(id => flashLearned(id)))];
+}
+function flashOpen(ch, mode, only) {
+  Reader.stop();
+  const was = lsGet(FLASH_KEY);
+  ch = ch || (isMap(was) && was.ch) || 'all'; mode = mode || (isMap(was) && was.mode) || 'card';
+  if (!flashIn(ch).length) ch = 'all';
+  if (mode !== 'mc') mode = 'card';
+  const deck = only && only.length ? shuffle(only) : flashDeck(ch, mode);
+  if (!deck.length) { toast('No flashcards loaded yet.'); return; }
+  S.flash = { ch, mode, deck, n: deck.length, i: 0, flipped: false, mc: null, first: {}, back: {}, done: false };
+  if (mode === 'mc') flashAsk();
+  lsSet(FLASH_KEY, { ch, mode });
+  go('flash');
+}
+function flashMode() {
+  const f = S.flash; if (!f) return;
+  const cur = f.done ? null : f.deck[f.i];
+  f.mode = f.mode === 'card' ? 'mc' : 'card';
+  f.deck = flashDeck(f.ch, f.mode, f.mode === 'mc' ? cur : null); f.n = f.deck.length;
+  f.i = f.mode === 'card' && cur ? Math.max(0, f.deck.indexOf(cur)) : 0;
+  f.flipped = false; f.first = {}; f.back = {}; f.done = false; f.mc = null;
+  if (f.mode === 'mc') flashAsk();
+  lsSet(FLASH_KEY, { ch: f.ch, mode: f.mode });
+  render();
+}
+/* Four meanings to pick from: the right one and three of other terms, from the same chapter where it has enough. */
+function flashAsk() {
+  const f = S.flash, id = f.deck[f.i], c = FL[id];
+  let pool = FLASH.filter(x => x.id !== id && flashCh(x) === flashCh(c));
+  if (pool.length < 3) pool = FLASH.filter(x => x.id !== id);
+  f.mc = { opts: shuffle([id, ...shuffle(pool.map(x => x.id)).slice(0, 3)]), picked: null, ok: false, learnedNow: false };
+}
+function flashPick(k) {
+  const f = S.flash; if (!f || f.mode !== 'mc' || !f.mc || f.mc.picked !== null || !(k >= 0 && k < f.mc.opts.length)) return;
+  const id = f.deck[f.i], ok = f.mc.opts[k] === id;
+  const st = isMap(P.attempts['@' + id]) ? P.attempts['@' + id] : (P.attempts['@' + id] = { n: 0, best: 0, last: 0 });
+  const was = num(st.last) >= 2;
+  st.n = num(st.n) + 1;
+  if (ok) { st.best = num(st.best) + 1; st.last = num(st.last) + 1; } else st.last = 0;
+  f.mc.picked = k; f.mc.ok = ok; f.mc.learnedNow = ok && !was && st.last >= 2;
+  if (f.first[id] === undefined) f.first[id] = ok;
+  if (!ok) { const n = f.back[id] || 0; if (n < 3) { f.back[id] = n + 1; f.deck.splice(Math.min(f.deck.length, f.i + 4), 0, id); } }      // it comes back a few cards later
+  save();
+  beep(ok ? 'ok' : 'bad');
+  render();
+  const nx = $('#btn-flash-next'); if (nx) nx.focus({ preventScroll: true });
+}
+function flashNext(d) {
+  const f = S.flash; if (!f || f.done) return;
+  if (f.mode === 'mc') {
+    if (!f.mc || f.mc.picked === null) return;
+    f.i++;
+    if (f.i >= f.deck.length) { f.done = true; f.mc = null; } else flashAsk();
+  } else { f.i = (f.i + d + f.deck.length) % f.deck.length; f.flipped = false; }
+  render(); window.scrollTo(0, 0);
+}
+function flashFlip() { const f = S.flash; if (!f || f.mode !== 'card') return; f.flipped = !f.flipped; render(); }
+function flashSource(c) {
+  const s = SEC[c.sid];
+  return `<p class="src">The manual's words:</p><blockquote class="flashquote">${c.quote.map(q => esc(q)).join(' ')}</blockquote>
+    <p class="src">Source: ${esc(pagesLabel(s))} · card "${esc(s.title)}"</p>`;
+}
+function viewFlash() {
+  const f = S.flash; if (!f) return viewHome();
+  const inCh = flashIn(f.ch), learned = inCh.filter(c => flashLearned(c.id)).length;
+  const chs = flashChapters();
+  const bar = `<div class="flashbar">
+    <select id="sel-flash-ch" aria-label="Which terms">
+      <option value="all"${f.ch === 'all' ? ' selected' : ''}>All chapters (${FLASH.length} terms)</option>
+      ${chs.map(x => `<option value="${x.ch}"${f.ch === x.ch ? ' selected' : ''}>${esc(x.label)} (${x.n})</option>`).join('')}
+    </select>
+    <button class="btn" data-act="flash-mode" id="btn-flash-mode">${f.mode === 'card' ? 'Turn into 4-choice questions' : 'Back to flashcards'}</button>
+  </div>`;
+  const foot = `<p class="hint" id="flash-learned">${learned} of ${inCh.length} terms learned here (right twice in a row as a 4-choice question). Flashcards give no XP and do not count as a study day.</p>
+  <div class="row"><button class="btn small" data-act="home">${ICON.back} Home</button></div>`;
+  if (f.done) {
+    const ids = Object.keys(f.first), right = ids.filter(id => f.first[id]).length, missed = ids.filter(id => !f.first[id]);
+    return `<div class="view"><section class="result" id="flash-result">
+      <span class="eyebrow">Flashcards as questions</span>
+      <div class="bigscore">${right} / ${ids.length} · ${pct(right, ids.length)}%</div>
+      <p>${missed.length ? 'Right the first time on ' + right + '. ' + (missed.length === 1 ? 'This one you missed at least once:' : 'These ' + missed.length + ' you missed at least once:') : 'Every term right the first time.'}</p>
+      ${missed.length ? `<ul class="misslist">${missed.map(id => `<li><span><b>${esc(FL[id].term)}</b></span><b>${esc(FL[id].def)}</b><span class="src">${esc(pagesLabel(SEC[FL[id].sid]))}</span></li>`).join('')}</ul>` : ''}
+      <p class="hint" id="saved-line">${esc(syncText())}</p>
+      ${missed.length ? `<button class="btn primary big" data-act="flash-missed">Again: only the ${missed.length} I missed</button>` : ''}
+      <button class="btn${missed.length ? '' : ' primary big'}" data-act="flash-again">The whole set again</button>
+      <button class="btn" data-act="flash-cards">Back to flashcards</button>
+      <button class="btn" data-act="home">Home</button>
+    </section></div>`;
+  }
+  const c = FL[f.deck[f.i]], s = SEC[c.sid];
+  const head = `<div class="qhead"><span class="eyebrow">${f.mode === 'card' ? 'Flashcards' : 'Flashcards as questions'} · ${esc(f.ch === 'all' ? 'all chapters' : (chs.find(x => x.ch === f.ch) || {}).label || '')}</span><span class="mono">${Math.min(f.i + 1, f.deck.length)} / ${f.deck.length}</span></div>
+  <div class="qbar" role="progressbar" aria-valuemin="0" aria-valuemax="${f.deck.length}" aria-valuenow="${f.i}"><i style="width:${pct(f.i + (f.mode === 'mc' && f.mc && f.mc.picked !== null ? 1 : 0), f.deck.length)}%"></i></div>`;
+  if (f.mode === 'card') {
+    return `<div class="view">${head}${bar}
+    <section class="qcard flashcard${f.flipped ? ' back' : ''}" id="flashcard" data-act="flash-flip" role="button" tabindex="0" aria-label="Flashcard. Activate to turn it over.">
+      ${f.flipped
+        ? `<span class="eyebrow">${esc(c.term)}${flashLearned(c.id) ? ' · learned' : ''}</span><p class="flashdef">${esc(c.def)}</p><div class="fb">${flashSource(c)}</div>`
+        : `<span class="eyebrow">What does this mean?</span><h2 class="qtext">${esc(c.term)}</h2><span class="hint">Tap the card to turn it over.</span>`}
+    </section>
+    <div class="row"><button class="btn" data-act="flash-prev">${ICON.back} Back</button><button class="btn primary grow" data-act="flash-flip">${f.flipped ? 'Show the term' : 'Show the meaning'}</button><button class="btn" data-act="flash-next" id="btn-flash-next">Next ${ICON.arrow}</button></div>
+    ${f.flipped ? `<div class="row"><button class="btn small" data-act="open" data-sid="${esc(c.sid)}">Read the card this comes from</button></div>` : ''}
+    ${foot}</div>`;
+  }
+  const m = f.mc, R = m.picked !== null;
+  const other = R && !m.ok ? FL[m.opts[m.picked]] : null;
+  return `<div class="view">${head}${bar}
+  <section class="qcard" id="flashq">
+    <div class="row" style="gap:6px"><span class="pill new">What does this term mean?</span>${f.back[c.id] && f.first[c.id] === false && !R ? '<span class="pill retry">Missed earlier</span>' : ''}</div>
+    <h2 class="qtext">${esc(c.term)}</h2>
+    <div class="choices">${m.opts.map((id, pos) => {
+      let cls = 'choice';
+      if (R) { if (id === c.id) cls += ' right'; else if (pos === m.picked) cls += ' wrong'; else cls += ' dim'; }
+      return `<button class="${cls}" data-act="flash-pick" data-k="${pos}" ${R ? 'disabled' : ''}><span class="k">${LET[pos]}</span><span>${esc(FL[id].def)}</span></button>`;
+    }).join('')}</div>
+    ${R ? `<div class="band ${m.ok ? 'ok' : 'bad'}"><span>${m.ok ? 'Right' : 'Wrong'}</span>${m.learnedNow ? '<span class="xp">Learned</span>' : ''}</div>
+    <div class="fb" id="flash-fb">
+      ${m.ok ? '' : `<p class="ans">${esc(c.term)} means: ${esc(c.def)}</p><p>What you picked is the meaning of <b>${esc(other.term)}</b>.</p>`}
+      ${flashSource(c)}
+      ${m.ok ? (m.learnedNow ? '<p class="hint">Right twice in a row: this term counts as learned.</p>' : flashLearned(c.id) ? '' : '<p class="hint">Get it right once more in a row and it counts as learned.</p>') : '<p class="hint">This term comes back in a few cards. Get it right twice in a row to mark it learned.</p>'}
+    </div>
+    <button class="btn primary big" data-act="flash-next" id="btn-flash-next">${f.i + 1 >= f.deck.length ? 'See how you did' : 'Next'} ${ICON.arrow}</button>
+    <span class="hint">Press Enter for next.</span>` : `<span class="hint">Keys A to ${LET[m.opts.length - 1]} work too.</span>`}
+  </section>
+  ${R ? `<div class="row"><button class="btn small" data-act="open" data-sid="${esc(c.sid)}">Read the card this comes from</button></div>` : ''}
+  ${foot}</div>`;
 }
 function sectionQuizIds(s) {
   const qsx = s.questions || [];
@@ -1899,7 +2058,7 @@ function render() {
   shownDay = dayKey();
   renderChips();
   const v = S.view;
-  const html = v === 'study' ? viewStudy() : v === 'quiz' ? viewQuiz() : v === 'result' ? viewResult() : v === 'summary' ? viewSummary() : viewHome();
+  const html = v === 'study' ? viewStudy() : v === 'flash' ? viewFlash() : v === 'quiz' ? viewQuiz() : v === 'result' ? viewResult() : v === 'summary' ? viewSummary() : viewHome();
   const vb0 = $('#voicebar'), keep = v === 'study' && vb0 && vb0.contains(document.activeElement) ? document.activeElement.id : '';
   $('#app').innerHTML = html;
   document.body.dataset.view = v;
@@ -1962,6 +2121,12 @@ function viewHome() {
     <p class="muted" style="font-size:15px">Only the manual's own review questions: all ${BOOK.length}, chapter by chapter, each asked once, with the choices in the book's A, B, C order. One score at the end.</p>
     <div class="row"><button class="btn primary" data-act="book-test">${sv ? (sv.i >= BOOK.length ? 'See your score' : 'Continue at question ' + (sv.i + 1) + ' of ' + BOOK.length) : at && at.n ? 'Take the book test again' : 'Start the book test'}</button>${sv ? '<button class="btn" data-act="book-fresh">Start over</button>' : ''}</div>
   </section>`; })() : ''}
+
+  ${FLASH.length ? `<section class="panel" id="flash-panel">
+    <div class="row" style="justify-content:space-between"><h2>Flashcards</h2><span class="mono">${FLASH.filter(c => flashLearned(c.id)).length} / ${FLASH.length} learned</span></div>
+    <p class="muted" style="font-size:15px">The basic terms from your cards, such as active ingredient, wettable powder and granules: ${FLASH.length} in all. Turn each card over to see what it means, or turn the cards into 4-choice questions. A wrong answer shows the right meaning and what you mixed it up with.</p>
+    <button class="btn primary" data-act="flash">Open the flashcards</button>
+  </section>` : ''}
 
   ${misses.length ? `<section class="panel">
     <div class="row" style="justify-content:space-between"><h2>Weak spots</h2><span class="pill weak">${misses.length} open</span></div>
@@ -2312,6 +2477,15 @@ const ACT = {
   tf: b => pick(b.dataset.v === 'true'),
   next: () => nextQ(),
   'quit-quiz': () => { const book = S.quiz && S.quiz.mode === 'book' && bookSaved(); S.quiz = null; go('home'); if (book) toast('Your place in the book test is kept on this device.'); },
+  flash: () => flashOpen(),
+  'flash-mode': () => flashMode(),
+  'flash-flip': () => flashFlip(),
+  'flash-next': () => flashNext(1),
+  'flash-prev': () => flashNext(-1),
+  'flash-pick': b => flashPick(parseInt(b.dataset.k, 10)),
+  'flash-again': () => flashOpen(S.flash && S.flash.ch, 'mc'),
+  'flash-missed': () => { const f = S.flash; if (f) flashOpen(f.ch, 'mc', Object.keys(f.first).filter(id => !f.first[id])); },
+  'flash-cards': () => flashOpen(S.flash && S.flash.ch, 'card'),
   'book-test': () => startBook(false),
   'book-fresh': () => startBook(true),
   'next-section': () => goNext(),
@@ -2336,6 +2510,7 @@ document.addEventListener('toggle', e => {
 document.addEventListener('submit', e => { if (e.target.matches('[data-form="short"]')) { e.preventDefault(); submitShort(); } });
 document.addEventListener('change', e => {
   const id = e.target.id;
+  if (id === 'sel-flash-ch') { flashOpen(e.target.value, S.flash ? S.flash.mode : 'card'); return; }
   if (id === 'sel-engine') {
     P.settings.engine = e.target.value; saveSettings();
     if (e.target.value === 'rec') recRetry(S.sid);
@@ -2366,6 +2541,14 @@ document.addEventListener('keydown', e => {
         if (pos >= 0 && pos < cur.order.length) { e.preventDefault(); pick(cur.order[pos]); }
       } else if (q.kind === 'tf') { if (k === 't') pick(true); if (k === 'f') pick(false); }
     } else if (cur.result && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); nextQ(); }
+  } else if (S.view === 'flash' && S.flash && !S.flash.done) {
+    const f = S.flash, k = e.key.toLowerCase();
+    if (f.mode === 'mc' && f.mc) {
+      if (f.mc.picked === null) { let pos = 'abcd'.indexOf(k); if (pos < 0 && /^[1-4]$/.test(k)) pos = parseInt(k, 10) - 1; if (pos >= 0 && pos < f.mc.opts.length) { e.preventDefault(); flashPick(pos); } }
+      else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flashNext(1); }
+    } else if (e.key === 'ArrowRight') flashNext(1);
+    else if (e.key === 'ArrowLeft') flashNext(-1);
+    else if ((e.key === ' ' || e.key === 'Enter') && !(e.target.closest && e.target.closest('button'))) { e.preventDefault(); flashFlip(); }
   } else if (S.view === 'study' && e.key === ' ' && !(e.target.closest && e.target.closest('button'))) { e.preventDefault(); playToggle(); }
 });
 

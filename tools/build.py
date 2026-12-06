@@ -264,10 +264,61 @@ def add_narration(data):
         warn("no current recording (run tools/narrate.py, then publish the new audio files): " + ", ".join(stale[:12]) + (" ..." if len(stale) > 12 else ""))
 
 
+def add_flashcards(data):
+    """content/flashcards.json: basic terms. Every card names a study card (sid) and quotes that card's own
+    sentences word for word, so a definition cannot drift away from the manual's text. "def" is the short
+    definition shown as a choice in the 4-choice mode: it must not name the term, and no two may be the same."""
+    path = CONTENT / "flashcards.json"
+    if not path.exists():
+        return
+    try:
+        cards = json.loads(path.read_text(encoding="utf-8")).get("cards", [])
+    except json.JSONDecodeError as e:
+        err(f"flashcards.json: invalid JSON: {e}")
+        return
+    lines = {}
+    for s in data["sections"]:
+        out = []
+        for b in s.get("body", []):
+            for k in ("p", "list", "ol"):
+                if isinstance(b.get(k), list):
+                    out += [x.replace("**", "") for x in b[k] if isinstance(x, str)]
+        lines[s["id"]] = out
+    ids, defs, keep = set(), {}, []
+    for c in cards:
+        cid = c.get("id", "?")
+        where = f"flashcards.json {cid}"
+        if not re.fullmatch(r"fc-[a-z0-9-]+", cid) or cid in ids:
+            err(f"{where}: id must be unique and look like fc-c04-wettable-powder")
+        ids.add(cid)
+        term, d, sid, quote = c.get("term", ""), c.get("def", ""), c.get("sid"), c.get("quote")
+        if not term or len(term) > 80 or not d or len(d) > 240:
+            err(f"{where}: needs a term (80 characters at most) and a def (240 at most)")
+        if sid not in lines:
+            err(f"{where}: sid {sid!r} is not a study card")
+            continue
+        if not isinstance(quote, list) or not quote:
+            err(f"{where}: needs quote, the card's own sentences")
+            continue
+        for q in quote:
+            if q not in lines[sid]:
+                err(f"{where}: this sentence is not in card {sid}, word for word: {q[:70]!r}")
+        head = re.sub(r"\(.*?\)", "", term).strip().lower()
+        if head and head in d.lower():
+            err(f"{where}: the def names the term ({head!r}); it is shown as a choice and must not")
+        if d in defs:
+            err(f"{where}: same def as {defs[d]}")
+        defs[d] = cid
+        keep.append({"id": cid, "term": term, "def": d, "sid": sid, "quote": quote})
+    data["flash"] = keep
+    print(f"flashcards: {len(keep)} terms")
+
+
 def main():
     data = load()
     check(data)
     check_answer_key(data)
+    add_flashcards(data)
     if not errors:
         add_narration(data)
     for w in warnings:

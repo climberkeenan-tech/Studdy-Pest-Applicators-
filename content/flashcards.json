@@ -1,0 +1,1462 @@
+{
+ "source": "Terms and definitions taken from the study cards (the text typed from the manual pages). \"quote\" holds the card's own sentences, word for word; \"def\" is the short definition shown as a choice and never names the term.",
+ "cards": [
+  {
+   "id": "fc-c01-pest",
+   "term": "Pest",
+   "def": "An undesirable organism that injures humans, desirable plants and animals, manufactured products, or natural substances.",
+   "sid": "c01-s02",
+   "quote": [
+    "A pest is an undesirable organism that injures humans, desirable plants and animals, manufactured products, or natural substances."
+   ]
+  },
+  {
+   "id": "fc-c01-weed",
+   "term": "Weed",
+   "def": "A plant that is a pest.",
+   "sid": "c01-s02",
+   "quote": [
+    "Plants that are pests are known as weeds."
+   ]
+  },
+  {
+   "id": "fc-c01-pathogen",
+   "term": "Pathogen",
+   "def": "A disease-causing organism, such as a virus, bacterium, or fungus.",
+   "sid": "c01-s02",
+   "quote": [
+    "Pathogens are disease-causing organisms, such as viruses, bacteria, or fungi."
+   ]
+  },
+  {
+   "id": "fc-c01-host",
+   "term": "Host",
+   "def": "The animal or plant on which an organism lives.",
+   "sid": "c01-s06",
+   "quote": [
+    "Often the pest's host, the animal or plant on which an organism lives, and its location are important clues in making a correct identification."
+   ]
+  },
+  {
+   "id": "fc-c01-biomagnification",
+   "term": "Biomagnification",
+   "def": "When some organisms build up chemical residues in higher concentrations than those found in the food organisms they eat.",
+   "sid": "c01-s04",
+   "quote": [
+    "In certain situations, some organisms accumulated chemical residues in higher concentrations than those found in the food organisms they consumed.",
+    "This is called biomagnification."
+   ]
+  },
+  {
+   "id": "fc-c01-pesticide",
+   "term": "Pesticide",
+   "def": "Any material applied to kill, attract, repel, or regulate or interrupt the growth and mating of pests, or to regulate plant growth.",
+   "sid": "c01-s09",
+   "quote": [
+    "A pesticide is any material that is applied to plants, soil, water, harvested crops, structures, clothing and furnishings, or animals to kill, attract, repel, or regulate or interrupt the growth and mating of pests, or to regulate plant growth."
+   ]
+  },
+  {
+   "id": "fc-c01-systemic-pesticide",
+   "term": "Systemic pesticide",
+   "def": "A pesticide that is absorbed and translocated within a plant or animal.",
+   "sid": "c01-s10",
+   "quote": [
+    "Systemic pesticides are absorbed and translocated within a plant or animal."
+   ]
+  },
+  {
+   "id": "fc-c01-contact-pesticide",
+   "term": "Contact pesticide",
+   "def": "A pesticide that is not absorbed by treated plants or animals.",
+   "sid": "c01-s10",
+   "quote": [
+    "By contrast, contact pesticides are not absorbed by treated plants or animals."
+   ]
+  },
+  {
+   "id": "fc-c01-selective-pesticide",
+   "term": "Selective pesticide",
+   "def": "A pesticide that is toxic to some pests but has little or no effect on others.",
+   "sid": "c01-s10",
+   "quote": [
+    "Some chemicals are called selective pesticides because they are toxic to some pests but have little or no effect on others."
+   ]
+  },
+  {
+   "id": "fc-c01-residual-pesticide",
+   "term": "Residual pesticide",
+   "def": "A pesticide that controls pests for weeks, months, or even years.",
+   "sid": "c01-s10",
+   "quote": [
+    "Some residual pesticides control pests for weeks, months, or even years."
+   ]
+  },
+  {
+   "id": "fc-c01-mode-of-action",
+   "term": "Mode of action",
+   "def": "How a pesticide kills the pest.",
+   "sid": "c01-s10",
+   "quote": [
+    "Mode of action is how they kill the pest."
+   ]
+  },
+  {
+   "id": "fc-c01-biological-control",
+   "term": "Biological control",
+   "def": "The use of natural enemies (predators, parasites, pathogens, and competitors) to control pests and their damage.",
+   "sid": "c01-s08",
+   "quote": [
+    "Biological control is the use of natural enemies, which are predators, parasites, pathogens, and competitors, to control pests and their damage."
+   ]
+  },
+  {
+   "id": "fc-c01-cultural-control",
+   "term": "Cultural control",
+   "def": "Practices that reduce pest establishment, reproduction, dispersal, and survival.",
+   "sid": "c01-s11",
+   "quote": [
+    "Cultural controls are practices that reduce pest establishment, reproduction, dispersal, and survival."
+   ]
+  },
+  {
+   "id": "fc-c01-quarantine",
+   "term": "Quarantine",
+   "def": "A pest control process designed to prevent entry of certain pests into pest-free areas.",
+   "sid": "c01-s14",
+   "quote": [
+    "Quarantine is a pest control process designed to prevent entry of certain pests into pest-free areas."
+   ]
+  },
+  {
+   "id": "fc-c01-eradication",
+   "term": "Eradication",
+   "def": "The elimination of a pest from a designated area.",
+   "sid": "c01-s14",
+   "quote": [
+    "Eradication is the elimination of a pest from a designated area."
+   ]
+  },
+  {
+   "id": "fc-c01-integrated-pest-management",
+   "term": "Integrated pest management (IPM)",
+   "def": "A balanced, tactical approach to pest control.",
+   "sid": "c01-s15",
+   "quote": [
+    "Integrated pest management is a balanced, tactical approach to pest control."
+   ]
+  },
+  {
+   "id": "fc-c01-economic-injury-level",
+   "term": "Economic injury level (EIL)",
+   "def": "The pest population density that causes losses equal to the cost of control measures.",
+   "sid": "c01-s18",
+   "quote": [
+    "The economic injury level (EIL) is the pest population density that causes losses equal to the cost of control measures."
+   ]
+  },
+  {
+   "id": "fc-c01-economic-threshold",
+   "term": "Economic threshold (ET)",
+   "def": "The pest population density at which control measures are needed to prevent the pest from reaching the economic injury level.",
+   "sid": "c01-s18",
+   "quote": [
+    "The economic threshold is the pest population density, the number of pests per unit area, at which control measures are needed to prevent the pest from reaching the economic injury level."
+   ]
+  },
+  {
+   "id": "fc-c01-action-threshold",
+   "term": "Action threshold",
+   "def": "The pest level at which some type of pest management action must be taken.",
+   "sid": "c01-s19",
+   "quote": [
+    "An action threshold is the pest level at which some type of pest management action must be taken."
+   ]
+  },
+  {
+   "id": "fc-c01-suppression",
+   "term": "Suppression",
+   "def": "Reducing pest population levels. It is the goal of most pesticide applications.",
+   "sid": "c01-s21",
+   "quote": [
+    "Suppressive pest control methods aim to reduce pest population levels.",
+    "Suppression is the goal of most pesticide applications."
+   ]
+  },
+  {
+   "id": "fc-c01-pesticide-resistance",
+   "term": "Pesticide resistance",
+   "def": "The ability of a pest to tolerate a pesticide that once controlled it.",
+   "sid": "c01-s23",
+   "quote": [
+    "Pesticide resistance is the ability of a pest to tolerate a pesticide that once controlled it."
+   ]
+  },
+  {
+   "id": "fc-c02-fifra",
+   "term": "FIFRA",
+   "def": "The federal law that regulates the production, transportation, sale, use, and disposal of pesticides.",
+   "sid": "c02-s02",
+   "quote": [
+    "The Federal Insecticide, Fungicide, and Rodenticide Act (FIFRA) is the federal law or statute that regulates the production, transportation, sale, use, and disposal of pesticides."
+   ]
+  },
+  {
+   "id": "fc-c02-restricted-use-pesticide",
+   "term": "Restricted-use pesticide (RUP)",
+   "def": "A pesticide in the stricter of EPA's two main classes, because it exceeds one or more human health toxicity criteria or other regulatory standards.",
+   "sid": "c02-s03",
+   "quote": [
+    "Generally, EPA classifies a pesticide as restricted use if it exceeds one or more human health toxicity criteria or based on other regulatory standards."
+   ]
+  },
+  {
+   "id": "fc-c02-general-use-pesticide",
+   "term": "General-use pesticide",
+   "def": "The common name for a pesticide whose official classification is unclassified use.",
+   "sid": "c02-s03",
+   "quote": [
+    "Unclassified-use pesticides are commonly referred to as general-use pesticides."
+   ]
+  },
+  {
+   "id": "fc-c02-certified-applicator",
+   "term": "Certified applicator",
+   "def": "A person recognized by the state, tribe, territory, or agency that regulates pesticides as competent to use or supervise the use of RUPs.",
+   "sid": "c02-s04",
+   "quote": [
+    "A certified applicator is an individual who has been recognized, or certified, by the state, tribe, territory, or agency responsible for regulating pesticides as being competent to use or supervise the use of RUPs."
+   ]
+  },
+  {
+   "id": "fc-c02-private-applicator",
+   "term": "Private applicator",
+   "def": "A certified applicator who uses or supervises the use of any RUP to produce an agricultural commodity on their own property or property they rent or lease.",
+   "sid": "c02-s04",
+   "quote": [
+    "Private applicators are defined as certified applicators who use or supervise the use of any RUP for the purpose of producing an agricultural commodity on their own property or property they rent or lease."
+   ]
+  },
+  {
+   "id": "fc-c02-commercial-applicator",
+   "term": "Commercial applicator",
+   "def": "A person who uses or supervises the use of any RUP for any purpose on any property, except for the uses in the definition of a private applicator.",
+   "sid": "c02-s04",
+   "quote": [
+    "Commercial applicators are individuals who use or supervise the use of any RUP for any purpose on any property, except for those listed under the definition of a private applicator."
+   ]
+  },
+  {
+   "id": "fc-c02-device",
+   "term": "Device",
+   "def": "Any instrument or contrivance, other than a firearm, intended to trap, destroy, repel, or mitigate any pest.",
+   "sid": "c02-s05",
+   "quote": [
+    "A device is any instrument or contrivance, other than a firearm, intended to trap, destroy, repel, or mitigate any pest."
+   ]
+  },
+  {
+   "id": "fc-c02-tolerance",
+   "term": "Tolerance",
+   "def": "The amount of pesticide residue that may legally remain on or in treated crops, animals, and animal products sold for food or feed.",
+   "sid": "c02-s06",
+   "quote": [
+    "A tolerance is the amount of pesticide residue that may legally remain on or in treated crops and animals, and animal products such as milk or eggs, to be sold for food or feed."
+   ]
+  },
+  {
+   "id": "fc-c02-registration-review",
+   "term": "Registration review",
+   "def": "The program that lets EPA verify that all registered pesticides continue to meet the standard of no unreasonable adverse effects.",
+   "sid": "c02-s07",
+   "quote": [
+    "As the ability to assess risk evolves, registration review allows EPA to verify that all registered pesticides continue to meet the statutory standard of no unreasonable adverse effects."
+   ]
+  },
+  {
+   "id": "fc-c02-worker-protection-standard",
+   "term": "Worker Protection Standard (WPS)",
+   "def": "The EPA rule intended to reduce occupational pesticide exposure and related illnesses and injuries among agricultural workers and pesticide handlers.",
+   "sid": "c02-s10",
+   "quote": [
+    "EPA's Worker Protection Standard (WPS) is intended to reduce the incidence of occupational pesticide exposure and related illnesses and injuries among agricultural workers and pesticide handlers covered by the rule."
+   ]
+  },
+  {
+   "id": "fc-c03-pesticide-label",
+   "term": "Pesticide label",
+   "def": "The main method of communication between a pesticide manufacturer and pesticide users.",
+   "sid": "c03-s01",
+   "quote": [
+    "The pesticide label is the main method of communication between a pesticide manufacturer and pesticide users."
+   ]
+  },
+  {
+   "id": "fc-c03-labeling",
+   "term": "Labeling",
+   "def": "The label itself plus all other information about the product referenced on the label and given when you buy the product.",
+   "sid": "c03-s01",
+   "quote": [
+    "Labeling includes the label itself plus all other information about the product referenced on the label and given when you buy the product."
+   ]
+  },
+  {
+   "id": "fc-c03-preharvest-interval",
+   "term": "Preharvest interval",
+   "def": "Days to harvest. Often listed on the labels of agricultural pesticides.",
+   "sid": "c03-s03",
+   "quote": [
+    "Although specific tolerances are not included on product labels, preharvest intervals (days to harvest) and/or preslaughter intervals (days to slaughter) are often listed on labels of agricultural pesticides."
+   ]
+  },
+  {
+   "id": "fc-c03-section-18-emergency-exemption",
+   "term": "Section 18 emergency exemption",
+   "def": "Allows the sale and use of a registered pesticide product for a specific nonregistered purpose during a specified period.",
+   "sid": "c03-s04",
+   "quote": [
+    "A Section 18 exemption allows the sale and use of a registered pesticide product for a specific nonregistered purpose during a specified period."
+   ]
+  },
+  {
+   "id": "fc-c03-minimum-risk-pesticide",
+   "term": "Minimum-risk pesticide",
+   "def": "A pesticide under Section 25(b) that is exempt from registration if the product satisfies certain conditions.",
+   "sid": "c03-s05",
+   "quote": [
+    "Minimum-risk pesticides under Section 25(b) are exempt from registration provided the products satisfy certain conditions."
+   ]
+  },
+  {
+   "id": "fc-c03-active-ingredient",
+   "term": "Active ingredient (a.i.)",
+   "def": "The chemical or chemicals in a pesticide product responsible for its pesticidal activity.",
+   "sid": "c03-s07",
+   "quote": [
+    "The active ingredient (a.i.) is the chemical or chemicals in a pesticide product responsible for its pesticidal activity."
+   ]
+  },
+  {
+   "id": "fc-c03-chemical-name",
+   "term": "Chemical name",
+   "def": "The complex name that identifies the chemical components and structure of the pesticide's active ingredient.",
+   "sid": "c03-s07",
+   "quote": [
+    "The chemical name is the complex name that identifies the chemical components and structure of the pesticide's active ingredient."
+   ]
+  },
+  {
+   "id": "fc-c03-trade-name",
+   "term": "Trade name (brand name)",
+   "def": "The name a manufacturer gives its own product. Different manufacturers use different ones, even when the products contain the same active ingredient.",
+   "sid": "c03-s07",
+   "quote": [
+    "Every manufacturer has trade names for its products.",
+    "Various manufacturers use different trade names, even when the products contain the same active ingredient."
+   ]
+  },
+  {
+   "id": "fc-c03-epa-registration-number",
+   "term": "EPA registration number",
+   "def": "A number on the label that usually has two sets of numbers: one identifies the manufacturer, the other the specific product.",
+   "sid": "c03-s09",
+   "quote": [
+    "Most EPA registration numbers include just two sets of numbers, which identify the manufacturer and the specific product."
+   ]
+  },
+  {
+   "id": "fc-c03-epa-establishment-number",
+   "term": "EPA establishment number",
+   "def": "A number on the label that identifies the facility that produced the product.",
+   "sid": "c03-s09",
+   "quote": [
+    "An EPA establishment number, for example EPA Est. No. 5840-AZ-1, must be on the pesticide label to identify the facility that produced the product."
+   ]
+  },
+  {
+   "id": "fc-c03-routes-of-entry-statements",
+   "term": "Routes of entry statements",
+   "def": "Label statements that indicate which route or routes of entry into the human body are particularly hazardous.",
+   "sid": "c03-s11",
+   "quote": [
+    "Routes of entry statements indicate which route or routes of entry into the human body are particularly hazardous."
+   ]
+  },
+  {
+   "id": "fc-c03-restricted-entry-interval",
+   "term": "Restricted-entry interval (REI)",
+   "def": "How much time must pass between the pesticide application and the reentry of unprotected workers into a treated area.",
+   "sid": "c03-s16",
+   "quote": [
+    "The REI specifies how much time must pass between the pesticide application and the reentry of unprotected workers into a treated area."
+   ]
+  },
+  {
+   "id": "fc-c03-mandatory-statements",
+   "term": "Mandatory statements",
+   "def": "Label statements generally written as imperative or directive sentences, for example, Do not use.",
+   "sid": "c03-s23",
+   "quote": [
+    "Mandatory statements are generally written in imperative or directive sentences, for example, Do not use."
+   ]
+  },
+  {
+   "id": "fc-c03-advisory-statements",
+   "term": "Advisory statements",
+   "def": "Label statements written in descriptive or nondirective terms, with words such as should, may, or recommend. They do not have to be followed.",
+   "sid": "c03-s23",
+   "quote": [
+    "Advisory statements are written in descriptive or nondirective terms.",
+    "The use of words such as should, may, or recommend in advisory statements is carefully screened by EPA to clarify that such statements do not have to be followed."
+   ]
+  },
+  {
+   "id": "fc-c03-safety-data-sheet",
+   "term": "Safety Data Sheet (SDS)",
+   "def": "A document that gives more details about specific chemical and physical properties than pesticide labels do.",
+   "sid": "c03-s25",
+   "quote": [
+    "Safety Data Sheets, formerly called Material Safety Data Sheets, provide more details about specific chemical and physical properties than do pesticide labels."
+   ]
+  },
+  {
+   "id": "fc-c04-formulation",
+   "term": "Formulation",
+   "def": "A combination of active and inert ingredients that forms an end-use pesticide product.",
+   "sid": "c04-s01",
+   "quote": [
+    "A pesticide formulation is a combination of active and inert ingredients that forms an end-use pesticide product."
+   ]
+  },
+  {
+   "id": "fc-c04-inert-ingredients",
+   "term": "Inert ingredients",
+   "def": "Ingredients that have no pesticidal activity. Some simply serve as diluents or carriers.",
+   "sid": "c04-s01",
+   "quote": [
+    "Inert ingredients have no pesticidal activity, and some simply serve as diluents or carriers."
+   ]
+  },
+  {
+   "id": "fc-c04-solution",
+   "term": "Solution",
+   "def": "A mixture made by dissolving a substance in a liquid. It will not settle out and needs no agitation.",
+   "sid": "c04-s03",
+   "quote": [
+    "A solution is made by dissolving a substance in a liquid.",
+    "Once made, a true solution will not \"settle out\" and does not need shaking or stirring (agitation) to keep the mixed components in solution."
+   ]
+  },
+  {
+   "id": "fc-c04-suspension",
+   "term": "Suspension",
+   "def": "A liquid mixture formed by dispersing fine solid particles in a liquid. The particles do not dissolve, so it must be agitated.",
+   "sid": "c04-s03",
+   "quote": [
+    "However, a suspension is formed by dispersing fine (very small), solid particles in a liquid.",
+    "Suspensions must be agitated to maintain uniform particle distribution."
+   ]
+  },
+  {
+   "id": "fc-c04-emulsion",
+   "term": "Emulsion",
+   "def": "A mixture made by suspending droplets of one liquid in another.",
+   "sid": "c04-s03",
+   "quote": [
+    "An emulsion is a special kind of suspension: a mixture made by suspending droplets of one liquid in another."
+   ]
+  },
+  {
+   "id": "fc-c04-agitation",
+   "term": "Agitation",
+   "def": "Shaking or stirring.",
+   "sid": "c04-s03",
+   "quote": [
+    "Once made, a true solution will not \"settle out\" and does not need shaking or stirring (agitation) to keep the mixed components in solution."
+   ]
+  },
+  {
+   "id": "fc-c04-emulsifiable-concentrate",
+   "term": "Emulsifiable concentrate (E or EC)",
+   "def": "A liquid formulation that usually contains an oil-soluble liquid active ingredient, petroleum-based solvents, and a mixing agent that lets it mix with water.",
+   "sid": "c04-s07",
+   "quote": [
+    "An emulsifiable concentrate formulation usually contains an oil-soluble liquid active ingredient, one or more petroleum-based solvents, and a mixing agent.",
+    "The mixing agent allows the formulation to be mixed with water to form an emulsion."
+   ]
+  },
+  {
+   "id": "fc-c04-ready-to-use-formulation",
+   "term": "Ready-to-use (RTU) formulation",
+   "def": "A formulation that needs no further dilution before application. It has a small amount of active ingredient, often 1% or less.",
+   "sid": "c04-s08",
+   "quote": [
+    "Ready-to-use formulations require no further dilution before application.",
+    "They consist of a small amount of active ingredient (often 1% or less per unit volume)."
+   ]
+  },
+  {
+   "id": "fc-c04-ultra-low-volume",
+   "term": "Ultra-low volume (ULV)",
+   "def": "A concentrate with almost 100% active ingredient, applied as very fine droplets at very low rates per unit area.",
+   "sid": "c04-s10",
+   "quote": [
+    "Ultra-low-volume concentrates have almost 100% active ingredient.",
+    "ULV products are applied as very fine droplets at very low rates per unit area (or volume)."
+   ]
+  },
+  {
+   "id": "fc-c04-invert-emulsion",
+   "term": "Invert emulsion",
+   "def": "A water-soluble pesticide dispersed in an oil carrier. It is less susceptible to drift because oil evaporates more slowly than water.",
+   "sid": "c04-s10",
+   "quote": [
+    "Invert emulsions contain a water-soluble pesticide dispersed in an oil carrier.",
+    "Invert emulsions are less susceptible to drift because oil evaporates more slowly than water."
+   ]
+  },
+  {
+   "id": "fc-c04-flowable",
+   "term": "Flowable (F or AF)",
+   "def": "A thick liquid formulation of an active ingredient that is an insoluble solid: one that will not dissolve in either water or oil.",
+   "sid": "c04-s11",
+   "quote": [
+    "Some active ingredients are insoluble solids: substances that will not dissolve in either water or oil.",
+    "They appear in the \"Liquid Formulations\" section because the end-use product is a thick liquid."
+   ]
+  },
+  {
+   "id": "fc-c04-aerosol",
+   "term": "Aerosol (A)",
+   "def": "A formulation of one or more active ingredients and a solvent, usually with a low percentage of active ingredient.",
+   "sid": "c04-s12",
+   "quote": [
+    "Aerosol formulations contain one or more active ingredients and a solvent.",
+    "Most aerosols contain a low percentage of active ingredient."
+   ]
+  },
+  {
+   "id": "fc-c04-dust",
+   "term": "Dust (D)",
+   "def": "One or more active ingredients plus a very fine, dry inert carrier such as talc, chalk, or clay. Always used dry.",
+   "sid": "c04-s13",
+   "quote": [
+    "Dusts have one or more active ingredients plus a very fine, dry inert carrier made from talc, chalk, clay, nut hulls, or volcanic ash.",
+    "Dusts are always used dry."
+   ]
+  },
+  {
+   "id": "fc-c04-granules",
+   "term": "Granules (G)",
+   "def": "A dry, ready-to-use formulation whose particles are larger and heavier than a dust's. Not meant to be mixed with water.",
+   "sid": "c04-s14",
+   "quote": [
+    "Granular formulations are similar to dust formulations; however, granular particles are larger and heavier.",
+    "They are ready-to-use, not intended to be mixed with water and applied as a liquid suspension."
+   ]
+  },
+  {
+   "id": "fc-c04-pellets",
+   "term": "Pellets (P or PS)",
+   "def": "A dry formulation very similar to granules, but all the particles are more or less the same weight and shape.",
+   "sid": "c04-s15",
+   "quote": [
+    "Most pellet formulations are very similar to granular formulations in their uses, advantages, and disadvantages.",
+    "However, in pellet formulations, all the particles are more or less the same weight and shape."
+   ]
+  },
+  {
+   "id": "fc-c04-wettable-powder",
+   "term": "Wettable powder (WP or W)",
+   "def": "A dry, finely ground solid that is usually mixed with water and sprayed. Its particles do not dissolve: they form a suspension.",
+   "sid": "c04-s15",
+   "quote": [
+    "Wettable powders are dry, finely ground solid materials.",
+    "Usually, they must be mixed with water and applied as a spray.",
+    "When mixed with water, they form a suspension."
+   ]
+  },
+  {
+   "id": "fc-c04-water-dispersible-granules-or-dry-flowables",
+   "term": "Water-dispersible granules (WDG) or dry flowables (DF)",
+   "def": "A wettable powder compressed into dust-free, granule-sized particles. Mixed with water and applied as a spray suspension.",
+   "sid": "c04-s16",
+   "quote": [
+    "Water-dispersible granular formulations are wettable powder formulations compressed into dust-free, granule-sized particles.",
+    "Like wettable powders, water-dispersible granules are mixed with water and applied as a spray suspension."
+   ]
+  },
+  {
+   "id": "fc-c04-soluble-powder",
+   "term": "Soluble powder (SP or WSP)",
+   "def": "A dry formulation that looks like a wettable powder but dissolves readily in water and forms a true solution.",
+   "sid": "c04-s16",
+   "quote": [
+    "Soluble powder formulations look like wettable powders.",
+    "However, when mixed with water, soluble powders dissolve readily in water and form a true solution."
+   ]
+  },
+  {
+   "id": "fc-c04-bait",
+   "term": "Bait (B)",
+   "def": "An active ingredient mixed with food or another attractive substance.",
+   "sid": "c04-s17",
+   "quote": [
+    "A bait formulation is an active ingredient mixed with food or another attractive substance."
+   ]
+  },
+  {
+   "id": "fc-c04-fumigant",
+   "term": "Fumigant",
+   "def": "A pesticide that delivers the active ingredient to the target site in the form of a gas.",
+   "sid": "c04-s18",
+   "quote": [
+    "Fumigants are pesticides that deliver the active ingredient to the target site in the form of a gas."
+   ]
+  },
+  {
+   "id": "fc-c04-microencapsulated-pesticide",
+   "term": "Microencapsulated pesticide (M)",
+   "def": "Dry particles or liquid droplets surrounded by a coating. Once applied, the pesticide is released from the capsule.",
+   "sid": "c04-s19",
+   "quote": [
+    "Microencapsulated pesticides are dry particles or liquid droplets surrounded by a coating.",
+    "Once applied, the pesticide is released from the capsule."
+   ]
+  },
+  {
+   "id": "fc-c04-water-soluble-bag",
+   "term": "Water-soluble bag (WSB)",
+   "def": "A special film that packages a precise amount of pesticide and dissolves in the spray tank. It reduces handler exposure risk.",
+   "sid": "c04-s20",
+   "quote": [
+    "A special film packages a precise amount of wettable powder, soluble powder, or gel containing the pesticide active ingredient(s).",
+    "When added to water in a spray tank, the bag dissolves and releases the contents, which then are suspended or dissolved.",
+    "This packaging method reduces handler exposure risk."
+   ]
+  },
+  {
+   "id": "fc-c04-impregnates",
+   "term": "Impregnates",
+   "def": "A pesticide active ingredient incorporated into a solid material, usually plastic. It evaporates or is released over time.",
+   "sid": "c04-s20",
+   "quote": [
+    "Some pesticide products consist of a pesticide active ingredient incorporated into a solid material, usually some kind of plastic.",
+    "The pesticide evaporates or is released over time, and the vapors control nearby pests."
+   ]
+  },
+  {
+   "id": "fc-c04-animal-systemic",
+   "term": "Animal systemic",
+   "def": "A pesticide that is absorbed by, enters the tissues of, and moves within the treated animal.",
+   "sid": "c04-s20",
+   "quote": [
+    "Animal systemics are absorbed by, enter the tissues of, and move within the treated animal."
+   ]
+  },
+  {
+   "id": "fc-c04-tank-mixing",
+   "term": "Tank mixing",
+   "def": "Combining two or more crop-production products (pesticides and/or fertilizers) and applying them at the same time.",
+   "sid": "c04-s21",
+   "quote": [
+    "Tank mixing, combining two or more crop-production products (pesticides and/or fertilizers) and applying them at the same time, is convenient and cost-effective."
+   ]
+  },
+  {
+   "id": "fc-c04-adjuvant",
+   "term": "Adjuvant",
+   "def": "A chemical that can affect how a pesticide works. Alone it has no pesticidal activity.",
+   "sid": "c04-s22",
+   "quote": [
+    "An adjuvant is a chemical that can affect how a pesticide works.",
+    "Although they enhance the action of a pesticide or modify the properties of a spray solution, adjuvants alone have no pesticidal activity."
+   ]
+  },
+  {
+   "id": "fc-c04-surfactant",
+   "term": "Surfactant",
+   "def": "An additive (surface active ingredient) that alters the dispersing, spreading, and wetting properties of spray droplets.",
+   "sid": "c04-s24",
+   "quote": [
+    "Some of the most common adjuvants are surfactants (surface active ingredients), which alter the dispersing, spreading, and wetting properties of spray droplets."
+   ]
+  },
+  {
+   "id": "fc-c04-buffer",
+   "term": "Buffer (pH modifier)",
+   "def": "An additive that allows pesticides to be mixed with diluents or other pesticides of different acidity or alkalinity.",
+   "sid": "c04-s23",
+   "quote": [
+    "Buffers or pH modifiers: allow pesticides to be mixed with diluents or other pesticides of different acidity or alkalinity. Most pesticide solutions or suspensions are stable between pH 5.5 and 7.0 (slightly acidic to neutral). Water outside this range may cause pesticides to degrade, very rapidly in some cases. If you use a buffer, add it to the spray tank water first and mix well. The water must be pH neutral or slightly acidic to start, before adding pesticides or other adjuvants."
+   ]
+  },
+  {
+   "id": "fc-c04-drift-control-additive",
+   "term": "Drift control additive",
+   "def": "An additive that increases average droplet size and/or lowers the number of very small droplets.",
+   "sid": "c04-s23",
+   "quote": [
+    "Drift control additives (deposition aids): reduce drift; increase average droplet size and/or lower the number of \"fines\" (very small droplets) produced."
+   ]
+  },
+  {
+   "id": "fc-c04-compatibility-agent",
+   "term": "Compatibility agent",
+   "def": "An additive that helps combine pesticides (or pesticides and fertilizers) effectively.",
+   "sid": "c04-s23",
+   "quote": [
+    "Compatibility agents: help combine pesticides (or pesticides and fertilizers) effectively; reduce or eliminate incompatibility."
+   ]
+  },
+  {
+   "id": "fc-c04-antifoaming-agent",
+   "term": "Antifoaming (defoaming) agent",
+   "def": "An additive that reduces foaming of spray mixtures that may result from using some surfactants and/or from vigorous agitation.",
+   "sid": "c04-s23",
+   "quote": [
+    "Antifoaming (defoaming) agents: reduce foaming of spray mixtures that may result from using some surfactants and/or from vigorous agitation."
+   ]
+  },
+  {
+   "id": "fc-c04-sticker",
+   "term": "Sticker",
+   "def": "An additive that allows pesticide to stay on a treated surface.",
+   "sid": "c04-s23",
+   "quote": [
+    "Stickers: allow pesticide to stay on a treated surface. Some types of stickers increase adhesion of solid particles to a treated surface. This reduces the amount of pesticide that washes off due to rain or irrigation. Others reduce evaporation and/or slow photodegradation. (See \"Extenders\" above.)"
+   ]
+  },
+  {
+   "id": "fc-c04-extender",
+   "term": "Extender",
+   "def": "An additive that keeps pesticides active on a target for an extended period.",
+   "sid": "c04-s23",
+   "quote": [
+    "Extenders: keep pesticides active on a target for an extended period. Some adjuvant manufacturers use this name for stickers. (See \"Stickers\" below.)"
+   ]
+  },
+  {
+   "id": "fc-c04-plant-penetrant",
+   "term": "Plant penetrant",
+   "def": "An additive that allows the pesticide to pass through the outer surface to the inside of treated foliage.",
+   "sid": "c04-s23",
+   "quote": [
+    "Plant penetrants: allow the pesticide to pass through (penetrate) the outer surface to the inside of treated foliage. Certain plant penetrants may increase penetration on some, but not all, plant species."
+   ]
+  },
+  {
+   "id": "fc-c04-thickener",
+   "term": "Thickener",
+   "def": "An additive that increases the viscosity (thickness) of spray mixtures.",
+   "sid": "c04-s23",
+   "quote": [
+    "Thickeners: increase viscosity (thickness) of spray mixtures. Thickeners may reduce drift and/or slow evaporation. (Slowing evaporation is useful when applying systemic pesticides. It increases the time during which the active ingredient can be absorbed by or penetrate plant foliage.)"
+   ]
+  },
+  {
+   "id": "fc-c05-toxicity",
+   "term": "Toxicity",
+   "def": "The ability of a pesticide to cause short-term (acute) or long-term (chronic) injury.",
+   "sid": "c05-s02",
+   "quote": [
+    "Toxicity refers to the ability of a pesticide to cause short-term (acute) or long-term (chronic) injury."
+   ]
+  },
+  {
+   "id": "fc-c05-exposure",
+   "term": "Exposure",
+   "def": "When pesticides get onto or into the body through the skin, the lungs, the mouth, or the eyes.",
+   "sid": "c05-s02",
+   "quote": [
+    "Exposure occurs when pesticides get onto or into the body through the skin (dermal), the lungs (inhalation), the mouth (oral), or by eye contact (ocular)."
+   ]
+  },
+  {
+   "id": "fc-c05-hazard",
+   "term": "Hazard (risk)",
+   "def": "Toxicity times exposure: how toxic the pesticide is, together with how likely you are to be exposed to it.",
+   "sid": "c05-s02",
+   "quote": [
+    "\"Hazard\" reflects both the pesticide's toxicity and the likelihood that you will be exposed to the product in a particular situation.",
+    "Hazard = Toxicity x Exposure"
+   ]
+  },
+  {
+   "id": "fc-c05-dermal-exposure",
+   "term": "Dermal exposure",
+   "def": "Pesticide getting onto or into the body through the skin.",
+   "sid": "c05-s02",
+   "quote": [
+    "Exposure occurs when pesticides get onto or into the body through the skin (dermal), the lungs (inhalation), the mouth (oral), or by eye contact (ocular)."
+   ]
+  },
+  {
+   "id": "fc-c05-inhalation-exposure",
+   "term": "Inhalation exposure",
+   "def": "Pesticide getting into the body through the lungs.",
+   "sid": "c05-s02",
+   "quote": [
+    "Exposure occurs when pesticides get onto or into the body through the skin (dermal), the lungs (inhalation), the mouth (oral), or by eye contact (ocular)."
+   ]
+  },
+  {
+   "id": "fc-c05-oral-exposure",
+   "term": "Oral exposure",
+   "def": "Pesticide getting into the body through the mouth.",
+   "sid": "c05-s02",
+   "quote": [
+    "Exposure occurs when pesticides get onto or into the body through the skin (dermal), the lungs (inhalation), the mouth (oral), or by eye contact (ocular)."
+   ]
+  },
+  {
+   "id": "fc-c05-ocular-exposure",
+   "term": "Ocular exposure",
+   "def": "Pesticide getting onto or into the body by eye contact.",
+   "sid": "c05-s02",
+   "quote": [
+    "Exposure occurs when pesticides get onto or into the body through the skin (dermal), the lungs (inhalation), the mouth (oral), or by eye contact (ocular)."
+   ]
+  },
+  {
+   "id": "fc-c05-engineering-controls",
+   "term": "Engineering controls",
+   "def": "Things such as gas pumps and childproof caps, often designed to reduce exposure.",
+   "sid": "c05-s03",
+   "quote": [
+    "Engineering controls, such as gas pumps and childproof caps, are often designed to reduce exposure."
+   ]
+  },
+  {
+   "id": "fc-c05-local-effects",
+   "term": "Local effects",
+   "def": "Effects that occur at the area of contact with skin, eyes, or respiratory tract.",
+   "sid": "c05-s04",
+   "quote": [
+    "Local effects are those that occur to the area of contact with skin, eyes, or respiratory tract."
+   ]
+  },
+  {
+   "id": "fc-c05-systemic-effects",
+   "term": "Systemic effects",
+   "def": "Effects that may occur once a pesticide has been absorbed and distributed throughout the body.",
+   "sid": "c05-s04",
+   "quote": [
+    "Systemic effects may occur once a pesticide has been absorbed and distributed throughout the body."
+   ]
+  },
+  {
+   "id": "fc-c05-allergic-effects",
+   "term": "Allergic effects",
+   "def": "Harmful effects that occur in some people in reaction to certain substances.",
+   "sid": "c05-s05",
+   "quote": [
+    "Allergic effects are harmful effects that occur in some people in reaction to certain substances."
+   ]
+  },
+  {
+   "id": "fc-c05-acute-toxicity",
+   "term": "Acute toxicity",
+   "def": "The measure of harm caused by a single, one-time exposure event.",
+   "sid": "c05-s11",
+   "quote": [
+    "Acute toxicity is the measure of harm (systemic or contact) caused by a single, one-time exposure event."
+   ]
+  },
+  {
+   "id": "fc-c05-ld50",
+   "term": "LD50 (lethal dose 50%)",
+   "def": "The dose of a toxicant required to kill 50% of the population of test animals under a standard set of conditions.",
+   "sid": "c05-s11",
+   "quote": [
+    "The LD50 is the dose of a toxicant required to kill 50% of the population of test animals under a standard set of conditions."
+   ]
+  },
+  {
+   "id": "fc-c05-lc50",
+   "term": "LC50 (lethal concentration 50%)",
+   "def": "A measure of acute toxicity expressed as the proportional amount of pesticide to a total volume of air or water.",
+   "sid": "c05-s12",
+   "quote": [
+    "Another commonly used measure of acute toxicity is the LC50, or lethal concentration 50%.",
+    "The LC50 is generally expressed as a ratio of the proportional amount of pesticide to a total volume of air or water."
+   ]
+  },
+  {
+   "id": "fc-c05-signal-word",
+   "term": "Signal word",
+   "def": "One of four words found on pesticide labels: DANGER-POISON, DANGER, WARNING, or CAUTION.",
+   "sid": "c05-s15",
+   "quote": [
+    "There are four distinct signal words found on pesticide labels: DANGER-POISON, DANGER, WARNING, and CAUTION."
+   ]
+  },
+  {
+   "id": "fc-c05-danger-poison",
+   "term": "DANGER-POISON",
+   "def": "On the label of a highly toxic pesticide (Hazard Class I) with an acute oral LD50 from a trace to 50 mg/kg, with a skull and crossbones.",
+   "sid": "c05-s16",
+   "quote": [
+    "Pesticides classified as highly toxic (Hazard Class I) with acute oral LD50 values from a trace to 50 mg/kg must have the signal words DANGER and POISON (in red letters) and a skull and crossbones symbol prominently displayed on the package label."
+   ]
+  },
+  {
+   "id": "fc-c05-danger",
+   "term": "DANGER (without POISON)",
+   "def": "On the label of some highly toxic (Hazard Class I) products because they can cause acute contact injury. No skull and crossbones.",
+   "sid": "c05-s16",
+   "quote": [
+    "Some highly toxic (Hazard Class I) pesticide products carry the signal word DANGER (without the word \"poison\" or the skull and crossbones symbol) because of their potential to cause acute contact injury."
+   ]
+  },
+  {
+   "id": "fc-c05-warning",
+   "term": "WARNING",
+   "def": "On the label of a moderately toxic pesticide product (Hazard Class II), together with AVISO.",
+   "sid": "c05-s17",
+   "quote": [
+    "A pesticide product considered moderately toxic (Hazard Class II) must have the signal words WARNING and AVISO (Spanish) on its label."
+   ]
+  },
+  {
+   "id": "fc-c05-caution",
+   "term": "CAUTION",
+   "def": "On the label of a slightly toxic pesticide product (Hazard Class III).",
+   "sid": "c05-s17",
+   "quote": [
+    "Pesticide products classified as slightly toxic (Hazard Class III) are required to have the signal word CAUTION on the pesticide label."
+   ]
+  },
+  {
+   "id": "fc-c05-chronic-effects",
+   "term": "Chronic effects",
+   "def": "The harmful effects that occur from small, repeated doses over time.",
+   "sid": "c05-s18",
+   "quote": [
+    "The harmful effects that occur from small, repeated doses over time are termed chronic effects."
+   ]
+  },
+  {
+   "id": "fc-c05-delayed-effects",
+   "term": "Delayed effects",
+   "def": "Illnesses or injuries that do not appear immediately (within 24 hours) after exposure to a pesticide.",
+   "sid": "c05-s19",
+   "quote": [
+    "Delayed effects are illnesses or injuries that do not appear immediately (within 24 hours) after exposure to a pesticide."
+   ]
+  },
+  {
+   "id": "fc-c05-cholinesterase",
+   "term": "Cholinesterase",
+   "def": "An enzyme necessary for proper nerve impulse transmission and nervous system function.",
+   "sid": "c05-s21",
+   "quote": [
+    "Cholinesterase is an enzyme necessary for proper nerve impulse transmission and nervous system function."
+   ]
+  },
+  {
+   "id": "fc-c05-activated-charcoal",
+   "term": "Activated charcoal",
+   "def": "A first aid treatment that can be given when a pesticide has been swallowed.",
+   "sid": "c05-s28",
+   "quote": [
+    "Activated charcoal is another first aid treatment that can be administered when a pesticide has been swallowed."
+   ]
+  },
+  {
+   "id": "fc-c05-heat-stress",
+   "term": "Heat stress",
+   "def": "What occurs when the body cannot cope with a certain level of heat.",
+   "sid": "c05-s29",
+   "quote": [
+    "Heat stress occurs when the body cannot cope with a certain level of heat."
+   ]
+  },
+  {
+   "id": "fc-c05-heatstroke",
+   "term": "Heatstroke",
+   "def": "Severe heat stress. It is life-threatening.",
+   "sid": "c05-s29",
+   "quote": [
+    "Severe heat stress, also known as heatstroke, is life-threatening."
+   ]
+  },
+  {
+   "id": "fc-c06-personal-protective-equipment",
+   "term": "Personal protective equipment (PPE)",
+   "def": "As EPA defines it: coveralls, apron, gloves, footwear, headgear, eyewear, and respirators.",
+   "sid": "c06-s01",
+   "quote": [
+    "PPE, as defined by the U.S. Environmental Protection Agency (EPA), includes coveralls, apron, gloves, footwear, headgear, eyewear, and respirators."
+   ]
+  },
+  {
+   "id": "fc-c06-chemical-resistant",
+   "term": "Chemical resistant",
+   "def": "Preventing any measurable amount of material from moving through (breaking through) the fabric or material.",
+   "sid": "c06-s05",
+   "quote": [
+    "EPA defines \"chemical resistant\" as preventing any measurable amount of material from moving through (breaking through) the fabric or material."
+   ]
+  },
+  {
+   "id": "fc-c06-respirator",
+   "term": "Respirator",
+   "def": "A safety device that protects you from inhaling contaminated air.",
+   "sid": "c06-s12",
+   "quote": [
+    "A respirator is a safety device that protects you from inhaling contaminated air."
+   ]
+  },
+  {
+   "id": "fc-c06-niosh",
+   "term": "NIOSH",
+   "def": "The institute that certifies that respirators have been tested according to certain standards.",
+   "sid": "c06-s12",
+   "quote": [
+    "The National Institute for Occupational Safety and Health (NIOSH) certifies that respirators have been tested according to certain standards."
+   ]
+  },
+  {
+   "id": "fc-c06-atmosphere-supplying-respirator",
+   "term": "Atmosphere-supplying respirator",
+   "def": "A respirator that provides clean, breathable air from an uncontaminated source.",
+   "sid": "c06-s13",
+   "quote": [
+    "Atmosphere-supplying respirators provide clean, breathable air from an uncontaminated source."
+   ]
+  },
+  {
+   "id": "fc-c06-powered-air-purifying-respirator",
+   "term": "Powered air-purifying respirator (PAPR)",
+   "def": "A respirator that uses a blower to pass contaminated air through purifying elements.",
+   "sid": "c06-s13",
+   "quote": [
+    "Powered air-purifying respirators (PAPRs) use a blower to pass contaminated air through purifying elements. PAPRs are available with a tight-fitting facepiece or a loose-fitting hood."
+   ]
+  },
+  {
+   "id": "fc-c06-particulate-filter",
+   "term": "Particulate filter",
+   "def": "A respirator element that removes particulates, for example, dusts or sprays.",
+   "sid": "c06-s14",
+   "quote": [
+    "Elements that remove particulates (for example, dusts or sprays) are called filters, while vapor- and gas-removing elements are called either chemical cartridges or chemical canisters."
+   ]
+  },
+  {
+   "id": "fc-c06-chemical-cartridge-or-canister",
+   "term": "Chemical cartridge or canister",
+   "def": "A respirator element that removes vapors and gases.",
+   "sid": "c06-s14",
+   "quote": [
+    "Elements that remove particulates (for example, dusts or sprays) are called filters, while vapor- and gas-removing elements are called either chemical cartridges or chemical canisters."
+   ]
+  },
+  {
+   "id": "fc-c06-fit-test",
+   "term": "Fit test",
+   "def": "A method to select the right size and type of tight-fitting respirator for your face.",
+   "sid": "c06-s17",
+   "quote": [
+    "Fit testing is a method to select the right size and type of tight-fitting respirator for your face."
+   ]
+  },
+  {
+   "id": "fc-c06-user-seal-check",
+   "term": "User seal check",
+   "def": "What you do every time you put on your mask to make sure that it is properly seated on your face.",
+   "sid": "c06-s18",
+   "quote": [
+    "Perform either a positive or negative user seal check, preferably both, every time you put on your mask to make sure that it is properly seated on your face."
+   ]
+  },
+  {
+   "id": "fc-c07-environment",
+   "term": "Environment",
+   "def": "Air, soil, water, plants, animals, houses, restaurants, office buildings, factories, and all that they contain.",
+   "sid": "c07-s01",
+   "quote": [
+    "The environment is air, soil, water, plants, animals, houses, restaurants, office buildings, factories, and all that they contain."
+   ]
+  },
+  {
+   "id": "fc-c07-solubility",
+   "term": "Solubility",
+   "def": "A measure of the ability of a pesticide to dissolve in a solvent, usually water.",
+   "sid": "c07-s02",
+   "quote": [
+    "Solubility is a measure of the ability of a pesticide to dissolve in a solvent, usually water."
+   ]
+  },
+  {
+   "id": "fc-c07-adsorption",
+   "term": "Adsorption",
+   "def": "The process whereby a pesticide binds to soil particles.",
+   "sid": "c07-s02",
+   "quote": [
+    "Adsorption is the process whereby a pesticide binds to soil particles."
+   ]
+  },
+  {
+   "id": "fc-c07-persistence",
+   "term": "Persistence",
+   "def": "The ability of a pesticide to remain present and active in its original form for an extended period before breaking down.",
+   "sid": "c07-s02",
+   "quote": [
+    "Persistence is the ability of a pesticide to remain present and active in its original form for an extended period before breaking down."
+   ]
+  },
+  {
+   "id": "fc-c07-half-life",
+   "term": "Half-life",
+   "def": "A comparative measure of the time needed for a chemical to break down, or degrade.",
+   "sid": "c07-s02",
+   "quote": [
+    "A chemical's persistence is described in terms of its half-life: a comparative measure of the time needed for the chemical to break down, or degrade."
+   ]
+  },
+  {
+   "id": "fc-c07-volatility",
+   "term": "Volatility",
+   "def": "The tendency of a pesticide to turn into a gas or vapor.",
+   "sid": "c07-s03",
+   "quote": [
+    "Volatility is the tendency of a pesticide to turn into a gas or vapor."
+   ]
+  },
+  {
+   "id": "fc-c07-microbial-action",
+   "term": "Microbial action",
+   "def": "The breakdown of chemicals by soil microorganisms, such as fungi or bacteria.",
+   "sid": "c07-s03",
+   "quote": [
+    "Microbial action: the breakdown of chemicals by soil microorganisms, such as fungi or bacteria."
+   ]
+  },
+  {
+   "id": "fc-c07-chemical-degradation",
+   "term": "Chemical degradation",
+   "def": "The breakdown of chemicals that does not involve living organisms, usually by a reaction with water.",
+   "sid": "c07-s03",
+   "quote": [
+    "Chemical degradation: the breakdown of chemicals that does not involve living organisms, usually by a chemical reaction with water."
+   ]
+  },
+  {
+   "id": "fc-c07-photodegradation",
+   "term": "Photodegradation",
+   "def": "The breakdown of chemicals in reaction to sunlight.",
+   "sid": "c07-s03",
+   "quote": [
+    "Photodegradation: the breakdown of chemicals in reaction to sunlight."
+   ]
+  },
+  {
+   "id": "fc-c07-runoff",
+   "term": "Runoff",
+   "def": "Movement of pesticide in water over the surface, off the treated site.",
+   "sid": "c07-s04",
+   "quote": [
+    "Most pesticide movement in water is either by surface movement off the treated site, called runoff, or by downward movement through the soil, called leaching."
+   ]
+  },
+  {
+   "id": "fc-c07-leaching",
+   "term": "Leaching",
+   "def": "Movement of pesticide in water downward through the soil.",
+   "sid": "c07-s04",
+   "quote": [
+    "Most pesticide movement in water is either by surface movement off the treated site, called runoff, or by downward movement through the soil, called leaching."
+   ]
+  },
+  {
+   "id": "fc-c07-spray-drift",
+   "term": "Spray drift",
+   "def": "The off-target movement of a pesticide during a liquid application.",
+   "sid": "c07-s05",
+   "quote": [
+    "Spray drift refers to the off-target movement of a pesticide during a liquid application."
+   ]
+  },
+  {
+   "id": "fc-c07-temperature-inversion",
+   "term": "Temperature inversion",
+   "def": "The condition when the air at ground level is cooler than the air above it.",
+   "sid": "c07-s08",
+   "quote": [
+    "A temperature inversion exists when the air at ground level is cooler than the air above it."
+   ]
+  },
+  {
+   "id": "fc-c07-vapor-drift",
+   "term": "Vapor drift",
+   "def": "The movement of pesticides as gaseous vapors from the target area.",
+   "sid": "c07-s09",
+   "quote": [
+    "Vapor drift refers to the movement of pesticides as gaseous vapors from the target area."
+   ]
+  },
+  {
+   "id": "fc-c07-particle-drift",
+   "term": "Particle drift",
+   "def": "The movement of solid particles from the target area in the air during or just after an application.",
+   "sid": "c07-s09",
+   "quote": [
+    "Particle drift refers to the movement of solid particles from the target area in the air during or just after an application."
+   ]
+  },
+  {
+   "id": "fc-c07-groundwater",
+   "term": "Groundwater",
+   "def": "Water found underground in cracks in the bedrock and in the spaces between soil particles, gravel, and rocks.",
+   "sid": "c07-s12",
+   "quote": [
+    "Groundwater is found underground in cracks in the bedrock and in the spaces between soil particles, gravel, and rocks."
+   ]
+  },
+  {
+   "id": "fc-c07-saturated-zone",
+   "term": "Saturated zone",
+   "def": "The layer of soil, sand, gravel, or fractured bedrock in which all available spaces are filled with water.",
+   "sid": "c07-s12",
+   "quote": [
+    "The layer of soil, sand, gravel, or fractured bedrock in which all available spaces are filled with water is the saturated zone."
+   ]
+  },
+  {
+   "id": "fc-c07-water-table",
+   "term": "Water table",
+   "def": "The boundary between the saturated zone and the overlying unsaturated rock and soil.",
+   "sid": "c07-s12",
+   "quote": [
+    "The boundary between the saturated zone and the overlying unsaturated rock and soil is known as the water table."
+   ]
+  },
+  {
+   "id": "fc-c07-aquifer",
+   "term": "Aquifer",
+   "def": "The overall geologic formation from which groundwater can be drawn.",
+   "sid": "c07-s12",
+   "quote": [
+    "The overall geologic formation from which groundwater can be drawn is called an aquifer. See Figure 7.6."
+   ]
+  },
+  {
+   "id": "fc-c07-best-management-practices",
+   "term": "Best management practices (BMPs)",
+   "def": "What you follow to minimize the risk of point-source or nonpoint-source contamination.",
+   "sid": "c07-s14",
+   "quote": [
+    "You can minimize the risk of point-source or nonpoint-source contamination by following best management practices, or BMPs."
+   ]
+  },
+  {
+   "id": "fc-c07-back-siphoning",
+   "term": "Back-siphoning",
+   "def": "The reverse flow of liquids into a fill hose.",
+   "sid": "c07-s16",
+   "quote": [
+    "Back-siphoning is the reverse flow of liquids into a fill hose."
+   ]
+  },
+  {
+   "id": "fc-c07-sensitive-areas",
+   "term": "Sensitive areas",
+   "def": "Water sources, and sites where living things could easily be injured by a pesticide.",
+   "sid": "c07-s18",
+   "quote": [
+    "In addition to water sources, sensitive areas include sites where living things could easily be injured by a pesticide."
+   ]
+  },
+  {
+   "id": "fc-c08-placard",
+   "term": "Placard",
+   "def": "A diamond-shaped sign that DOT requires on vehicles that transport certain types and quantities of hazardous materials.",
+   "sid": "c08-s04",
+   "quote": [
+    "DOT requires diamond-shaped signs called placards to be placed on vehicles that transport certain types and quantities of hazardous materials."
+   ]
+  },
+  {
+   "id": "fc-c09-the-three-cs",
+   "term": "The three Cs",
+   "def": "What to remember in any pesticide spill: control the spill, contain it, and clean it up.",
+   "sid": "c09-s05",
+   "quote": [
+    "In the event of any pesticide spill, remember the three Cs: CONTROL the spill, CONTAIN it, and CLEAN it up."
+   ]
+  },
+  {
+   "id": "fc-c09-nfpa-hazard-identification-system",
+   "term": "NFPA Hazard Identification System",
+   "def": "A hazard rating system used to assist emergency response personnel.",
+   "sid": "c09-s07",
+   "quote": [
+    "A hazardous rating system used to assist emergency response personnel is the NFPA Hazard Identification System."
+   ]
+  },
+  {
+   "id": "fc-c10-physical-incompatibility",
+   "term": "Physical incompatibility",
+   "def": "The failure of pesticide products to stay uniformly mixed in the spray tank.",
+   "sid": "c10-s02",
+   "quote": [
+    "Physical incompatibility is the failure of pesticide products to stay uniformly mixed in the spray tank."
+   ]
+  },
+  {
+   "id": "fc-c10-chemical-incompatibility",
+   "term": "Chemical incompatibility",
+   "def": "What occurs when mixing certain pesticides in the spray tank alters the activity of one or more of them.",
+   "sid": "c10-s03",
+   "quote": [
+    "Chemical incompatibility occurs when mixing certain pesticides in the spray tank alters the activity of one or more of them."
+   ]
+  },
+  {
+   "id": "fc-c10-jar-test",
+   "term": "Jar test",
+   "def": "A trial with a small amount of a mixture, done before you mix a large quantity, when you cannot find tank-mixing information.",
+   "sid": "c10-s03",
+   "quote": [
+    "If you cannot find information about tank mixing on one or more products you wish to combine, do a \"jar test\" with a small amount of the mixture before you mix a large quantity."
+   ]
+  },
+  {
+   "id": "fc-c10-air-gap",
+   "term": "Air gap",
+   "def": "The distinct space left between the end of the fill pipe or hose and the surface of the pesticide mixture.",
+   "sid": "c10-s05",
+   "quote": [
+    "When filling a mix tank using a water pipe or hose, place the pipe or hose end well above the surface of the pesticide mixture, leaving a distinct air gap between the two."
+   ]
+  },
+  {
+   "id": "fc-c10-backflow-preventer",
+   "term": "Backflow preventer",
+   "def": "A device with a mechanism that automatically closes if a drop or loss of water pressure occurs.",
+   "sid": "c10-s05",
+   "quote": [
+    "The backflow preventer has a mechanism that automatically closes if a drop or loss of water pressure occurs."
+   ]
+  },
+  {
+   "id": "fc-c10-rinsate",
+   "term": "Rinsate",
+   "def": "What comes off equipment that has been cleaned. It contains pesticides and can harm people and the environment.",
+   "sid": "c10-s12",
+   "quote": [
+    "Rinsates from equipment that has been cleaned contain pesticides and can harm people and the environment."
+   ]
+  },
+  {
+   "id": "fc-c11-broadcast-application",
+   "term": "Broadcast application",
+   "def": "Uniformly applying a pesticide to an entire area or field.",
+   "sid": "c11-s02",
+   "quote": [
+    "Broadcast application: uniformly applying a pesticide to an entire area or field."
+   ]
+  },
+  {
+   "id": "fc-c11-band-application",
+   "term": "Band application",
+   "def": "Applying a pesticide in parallel strips or bands, such as between or over rows of crops.",
+   "sid": "c11-s02",
+   "quote": [
+    "Band application: applying a pesticide in parallel strips or bands, such as between or over rows of crops."
+   ]
+  },
+  {
+   "id": "fc-c11-spot-treatment",
+   "term": "Spot treatment",
+   "def": "Applying a pesticide to small, distinct areas.",
+   "sid": "c11-s02",
+   "quote": [
+    "Spot treatment: applying a pesticide to small, distinct areas."
+   ]
+  },
+  {
+   "id": "fc-c11-foliar-application",
+   "term": "Foliar application",
+   "def": "Directing pesticide to the leafy portions of a plant.",
+   "sid": "c11-s02",
+   "quote": [
+    "Foliar application: directing pesticide to the leafy portions of a plant."
+   ]
+  },
+  {
+   "id": "fc-c11-directed-spray-application",
+   "term": "Directed-spray application",
+   "def": "Specifically targeting pests to minimize pesticide contact with nontarget plants and animals.",
+   "sid": "c11-s02",
+   "quote": [
+    "Directed-spray application: specifically targeting pests to minimize pesticide contact with nontarget plants and animals."
+   ]
+  },
+  {
+   "id": "fc-c11-basal-application",
+   "term": "Basal application",
+   "def": "Directing herbicides to the lower portions of brush or small trees.",
+   "sid": "c11-s02",
+   "quote": [
+    "Basal application: directing herbicides to the lower portions of brush or small trees."
+   ]
+  },
+  {
+   "id": "fc-c11-soil-incorporation",
+   "term": "Soil incorporation",
+   "def": "Using tillage, rainfall, or irrigation equipment to move pesticide into the soil.",
+   "sid": "c11-s02",
+   "quote": [
+    "Soil incorporation: using tillage, rainfall, or irrigation equipment to move pesticide into the soil."
+   ]
+  },
+  {
+   "id": "fc-c11-soil-injection",
+   "term": "Soil injection",
+   "def": "Applying a pesticide under pressure beneath the soil surface.",
+   "sid": "c11-s02",
+   "quote": [
+    "Soil injection: applying a pesticide under pressure beneath the soil surface."
+   ]
+  },
+  {
+   "id": "fc-c11-closed-mixing-and-loading-system",
+   "term": "Closed mixing and loading system",
+   "def": "Equipment designed to prevent pesticides from contacting handlers or other persons during mixing and loading.",
+   "sid": "c11-s03",
+   "quote": [
+    "Closed mixing and loading systems are designed to prevent pesticides from contacting handlers or other persons during mixing and loading."
+   ]
+  },
+  {
+   "id": "fc-c11-air-blast-sprayer",
+   "term": "Air-blast (mist) sprayer",
+   "def": "A sprayer that uses both water and air as carriers.",
+   "sid": "c11-s06",
+   "quote": [
+    "The air-blast (or mist) sprayer uses both water and air as carriers."
+   ]
+  },
+  {
+   "id": "fc-c11-nozzle",
+   "term": "Nozzle",
+   "def": "The part that controls the amount of material applied, droplet formation and size, and the distribution and pattern of the droplets.",
+   "sid": "c11-s08",
+   "quote": [
+    "Nozzles control the amount of material applied, droplet formation and size (coverage and drift), and the distribution and pattern of the droplets."
+   ]
+  },
+  {
+   "id": "fc-c11-calibration",
+   "term": "Calibration",
+   "def": "The process of measuring and adjusting the amount of pesticide your equipment applies or delivers to a specific area.",
+   "sid": "c11-s10",
+   "quote": [
+    "Calibration is the process of measuring and adjusting the amount of pesticide your equipment applies or delivers to a specific area."
+   ]
+  }
+ ]
+}

@@ -35,5 +35,6 @@ run "saved progress, failed first read" tools/browser/sync2.js "$site/pest-study
 run "progress across devices, day streak" tools/browser/progress.js "$site"
 run "a browser that wants a tap for sound" tools/browser/gesture.js "$site"
 run "the book test (review questions only)" tools/browser/book.js "$site"
+run "the flashcards (terms, 4-choice mode)" tools/browser/flash.js "$site"
 if [ $fail -eq 0 ]; then echo "all browser tests passed"; rm -rf "$site"; else echo "FAILED (site kept: $site)"; fi
 exit $fail

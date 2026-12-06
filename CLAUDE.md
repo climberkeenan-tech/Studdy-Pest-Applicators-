@@ -246,9 +246,10 @@ plays that everywhere. A card starts reading when it opens. Do not remove this.
 - `content/narration.json`: timing of the recorded narration (written by `tools/narrate.py`, read by the build).
 - `tools/narrate.py`: records the narration and holds the pronunciation rules. `dist/audio/*.mp3` is its output (not in git).
 - `tools/check_narration.js`: the page and `narrate.py` must split every card into the same sentences and words.
-- `tools/browser/`: browser tests of the reader and of saved progress (`run.sh` runs all eight; each file says
+- `content/flashcards.json`: the basic terms for the flashcards (see "Flashcards").
+- `tools/browser/`: browser tests of the reader and of saved progress (`run.sh` runs all nine; each file says
   what it covers). `progress.js` is the one for saving and the day streak, `gesture.js` the one for browsers
-  that refuse sound without a tap, `book.js` the one for the book test. `webkit.sh` + `webkit.js`: the same question in a real WebKit engine (optional).
+  that refuse sound without a tap, `book.js` the one for the book test, `flash.js` the one for the flashcards. `webkit.sh` + `webkit.js`: the same question in a real WebKit engine (optional).
 - `tools/check_join.js`: the rules for joining two copies of the saved progress (`joinProfiles` in the page).
 - `tools/check_sync.js`: the saving code on a simulated clock (outages, lost answers, late writes, a clock set
   back, the pace of the looks, the field log). `SYNC_SRC=<file>` tests another copy of the page.
@@ -428,3 +429,23 @@ plays that everywhere. A card starts reading when it opens. Do not remove this.
   reload or "Leave the test". The scores are `P.attempts['@book']` (`n`, `best`, `last`, `at`): the join of two
   copies treats that like a card's attempts, so no join rule changed. It is not a card: nothing that walks the
   cards looks at that key. `tools/browser/book.js` tests it, including that earlier progress is untouched.
+- **Flashcards** (since 2026-12-06, the user asked for basic terms "like wettable powders, active ingredient,
+  granules", with "a button that turns them into 4 choice questions", told when right or wrong and corrected).
+  A panel on the home page opens the view `'flash'` (`flashOpen`, `viewFlash` in `app/template.html`).
+  - Content: `content/flashcards.json`, 159 terms. Each has `term`, `def` (a short meaning that never names the
+    term: it is shown as a choice), `sid` (the study card it comes from) and `quote` (that card's own sentences).
+    **Rule 1 holds here too: a flashcard may only say what a study card says.** `tools/build.py` fails if a
+    quoted sentence is not in the card word for word, if a `def` names its term, or if two `def`s are the same.
+    Edit the JSON directly. Ids (`fc-c04-wettable-powder`) are stable forever: the progress is keyed on them.
+  - Flashcard side: the term, a tap turns it over (meaning, the manual's words, page and card, a button to read
+    that card). A chapter can be picked. The button "Turn into 4-choice questions" asks the term on screen with
+    four meanings: the right one and three of other terms from the same chapter where it has enough.
+  - A wrong pick shows the right meaning, which term the picked meaning belongs to, and the manual's sentences.
+    The term comes back four cards later (three times at most). Two right answers in a row mark it learned.
+    The end of a set shows the first-try score and the missed terms, and offers only those again.
+  - Kept as `P.attempts['@' + id]` = `{ n: answers, best: right answers, last: right in a row now }`: the shape of
+    a card's attempts, so **no rule for saving or joining changed** (the same device as `'@book'`). The chapter
+    and mode last used are kept on the device (`pas-flash-v1`).
+  - Flashcards give no XP, are not answers of the day and not a study day ("What counts" is unchanged). They are
+    not read aloud: there is no recording for them.
+  `tools/browser/flash.js` tests all of this, including that earlier progress is untouched.

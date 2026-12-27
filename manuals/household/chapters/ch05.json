@@ -1,0 +1,1749 @@
+{
+ "chapter": 5,
+ "pages": [
+  43,
+  52
+ ],
+ "sections": [
+  {
+   "id": "c05-s01",
+   "chapter": "Chapter 5 · Blood-Feeding Pest Management",
+   "title": "Chapter goals, and how blood feeders bite",
+   "pages": [
+    43,
+    44
+   ],
+   "body": [
+    {
+     "box": "Key Terms",
+     "p": [
+      "You should be able to discuss each term after studying this chapter."
+     ],
+     "list": [
+      "Aggregation",
+      "Desiccant"
+     ]
+    },
+    {
+     "box": "Learning Objectives",
+     "p": [
+      "After studying this chapter, you should be able to:"
+     ],
+     "ol": [
+      "Describe the appearance, behavior, biology, and damage of bed bugs and fleas.",
+      "Discuss how common species of blood-feeding pests are managed."
+     ]
+    },
+    {
+     "h": "Blood Feeders"
+    },
+    {
+     "p": [
+      "This group of pests is called **blood feeders** because they feed on blood.",
+      "They get this blood meal by using their mouthparts to bite their human or animal host.",
+      "This is done in one of two ways, depending on the type of pest."
+     ]
+    },
+    {
+     "p": [
+      "Insects with **piercing mouthparts**, such as mosquitoes, fleas, bed bugs, and ticks, siphon the host's blood directly from a blood vessel."
+     ]
+    },
+    {
+     "p": [
+      "The other type of feeding, used by pests such as **deer and horse flies**, cuts the host's skin with their mouthparts and feeds on blood that **pools** at the site.",
+      "Although these pest flies are a nuisance with a painful bite they are very difficult to control and will not be discussed."
+     ]
+    },
+    {
+     "p": [
+      "The host's reaction to secretions in the pest's **saliva** can cause red, itchy sores to develop at these feeding sites.",
+      "Blood-feeding pests are often associated with the transmission of diseases where they serve as **vectors** (organisms that spread disease from one host to another)."
+     ]
+    },
+    {
+     "h": "Part 1: Bed Bugs"
+    },
+    {
+     "p": [
+      "The bed bug's scientific name is Cimex lectularius.",
+      "Bed bugs, which had nearly been eliminated by the late **1940s**, became a major pest again around **1999**.",
+      "They have become one of the most difficult pests to control and have rapidly spread throughout the United States.",
+      "Finding **reservoir populations** that have gone unchecked for months is not uncommon.",
+      "These populations will continually infest neighboring apartments, homes, and the community.",
+      "Controlling these infestations can be costly and require intense management that can last for months."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c05-s01-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How do bed bugs, fleas, and mosquitoes take blood?",
+     "choices": [
+      "They pierce the skin and siphon blood directly from a blood vessel",
+      "They cut the skin and feed on the blood that pools there",
+      "They lap blood from old wounds"
+     ],
+     "answer": 0,
+     "ref": "p. 44, 'Blood-Feeding Pest Management'",
+     "why": "Deer and horse flies cut the skin and feed on pooled blood. The others pierce a blood vessel."
+    },
+    {
+     "id": "c05-s01-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What causes the red, itchy sores at a bite?",
+     "choices": [
+      "The host's reaction to the pest's saliva",
+      "Dirt on the pest's feet",
+      "The pest's eggs under the skin"
+     ],
+     "answer": 0,
+     "ref": "p. 44, 'Blood-Feeding Pest Management'",
+     "why": "The host reacts to secretions in the pest's saliva."
+    },
+    {
+     "id": "c05-s01-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "When did bed bugs become a major pest again in the United States?",
+     "choices": [
+      "Around 1999",
+      "In the late 1940s",
+      "Around 1970"
+     ],
+     "answer": 0,
+     "ref": "p. 44, 'Part 1: Bed Bugs'",
+     "why": "They had nearly been eliminated by the late 1940s and came back around 1999."
+    },
+    {
+     "id": "c05-s01-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "One apartment has had bed bugs for months and nobody reported it. Why does this matter for the building?",
+     "choices": [
+      "It is a reservoir population that will keep infesting neighbors",
+      "The bugs will die out by themselves",
+      "Bed bugs never move between apartments"
+     ],
+     "answer": 0,
+     "ref": "p. 44, 'Part 1: Bed Bugs'",
+     "why": "Unchecked reservoir populations continually infest neighboring apartments, homes, and the community."
+    }
+   ]
+  },
+  {
+   "id": "c05-s02",
+   "chapter": "Chapter 5 · Blood-Feeding Pest Management",
+   "title": "Bed bugs: identification",
+   "pages": [
+    44,
+    45
+   ],
+   "body": [
+    {
+     "h": "Identification"
+    },
+    {
+     "p": [
+      "Adult bed bugs are **1/4 to 3/8 inch** long and will be larger after they have recently fed.",
+      "Adults are **reddish brown or mahogany** and lack wings but do have **wing pads**.",
+      "Their antennae have **four segments** and are noticeably long, though not as long as those of a cockroach.",
+      "The **female** has a **rounded** abdomen and the **male** has a **spade-shaped** abdomen."
+     ]
+    },
+    {
+     "fig": "p44-adults"
+    },
+    {
+     "p": [
+      "Bed bugs undergo **incomplete metamorphosis**, so the nymphs appear similar to adults but smaller.",
+      "The egg is about 1/16 inch long and bright white.",
+      "Newly hatched first-instar nymphs are about 1/16 inch (the size of a pinhead), while fifth instars are about 1/6 inch long.",
+      "The nymphs are **straw-colored** until their first feeding.",
+      "Once fed, they are larger and resemble a small drop of blood.",
+      "Nymphs gradually gain a dark spot in their abdomens from blood meals and turn darker red as they molt and age."
+     ]
+    },
+    {
+     "fig": "p44-stages"
+    },
+    {
+     "h": "The Bat Bug Look-Alike"
+    },
+    {
+     "p": [
+      "Be aware that the **eastern bat bug**, Cimex adjunctus, common in the Northeast, looks like a bed bug but with some easy-to-see differences.",
+      "Bat bugs have much longer **setae (hairs)** and appear much hairier than bed bugs.",
+      "If you incorrectly identify this species as a bed bug, the control methods used will probably not be effective."
+     ]
+    },
+    {
+     "fig": "p45-batbug"
+    }
+   ],
+   "figures": [
+    {
+     "id": "p44-adults",
+     "title": "Figure 5.1: Adult bed bugs are reddish brown or mahogany and lack wings but do have wing pads.",
+     "page": "p. 44",
+     "imgFile": "p44-adults.jpg",
+     "explain": [
+      "Female bed bugs have a rounded abdomen (left), and males have a spade-shaped abdomen (right)."
+     ]
+    },
+    {
+     "id": "p44-stages",
+     "title": "Figure 5.2: Bed bugs undergo incomplete metamorphosis, so the nymphs appear similar to adults but smaller.",
+     "page": "p. 44",
+     "imgFile": "p44-stages.jpg"
+    },
+    {
+     "id": "p45-batbug",
+     "title": "Figure 5.3: Bat bugs look like bed bugs but appear much hairier and have longer setae (hairs) than bed bugs.",
+     "page": "p. 45",
+     "imgFile": "p45-batbug.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c05-s02-r1",
+     "src": "review",
+     "kind": "mc",
+     "q": "What type of life cycle do bed bugs have?",
+     "choices": [
+      "Ametamorphosis",
+      "Complete",
+      "Incomplete"
+     ],
+     "answer": 2,
+     "ref": "p. 52, Review question 1",
+     "why": "With incomplete metamorphosis, the nymphs look like small adults."
+    },
+    {
+     "id": "c05-s02-r2",
+     "src": "review",
+     "kind": "mc",
+     "q": "Male bed bugs can be identified by their:",
+     "choices": [
+      "Pointed abdomen",
+      "Rounded abdomen",
+      "Spade-shaped abdomen"
+     ],
+     "answer": 2,
+     "ref": "p. 52, Review question 2",
+     "why": "Males have a spade-shaped abdomen. Females have a rounded one."
+    },
+    {
+     "id": "c05-s02-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How long is an adult bed bug?",
+     "choices": [
+      "1/4 to 3/8 inch",
+      "1/16 inch",
+      "1 to 1 1/2 inches"
+     ],
+     "answer": 0,
+     "ref": "p. 44, 'Identification'",
+     "why": "Adults are 1/4 to 3/8 inch and look larger after feeding. The egg is about 1/16 inch."
+    },
+    {
+     "id": "c05-s02-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You find a bug that looks like a bed bug but has long hairs. What is it most likely?",
+     "choices": [
+      "An eastern bat bug",
+      "A male bed bug",
+      "A bed bug nymph"
+     ],
+     "answer": 0,
+     "ref": "p. 45, 'Identification'",
+     "why": "Bat bugs are much hairier, and bed bug control methods will probably not work on them."
+    },
+    {
+     "id": "c05-s02-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of adult bed bugs?",
+     "choices": [
+      "They have wings and can fly",
+      "They are reddish brown or mahogany",
+      "Their antennae have four segments",
+      "They look larger after feeding"
+     ],
+     "answer": 0,
+     "ref": "p. 44, 'Identification'",
+     "why": "Adults have wing pads but no wings."
+    }
+   ]
+  },
+  {
+   "id": "c05-s03",
+   "chapter": "Chapter 5 · Blood-Feeding Pest Management",
+   "title": "Bed bugs: life cycle and hiding places",
+   "pages": [
+    45,
+    45
+   ],
+   "body": [
+    {
+     "h": "Biology"
+    },
+    {
+     "p": [
+      "The bed bug life cycle can be as short as **4 weeks** from egg to adult under favorable conditions (the same conditions humans find comfortable).",
+      "Bed bugs have **five instars** that require each nymphal stage to have a **blood meal before molting** and progressing to the next developmental stage, but they can live several months without one."
+     ]
+    },
+    {
+     "p": [
+      "Additionally, bed bugs feed as adults and may feed more than once at each developmental stage.",
+      "Adults become engorged in about **10 to 15 minutes** when feeding.",
+      "They usually feed every **3 to 4 days** but can live **more than a year without feeding**.",
+      "Females require blood meals to lay eggs.",
+      "Each female can lay up to **five eggs per day** and about **500 eggs in her lifetime**."
+     ]
+    },
+    {
+     "p": [
+      "Bed bugs are **cryptic**, which means they hide extremely well and can be difficult to detect.",
+      "Adults and nymphs form **aggregations** (the grouping of individuals into a cluster) in areas where they are not disturbed, especially the **headboard, bed frame, and box spring** of a bed.",
+      "They prefer to live on **wood, paper, and fabric** surfaces but can live on other surfaces.",
+      "They will also infest spaces behind moldings, electric and switch plates, carpet edging, and gaps in other furniture. Females lay eggs in these areas.",
+      "**Fecal stains** also appear in and around the outside of hiding spots."
+     ]
+    },
+    {
+     "fig": "p45-stains"
+    },
+    {
+     "p": [
+      "Bed bugs are sensitive to extremely wet or dry conditions, do not tolerate **extreme heat**, and are vulnerable to dehydration when conditions are hot and dry.",
+      "**Cool temperatures will lengthen their lifespan.**",
+      "Bed bugs can quickly crawl short distances, both vertically and horizontally, and infest other rooms in a building or business.",
+      "Most infestations occur when **infested objects**, such as bedding, furniture, or packing materials, are moved into new areas.",
+      "Also, individuals who travel can transport bed bugs back and forth in clothing, luggage, and computer cases."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p45-stains",
+     "title": "Figure 5.4: Fecal stains appear in and around the outside of hiding spots.",
+     "page": "p. 45",
+     "imgFile": "p45-stains.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c05-s03-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What must a bed bug nymph have before it can molt?",
+     "choices": [
+      "A blood meal",
+      "A dark room",
+      "A mate"
+     ],
+     "answer": 0,
+     "ref": "p. 45, 'Biology'",
+     "why": "Each of the five nymphal stages needs a blood meal before molting."
+    },
+    {
+     "id": "c05-s03-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is an aggregation?",
+     "choices": [
+      "A grouping of individuals into a cluster",
+      "A chemical that dries out insects",
+      "A shed skin"
+     ],
+     "answer": 0,
+     "ref": "p. 45, 'Biology'",
+     "why": "Adults and nymphs cluster in undisturbed places such as the headboard, bed frame, and box spring."
+    },
+    {
+     "id": "c05-s03-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "How long can an adult bed bug live without feeding?",
+     "choices": [
+      "More than a year",
+      "About a week",
+      "About a month"
+     ],
+     "answer": 0,
+     "ref": "p. 45, 'Biology'",
+     "why": "Adults usually feed every 3 to 4 days but can live more than a year without feeding."
+    },
+    {
+     "id": "c05-s03-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A client bought a used couch and now has bed bugs. What does the manual say about how most infestations start?",
+     "choices": [
+      "Infested objects are moved into new areas",
+      "Bed bugs fly in through windows",
+      "Bed bugs come up through the drains"
+     ],
+     "answer": 0,
+     "ref": "p. 45, 'Biology'",
+     "why": "Bedding, furniture, and packing materials carry bed bugs, and so do travelers' clothing and luggage."
+    },
+    {
+     "id": "c05-s03-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of bed bugs?",
+     "choices": [
+      "Cool temperatures kill them quickly",
+      "They do not tolerate extreme heat",
+      "They can dry out when it is hot and dry",
+      "They prefer wood, paper, and fabric surfaces"
+     ],
+     "answer": 0,
+     "ref": "p. 45, 'Biology'",
+     "why": "Cool temperatures lengthen their lifespan."
+    }
+   ]
+  },
+  {
+   "id": "c05-s04",
+   "chapter": "Chapter 5 · Blood-Feeding Pest Management",
+   "title": "Bed bugs: damage and health effects",
+   "pages": [
+    45,
+    46
+   ],
+   "body": [
+    {
+     "h": "Damage"
+    },
+    {
+     "p": [
+      "Bed bugs feed on human blood and hide in cracks and crevices in the bedding of their hosts.",
+      "They have **stylet-type mouthparts** to pierce the skin and tap into a blood vessel.",
+      "Bed bugs may insert their mouthparts into the skin several times before feeding.",
+      "As they feed, **anticoagulants** from their saliva are injected to keep the host's blood flowing.",
+      "This, along with their skilled blood-feeding behavior, allows them to typically feed **undetected**."
+     ]
+    },
+    {
+     "p": [
+      "Bed bug saliva contains many different proteins, and the introduction of these proteins may cause an **inflammatory reaction** in many people.",
+      "These reactions are usually in the form of a **red welt or lump** at the bite location, similar to a mosquito bite.",
+      "People sometimes awaken to find hundreds of bites on their bodies.",
+      "Human reactions to the bites vary greatly, from none to severe swelling, blistering, and rarely **anaphylaxis** (a life-threatening allergic reaction).",
+      "While bed bugs have **never been shown to transmit disease organisms**, their bites may result in **secondary infections**.",
+      "Much is still unknown about bed bugs' potential to spread disease."
+     ]
+    },
+    {
+     "p": [
+      "The most obvious and significant health effects that bed bugs have on their victims are **fatigue, stress, anxiety, depression, and other mental conditions**.",
+      "Although not well understood, the mental health impacts of bed bugs are thought to be significant.",
+      "This is also true for people who are just fearful that they have bed bugs or could get them."
+     ]
+    },
+    {
+     "p": [
+      "The **financial burdens** of bed bug control can be overwhelming for some.",
+      "Treating the home, replacing belongings, and buying the necessary tools to combat bed bugs may be unaffordable.",
+      "Because household items and furniture can usually be treated successfully, **disposing of these items should not be the first line of defense** or an initial recommendation.",
+      "However, recognizing the point at which a piece of furniture must be thrown away is also a key to success."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c05-s04-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Have bed bugs been shown to transmit disease organisms?",
+     "choices": [
+      "No, but their bites may result in secondary infections",
+      "Yes, they spread Lyme disease",
+      "Yes, they spread West Nile virus"
+     ],
+     "answer": 0,
+     "ref": "p. 45, 'Damage'",
+     "why": "Bed bugs have never been shown to transmit disease organisms, though much is still unknown."
+    },
+    {
+     "id": "c05-s04-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why do people usually not notice a bed bug while it feeds?",
+     "choices": [
+      "It injects anticoagulants and feeds skillfully",
+      "It feeds only on hair",
+      "It feeds for less than a second"
+     ],
+     "answer": 0,
+     "ref": "p. 45, 'Damage'",
+     "why": "The anticoagulants keep the blood flowing, and bed bugs typically feed undetected."
+    },
+    {
+     "id": "c05-s04-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What are the most obvious and significant health effects of bed bugs?",
+     "choices": [
+      "Fatigue, stress, anxiety, and depression",
+      "Broken skin and bone pain",
+      "Fever and hair loss"
+     ],
+     "answer": 0,
+     "ref": "p. 46, 'Damage'",
+     "why": "The mental health impacts are thought to be significant, even for people who only fear bed bugs."
+    },
+    {
+     "id": "c05-s04-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A client wants to throw out all the furniture on the first day. What do you say?",
+     "choices": [
+      "Furniture can usually be treated successfully, so disposal should not come first",
+      "Throw everything out at once",
+      "Move the furniture to a neighbor's home"
+     ],
+     "answer": 0,
+     "ref": "p. 46, 'Damage'",
+     "why": "Disposal is not the first line of defense, though some pieces may have to go."
+    },
+    {
+     "id": "c05-s04-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT a reaction to bed bug bites named in the manual?",
+     "choices": [
+      "Loss of eyesight",
+      "A red welt or lump",
+      "No reaction at all",
+      "Anaphylaxis, in rare cases"
+     ],
+     "answer": 0,
+     "ref": "p. 45, 'Damage'",
+     "why": "Reactions range from none to severe swelling, blistering, and rarely anaphylaxis."
+    }
+   ]
+  },
+  {
+   "id": "c05-s05",
+   "chapter": "Chapter 5 · Blood-Feeding Pest Management",
+   "title": "Bed bugs: signs of an infestation",
+   "pages": [
+    46,
+    47
+   ],
+   "body": [
+    {
+     "h": "Management Strategies"
+    },
+    {
+     "p": [
+      "Bed bug management heavily depends on a **thorough inspection** that reveals the extent of the infestation.",
+      "Monitoring should be incorporated into the plan.",
+      "Many items will need to be cleaned or laundered.",
+      "Preparation for an inspection will also include creating access to infested areas (such as moving furniture).",
+      "Insecticides may be used, and applications should be targeted for effective control.",
+      "Management of bed bugs is complex and different in each case."
+     ]
+    },
+    {
+     "h": "Inspection"
+    },
+    {
+     "p": [
+      "Before feeding, bed bugs are **flatter than a credit card** and will hide in the smallest crevices, cracks, and folds.",
+      "They will aggregate and females will lay their eggs in undisturbed spots.",
+      "When the eggs hatch, nymphs remain close to the harborage.",
+      "Bed bugs prefer to aggregate **close to their hosts**, usually where the host spends time sleeping or resting.",
+      "**Beds, cribs, futons, couches, and lounge chairs** are the first places to inspect in a home.",
+      "In other locations, consider where people sit or place their belongings, such as on chairs and desks."
+     ]
+    },
+    {
+     "box": "Signs of a Bed Bug Infestation",
+     "list": [
+      "Live bugs of all sizes",
+      "Eggs and cast skins",
+      "Fecal stains (tan and dark brown)",
+      "Red blood smears from crushed bed bugs",
+      "An odor that resembles cilantro to some people or rotten raspberries to others, although most people never smell anything"
+     ]
+    },
+    {
+     "p": [
+      "**Bites on a person are not enough evidence** to prove that bed bugs are present.",
+      "Inspections are a complex and site-specific task that must be thorough.",
+      "Bed bug surveillance is important to estimate the infestation level **before control methods are started and then again** to gauge the effectiveness of the treatment following control."
+     ]
+    },
+    {
+     "p": [
+      "Visual inspections may not be enough to detect low-level bed bug infestations.",
+      "Applicators should always carry a high-quality **flashlight, crevice tool, screwdrivers, and a container** for collecting specimens."
+     ]
+    },
+    {
+     "fig": "p46-bedroom"
+    }
+   ],
+   "figures": [
+    {
+     "id": "p46-bedroom",
+     "title": "Figure 5.5: Bed bugs prefer to aggregate close to their hosts, usually where the host spends time sleeping or resting, such as beds and cribs.",
+     "page": "p. 46",
+     "imgFile": "p46-bedroom.jpg",
+     "explain": [
+      "The yellow marks show where to look.",
+      "They hide in areas where they are not disturbed, especially the headboard, bed frame, and box springs.",
+      "They will also infest bedside tables, base moldings, and spaces behind electric and switch plates."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c05-s05-t1",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT one of the signs of bed bugs listed in the manual?",
+     "choices": [
+      "Small holes chewed in fabric",
+      "Eggs and cast skins",
+      "Tan and dark brown fecal stains",
+      "Red blood smears"
+     ],
+     "answer": 0,
+     "ref": "p. 52, Putting It Together question 3, and p. 46, 'Inspection'",
+     "why": "Other signs are live bugs of all sizes and an odor like cilantro or rotten raspberries."
+    },
+    {
+     "id": "c05-s05-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Where should you inspect first in a home?",
+     "choices": [
+      "Beds, cribs, futons, couches, and lounge chairs",
+      "Kitchen cabinets and the pantry",
+      "The attic and the garage"
+     ],
+     "answer": 0,
+     "ref": "p. 46, 'Inspection'",
+     "why": "Bed bugs stay close to where the host sleeps or rests."
+    },
+    {
+     "id": "c05-s05-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A client shows you bites on an arm and wants a treatment today. What do you do?",
+     "choices": [
+      "Inspect first, because bites are not enough evidence",
+      "Treat the whole home at once",
+      "Tell the client it must be fleas"
+     ],
+     "answer": 0,
+     "ref": "p. 46, 'Inspection'",
+     "why": "Bites on a person do not prove that bed bugs are present."
+    },
+    {
+     "id": "c05-s05-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "When should bed bug surveillance be done?",
+     "choices": [
+      "Before control starts and again after it",
+      "Only after someone is bitten",
+      "Only once, a year later"
+     ],
+     "answer": 0,
+     "ref": "p. 46, 'Inspection'",
+     "why": "It shows the infestation level first and then whether the treatment worked."
+    }
+   ]
+  },
+  {
+   "id": "c05-s06",
+   "chapter": "Chapter 5 · Blood-Feeding Pest Management",
+   "title": "Bed bugs: inspecting a room",
+   "pages": [
+    47,
+    47
+   ],
+   "body": [
+    {
+     "h": "Inspecting a Bedroom"
+    },
+    {
+     "p": [
+      "Steps to perform a thorough bedroom inspection include the following:"
+     ]
+    },
+    {
+     "list": [
+      "Remove linens from the bed, carefully checking for bed bugs or fecal stains.",
+      "Inspect the mattress's top seam, puckers, and sides using a bright flashlight.",
+      "Lift the mattress and check the lower seam and between the mattress and the box spring.",
+      "Check the sides of the box spring and lift it off the bed frame to check where it sits on the frame.",
+      "Remove the cloth from the underside of the box spring and inspect the wood frame, including all cracks and crevices.",
+      "Look in gaps in the bed frame and headboard.",
+      "Move out from the bed to look at all gaps and corners of any bedside table, lamp, clock, or appliances on the table.",
+      "Check base molding and electric outlets.",
+      "Inspect the edges of carpeting."
+     ]
+    },
+    {
+     "h": "Inspecting Other Rooms with Furniture"
+    },
+    {
+     "p": [
+      "Steps to perform a thorough inspection in other rooms with furniture include the following:"
+     ]
+    },
+    {
+     "list": [
+      "Inspect all seams and folds in the fabric of furniture, including couches and chairs.",
+      "Look behind and beneath furniture pillows.",
+      "Turn furniture over and remove cloth from the underside. Inspect the frame carefully.",
+      "Move the couch away from the walls, checking as many cracks and crevices as feasible.",
+      "Again, inspect the edges of carpeting."
+     ]
+    },
+    {
+     "h": "Bed Bug Dogs"
+    },
+    {
+     "p": [
+      "**Dogs** trained to detect the odor of bed bugs are frequently used as part of the inspection process.",
+      "Because of the scent associated with bed bugs, dogs are much better at detecting their presence than human inspectors.",
+      "Inspections using dogs can be completed quickly, but their effectiveness can be **inconsistent from dog to dog** due to several variables, such as training.",
+      "Therefore, dog detections should be **verified before performing a treatment**.",
+      "Dog inspections are a **supplement, not a substitute**, for human inspections and the use of monitoring devices."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c05-s06-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What must happen after a trained dog detects bed bugs?",
+     "choices": [
+      "The detection should be verified before a treatment",
+      "The room should be treated at once",
+      "The bed should be thrown away"
+     ],
+     "answer": 0,
+     "ref": "p. 47, 'Inspection'",
+     "why": "Dogs vary, for example in training, so a detection needs to be verified."
+    },
+    {
+     "id": "c05-s06-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What do you do with the cloth on the underside of the box spring?",
+     "choices": [
+      "Remove it and inspect the wood frame",
+      "Leave it on, because bed bugs avoid it",
+      "Wash it with the box spring still in place"
+     ],
+     "answer": 0,
+     "ref": "p. 47, 'Inspection'",
+     "why": "The wood frame has cracks and crevices where bed bugs hide."
+    },
+    {
+     "id": "c05-s06-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You have checked the mattress, the box spring, and the bed frame. Where do you look next?",
+     "choices": [
+      "The bedside table and the things on it, then base molding, outlets, and carpet edges",
+      "The kitchen sink",
+      "The roof"
+     ],
+     "answer": 0,
+     "ref": "p. 47, 'Inspection'",
+     "why": "The inspection moves outward from the bed."
+    },
+    {
+     "id": "c05-s06-t4",
+     "src": "test",
+     "kind": "tf",
+     "q": "Dog inspections can replace human inspections and monitoring devices.",
+     "answer": false,
+     "ref": "p. 47, 'Inspection'",
+     "why": "They are a supplement, not a substitute."
+    }
+   ]
+  },
+  {
+   "id": "c05-s07",
+   "chapter": "Chapter 5 · Blood-Feeding Pest Management",
+   "title": "Bed bugs: next steps and monitoring traps",
+   "pages": [
+    47,
+    48
+   ],
+   "body": [
+    {
+     "h": "What the Inspection Tells You"
+    },
+    {
+     "p": [
+      "During an inspection, look for live bed bugs and evidence (such as fecal matter or cast skins).",
+      "This information will help determine the next steps:"
+     ]
+    },
+    {
+     "list": [
+      "If **live bed bugs** are found, control measures are necessary.",
+      "If **evidence was found but no live bed bugs**, ask the client if any previous bed bug treatments have been done. However, deciding to treat at this point is a judgment call.",
+      "If **no evidence or live bed bugs** were found, consider using monitoring tools to verify their presence."
+     ]
+    },
+    {
+     "h": "Monitoring Tools"
+    },
+    {
+     "p": [
+      "Monitoring tools would include passive and active traps that are placed and checked routinely to detect bed bugs."
+     ]
+    },
+    {
+     "p": [
+      "**Passive traps** are pitfall traps that serve as a barrier. They are designed to detect activity by placing them **under furniture legs**."
+     ]
+    },
+    {
+     "p": [
+      "In comparison, **active traps** use an **attractant** such as pheromones, carbon dioxide, or heat to lure bed bugs from hiding areas.",
+      "Some bed bug traps can be either active or passive."
+     ]
+    },
+    {
+     "fig": "p47-monitors"
+    }
+   ],
+   "figures": [
+    {
+     "id": "p47-monitors",
+     "title": "Figure 5.6: Passive monitors are pitfall traps that serve as a barrier. They are designed to detect activity by placing them under furniture legs (left), while active traps use an attractant, like pheromones, carbon dioxide, or heat to lure bed bugs from hiding areas (right).",
+     "page": "p. 47",
+     "imgFile": "p47-monitors.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c05-s07-t1",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You find cast skins and fecal stains but no live bed bugs. What do you do first?",
+     "choices": [
+      "Ask the client about previous bed bug treatments",
+      "Treat every room at once",
+      "Tell the client there is nothing to do"
+     ],
+     "answer": 0,
+     "ref": "p. 47, 'Inspection'",
+     "why": "Old evidence can remain after a treatment, so whether to treat is a judgment call."
+    },
+    {
+     "id": "c05-s07-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Where are passive traps placed?",
+     "choices": [
+      "Under furniture legs",
+      "On the ceiling",
+      "Inside the mattress"
+     ],
+     "answer": 0,
+     "ref": "p. 47, 'Inspection'",
+     "why": "Passive traps are pitfall traps that also serve as a barrier."
+    },
+    {
+     "id": "c05-s07-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What makes a trap active?",
+     "choices": [
+      "It uses an attractant such as pheromones, carbon dioxide, or heat",
+      "It moves across the floor",
+      "It contains an insecticide spray"
+     ],
+     "answer": 0,
+     "ref": "pp. 47-48, 'Inspection'",
+     "why": "The attractant lures bed bugs out of their hiding areas."
+    },
+    {
+     "id": "c05-s07-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "What does finding live bed bugs mean?",
+     "choices": [
+      "Control measures are necessary",
+      "More monitoring is needed before any control",
+      "The last treatment worked"
+     ],
+     "answer": 0,
+     "ref": "p. 47, 'Inspection'",
+     "why": "Live bed bugs mean there is an active infestation."
+    }
+   ]
+  },
+  {
+   "id": "c05-s08",
+   "chapter": "Chapter 5 · Blood-Feeding Pest Management",
+   "title": "Bed bugs: heat, steam, and other nonchemical controls",
+   "pages": [
+    48,
+    48
+   ],
+   "body": [
+    {
+     "h": "Mechanical and Physical Controls"
+    },
+    {
+     "p": [
+      "Bed bug management depends on **limiting their spread** from place to place.",
+      "An important part of the process is to help homeowners understand how to avoid bringing bed bugs into their homes.",
+      "Once bed bugs are introduced into an area, exposed or infested items must be isolated and successfully treated or discarded."
+     ]
+    },
+    {
+     "h": "Encasements"
+    },
+    {
+     "p": [
+      "Mattresses and box springs can be isolated using **bed bug-proof encasements**.",
+      "This can prevent bed bugs from emerging out of infested bedding or keep them from getting inside new bedding.",
+      "Inspections are also much easier once encasements have been installed."
+     ]
+    },
+    {
+     "h": "Dry Heat"
+    },
+    {
+     "p": [
+      "**Dry heat** is very effective for killing bed bugs and their eggs, dehydrating them.",
+      "It can be applied in many ways, from treating individual items to a whole structure.",
+      "Portable heaters and fans control the heat.",
+      "Temperatures must reach at least **122 degrees Fahrenheit**, which is lethal to eggs, and must be kept consistent, exposing the bed bugs to that temperature level for at least **90 minutes**.",
+      "Air temperatures up to **135 degrees Fahrenheit** are maintained for **4 to 5 hours** to ensure effective control."
+     ]
+    },
+    {
+     "h": "Steam"
+    },
+    {
+     "p": [
+      "**Steam** is another effective method for killing bed bugs, but it is more difficult to apply on a large scale.",
+      "Steam treatments are similar to crack and crevice pesticide applications, where only the areas of bed bug activity are targeted with a steam-emitting wand.",
+      "This is especially useful for **sensitive areas**, including children's bedding and infested areas in hospitals, along with objects that cannot be treated with insecticides, such as couches, recliners, beds, and toys.",
+      "Recommendations suggest taking **10 to 15 seconds** to pass the steam head across **1 foot** of surface area.",
+      "Studies have shown that steam completely kills eggs, nymphs, and adults on mattress surfaces."
+     ]
+    },
+    {
+     "fig": "p48-steam"
+    },
+    {
+     "h": "Freezing and Exclusion"
+    },
+    {
+     "p": [
+      "**Compressed carbon dioxide** can freeze bed bugs on contact.",
+      "Similar to steam, this option is unlikely to be used on a large scale, but it can be an additional low-risk tool for sensitive items and areas."
+     ]
+    },
+    {
+     "p": [
+      "Exclusion of bed bugs through standard IPM techniques includes caulking gaps behind moldings and installing barriers such as door sweeps.",
+      "These are IPM tools for a variety of pests, but how much they help control bed bugs is unclear."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p48-steam",
+     "title": "Figure 5.7: Steam is an effective method for controlling bed bugs, especially in sensitive areas and on objects that cannot be treated with insecticides, such as mattresses, pillows, and couches.",
+     "page": "p. 48",
+     "imgFile": "p48-steam.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c05-s08-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What temperature must dry heat reach at least to kill bed bug eggs?",
+     "choices": [
+      "122 degrees Fahrenheit",
+      "90 degrees Fahrenheit",
+      "212 degrees Fahrenheit"
+     ],
+     "answer": 0,
+     "ref": "p. 48, 'Mechanical and Physical Controls'",
+     "why": "At least 122 degrees, held for at least 90 minutes."
+    },
+    {
+     "id": "c05-s08-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How fast should a steam head be moved?",
+     "choices": [
+      "10 to 15 seconds for each foot of surface",
+      "1 second for each foot of surface",
+      "5 minutes for each foot of surface"
+     ],
+     "answer": 0,
+     "ref": "p. 48, 'Mechanical and Physical Controls'",
+     "why": "Steam used slowly kills eggs, nymphs, and adults on mattress surfaces."
+    },
+    {
+     "id": "c05-s08-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What does a bed bug-proof encasement do?",
+     "choices": [
+      "It keeps bed bugs in infested bedding and out of new bedding",
+      "It releases an insecticide",
+      "It heats the mattress"
+     ],
+     "answer": 0,
+     "ref": "p. 48, 'Mechanical and Physical Controls'",
+     "why": "Encasements isolate the mattress and box spring, and they make inspections easier."
+    },
+    {
+     "id": "c05-s08-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Bed bugs are in a crib in a children's hospital. Which method fits best?",
+     "choices": [
+      "Steam",
+      "A pyrethroid spray on the bedding",
+      "A total release fogger"
+     ],
+     "answer": 0,
+     "ref": "p. 48, 'Mechanical and Physical Controls'",
+     "why": "Steam is especially useful for children's bedding and infested areas in hospitals."
+    },
+    {
+     "id": "c05-s08-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT described as an effective way to kill bed bugs?",
+     "choices": [
+      "Installing door sweeps",
+      "Dry heat",
+      "Steam",
+      "Freezing with compressed carbon dioxide"
+     ],
+     "answer": 0,
+     "ref": "p. 48, 'Mechanical and Physical Controls'",
+     "why": "How much door sweeps and caulking help control bed bugs is unclear."
+    }
+   ]
+  },
+  {
+   "id": "c05-s09",
+   "chapter": "Chapter 5 · Blood-Feeding Pest Management",
+   "title": "Bed bugs: sprays and dusts",
+   "pages": [
+    48,
+    49
+   ],
+   "body": [
+    {
+     "h": "Chemical Controls"
+    },
+    {
+     "p": [
+      "**Pyrethrins and pyrethroids** are the most common active ingredients used to control bed bugs.",
+      "The most common formulation is **liquid**, but aerosols, ready-to-use sprays, liquid concentrates, and dusts are also available for use in a bed bug control program."
+     ]
+    },
+    {
+     "p": [
+      "Aerosols, ready-to-use sprays, and diluted liquid concentrates are effective and can be applied directly to infested areas such as cracks and crevices, bed frames, baseboards, and similar sites.",
+      "Direct application to **mattresses and bedding is not encouraged**, especially for children, older adults, and those who are ill.",
+      "Follow label directions for application rates and limitations on use since bed bugs occupy sensitive areas where people spend the most time."
+     ]
+    },
+    {
+     "h": "Dusts"
+    },
+    {
+     "p": [
+      "**Dust formulations** should be used as a **crack and crevice** treatment.",
+      "Dusts are also useful when applied to wall voids, behind electrical outlet plates, and behind molding.",
+      "Typically, dust formulations will provide a quick knockdown of bed bugs, especially **inert dusts like silica gel and diatomaceous earth**, which are effective against insects with a hard exoskeleton, like bed bugs, because they are more susceptible to drying out versus other insects."
+     ]
+    },
+    {
+     "p": [
+      "These dusts are classified as **desiccants** since they contain materials that are abrasive to the exoskeleton.",
+      "Upon direct contact, **diatomaceous earth scarifies (scratches)** the exoskeleton, causing the pest to dry out and die.",
+      "**Silica gel** products are similar, but they **absorb the oils** from an insect's cuticle (hard body covering) like talcum powder works on human skin.",
+      "Desiccant dusts act as a **residual** by providing a barrier that migrating bed bugs contact."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c05-s09-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which active ingredients are most commonly used against bed bugs?",
+     "choices": [
+      "Pyrethrins and pyrethroids",
+      "Boric acid and nicotine",
+      "Anticoagulants"
+     ],
+     "answer": 0,
+     "ref": "p. 48, 'Chemical Controls'",
+     "why": "The most common formulation is a liquid."
+    },
+    {
+     "id": "c05-s09-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How does silica gel kill bed bugs?",
+     "choices": [
+      "It absorbs the oils from the cuticle, and the insect dries out",
+      "It paralyzes the nerves",
+      "It must be eaten"
+     ],
+     "answer": 0,
+     "ref": "p. 49, 'Chemical Controls'",
+     "why": "Diatomaceous earth scratches the exoskeleton. Silica gel absorbs the oils."
+    },
+    {
+     "id": "c05-s09-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "How should dust formulations be used against bed bugs?",
+     "choices": [
+      "As a crack and crevice treatment",
+      "Spread over the mattress",
+      "As a fog in the bedroom"
+     ],
+     "answer": 0,
+     "ref": "p. 49, 'Chemical Controls'",
+     "why": "Dusts also go into wall voids, behind outlet plates, and behind molding."
+    },
+    {
+     "id": "c05-s09-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A client asks you to spray the mattress of a sick older adult. What does the manual say?",
+     "choices": [
+      "Direct application to mattresses and bedding is not encouraged",
+      "Spray twice as much as usual",
+      "Spray it while the person is in bed"
+     ],
+     "answer": 0,
+     "ref": "pp. 48-49, 'Chemical Controls'",
+     "why": "This applies especially to children, older adults, and those who are ill."
+    },
+    {
+     "id": "c05-s09-t5",
+     "src": "test",
+     "kind": "tf",
+     "q": "Desiccant dusts have no residual effect.",
+     "answer": false,
+     "ref": "p. 49, 'Chemical Controls'",
+     "why": "They act as a residual, because migrating bed bugs contact the barrier."
+    }
+   ]
+  },
+  {
+   "id": "c05-s10",
+   "chapter": "Chapter 5 · Blood-Feeding Pest Management",
+   "title": "Bed bugs: fungus, resistance, and follow-up",
+   "pages": [
+    49,
+    49
+   ],
+   "body": [
+    {
+     "h": "A Biological Insecticide"
+    },
+    {
+     "p": [
+      "A biological insecticide has been developed to control bed bugs that uses the naturally occurring fungal disease **Beauveria bassiana** strain GHA.",
+      "The spores are in an oil formulation that is sprayed in areas where bed bugs will walk, such as the sides of box springs and couches.",
+      "Bed bugs contacting the spores will **transfer the spores to other members**.",
+      "Upon germination, the spores will penetrate the bed bug's body, killing it in 4 to 7 days.",
+      "Note: page 118 of the manual says 4 to 10 days for the same product."
+     ]
+    },
+    {
+     "h": "Resistance and Label Limits"
+    },
+    {
+     "p": [
+      "Bed bugs have developed **resistance** to certain insecticides, so care must be taken when selecting and using insecticides to avoid resistance.",
+      "Again, always check the label to see where the pesticide can be applied since some products prohibit application to mattresses, couches, and similar sites where people may directly contact the pesticide.",
+      "In addition, some products cannot be applied to **fabric**, including sheets, pillows, blankets, and clothes."
+     ]
+    },
+    {
+     "box": "Pesticide Resistance in Bed Bugs",
+     "p": [
+      "Since 1999, bed bug infestations have increased in number and intensity in the United States.",
+      "Around that time, several commonly applied pesticides used by the structural pest control industry were voluntarily removed from the market.",
+      "At that point, the class of chemicals known as **pyrethroids** began to be used for bed bug control.",
+      "However, control failures have been noted, and research has shown that certain populations of bed bugs have become **resistant to pyrethroids**.",
+      "Pesticide resistance is expected to increase within bed bug populations as they spread more widely.",
+      "This situation highlights the importance of using an integrated pest management (IPM) program that includes **nonchemical control methods**."
+     ]
+    },
+    {
+     "h": "Follow-Up"
+    },
+    {
+     "p": [
+      "Every bed bug treatment site should be inspected again within **2 to 3 weeks** of the initial treatment, especially if pesticides were used.",
+      "This is necessary because **pesticides do not control bed bug eggs** due to their protective covering. They take **10 to 14 days** to hatch.",
+      "If **60 days** have passed without a bed bug sighting or complaints of new bites, the control methods can be considered successful.",
+      "However, reintroducing bed bugs from the client or neighbors is always a possibility that may require additional treatments.",
+      "**Client education and cooperation** are important parts of an IPM program for bed bugs."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c05-s10-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "When should a bed bug treatment site be inspected again?",
+     "choices": [
+      "Within 2 to 3 weeks",
+      "The next day",
+      "After 6 months"
+     ],
+     "answer": 0,
+     "ref": "p. 49, 'Chemical Controls'",
+     "why": "Eggs survive pesticides and hatch in 10 to 14 days, so new nymphs may appear."
+    },
+    {
+     "id": "c05-s10-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why do bed bugs often survive one pesticide treatment?",
+     "choices": [
+      "Pesticides do not control the eggs",
+      "Bed bugs can fly away",
+      "Bed bugs eat the pesticide"
+     ],
+     "answer": 0,
+     "ref": "p. 49, 'Chemical Controls'",
+     "why": "The eggs have a protective covering and take 10 to 14 days to hatch."
+    },
+    {
+     "id": "c05-s10-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "When can bed bug control be considered successful?",
+     "choices": [
+      "After 60 days without a sighting or new bites",
+      "After 7 days without a sighting",
+      "As soon as the spray has dried"
+     ],
+     "answer": 0,
+     "ref": "p. 49, 'Chemical Controls'",
+     "why": "Even then, bed bugs can be brought back by the client or neighbors."
+    },
+    {
+     "id": "c05-s10-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Your pyrethroid spray has failed on a bed bug population. What is a likely reason?",
+     "choices": [
+      "The population is resistant to pyrethroids",
+      "Pyrethroids work only outdoors",
+      "Bed bugs are not insects"
+     ],
+     "answer": 0,
+     "ref": "p. 49, 'Pesticide Resistance in Bed Bugs'",
+     "why": "Research has shown resistance in certain populations, so include nonchemical methods."
+    },
+    {
+     "id": "c05-s10-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of the fungal product for bed bugs?",
+     "choices": [
+      "It kills only the bugs that you spray directly",
+      "It uses Beauveria bassiana spores",
+      "It is sprayed where bed bugs will walk",
+      "Exposed bed bugs transfer spores to others"
+     ],
+     "answer": 0,
+     "ref": "p. 49, 'Chemical Controls'",
+     "why": "Bed bugs pick up the spores by walking over treated areas and pass them on."
+    }
+   ]
+  },
+  {
+   "id": "c05-s11",
+   "chapter": "Chapter 5 · Blood-Feeding Pest Management",
+   "title": "Fleas: identification and life cycle",
+   "pages": [
+    49,
+    50
+   ],
+   "body": [
+    {
+     "h": "Part 2: Fleas"
+    },
+    {
+     "p": [
+      "**Cat fleas** (Ctenocephalides felis) are the **most common domestic species** of flea.",
+      "Dog fleas (Ctenocephalides canis) and Oriental rat fleas (Xenopsylla cheopis) can also be found in Pennsylvania, but they are not as prevalent as cat fleas."
+     ]
+    },
+    {
+     "p": [
+      "All fleas have **laterally (side-to-side) flattened bodies** and powerful hind legs for jumping.",
+      "They undergo **complete metamorphosis**, meaning they have a larval stage and a pupa from which the adult emerges.",
+      "Fleas spend their entire **adult lives on the host**, but **eggs and larvae develop in the host's environment**.",
+      "Both male and female fleas feed on blood."
+     ]
+    },
+    {
+     "fig": "p49-flea"
+    },
+    {
+     "h": "Identification"
+    },
+    {
+     "p": [
+      "Adult cat fleas are about **1/8 inch** long.",
+      "They are brown, but mated females carrying eggs have a larger, lighter-colored abdomen.",
+      "They become reddish brown after a blood meal.",
+      "Fully grown larvae are about 3/64 to 7/32 of an inch long."
+     ]
+    },
+    {
+     "h": "Biology"
+    },
+    {
+     "p": [
+      "After female cat fleas mate and have a blood meal, they lay **four to eight eggs**, which remain loose within the animal's fur.",
+      "Eggs, along with adult fecal matter (dried digested blood), are dislodged and **dropped into pet bedding** or other areas where the animal sleeps or frequents.",
+      "Eggs hatch within days (ranging from **2 to 12 days**, depending on temperature)."
+     ]
+    },
+    {
+     "p": [
+      "**Larvae** feed on organic debris but need **dried blood** as a part of their diet and will move around their environment.",
+      "They require **high relative humidity** to survive, and the development of the pupa can take a week to several months.",
+      "The pupal cocoon uses debris from the environment, which helps conceal it.",
+      "The adult flea will emerge within **4 to 14 days** when a host is available.",
+      "If no host is present, the pupa can **delay emergence** (to adult) for several months.",
+      "The **pupa is protected from pesticides** because it is in a silken cocoon hidden deep in carpeting or upholstery.",
+      "Adult fleas will feed by their second day after emergence, but they can wait weeks to find a blood meal.",
+      "A flea's life cycle can be very quick (several weeks) or last many months, depending on the environmental conditions and whether a host is present."
+     ]
+    },
+    {
+     "fig": "p50-cycle"
+    }
+   ],
+   "figures": [
+    {
+     "id": "p49-flea",
+     "title": "Figure 5.8: Fleas are flattened laterally (side-to-side) and brown, with large hind legs for jumping.",
+     "page": "p. 49",
+     "imgFile": "p49-flea.jpg"
+    },
+    {
+     "id": "p50-cycle",
+     "title": "Figure 5.9: Fleas develop through complete metamorphosis with four developmental stages: egg, larva, pupa, and adult.",
+     "page": "p. 50",
+     "imgFile": "p50-cycle.jpg",
+     "explain": [
+      "The egg hatches into a first-stage larva, then a second-stage and a third-stage larva, then a pupa with a cocoon, and then the adult.",
+      "Adult fleas spend their entire life on the host while the eggs and larvae develop and live in the host's environment."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c05-s11-r4",
+     "src": "review",
+     "kind": "mc",
+     "q": "What is the most common species of domestic flea?",
+     "choices": [
+      "Cat flea",
+      "Dog flea",
+      "Rat flea"
+     ],
+     "answer": 0,
+     "ref": "p. 52, Review question 4",
+     "why": "Dog fleas and Oriental rat fleas occur in Pennsylvania but are not as prevalent."
+    },
+    {
+     "id": "c05-s11-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How is a flea's body flattened?",
+     "choices": [
+      "From side to side",
+      "From top to bottom",
+      "It is not flattened"
+     ],
+     "answer": 0,
+     "ref": "p. 49, 'Part 2: Fleas'",
+     "why": "Fleas are laterally flattened and have powerful hind legs for jumping."
+    },
+    {
+     "id": "c05-s11-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why is the flea pupa hard to control?",
+     "choices": [
+      "It is protected in a silken cocoon hidden deep in carpet or upholstery",
+      "It moves too fast",
+      "It lives inside the pet"
+     ],
+     "answer": 0,
+     "ref": "p. 50, 'Biology'",
+     "why": "The cocoon protects it from pesticides, and it can delay emergence for months without a host."
+    },
+    {
+     "id": "c05-s11-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What do flea larvae need in their diet besides organic debris?",
+     "choices": [
+      "Dried blood",
+      "Fresh blood from the host",
+      "Sugar"
+     ],
+     "answer": 0,
+     "ref": "p. 50, 'Biology'",
+     "why": "The dried digested blood in adult flea droppings falls into the same places as the eggs."
+    },
+    {
+     "id": "c05-s11-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A house stands empty for three months. A new family moves in and is bitten by fleas at once. Why?",
+     "choices": [
+      "Pupae delayed their emergence until a host was present",
+      "Fleas live for many years as adults without food",
+      "The eggs were brought in by the new family"
+     ],
+     "answer": 0,
+     "ref": "p. 50, 'Biology'",
+     "why": "Without a host, the pupa can delay emergence for several months."
+    },
+    {
+     "id": "c05-s11-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of cat fleas?",
+     "choices": [
+      "They undergo incomplete metamorphosis",
+      "Adults live on the host",
+      "Eggs fall into pet bedding",
+      "Both males and females feed on blood"
+     ],
+     "answer": 0,
+     "ref": "p. 49, 'Part 2: Fleas'",
+     "why": "Fleas undergo complete metamorphosis: egg, larva, pupa, and adult."
+    }
+   ]
+  },
+  {
+   "id": "c05-s12",
+   "chapter": "Chapter 5 · Blood-Feeding Pest Management",
+   "title": "Fleas: damage, pets, and vacuuming",
+   "pages": [
+    50,
+    51
+   ],
+   "body": [
+    {
+     "h": "Damage"
+    },
+    {
+     "p": [
+      "The most obvious damage caused by fleas is their **itchy bite**.",
+      "Fleas have preferred hosts but can find other hosts when necessary.",
+      "**Cat fleas use a diverse range of hosts**, including dogs, rodents, raccoons, and other urban wildlife.",
+      "They will readily bite humans.",
+      "Cat fleas are an intermediate host for **dog tapeworms**. They transfer this parasite to dogs and cats when infected fleas are ingested.",
+      "Evidence shows that fleas also transmit **murine typhus and possibly plague**."
+     ]
+    },
+    {
+     "p": [
+      "Although mainly associated with pets or wildlife, fleas can also become a problem in structures when no animals are present.",
+      "Their superior jumping ability enables them to hop onto the shoes or pants of a passerby to get into a building.",
+      "Furthermore, when a flea-infested structure is vacated, fleas can persist for **6 months or more**.",
+      "When people or animals return to the site, adult fleas emerge from the dormant **pupae** stage to seek out a host and blood meal."
+     ]
+    },
+    {
+     "h": "Management Strategies"
+    },
+    {
+     "p": [
+      "The successful management of fleas depends on excluding wild animals from the structure, treating pets with anti-flea products, vacuuming areas frequented by pets, and treating the structure inside and outside."
+     ]
+    },
+    {
+     "ol": [
+      "**Trap, remove, and exclude wildlife**, including squirrels, mice, rats, opossums, and raccoons, from the structure. A wildlife trapping license may be needed to legally trap and remove wildlife. Permanent structural repairs should be made to prevent animal entry in the future.",
+      "**Treat the pets.** The client should contact their veterinarian to treat all their household pets (dogs and cats). If the pets are not properly treated for fleas, then the treatment in the structure will not succeed.",
+      "**Clear and vacuum.** The client will need to clear floors of clutter and moveable furniture before treatment. They should thoroughly vacuum all areas of the structure or space to pick up pet hair, debris, dust, flea eggs, and larvae. Vacuum bags should be removed, sealed in plastic bags, and disposed of immediately.",
+      "**Treat the structure** with an insecticide and an insect growth regulator."
+     ]
+    },
+    {
+     "p": [
+      "If an area of the structure has fleas and excess humidity, that area should be dried or dehumidified to below **45 percent**."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c05-s12-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is the first step in managing fleas?",
+     "choices": [
+      "Trap, remove, and exclude wildlife from the structure",
+      "Spray the lawn",
+      "Fog the house"
+     ],
+     "answer": 0,
+     "ref": "p. 52, Putting It Together question 5, and p. 50, 'Management Strategies'",
+     "why": "Then treat the pets, vacuum, and treat the structure."
+    },
+    {
+     "id": "c05-s12-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A client wants the house sprayed for fleas but refuses to treat the cat. What do you tell them?",
+     "choices": [
+      "The treatment in the structure will not succeed",
+      "The spray alone will be enough",
+      "Only the outdoor treatment matters"
+     ],
+     "answer": 0,
+     "ref": "p. 51, 'Management Strategies'",
+     "why": "If the pets are not properly treated, the treatment in the structure fails."
+    },
+    {
+     "id": "c05-s12-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What should be done with the vacuum bag?",
+     "choices": [
+      "Seal it in a plastic bag and dispose of it immediately",
+      "Keep it for the next cleaning",
+      "Empty it onto the lawn"
+     ],
+     "answer": 0,
+     "ref": "p. 51, 'Management Strategies'",
+     "why": "The bag holds flea eggs and larvae."
+    },
+    {
+     "id": "c05-s12-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which parasite do cat fleas transfer to dogs and cats?",
+     "choices": [
+      "Dog tapeworm",
+      "Heartworm",
+      "Bed bugs"
+     ],
+     "answer": 0,
+     "ref": "p. 50, 'Damage'",
+     "why": "Dogs and cats get it when they swallow infected fleas."
+    },
+    {
+     "id": "c05-s12-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT one of the four steps of an effective flea program?",
+     "choices": [
+      "Throw away all carpets",
+      "Exclude wild animals",
+      "Treat pets with anti-flea products",
+      "Treat pet resting areas with an insect growth regulator"
+     ],
+     "answer": 0,
+     "ref": "p. 52, Putting It Together question 5",
+     "why": "The remaining step is to vacuum all areas thoroughly and dispose of the vacuum bag immediately."
+    }
+   ]
+  },
+  {
+   "id": "c05-s13",
+   "chapter": "Chapter 5 · Blood-Feeding Pest Management",
+   "title": "Fleas: insecticides, growth regulators, and follow-up",
+   "pages": [
+    51,
+    51
+   ],
+   "body": [
+    {
+     "h": "Treating the Structure"
+    },
+    {
+     "p": [
+      "Finally, the treatment for fleas will include an application of an **aerosol or liquid insecticide**, which will provide immediate control and reduce the number of **adult** fleas.",
+      "Several pyrethroid-based insecticide products are available, such as permethrin and deltamethrin, or neonicotinoid products like imidacloprid or dinotefuran, which are the most effective.",
+      "These insecticides are typically combined with an **insect growth regulator (IGR), such as methoprene**, to prevent the **larval** fleas from developing into adults."
+     ]
+    },
+    {
+     "p": [
+      "These products are sprayed onto areas where pets sleep and rest, carpets, or wherever flea activity has been detected, and wherever wildlife has been active (in an attic or crawl space, for example).",
+      "The thorough treatment of these areas with a **residual insecticide and IGR** is a key factor in a successful flea control program.",
+      "Follow the label instructions for rates and coverage, and plan to repeat the IGR treatment within **3 to 6 months**."
+     ]
+    },
+    {
+     "p": [
+      "Do not allow clients to enter the space following treatment until the product has **dried and dissipated**.",
+      "This is usually a period of **4 hours** unless the product label indicates a specific reentry time."
+     ]
+    },
+    {
+     "h": "Vacuuming After Treatment"
+    },
+    {
+     "p": [
+      "Following the pesticide application, **clients must vacuum**.",
+      "This will encourage the **pupae to emerge** so they will contact the insecticide.",
+      "Vacuuming must be done **daily for at least a week** following the application to continually remove flea eggs, larvae, and pupae."
+     ]
+    },
+    {
+     "p": [
+      "After treatment is complete, remind clients to have all their pets treated for fleas in the next year **before the weather becomes warm**.",
+      "In addition, if flea problems have been persistent, suggest a preventive application of an IGR before fleas become a recurring problem."
+     ]
+    },
+    {
+     "h": "Outdoors"
+    },
+    {
+     "p": [
+      "**Spot treatments with an IGR** can be made outdoors to areas frequently used by animals, especially areas where they may rest.",
+      "Recommend that the client remove or trim shrubs and clear organic debris in resting areas to reduce moisture since larvae are sensitive to high temperatures and prone to desiccation.",
+      "A **perimeter treatment** around the structure may also provide some protection."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c05-s13-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why is an insect growth regulator added to a flea treatment?",
+     "choices": [
+      "It keeps larvae from developing into adults",
+      "It kills adult fleas at once",
+      "It attracts fleas to the spray"
+     ],
+     "answer": 0,
+     "ref": "p. 51, 'Management Strategies'",
+     "why": "The insecticide reduces the adults, and the IGR stops the larvae."
+    },
+    {
+     "id": "c05-s13-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why must clients vacuum after the treatment?",
+     "choices": [
+      "It makes the pupae emerge so that they contact the insecticide",
+      "It removes the insecticide from the carpet",
+      "It spreads the insecticide to other rooms"
+     ],
+     "answer": 0,
+     "ref": "p. 51, 'Management Strategies'",
+     "why": "Vacuuming also removes eggs, larvae, and pupae."
+    },
+    {
+     "id": "c05-s13-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "How long must clients vacuum daily after a flea treatment?",
+     "choices": [
+      "At least a week",
+      "One day",
+      "At least 6 months"
+     ],
+     "answer": 0,
+     "ref": "p. 51, 'Management Strategies'",
+     "why": "Daily vacuuming for at least a week continually removes eggs, larvae, and pupae."
+    },
+    {
+     "id": "c05-s13-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "The label gives no reentry time. How long do clients usually stay out after a flea treatment?",
+     "choices": [
+      "About 4 hours, until the product has dried and dissipated",
+      "About 15 minutes",
+      "Three days"
+     ],
+     "answer": 0,
+     "ref": "p. 51, 'Management Strategies'",
+     "why": "If the label gives a specific reentry time, follow the label."
+    },
+    {
+     "id": "c05-s13-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT recommended for outdoor flea control?",
+     "choices": [
+      "Watering resting areas to keep them moist",
+      "Trimming shrubs",
+      "Clearing organic debris",
+      "Spot treatments with an IGR"
+     ],
+     "answer": 0,
+     "ref": "p. 51, 'Management Strategies'",
+     "why": "Reduce moisture, because larvae are prone to drying out."
+    }
+   ]
+  }
+ ]
+}

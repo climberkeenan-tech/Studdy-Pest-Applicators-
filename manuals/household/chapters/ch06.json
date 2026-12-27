@@ -1,0 +1,1547 @@
+{
+ "chapter": 6,
+ "pages": [
+  53,
+  61
+ ],
+ "sections": [
+  {
+   "id": "c06-s01",
+   "chapter": "Chapter 6 · Cockroach Management",
+   "title": "Chapter goals, and which cockroaches matter in Pennsylvania",
+   "pages": [
+    53,
+    54
+   ],
+   "body": [
+    {
+     "box": "Key Terms",
+     "p": [
+      "You should be able to discuss each term after studying this chapter."
+     ],
+     "list": [
+      "Ootheca",
+      "Pronotum",
+      "Thigmophilic"
+     ]
+    },
+    {
+     "box": "Learning Objectives",
+     "p": [
+      "After studying this chapter, you should be able to:"
+     ],
+     "ol": [
+      "Describe the appearance, behavior, biology, and damage of American, German, and Oriental cockroaches.",
+      "Discuss how common species of pest cockroaches are managed."
+     ]
+    },
+    {
+     "h": "Part 1: General Cockroach Information"
+    },
+    {
+     "p": [
+      "Fossil evidence indicates that cockroaches have been on Earth for over 300 million years.",
+      "Cockroaches are adaptable and have successfully adjusted to living with humans.",
+      "About 4,600 species of cockroaches exist worldwide, with about 50 species in the United States.",
+      "Only **three species** are common pests in Pennsylvania structures: the **American, German, and Oriental** cockroaches.",
+      "The **German cockroach** is considered by many in the pest control profession to be the **number one domestic pest**."
+     ]
+    },
+    {
+     "p": [
+      "Two other species are the Pennsylvania wood cockroach and the brown-banded cockroach.",
+      "The **Pennsylvania wood cockroach** is a native cockroach that is an occasional nuisance pest in some locations.",
+      "They are found outdoors in damp areas with significant decaying organic matter but occasionally find their way indoors.",
+      "**Brown-banded cockroaches** are in Pennsylvania but are not common.",
+      "They prefer warm, dry areas and hide in areas closer to the **ceiling** versus close to the floor."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c06-s01-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which three cockroaches are common pests in Pennsylvania structures?",
+     "choices": [
+      "American, German, and Oriental",
+      "American, brown-banded, and wood",
+      "German, Cuban, and Australian"
+     ],
+     "answer": 0,
+     "ref": "p. 54, 'Part 1: General Cockroach Information'",
+     "why": "The wood cockroach and the brown-banded cockroach occur here but are not common structural pests."
+    },
+    {
+     "id": "c06-s01-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which cockroach do many professionals call the number one domestic pest?",
+     "choices": [
+      "German cockroach",
+      "American cockroach",
+      "Oriental cockroach"
+     ],
+     "answer": 0,
+     "ref": "p. 54, 'Part 1: General Cockroach Information'",
+     "why": "The German cockroach is also the most common species in houses and restaurants."
+    },
+    {
+     "id": "c06-s01-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You find small cockroaches high on a wall near the ceiling in a warm, dry room. Which species fits this place?",
+     "choices": [
+      "Brown-banded cockroach",
+      "Oriental cockroach",
+      "Pennsylvania wood cockroach"
+     ],
+     "answer": 0,
+     "ref": "p. 54, 'Part 1: General Cockroach Information'",
+     "why": "Brown-banded cockroaches prefer warm, dry areas closer to the ceiling."
+    },
+    {
+     "id": "c06-s01-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of the Pennsylvania wood cockroach?",
+     "choices": [
+      "It is the most common cockroach in kitchens",
+      "It is a native species",
+      "It lives outdoors in damp areas with decaying matter",
+      "It is an occasional nuisance pest"
+     ],
+     "answer": 0,
+     "ref": "p. 54, 'Part 1: General Cockroach Information'",
+     "why": "It only occasionally finds its way indoors."
+    }
+   ]
+  },
+  {
+   "id": "c06-s02",
+   "chapter": "Chapter 6 · Cockroach Management",
+   "title": "What all cockroaches have in common",
+   "pages": [
+    54,
+    54
+   ],
+   "body": [
+    {
+     "h": "Appearance and Habits"
+    },
+    {
+     "p": [
+      "Cockroaches vary somewhat in their appearance and habits.",
+      "All species have **chewing mouthparts** and **flattened oval bodies**.",
+      "Their antennae are long and slender.",
+      "When viewed from above, a plate or shield-like structure called a **pronotum** covers the front third of the thorax.",
+      "Some species have well-developed wings, while others have no wings.",
+      "Cockroaches are fast-moving insects that seek cover in the daytime or when disturbed at night.",
+      "However, when infestations are substantial, cockroaches can be seen foraging **during the day**."
+     ]
+    },
+    {
+     "fig": "p54-pronotum"
+    },
+    {
+     "h": "Development"
+    },
+    {
+     "p": [
+      "All cockroaches undergo **incomplete metamorphosis** and have three developmental stages: egg, nymph, and adult.",
+      "Females do not lay eggs one at a time.",
+      "Instead, they produce an **ootheca** (a small egg case or capsule) containing **6 to 40 eggs** which are carried around on her abdomen or glued into hidden places.",
+      "The number of eggs per egg case varies by species."
+     ]
+    },
+    {
+     "fig": "p54-ootheca"
+    },
+    {
+     "p": [
+      "Nymphs begin feeding soon after hatching and have the same diet as the adults.",
+      "Nymphs look like small, wingless adults.",
+      "After shedding their exoskeletons several times to grow larger, they become mature, reproductive adults.",
+      "Most mature cockroaches have wings.",
+      "Depending on the species, adults live for a few months to over a year.",
+      "They mate several times, and the females generally produce one ootheca per month."
+     ]
+    },
+    {
+     "h": "Harborage and Food"
+    },
+    {
+     "p": [
+      "Cockroaches favor **tight harborages** due to their microclimates and are **thigmophilic**, which means they **rely on touch to navigate** through their environment.",
+      "They also follow lines and edges.",
+      "Their varied diet includes food, garbage, dead animal and plant tissues, glue, starch, their own cast skins and feces, hair, leather, feathers, and natural fabrics."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p54-pronotum",
+     "title": "Figure 6.1: The pronotum is a plate or shield-like structure that covers the front third of the thorax of some insects.",
+     "page": "p. 54",
+     "imgFile": "p54-pronotum.jpg"
+    },
+    {
+     "id": "p54-ootheca",
+     "title": "Figure 6.2: Female cockroaches produce an egg capsule called an ootheca, which is carried around on her abdomen, as seen on this American cockroach, or glued into hidden places.",
+     "page": "p. 54",
+     "imgFile": "p54-ootheca.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c06-s02-r2",
+     "src": "review",
+     "kind": "mc",
+     "q": "Cockroaches are thigmophilic, which means they:",
+     "choices": [
+      "Feed in dark areas or at night",
+      "Hide in areas that are warm and damp",
+      "Rely on touch to navigate"
+     ],
+     "answer": 2,
+     "ref": "p. 61, Review question 2",
+     "why": "They favor tight harborages and follow lines and edges."
+    },
+    {
+     "id": "c06-s02-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is an ootheca?",
+     "choices": [
+      "A small egg case or capsule",
+      "A shield-like plate on the thorax",
+      "A shed skin"
+     ],
+     "answer": 0,
+     "ref": "p. 54, 'Part 1: General Cockroach Information'",
+     "why": "The female carries the ootheca on her abdomen or glues it into a hidden place."
+    },
+    {
+     "id": "c06-s02-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is the pronotum?",
+     "choices": [
+      "A plate or shield-like structure over the front third of the thorax",
+      "The last segment of the abdomen",
+      "The wing cover"
+     ],
+     "answer": 0,
+     "ref": "p. 54, 'Part 1: General Cockroach Information'",
+     "why": "Marks on the pronotum help to tell the species apart."
+    },
+    {
+     "id": "c06-s02-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You see several cockroaches in a restaurant kitchen at noon. What does this suggest?",
+     "choices": [
+      "The infestation is substantial",
+      "The cockroaches are lost wood cockroaches",
+      "The baits are working too well"
+     ],
+     "answer": 0,
+     "ref": "p. 54, 'Part 1: General Cockroach Information'",
+     "why": "Cockroaches normally hide in the daytime, so daytime foraging points to a large infestation."
+    },
+    {
+     "id": "c06-s02-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of all cockroaches?",
+     "choices": [
+      "They go through a pupa stage",
+      "They have chewing mouthparts",
+      "They have flattened oval bodies",
+      "They have long, slender antennae"
+     ],
+     "answer": 0,
+     "ref": "p. 54, 'Part 1: General Cockroach Information'",
+     "why": "Incomplete metamorphosis has only egg, nymph, and adult."
+    }
+   ]
+  },
+  {
+   "id": "c06-s03",
+   "chapter": "Chapter 6 · Cockroach Management",
+   "title": "Cockroach damage and site assessment",
+   "pages": [
+    55,
+    55
+   ],
+   "body": [
+    {
+     "h": "Part 2: Cockroach Damage"
+    },
+    {
+     "p": [
+      "Cockroaches produce **odorous secretions** from several points in their bodies that can affect the flavors of various foods.",
+      "When cockroach populations are high, these secretions may result in a characteristic odor in the general region of the infestation."
+     ]
+    },
+    {
+     "p": [
+      "Cockroaches carry **disease-producing organisms** such as bacteria, protozoa, and viruses on their legs and bodies that are deposited on food and utensils as they forage.",
+      "These disease organisms cause **gastroenteritis** (food poisoning, dysentery, diarrhea, etc.)."
+     ]
+    },
+    {
+     "p": [
+      "The **excrement and cast skins** of cockroaches also contain several **allergens**, which some people exhibit allergic responses to, such as skin rashes, watery eyes, congestion of nasal passages, asthma, and sneezing."
+     ]
+    },
+    {
+     "h": "Part 3: General Cockroach Management"
+    },
+    {
+     "h": "Site Assessment"
+    },
+    {
+     "p": [
+      "The applicator must do a **thorough inspection** to control cockroaches.",
+      "A cockroach site assessment is necessary to determine the extent of an infestation, although not all harborages and foraging areas may be found.",
+      "Assessments involve placing **sticky traps** at strategic and standard locations within the building.",
+      "Whenever possible, place sticky or glue traps **against a wall, in corners** of floors, shelves, drawers, and under equipment and counters.",
+      "Trapping for **one week** in suspected infested sites (**10 or more**) will usually provide enough information for effective control.",
+      "Treatments should be directed to those areas where cockroaches have been collected in the traps.",
+      "Following treatment, **continued monitoring** is important because cockroaches' ability to reproduce allows them to quickly reinfest an area."
+     ]
+    },
+    {
+     "fig": "p55-stickytrap"
+    }
+   ],
+   "figures": [
+    {
+     "id": "p55-stickytrap",
+     "title": "Figure 6.3: Strategically placed sticky traps are an essential part of a site assessment for locating and monitoring cockroach populations.",
+     "page": "p. 55",
+     "imgFile": "p55-stickytrap.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c06-s03-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How do cockroaches spread disease organisms to food?",
+     "choices": [
+      "They carry them on their legs and bodies as they forage",
+      "They inject them with a bite",
+      "They carry them only inside the ootheca"
+     ],
+     "answer": 0,
+     "ref": "p. 55, 'Part 2: Cockroach Damage'",
+     "why": "Bacteria, protozoa, and viruses are deposited on food and utensils."
+    },
+    {
+     "id": "c06-s03-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What in a cockroach infestation contains allergens?",
+     "choices": [
+      "Excrement and cast skins",
+      "Only the eggs",
+      "Only live adults"
+     ],
+     "answer": 0,
+     "ref": "p. 55, 'Part 2: Cockroach Damage'",
+     "why": "Allergic responses include rashes, watery eyes, asthma, and sneezing."
+    },
+    {
+     "id": "c06-s03-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Where should sticky traps be placed?",
+     "choices": [
+      "Against a wall, in corners, and under equipment",
+      "In the middle of the floor",
+      "Hanging from the ceiling"
+     ],
+     "answer": 0,
+     "ref": "p. 55, 'Site Assessment'",
+     "why": "Cockroaches follow lines and edges, so walls and corners catch the most."
+    },
+    {
+     "id": "c06-s03-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "How long is trapping usually needed to get enough information?",
+     "choices": [
+      "One week, with traps at 10 or more suspected sites",
+      "One night, with one trap",
+      "Six months"
+     ],
+     "answer": 0,
+     "ref": "p. 55, 'Site Assessment'",
+     "why": "Treat the areas where the traps caught cockroaches."
+    },
+    {
+     "id": "c06-s03-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Your treatment worked and the traps are empty. What do you do next?",
+     "choices": [
+      "Keep monitoring, because cockroaches can quickly reinfest",
+      "Remove all traps for good",
+      "Apply the same treatment every week"
+     ],
+     "answer": 0,
+     "ref": "p. 55, 'Site Assessment'",
+     "why": "Cockroaches reproduce fast enough to quickly reinfest an area."
+    }
+   ]
+  },
+  {
+   "id": "c06-s04",
+   "chapter": "Chapter 6 · Cockroach Management",
+   "title": "Prevention, vacuuming, and other nonchemical control",
+   "pages": [
+    55,
+    56
+   ],
+   "body": [
+    {
+     "h": "Prevention and Nonchemical Strategies"
+    },
+    {
+     "p": [
+      "Keeping cockroaches from entering structures through boxes, grocery bags, suitcases, book bags, and similar items is difficult, but other steps can be taken to prevent a serious problem.",
+      "A key factor in prevention is **sanitation**.",
+      "Cockroaches will forage on spilled food, dirty dishes, unattended garbage, and food items not sealed in **airtight containers**.",
+      "Repairing **leaky pipes** and caulking cracks and holes in walls where pipes pass through may be necessary in the kitchen, bathroom, and other areas of the structure to control cockroaches."
+     ]
+    },
+    {
+     "gallery": [
+      "p55-dishes",
+      "p55-pipes"
+     ]
+    },
+    {
+     "h": "Flushing and Vacuuming"
+    },
+    {
+     "p": [
+      "The **flushing-and-vacuuming treatment** is another control method being used **before chemical control**.",
+      "This method uses a flushing agent, such as compressed air, an empty insecticide duster, or a labeled insecticide flushing agent.",
+      "As the cockroaches are flushed from the harborage, they are collected with a vacuum that has a **HEPA filter**.",
+      "These management strategies can be used for each of the three common cockroaches."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p55-dishes",
+     "title": "Figure 6.4: A key factor in preventing a cockroach infestation is sanitation. This includes cleaning up spilled food, dirty dishes, and garbage, and keeping food items in airtight containers.",
+     "page": "p. 55",
+     "imgFile": "p55-dishes.jpg"
+    },
+    {
+     "id": "p55-pipes",
+     "title": "Figure 6.5: Repairing leaky pipes and caulking cracks and holes in walls where pipes pass through may be necessary in the kitchen, bathroom, and other areas of the structure to control cockroaches.",
+     "page": "p. 55",
+     "imgFile": "p55-pipes.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c06-s04-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is a key factor in preventing cockroaches?",
+     "choices": [
+      "Sanitation",
+      "Bright lights",
+      "Loud noise"
+     ],
+     "answer": 0,
+     "ref": "p. 55, 'Prevention and Nonchemical Strategies'",
+     "why": "Spilled food, dirty dishes, and garbage feed cockroaches."
+    },
+    {
+     "id": "c06-s04-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What kind of vacuum is used in the flushing-and-vacuuming treatment?",
+     "choices": [
+      "One with a HEPA filter",
+      "One with a water tank",
+      "Any vacuum without a filter"
+     ],
+     "answer": 0,
+     "ref": "p. 56, 'Prevention and Nonchemical Strategies'",
+     "why": "Cockroaches are flushed out of the harborage and collected by the vacuum."
+    },
+    {
+     "id": "c06-s04-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You have no insecticide with you but want to flush cockroaches from a crack. What can you use?",
+     "choices": [
+      "Compressed air or an empty insecticide duster",
+      "A sticky trap",
+      "A bait station"
+     ],
+     "answer": 0,
+     "ref": "p. 56, 'Prevention and Nonchemical Strategies'",
+     "why": "A labeled insecticide flushing agent is the third choice."
+    },
+    {
+     "id": "c06-s04-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT a prevention step against cockroaches in this section?",
+     "choices": [
+      "Leaving pet food out overnight",
+      "Repairing leaky pipes",
+      "Caulking holes where pipes pass through walls",
+      "Keeping food in airtight containers"
+     ],
+     "answer": 0,
+     "ref": "pp. 55-56, 'Prevention and Nonchemical Strategies'",
+     "why": "Prevention takes away food, water, and entry points."
+    }
+   ]
+  },
+  {
+   "id": "c06-s05",
+   "chapter": "Chapter 6 · Cockroach Management",
+   "title": "Cockroach baits",
+   "pages": [
+    56,
+    56
+   ],
+   "body": [
+    {
+     "h": "Chemical Control Strategies"
+    },
+    {
+     "p": [
+      "The use of **baits** is effective and the **primary method** used to control or eliminate cockroaches.",
+      "Baits can provide a high level of control when applied close to or in cockroach harborages.",
+      "When using bait, place into **cracks and crevices** and use enough to control the entire cockroach infestation."
+     ]
+    },
+    {
+     "p": [
+      "When applying baits, using **many small placements versus a few large ones** is better.",
+      "However, do not make the placements too small. Otherwise, they will dry out.",
+      "The bait placements should be inspected to verify that cockroaches are feeding on it.",
+      "A number of cockroach populations have developed an **aversion** to the sugars and active ingredients contained in some baits.",
+      "If the cockroaches are not feeding on the bait, consider switching to a different product.",
+      "Bait placements that are old or no longer attractive to cockroaches should be removed with a putty knife or similar tool."
+     ]
+    },
+    {
+     "p": [
+      "Baits are available as prepackaged, ready-to-use plastic feeding stations.",
+      "Other cockroach baits are available as gels, granulars, or dry flowables."
+     ]
+    },
+    {
+     "box": "Techniques for Applying Baits",
+     "list": [
+      "Apply baits to cracks and crevices.",
+      "Use enough bait placements to control the cockroaches present. That is, do not underapply.",
+      "Use many small bait placements versus a few large ones.",
+      "Do not make the bait placement too small. Otherwise, it will dry out.",
+      "Inspect bait placements to verify feeding.",
+      "Switch baits if the cockroaches are no longer feeding on it, because cockroach populations have developed an aversion to some baits.",
+      "Remove bait placements that are old or no longer attractive with a putty knife or similar tool."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c06-s05-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is the primary method used to control cockroaches?",
+     "choices": [
+      "Baits",
+      "Space sprays",
+      "Sticky traps"
+     ],
+     "answer": 0,
+     "ref": "p. 56, 'Chemical Control Strategies'",
+     "why": "Baits give a high level of control when placed close to or in harborages."
+    },
+    {
+     "id": "c06-s05-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How should bait be placed for cockroaches?",
+     "choices": [
+      "In many small placements",
+      "In a few large placements",
+      "In one placement in the middle of the room"
+     ],
+     "answer": 0,
+     "ref": "p. 56, 'Techniques for Applying Baits'",
+     "why": "Many small placements are better, but too small and they dry out."
+    },
+    {
+     "id": "c06-s05-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What type of application puts cockroach bait where it belongs?",
+     "choices": [
+      "Crack and crevice",
+      "Broadcast",
+      "Perimeter"
+     ],
+     "answer": 0,
+     "ref": "p. 56, 'Chemical Control Strategies'",
+     "why": "This is also one of the state's sample exam topics."
+    },
+    {
+     "id": "c06-s05-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Cockroaches walk past a fresh, well-placed bait without eating. What should you do?",
+     "choices": [
+      "Switch to a different bait product",
+      "Add more of the same bait",
+      "Spray a repellent on the bait"
+     ],
+     "answer": 0,
+     "ref": "p. 56, 'Chemical Control Strategies'",
+     "why": "Some populations have developed an aversion to the sugars and active ingredients in some baits."
+    },
+    {
+     "id": "c06-s05-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT good practice with cockroach bait?",
+     "choices": [
+      "Leaving old, dried placements in place",
+      "Checking that cockroaches are feeding",
+      "Using enough placements for the whole infestation",
+      "Placing bait close to the harborage"
+     ],
+     "answer": 0,
+     "ref": "p. 56, 'Techniques for Applying Baits'",
+     "why": "Remove old placements with a putty knife or similar tool."
+    }
+   ]
+  },
+  {
+   "id": "c06-s06",
+   "chapter": "Chapter 6 · Cockroach Management",
+   "title": "Cockroach dusts and residual sprays",
+   "pages": [
+    56,
+    56
+   ],
+   "body": [
+    {
+     "h": "Residual Dusts"
+    },
+    {
+     "p": [
+      "**Residual dusts** can also provide additional control and are primarily applied into **wall voids and cracks and crevices**.",
+      "They should be applied **lightly** because heavy deposits may **repel** cockroaches.",
+      "When applying dusts do not contaminate nontarget sites, particularly food and food preparation areas.",
+      "Also, do not place dusts in areas where they could contact children or pets."
+     ]
+    },
+    {
+     "p": [
+      "**Inert dusts**, like silica gel and diatomaceous earth, are effective against cockroaches since they have a **hard exoskeleton**.",
+      "Remember, these dusts are classified as **desiccants** since they contain abrasive materials that scarify the exoskeleton, causing the cockroach to dry out and die."
+     ]
+    },
+    {
+     "h": "Residual Sprays"
+    },
+    {
+     "p": [
+      "Liquid or aerosol **residual insecticide sprays**, such as pyrethroids, can provide effective control that can last from a few days to several weeks.",
+      "An **insect growth regulator (IGR)** is often combined with the insecticide to provide **long-term control**.",
+      "These products are applied into cracks and crevices and other areas where cockroaches hide.",
+      "When properly applied, residual insecticide sprays can **quickly reduce large indoor cockroach populations** and, in these situations, may be the first and best choice of a control option.",
+      "However, a single spray application rarely eliminates a sizable infestation, so **retreatments are necessary**.",
+      "These sprays can be effective when used alone or with baits and dusts."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c06-s06-r4",
+     "src": "review",
+     "kind": "mc",
+     "q": "Which insecticide is particularly effective against insects, like cockroaches, that have a hard exoskeleton?",
+     "choices": [
+      "Baits",
+      "Inert dusts",
+      "Residual sprays"
+     ],
+     "answer": 1,
+     "ref": "p. 61, Review question 4",
+     "why": "Silica gel and diatomaceous earth damage the exoskeleton, and the cockroach dries out."
+    },
+    {
+     "id": "c06-s06-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why should dust be applied lightly?",
+     "choices": [
+      "Heavy deposits may repel cockroaches",
+      "Heavy deposits attract ants",
+      "Dust is too expensive"
+     ],
+     "answer": 0,
+     "ref": "p. 56, 'Chemical Control Strategies'",
+     "why": "Cockroaches avoid thick layers of dust."
+    },
+    {
+     "id": "c06-s06-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is added to a residual insecticide for long-term control?",
+     "choices": [
+      "An insect growth regulator (IGR)",
+      "A bait",
+      "A flushing agent"
+     ],
+     "answer": 0,
+     "ref": "p. 56, 'Chemical Control Strategies'",
+     "why": "The IGR works on development, while the spray reduces the population quickly."
+    },
+    {
+     "id": "c06-s06-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "An apartment has a very large cockroach population. What may be the first and best choice?",
+     "choices": [
+      "A residual spray, followed by retreatments",
+      "One bait station",
+      "Sticky traps alone"
+     ],
+     "answer": 0,
+     "ref": "p. 56, 'Chemical Control Strategies'",
+     "why": "Residual sprays quickly reduce large populations, but one application rarely eliminates them."
+    },
+    {
+     "id": "c06-s06-t4",
+     "src": "test",
+     "kind": "tf",
+     "q": "Dust can be applied on food preparation surfaces if the layer is thin.",
+     "answer": false,
+     "ref": "p. 56, 'Chemical Control Strategies'",
+     "why": "Never contaminate food or food preparation areas with dust."
+    }
+   ]
+  },
+  {
+   "id": "c06-s07",
+   "chapter": "Chapter 6 · Cockroach Management",
+   "title": "American cockroaches: identification and habitat",
+   "pages": [
+    56,
+    57
+   ],
+   "body": [
+    {
+     "h": "Part 4: Common Species of Pest Cockroaches"
+    },
+    {
+     "h": "American Cockroaches"
+    },
+    {
+     "p": [
+      "The American cockroach's scientific name is Periplaneta americana."
+     ]
+    },
+    {
+     "h": "Identification"
+    },
+    {
+     "p": [
+      "The **American cockroach**, also called the **palmetto bug**, is the **largest** of the common cockroach species.",
+      "This species is commonly found in the basements and steam tunnels of institutional buildings, restaurants, bakeries, food-processing facilities, and grocery stores.",
+      "American cockroaches can fly but rarely do in northern areas of the United States."
+     ]
+    },
+    {
+     "p": [
+      "The American cockroach can be identified by its large size, approximately **1 1/2 inches** long, and **reddish-brown** color with faded yellow edges and a **yellowish figure-eight pattern on the pronotum**.",
+      "Their antennae are longer than their bodies.",
+      "Both male and female adults have fully developed wings covering the entire length of the abdomen.",
+      "The wings of the **male** extend slightly beyond the tip of the abdomen, while those of the **female** are about the same length as the abdomen.",
+      "Nymphs are similar in appearance but are smaller and do not have wings."
+     ]
+    },
+    {
+     "gallery": [
+      "p57-american",
+      "p57-wings"
+     ]
+    },
+    {
+     "h": "Where They Live"
+    },
+    {
+     "p": [
+      "When indoors, the nymphs and adults are usually found in lower **dark, warm, and damp** areas of basements (especially near boilers and standing water), crawl spaces, and in and around bathtubs, clothes hampers, and areas associated with **sanitary lines** such as grease traps, storm drains, floor drains, sewers, and pipe chases.",
+      "They are also found around sewer openings or accesses and on the undersides of sump pump covers."
+     ]
+    },
+    {
+     "p": [
+      "In northern areas, this cockroach is often associated with **steam heat tunnels**.",
+      "Occasionally, the cockroaches infest sanitary landfills and mulch piles where they can survive harsh winters because of the warmth generated within these sites."
+     ]
+    },
+    {
+     "p": [
+      "American cockroaches feed on a variety of foods, with a preference for **decaying organic plant and animal matter**.",
+      "The adults can survive two or three months without food but only about **a month without water**."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p57-american",
+     "title": "Figure 6.6: American cockroaches are glossy, reddish-brown with a yellowish figure-eight pattern on the thorax, fully developed wings, and antennae longer than their bodies.",
+     "page": "p. 57",
+     "imgFile": "p57-american.jpg"
+    },
+    {
+     "id": "p57-wings",
+     "title": "Figure 6.7: The wings of the male American cockroach extend slightly beyond the tip of the abdomen (left), while those of the female are about the same length as the abdomen (right).",
+     "page": "p. 57",
+     "imgFile": "p57-wings.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c06-s07-r1a",
+     "src": "review",
+     "kind": "mc",
+     "q": "Match the appropriate cockroach to its picture. The picture shows a large, glossy, reddish-brown cockroach with a yellowish pattern on the pronotum:",
+     "choices": [
+      "American cockroach",
+      "German cockroach",
+      "Oriental cockroach"
+     ],
+     "answer": 0,
+     "ref": "p. 61, Review question 1A",
+     "why": "The American cockroach is the largest, with a yellowish figure-eight pattern on the pronotum."
+    },
+    {
+     "id": "c06-s07-r3a",
+     "src": "review",
+     "kind": "mc",
+     "q": "Match the cockroach with its preferred habitat: warm, damp, dark areas that include sewers and storm drains, floor drains, grease traps, steam tunnels, pipe chases, and basements (especially near boilers or standing water).",
+     "choices": [
+      "American cockroach",
+      "German cockroach",
+      "Oriental cockroach"
+     ],
+     "answer": 0,
+     "ref": "p. 61, Review question 3A",
+     "why": "Warmth together with damp places such as steam tunnels and boilers points to the American cockroach."
+    },
+    {
+     "id": "c06-s07-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How long is an American cockroach?",
+     "choices": [
+      "About 1 1/2 inches",
+      "About 1/2 inch",
+      "About 1 inch"
+     ],
+     "answer": 0,
+     "ref": "p. 57, 'American Cockroaches: Identification'",
+     "why": "It is the largest of the common species. The Oriental cockroach is about 1 inch."
+    },
+    {
+     "id": "c06-s07-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How can you tell a male American cockroach from a female?",
+     "choices": [
+      "Its wings extend slightly beyond the tip of the abdomen",
+      "It has no wings",
+      "Its wings cover only half of the abdomen"
+     ],
+     "answer": 0,
+     "ref": "p. 57, 'American Cockroaches: Identification'",
+     "why": "The female's wings are about the same length as the abdomen."
+    },
+    {
+     "id": "c06-s07-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Large reddish-brown cockroaches come out of a floor drain in a boiler room. Which species is it most likely?",
+     "choices": [
+      "American cockroach",
+      "German cockroach",
+      "Brown-banded cockroach"
+     ],
+     "answer": 0,
+     "ref": "p. 57, 'American Cockroaches: Identification'",
+     "why": "Boilers, floor drains, and sewers are typical American cockroach places."
+    }
+   ]
+  },
+  {
+   "id": "c06-s08",
+   "chapter": "Chapter 6 · Cockroach Management",
+   "title": "American cockroaches: life cycle and damage",
+   "pages": [
+    57,
+    58
+   ],
+   "body": [
+    {
+     "h": "Biology"
+    },
+    {
+     "p": [
+      "The American cockroach undergoes **incomplete metamorphosis**.",
+      "The female lays a **dark brown ootheca** symmetrically shaped and about **5/16 inch** long.",
+      "Her egg case is **dropped within a day** after it is formed, typically near a food source or in a protected area."
+     ]
+    },
+    {
+     "p": [
+      "Each capsule averages **14 to 16 eggs**.",
+      "Usually, one capsule is produced each week and is often **glued to a hidden surface** with secretions from the female's mouth.",
+      "Each female produces from 15 to 90 egg capsules.",
+      "The length of the egg stage varies from 29 to 58 days but at room temperature the nymphs hatch in 50 to 55 days."
+     ]
+    },
+    {
+     "p": [
+      "Young nymphs are grayish-brown and become reddish-brown after the first few molts.",
+      "The nymphal stages can take **up to 2 years** to develop. Therefore, American cockroaches **do not have a large reproductive capacity** like the other cockroach species.",
+      "A single female can generate 800 offspring per year.",
+      "Under ideal conditions, an adult female typically lives **15 months**, while males live for a shorter period."
+     ]
+    },
+    {
+     "h": "Damage"
+    },
+    {
+     "p": [
+      "American cockroaches feed upon a wide variety of materials such as cheese, beer, leather, bakery products, starch in book bindings, manuscripts, glue, hair, flakes of dried skin, dead animals, plant materials, soiled clothing, and glossy paper with starch.",
+      "**Filth** from these sources is spread by cockroaches to food supplies, food preparation surfaces, dishes, utensils, and other surfaces.",
+      "Cockroaches **contaminate far more food than they can eat**."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c06-s08-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How many eggs does an American cockroach capsule average?",
+     "choices": [
+      "14 to 16",
+      "30 to 48",
+      "1 to 2"
+     ],
+     "answer": 0,
+     "ref": "p. 57, 'American Cockroaches: Biology'",
+     "why": "The German cockroach's capsule holds more, typically 30 to 48."
+    },
+    {
+     "id": "c06-s08-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What does the female American cockroach do with her egg case?",
+     "choices": [
+      "She drops it within a day after it is formed",
+      "She carries it until the eggs hatch",
+      "She eats it"
+     ],
+     "answer": 0,
+     "ref": "p. 57, 'American Cockroaches: Biology'",
+     "why": "It goes near a food source or in a protected area, and it is often glued to a hidden surface."
+    },
+    {
+     "id": "c06-s08-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why do American cockroaches have a lower reproductive capacity than the others?",
+     "choices": [
+      "Their nymphal stages can take up to 2 years",
+      "They lay only one egg at a time",
+      "The females live only a few days"
+     ],
+     "answer": 0,
+     "ref": "p. 58, 'American Cockroaches: Biology'",
+     "why": "Slow development keeps the population from growing as fast."
+    },
+    {
+     "id": "c06-s08-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "An archive finds damage to old book bindings and glossy paper, and large cockroaches in the basement. What attracts them to the books?",
+     "choices": [
+      "Starch and glue",
+      "The ink color",
+      "The dust on the shelves"
+     ],
+     "answer": 0,
+     "ref": "p. 58, 'American Cockroaches: Damage'",
+     "why": "American cockroaches feed on starch in book bindings, manuscripts, glue, and glossy paper."
+    }
+   ]
+  },
+  {
+   "id": "c06-s09",
+   "chapter": "Chapter 6 · Cockroach Management",
+   "title": "German cockroaches: identification and habits",
+   "pages": [
+    58,
+    58
+   ],
+   "body": [
+    {
+     "h": "German Cockroaches"
+    },
+    {
+     "p": [
+      "The German cockroach's scientific name is Blattella germanica."
+     ]
+    },
+    {
+     "h": "Identification"
+    },
+    {
+     "p": [
+      "The **German cockroach** is a widely distributed urban pest and is the **most common cockroach species** in houses, apartments, restaurants, hotels, and other institutions around the world.",
+      "German cockroaches mainly live **indoors** and are usually found in **kitchens** (near dishwashers, stoves, and sinks) and the **bathrooms** of homes."
+     ]
+    },
+    {
+     "p": [
+      "Adult German cockroaches are **1/2 to 5/8 inch** long and tan to light brown, with females larger than the males.",
+      "The German cockroach is best identified by its small size and **two dark parallel lines** running from the back of the head to the wings on the pronotum.",
+      "Although they have fully developed wings, they **do not fly**.",
+      "Nymphs are similar in appearance to adults, except that they are smaller and lack wings."
+     ]
+    },
+    {
+     "fig": "p58-german"
+    },
+    {
+     "p": [
+      "German cockroaches prefer a **warm, humid** environment.",
+      "They are mostly scavengers and will feed on a wide variety of foods.",
+      "They are especially fond of starches, sweets, grease, and meat products.",
+      "In many locations, garbage is a principal food source.",
+      "As with other species, German cockroaches are mostly active at **night** when they forage for food, water, and mates."
+     ]
+    },
+    {
+     "p": [
+      "During the day, they hide in cracks and crevices and other dark sites.",
+      "Their relatively wide, flat bodies enable them to move in and out of cracks and narrow openings with ease.",
+      "They may be seen during the daytime, particularly if a **large population** is present or if **under stress**, such as a lack of food or water or following an application of pesticides.",
+      "Well-established infestations of German cockroaches are typically made of at least **75 percent nymphs**."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p58-german",
+     "title": "Figure 6.8: German cockroaches are small, with fully developed wings, and are easily identified by the two parallel dark stripes running down the length of the pronotum.",
+     "page": "p. 58",
+     "imgFile": "p58-german.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c06-s09-r1b",
+     "src": "review",
+     "kind": "mc",
+     "q": "Match the appropriate cockroach to its picture. The picture shows a small, tan cockroach with two dark parallel stripes on the pronotum:",
+     "choices": [
+      "American cockroach",
+      "German cockroach",
+      "Oriental cockroach"
+     ],
+     "answer": 1,
+     "ref": "p. 61, Review question 1B",
+     "why": "The two dark parallel stripes on the pronotum are the best mark of the German cockroach."
+    },
+    {
+     "id": "c06-s09-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which cockroach prefers cracks and crevices close to food and water, near warm areas such as food handling areas and appliances?",
+     "choices": [
+      "German cockroach",
+      "American cockroach",
+      "Oriental cockroach"
+     ],
+     "answer": 0,
+     "ref": "p. 58, 'German Cockroaches: Identification', and p. 61, question 3",
+     "why": "It lives near dishwashers, stoves, and sinks. The key on page 184 prints another letter here, but it contradicts this chapter."
+    },
+    {
+     "id": "c06-s09-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How long is an adult German cockroach?",
+     "choices": [
+      "1/2 to 5/8 inch",
+      "About 1 inch",
+      "About 1 1/2 inches"
+     ],
+     "answer": 0,
+     "ref": "p. 58, 'German Cockroaches: Identification'",
+     "why": "It is the smallest of the three common species."
+    },
+    {
+     "id": "c06-s09-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You sprayed yesterday, and today German cockroaches run around in daylight. What may explain this?",
+     "choices": [
+      "They are under stress after the pesticide application",
+      "They have changed into a daytime species",
+      "They are looking for sunlight"
+     ],
+     "answer": 0,
+     "ref": "p. 58, 'German Cockroaches: Identification'",
+     "why": "A large population, a lack of food or water, or a pesticide application can bring them out by day."
+    },
+    {
+     "id": "c06-s09-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of German cockroaches?",
+     "choices": [
+      "They fly well",
+      "Females are larger than males",
+      "They mainly live indoors",
+      "Established infestations are mostly nymphs"
+     ],
+     "answer": 0,
+     "ref": "p. 58, 'German Cockroaches: Identification'",
+     "why": "They have fully developed wings but do not fly."
+    }
+   ]
+  },
+  {
+   "id": "c06-s10",
+   "chapter": "Chapter 6 · Cockroach Management",
+   "title": "German cockroaches: why they are so hard to control",
+   "pages": [
+    58,
+    59
+   ],
+   "body": [
+    {
+     "h": "Biology"
+    },
+    {
+     "p": [
+      "The German cockroach also undergoes **incomplete metamorphosis**.",
+      "Females produce a **light brown, purse-shaped ootheca** that is less than 1/4 inch long and contains two rows of eggs.",
+      "Each capsule typically contains **30 to 48 eggs**, and adult females usually produce four to eight egg capsules during their lifetime.",
+      "At room temperature, one capsule is produced about every 6 weeks."
+     ]
+    },
+    {
+     "fig": "p58-germanootheca"
+    },
+    {
+     "p": [
+      "Egg capsules are **carried protruding from the abdomen until hatching time**, when they are deposited into crevices and other sheltered locations.",
+      "The capsule takes 28 days to hatch from the time it begins to form.",
+      "The next egg capsule usually begins to form within a couple of weeks.",
+      "The length of the egg stage varies from 14 to 35 days, with six to seven nymphal stages (instars) occurring over a period of 6 to 31 weeks.",
+      "The lifespan of the adult female varies from 20 to 30 weeks."
+     ]
+    },
+    {
+     "p": [
+      "The German cockroach is a **prolific breeder** that typically has **three to four generations per year** but can have up to six generations per year.",
+      "Under ideal conducive conditions, a single ootheca can produce 48 individual cockroaches, which in turn produce oothecae that theoretically could produce more than **100,000 cockroaches in one year**."
+     ]
+    },
+    {
+     "box": "Breakout Box 6.1: Why Are German Cockroaches Difficult to Control?",
+     "list": [
+      "**Rapid population growth:** They produce a larger number of eggs per ootheca and undergo the shortest time from hatching until they can reproduce.",
+      "**Protected egg capsule (ootheca):** More nymphs hatch successfully because the female carries the egg capsule while the embryos are developing within the eggs.",
+      "**Smaller size:** They can conceal themselves in many places inaccessible to other cockroach species."
+     ]
+    },
+    {
+     "h": "Damage"
+    },
+    {
+     "p": [
+      "German cockroaches produce **odorous secretions** that can affect the flavor of various foods and are commonly associated with health-related issues such as **asthma and salmonella**.",
+      "They will eat almost any food consumed by humans and are most commonly found where food is handled or stored.",
+      "In addition, German cockroaches damage stored products, including packing materials, glues, grease, fabrics, and other items."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p58-germanootheca",
+     "title": "Figure 6.9: Female German cockroaches produce a light brown, purse-shaped ootheca that contains two rows of eggs.",
+     "page": "p. 58",
+     "imgFile": "p58-germanootheca.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c06-s10-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What does a German cockroach female do with her egg capsule?",
+     "choices": [
+      "She carries it until hatching time",
+      "She drops it within a day",
+      "She glues it to the ceiling"
+     ],
+     "answer": 0,
+     "ref": "p. 59, 'German Cockroaches: Biology'",
+     "why": "Carrying the capsule protects the eggs, so more nymphs hatch."
+    },
+    {
+     "id": "c06-s10-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How many eggs does a German cockroach capsule typically contain?",
+     "choices": [
+      "30 to 48",
+      "14 to 16",
+      "6 to 10"
+     ],
+     "answer": 0,
+     "ref": "p. 59, 'German Cockroaches: Biology'",
+     "why": "This is a larger number of eggs per ootheca than in the other common species."
+    },
+    {
+     "id": "c06-s10-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT a reason why German cockroaches are difficult to control?",
+     "choices": [
+      "They fly from building to building",
+      "Their population grows rapidly",
+      "The female protects the egg capsule by carrying it",
+      "Their small size lets them hide in more places"
+     ],
+     "answer": 0,
+     "ref": "p. 58, Breakout Box 6.1",
+     "why": "Rapid growth, a protected ootheca, and a smaller size are the three reasons."
+    },
+    {
+     "id": "c06-s10-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You missed a few German cockroach females with egg capsules. Why can the kitchen be full again within a year?",
+     "choices": [
+      "They have three to four generations per year, and up to six",
+      "Each female lives for ten years",
+      "The eggs hatch within an hour"
+     ],
+     "answer": 0,
+     "ref": "p. 59, 'German Cockroaches: Biology'",
+     "why": "In theory, one ootheca could lead to more than 100,000 cockroaches in one year."
+    },
+    {
+     "id": "c06-s10-t5",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which health issues are commonly associated with German cockroaches?",
+     "choices": [
+      "Asthma and salmonella",
+      "Lyme disease and malaria",
+      "Rabies and plague"
+     ],
+     "answer": 0,
+     "ref": "p. 59, 'German Cockroaches: Damage'",
+     "why": "Their secretions also affect the flavor of food."
+    }
+   ]
+  },
+  {
+   "id": "c06-s11",
+   "chapter": "Chapter 6 · Cockroach Management",
+   "title": "Oriental cockroaches: identification and habitat",
+   "pages": [
+    59,
+    60
+   ],
+   "body": [
+    {
+     "h": "Oriental Cockroaches"
+    },
+    {
+     "p": [
+      "The Oriental cockroach's scientific name is Blatta orientalis."
+     ]
+    },
+    {
+     "h": "Identification"
+    },
+    {
+     "p": [
+      "**Oriental cockroaches** are often called **water bugs** because they prefer **dark, damp, and cool** areas such as sewers, drains, damp basements, crawl spaces, and under sinks and washing machines.",
+      "They are seldom found in drier, warmer living spaces on walls, in high cupboards, or on the upper floors of buildings.",
+      "These roaches are of concern because they often travel within and between buildings on **sewer pipes** and live in filth."
+     ]
+    },
+    {
+     "p": [
+      "Oriental cockroaches are not as skittish as other cockroaches and because of their environment, both adults and nymphs are **more sluggish** than the other cockroaches.",
+      "At times, large numbers occur in one large mass around leaks in basements or crawl spaces of homes.",
+      "They can also be found **outdoors** in abandoned cisterns and water valve pits, under porches, beneath leaves, in bark mulch around foundations, in stone walls and crawl spaces, and in garbage, trash dumps, and trash chutes."
+     ]
+    },
+    {
+     "p": [
+      "Adult Oriental cockroaches are about **1 inch** in length.",
+      "Both male and female adults are very **dark brown, nearly black**. Their bodies usually have a shiny, somewhat greasy sheen.",
+      "**Females** have small, functionless, undeveloped wing pads and broader, heavier bodies.",
+      "**Males** have wings that cover only about **3/4** of their abdomen.",
+      "Males are unable to fly."
+     ]
+    },
+    {
+     "fig": "p59-oriental"
+    }
+   ],
+   "figures": [
+    {
+     "id": "p59-oriental",
+     "title": "Figure 6.10: Adult Oriental cockroaches are shiny black or dark brown.",
+     "page": "p. 59",
+     "imgFile": "p59-oriental.jpg",
+     "explain": [
+      "Females have small, undeveloped wing pads and broader, heavier bodies (top).",
+      "Males have wings that cover about 75 percent of the abdomen, although they are unable to fly (bottom)."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c06-s11-r1c",
+     "src": "review",
+     "kind": "mc",
+     "q": "Match the appropriate cockroach to its picture. The picture shows a very dark, nearly black cockroach with short wings:",
+     "choices": [
+      "American cockroach",
+      "German cockroach",
+      "Oriental cockroach"
+     ],
+     "answer": 2,
+     "ref": "p. 61, Review question 1C",
+     "why": "Oriental cockroaches are dark brown to nearly black. The male's wings cover about 3/4 of the abdomen."
+    },
+    {
+     "id": "c06-s11-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which cockroach prefers cooler, humid, or damp areas and is common in sewers and the lower levels of buildings, such as basements and crawl spaces?",
+     "choices": [
+      "Oriental cockroach",
+      "German cockroach",
+      "American cockroach"
+     ],
+     "answer": 0,
+     "ref": "p. 59, 'Oriental Cockroaches: Identification', and p. 61, question 3",
+     "why": "Cool and damp fits the Oriental cockroach. The key on page 184 prints another letter here, but it contradicts this chapter."
+    },
+    {
+     "id": "c06-s11-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is another name for Oriental cockroaches?",
+     "choices": [
+      "Water bugs",
+      "Palmetto bugs",
+      "Wood roaches"
+     ],
+     "answer": 0,
+     "ref": "p. 59, 'Oriental Cockroaches: Identification'",
+     "why": "The palmetto bug is the American cockroach."
+    },
+    {
+     "id": "c06-s11-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Slow, nearly black cockroaches gather around a leak in a cool crawl space. Which species is it?",
+     "choices": [
+      "Oriental cockroach",
+      "German cockroach",
+      "Brown-banded cockroach"
+     ],
+     "answer": 0,
+     "ref": "p. 59, 'Oriental Cockroaches: Identification'",
+     "why": "Oriental cockroaches are sluggish and gather in cool, damp places."
+    },
+    {
+     "id": "c06-s11-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of Oriental cockroaches?",
+     "choices": [
+      "The females have long, working wings",
+      "They are about 1 inch long",
+      "They travel between buildings on sewer pipes",
+      "They can live outdoors in mulch and under leaves"
+     ],
+     "answer": 0,
+     "ref": "pp. 59-60, 'Oriental Cockroaches: Identification'",
+     "why": "Females have only small, functionless wing pads."
+    }
+   ]
+  },
+  {
+   "id": "c06-s12",
+   "chapter": "Chapter 6 · Cockroach Management",
+   "title": "Oriental cockroaches: life cycle and damage",
+   "pages": [
+    60,
+    60
+   ],
+   "body": [
+    {
+     "h": "Biology"
+    },
+    {
+     "p": [
+      "Again, the Oriental cockroach undergoes **incomplete metamorphosis**.",
+      "Eggs are laid in a **reddish-brown ootheca**, which the female carries for about **30 hours**, then the ootheca turns black when dropped onto a protected surface near a food supply.",
+      "The female **does not glue** the egg capsule to the surface."
+     ]
+    },
+    {
+     "p": [
+      "Females produce an average of **eight capsules**, each containing **16 eggs** that hatch in about **60 days** under room temperature conditions.",
+      "Dark reddish-brown nymphs molt seven to 10 times. Nymphal stages usually take 24 to 130 weeks to complete.",
+      "The lifespan of an adult female is 5 to 26 weeks, with approximately 128 offspring."
+     ]
+    },
+    {
+     "p": [
+      "Unlike the other house-infesting species, the Oriental cockroach generally has a **seasonal developmental cycle**.",
+      "The peak number of adults usually appears in **late spring or early summer**.",
+      "By late summer and early fall, this number has become quite low due to natural mortality and the hatching of nymphs."
+     ]
+    },
+    {
+     "p": [
+      "Oriental cockroaches are generally found outdoors during warm weather, but in periods of **drought**, there may be considerable movement into structures, apparently in search of higher humidity.",
+      "They may enter the home in food packages and laundry or simply enter under the door or through air ducts and garbage chutes."
+     ]
+    },
+    {
+     "h": "Damage"
+    },
+    {
+     "p": [
+      "Oriental cockroaches feed on **filth, rubbish, and other decaying organic matter**.",
+      "They seem especially fond of garbage and the contents of discarded tin cans.",
+      "If water is available, they can live for a month without food. Without water, they die within **2 weeks**."
+     ]
+    },
+    {
+     "p": [
+      "The most important aspect of Oriental cockroach damage comes from their habit of feeding and harboring in **damp and unsanitary places** such as sewers, garbage disposals, kitchens, bathrooms, and indoor storage areas.",
+      "Filth from these sources is spread by cockroaches to food supplies, food preparation surfaces, dishes, utensils, and other surfaces, again contaminating far more food than they can eat."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c06-s12-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which common cockroach has a seasonal developmental cycle?",
+     "choices": [
+      "Oriental cockroach",
+      "German cockroach",
+      "American cockroach"
+     ],
+     "answer": 0,
+     "ref": "p. 60, 'Oriental Cockroaches: Biology'",
+     "why": "Adults peak in late spring or early summer."
+    },
+    {
+     "id": "c06-s12-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How long can an Oriental cockroach live without water?",
+     "choices": [
+      "Less than 2 weeks",
+      "About 2 months",
+      "About a year"
+     ],
+     "answer": 0,
+     "ref": "p. 60, 'Oriental Cockroaches: Damage'",
+     "why": "With water it can live a month without food, so fixing leaks matters."
+    },
+    {
+     "id": "c06-s12-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "After weeks of drought in July, black cockroaches enter a home. Why?",
+     "choices": [
+      "They are apparently looking for higher humidity",
+      "They are looking for a warmer place",
+      "They are laying eggs in the attic"
+     ],
+     "answer": 0,
+     "ref": "p. 60, 'Oriental Cockroaches: Biology'",
+     "why": "In a drought, Oriental cockroaches may move into structures in large numbers."
+    },
+    {
+     "id": "c06-s12-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of the Oriental cockroach's ootheca?",
+     "choices": [
+      "The female glues it to a surface",
+      "She carries it for about 30 hours",
+      "It contains 16 eggs",
+      "It turns black"
+     ],
+     "answer": 0,
+     "ref": "p. 60, 'Oriental Cockroaches: Biology'",
+     "why": "She drops it onto a protected surface near food and does not glue it."
+    }
+   ]
+  }
+ ]
+}

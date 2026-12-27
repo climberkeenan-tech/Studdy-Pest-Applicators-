@@ -9,7 +9,9 @@
   "edition": null,
   "publisher": "Pesticide Education Program, The Pennsylvania State University",
   "complete": false,
-  "chapters": 14
+  "chapters": 14,
+  "planStart": "2026-12-28",
+  "cardsPlanned": 163
  },
  "sections": [
   {

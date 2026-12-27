@@ -124,7 +124,7 @@ PHONEMES = {
     'PELIGRO': 'pɛlˈiɡɹO', 'AVISO': 'ɑvˈisO', 'Cyfluthrin': 'sIflˈuθɹɪn',
     # spelled out, where the engine would say a word ("dot", "he", "lo", "ox", "me", "sigh") or wavers
     'DOT': 'dˌiˌOtˈi', 'HE': 'ˌAʧˈi', 'LO': 'ˌɛlˈO', 'OX': 'ˌOˈɛks', 'ME': 'ˌɛmˈi', 'NPIC': 'ˌɛnpˌiˌIsˈi',
-    'psi': 'pˌiˌɛsˈI', 'Cs': 'sˈiz',
+    'psi': 'pˌiˌɛsˈI', 'PSI': 'pˌiˌɛsˈI', 'Cs': 'sˈiz',
 }
 # Words the engine guesses wrong. Matched in any letter case; a plural s is added by rule.
 TERMS = {
@@ -152,6 +152,10 @@ TERMS = {
     'methoprene': 'mˈɛθəpɹˌin', 'beauveria': 'bOvˈɛɹiə', 'bassiana': 'bˌæsiˈænə', 'halyomorpha': 'hˌæliəmˈɔɹfə',
     'calliphoridae': 'kˌæləfˈɔɹədi', 'formicidae': 'fɔɹmˈɪsədi', 'latrodectus': 'lˌætɹədˈɛktəs',
     'loxosceles': 'lɑksˈɑsəlˌiz', 'cheiracanthium': 'kˌIɹəkˈænθiəm', 'pholcidae': 'fˈɑlsədi',
+    'angoumois': 'ˈæŋɡəmwˌɑ', 'attagenus': 'ətˈæʤənəs', 'burgdorferi': 'bˌɜɹɡdˈɔɹfəɹˌI',
+    'ehrlichiosis': 'ˌɛɹlˌɪkiˈOsɪs', 'oryzaephilus': 'ˌɔɹɪzˈifələs', 'paniceum': 'pənˈɪsiəm', 'polistes': 'pəlˈɪstˌiz',
+    'serricorne': 'sˌɛɹɪkˈɔɹni', 'castaneum': 'kæstˈAniəm', 'nearcticus': 'niˈɑɹktɪkəs', 'renest': 'ɹinˈɛst',
+    'ultrafine': 'ˌʌltɹəfˈIn', 'ametamorphosis': 'ˌAmˌɛTəmˈɔɹfəsɪs',
     # words with two pronunciations that mean one thing in this manual: a tear is a rip, wind is moving air,
     # discard and decreases are verbs, records are papers
     'tear': 'tˈɛɹ', 'wind': 'wˈɪnd', 'discard': 'dəskˈɑɹd', 'arsenic': 'ˈɑɹsᵊnɪk', 'records': 'ɹˈɛkəɹdz',

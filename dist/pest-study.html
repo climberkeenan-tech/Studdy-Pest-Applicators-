@@ -1,4 +1,6 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Pest Applicator Study</title>
+<meta name="claude:search" content="A study page for a pesticide applicator certification manual. It shows the manual as short study cards that are read aloud, asks quiz questions after each card, and keeps the reader's progress, weak questions and day streak. It also has a test made of the manual's own review questions and flashcards for key terms. A quiz app, flashcard deck and audiobook in one.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -52,12 +54,16 @@ button{cursor:pointer}
 .chip.hot{border-color:var(--hi);background:var(--hi-soft)}
 .chip.bump{animation:bump .35s ease}
 @keyframes bump{40%{transform:scale(1.18)}}
-.bar-prog{height:4px;background:var(--line)}
+.bar-prog{position:relative;height:4px;background:var(--line)}
+.bar-prog.days{height:8px;overflow:hidden}
 .bar-prog i{display:block;height:100%;background:var(--field);transition:width .5s ease}
+.bar-prog .tick{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--ink)}
+.bar-prog .tick.now{width:5px;margin-left:-2px;background:var(--hi);box-shadow:0 0 0 1px var(--ink)}
 
 main{padding-block:20px 120px}
 .view{display:flex;flex-direction:column;gap:18px}
 
+.bar-prog .tick.end{margin-left:-2px}.bar-prog .tick.end.now{margin-left:-5px}
 /* ---------- type */
 .eyebrow{font-family:var(--f-display);font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--field)}
 h1,h2,h3{text-wrap:balance;margin:0}
@@ -97,6 +103,21 @@ p{margin:0}
 .meter{height:8px;border-radius:99px;background:var(--line);overflow:hidden}
 .meter i{display:block;height:100%;background:var(--field);border-radius:99px;transition:width .5s ease}
 .meter.yellow i{background:var(--hi)}
+/* the day plan: one line on the progress bar for each study day */
+.dayplan{display:flex;flex-direction:column;gap:6px}
+.daybar{position:relative;height:26px;border-radius:6px;background:var(--line)}
+.daybar>i{display:block;height:100%;background:var(--field);border-radius:6px;transition:width .5s ease}
+.daybar .tick{position:absolute;top:-3px;bottom:-3px;width:2px;margin-left:-1px;background:var(--ink)}
+.daybar .tick.now{top:-7px;bottom:-7px;width:6px;margin-left:-3px;border-radius:3px;background:var(--hi);box-shadow:0 0 0 1.5px var(--ink)}
+.daybar .tick.end{margin-left:-2px}.daybar .tick.end.now{margin-left:-6px}
+.daylabels{position:relative;height:40px;font-size:13px;line-height:1.3;color:var(--muted);font-variant-numeric:tabular-nums}
+.daylabels span{position:absolute;transform:translateX(-50%);text-align:center;white-space:nowrap}
+.daylabels span:last-child{transform:translateX(-72%)}
+.daylabels b{display:block;font-weight:700}
+.daylabels .now{color:var(--ink)}
+.todaygoal{display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--line);padding-top:12px}
+.todaygoal .meter{height:14px}
+.result .todaygoal{width:100%;border-top:0;padding-top:0;text-align:left}
 .dots{display:flex;gap:4px}
 .dots i{width:12px;height:12px;border-radius:3px;background:var(--line)}
 .dots i.on{background:var(--hi);box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
@@ -282,6 +303,7 @@ p{margin:0}
 
 /* ================= content ================= */
 const C = JSON.parse(document.getElementById('content').textContent);
+try { if (C.manual && C.manual.brand) { const b = document.querySelector('.brand'); if (b && b.firstChild) b.firstChild.textContent = C.manual.brand; } } catch (e) {}      // another manual than Core says which one it is
 const SECTIONS = C.sections || [];
 const SEC = Object.fromEntries(SECTIONS.map(s => [s.id, s]));
 const REAL = SECTIONS.filter(s => !s.practice);
@@ -468,7 +490,7 @@ const pauseFor = n => Math.min(300000, 20000 * Math.pow(2, Math.min(Math.max(n, 
 /* ----- field log: what the real store did on this device. One small document per device in the viewer's own
    private space, for whoever maintains this page (CLAUDE.md, "Field log"). It holds counts, timings and error
    codes, never answers or progress, and nothing in it can stop a save. */
-const BUILD = 'a45c359393';
+const BUILD = 'f858d1393b';
 const LOG_KEY = 'pas-fieldlog-v1';
 const flog = (() => { const d = lsGet(LOG_KEY); return isMap(d) && d.v === 1 && typeof d.dev === 'string' && isMap(d.n) ? d : { v: 1, dev: Math.random().toString(36).slice(2, 10), first: Date.now(), loads: 0, n: {} }; })();
 flog.loads++;
@@ -762,9 +784,52 @@ function secStatus(s) {
   return 'new';
 }
 const nextSection = () => REAL.find(s => !P.passed[s.id]) || null;
+/* The day plan (a manual with `planStart`): the cards are spread evenly over the days from planStart to the day
+   before the deadline, and each day gets a line on the progress bar: be at or past it when that day ends.
+   The lines do not move when a day goes badly: today's goal then holds what was missed. While chapters are still
+   being added, `cardsPlanned` stands for the size of the whole manual. */
+const PLAN_START = C.manual && C.manual.planStart ? new Date(C.manual.planStart + 'T00:00:00') : null;
+function dayPlan() {
+  if (!PLAN_START || !REAL.length) return null;
+  const n = Math.max(1, Math.round((DEADLINE - PLAN_START) / 864e5));
+  const total = Math.max(REAL.length, C.manual.complete ? 0 : C.manual.cardsPlanned || 0);
+  const t0 = new Date(); t0.setHours(0, 0, 0, 0);
+  const k = Math.round((t0 - PLAN_START) / 864e5);                // 0 on the first study day, below 0 before it
+  const done = REAL.filter(s => P.passed[s.id]);
+  const today = done.filter(s => (P.passed[s.id].at || 0) >= t0.getTime()).length, before = done.length - today;
+  const lines = Array.from({ length: n }, (_, i) => {
+    const d = new Date(PLAN_START); d.setDate(d.getDate() + i);
+    const cards = Math.ceil(total * (i + 1) / n);
+    return { d, cards, frac: cards / total, now: i === k };
+  });
+  const active = k >= 0 && k < n, goal = active ? Math.max(0, lines[k].cards - before) : 0;
+  const due = k > 0 ? lines[Math.min(k, n) - 1].cards : 0;         // where the last finished day should have ended
+  return { n, total, k, active, done: done.length, today, goal, left: Math.max(0, goal - today), behind: Math.max(0, due - before), lines };
+}
+const dayName = d => d.toLocaleDateString('en-US', { weekday: 'short' });
+const cardsN = n => n + (n === 1 ? ' card' : ' cards');
+function dayTicks(pl) { return pl.lines.map((l, i) => `<span class="tick${l.now ? ' now' : ''}${i === pl.n - 1 ? ' end' : ''}" style="left:${(l.frac * 100).toFixed(1)}%"></span>`).join(''); }
+function todayText(pl) {
+  if (pl.k < 0) return `The day lines start ${pl.k === -1 ? 'tomorrow' : 'on ' + fmtDate(PLAN_START)}. Every card you pass before then is a head start.`;
+  if (!pl.active) return pl.done >= pl.total ? 'Every card is passed.' : `${cardsN(pl.total - pl.done)} still not passed.`;
+  if (!pl.left) return pl.done >= pl.total ? 'Every card is passed. Drill weak spots until the exam.' : 'Today\u2019s line is reached. Anything more is a head start on tomorrow.';
+  return `${cardsN(pl.left)} to go to reach today\u2019s line (${Math.round(pl.lines[pl.k].frac * 100)}% of the manual).${pl.behind ? ` That includes ${cardsN(pl.behind)} left over from earlier days.` : ''}`;
+}
+function dayPanel(pl) {
+  const every = Math.ceil(pl.n / 7), show = i => (pl.n - 1 - i) % every === 0;      // at most 7 labels: more do not fit on a phone
+  return `<div class="dayplan"><div class="daybar" role="img" aria-label="${Math.round(pl.done / pl.total * 100)}% done. ${pl.lines.map(l => dayName(l.d) + ' ' + Math.round(l.frac * 100) + '%').join(', ')}"><i style="width:${(pl.done / pl.total * 100).toFixed(1)}%"></i>${dayTicks(pl)}</div>
+    <div class="daylabels" aria-hidden="true">${pl.lines.map((l, i) => show(i) ? `<span class="${l.now ? 'now' : ''}" style="left:${(l.frac * 100).toFixed(1)}%"><b>${l.now ? 'Today' : dayName(l.d)}</b>${Math.round(l.frac * 100)}%</span>` : '').join('')}</div></div>
+    <p class="muted" style="font-size:15px">Each line is one day. Be at or past that day's line before you go to bed. ${pl.done} of ${pl.total} cards passed.</p>`;
+}
+function todayGoal(pl) {
+  const f = pl.goal ? Math.min(100, Math.floor(pl.today / pl.goal * 100)) : pl.active ? 100 : 0;
+  return `<div class="todaygoal" id="today-goal">${pl.active ? `<div class="row" style="justify-content:space-between"><h3>Today</h3><span class="mono">${pl.today} of ${pl.goal} cards · ${f}%</span></div><div class="meter yellow"><i style="width:${f}%"></i></div>` : ''}<p style="font-size:15px">${esc(todayText(pl))}</p></div>`;
+}
 function manualProgress() {
   const total = C.manual && C.manual.totalPages;
   const passedN = REAL.filter(s => P.passed[s.id]).length;
+  const pl = dayPlan();
+  if (pl) return { frac: pl.done / pl.total, text: pl.done + ' of ' + pl.total + ' cards passed', passedN, pagesDone: 0, total: null, plan: pl };
   if (total) {
     const byPage = {};
     for (const s of REAL) if (s.pages) for (let p = s.pages[0]; p <= (s.pages[1] || s.pages[0]); p++) { (byPage[p] = byPage[p] || []).push(s.id); }
@@ -2048,7 +2113,9 @@ function renderChips() {
     `<span class="chip" id="chip-xp" title="XP">${ICON.bolt}${fmt(P.xp)}</span>` +
     `<span class="chip${S.combo >= 3 ? ' hot' : ''}" id="chip-combo" title="Answer streak">${ICON.flame}${S.combo}</span>` +
     `<span class="chip" title="Days in a row studied">${ICON.cal}${ds}</span>`;
-  $('#barprog').style.width = (manualProgress().frac * 100).toFixed(1) + '%';
+  const mp = manualProgress(), bp = $('#barprog');
+  bp.style.width = (mp.frac * 100).toFixed(1) + '%';
+  if (mp.plan) { bp.parentNode.classList.add('days'); for (const t of bp.parentNode.querySelectorAll('.tick')) t.remove(); bp.insertAdjacentHTML('afterend', dayTicks(mp.plan)); }
 }
 function bumpChips() {
   renderChips();
@@ -2071,7 +2138,8 @@ function viewHome() {
   const dl = daysLeft(), mp = manualProgress(), r = rank(), d = P.days[dayKey()] || { a: 0, c: 0 };
   const nx = nextSection(), misses = openMisses();
   let pace = '';
-  if (C.manual && C.manual.complete) {
+  if (mp.plan) pace = mp.plan.active ? `<b>${mp.plan.left ? cardsN(mp.plan.left) + ' to go today' : 'Today is done'}</b>. ${mp.plan.done} of ${mp.plan.total} cards passed.` : esc(todayText(mp.plan));
+  else if (C.manual && C.manual.complete) {
     const left = REAL.length - mp.passedN;
     if (!left) pace = 'Every card is passed. Keep drilling weak spots until exam day.';
     else if (dl > 21) pace = `Pace needed: <b>${Math.ceil(left / (dl - 14))} cards a day</b> passes all ${REAL.length} cards with two weeks left to review. ${Math.ceil(left / dl)} a day finishes right at the deadline.`;
@@ -2112,8 +2180,8 @@ function viewHome() {
 
   <section class="panel">
     <div class="row" style="justify-content:space-between"><h2>Manual progress</h2><span class="mono">${Math.round(mp.frac * 100)}%</span></div>
-    <div class="meter" style="height:14px"><i style="width:${(mp.frac * 100).toFixed(1)}%"></i></div>
-    <p class="muted" style="font-size:15px">${esc(mp.text)}${mp.total || (C.manual && C.manual.complete) ? (C.manual && C.manual.chapters ? ' across ' + C.manual.chapters + ' chapters.' : '.') : '. Total manual size not set yet.'}</p>
+    ${mp.plan ? dayPanel(mp.plan) + todayGoal(mp.plan) : `<div class="meter" style="height:14px"><i style="width:${(mp.frac * 100).toFixed(1)}%"></i></div>
+    <p class="muted" style="font-size:15px">${esc(mp.text)}${mp.total || (C.manual && C.manual.complete) ? (C.manual && C.manual.chapters ? ' across ' + C.manual.chapters + ' chapters.' : '.') : '. Total manual size not set yet.'}</p>`}
   </section>
 
   ${BOOK.length ? (() => { const at = P.attempts[BOOK_AT], sv = bookSaved(); return `<section class="panel" id="book-panel">
@@ -2399,6 +2467,7 @@ function viewResult() {
       <span class="eyebrow">${esc(s ? s.title : 'Card quiz')}</span>
       <div class="stamp ${pass ? 'ok' : 'bad'}">${pass ? 'Passed' : 'Failed'}</div>
       <div class="bigscore">${r.right} / ${r.total} · ${r.score}%</div>
+      ${s && !s.practice && pass && dayPlan() ? todayGoal(dayPlan()) : ''}
       <p>${pass ? (r.firstPass ? 'Perfect. Card passed. +50 XP.' : 'Perfect again.') : `You missed ${r.total - r.right}. You need 100% to pass. Study the misses, then retake it.`}</p>
       ${r.missed.length ? missList(r.missed) : ''}
       <div class="row" style="width:100%">
@@ -2572,3 +2641,4 @@ if (hot && typeof hot.ready === 'function') { try { hot.ready(startOnce); } catc
 else startOnce((hot && hot.data) || {});
 })();
 </script>
+</body></html>

@@ -156,6 +156,16 @@ TERMS = {
     'ehrlichiosis': 'ˌɛɹlˌɪkiˈOsɪs', 'oryzaephilus': 'ˌɔɹɪzˈifələs', 'paniceum': 'pənˈɪsiəm', 'polistes': 'pəlˈɪstˌiz',
     'serricorne': 'sˌɛɹɪkˈɔɹni', 'castaneum': 'kæstˈAniəm', 'nearcticus': 'niˈɑɹktɪkəs', 'renest': 'ɹinˈɛst',
     'ultrafine': 'ˌʌltɹəfˈIn', 'ametamorphosis': 'ˌAmˌɛTəmˈɔɹfəsɪs',
+    'halys': 'hˈAləs', 'canis': 'kˈAnəs', 'felis': 'fˈiləs', 'cheopis': 'kiˈOpəs', 'xenopsylla': 'zˌɛnəpsˈɪlə',
+    'mildei': 'mˈɪldiˌI', 'lycosidae': 'lIkˈOsədˌi', 'phalangioides': 'fəlˌænʤiˈYdiz', 'orientalis': 'ˌɔɹiəntˈAləs',
+    'coleoptrata': 'kˌOliɑptɹˈATə', 'scutigera': 'skjutˈɪʤəɹə', 'maniculatus': 'mənˌɪkjəlˈATəs',
+    'peromyscus': 'pˌɛɹəmˈɪskəs', 'israelensis': 'ˌɪzɹiəlˈɛnsəs', 'choriomeningitis': 'kˌɔɹiOmˌɛnənʤˈITəs',
+    'rickettsialpox': 'ɹɪkˈɛtsiəlpˌɑks',
+    # rodenticides and other active ingredients
+    'brodifacoum': 'bɹOdˈɪfəkˌum', 'bromadiolone': 'bɹˌOmədˈIəlˌOn', 'bromethalin': 'bɹOmˈɛθələn',
+    'chlorophacinone': 'klˌɔɹəfˈæsənˌOn', 'diphacinone': 'dIfˈæsənˌOn', 'difenacoum': 'dIfˈɛnəkˌum',
+    'difethialone': 'dˌIfəθˈIəlˌOn', 'piperonyl': 'pIpˈɛɹənᵊl', 'pyriproxyfen': 'pˌɪɹɪpɹˈɑksəfˌɛn',
+    'reinfest': 'ɹˌiənfˈɛst', 'ultralow': 'ˌʌltɹəlˈO',
     # words with two pronunciations that mean one thing in this manual: a tear is a rip, wind is moving air,
     # discard and decreases are verbs, records are papers
     'tear': 'tˈɛɹ', 'wind': 'wˈɪnd', 'discard': 'dəskˈɑɹd', 'arsenic': 'ˈɑɹsᵊnɪk', 'records': 'ɹˈɛkəɹdz',

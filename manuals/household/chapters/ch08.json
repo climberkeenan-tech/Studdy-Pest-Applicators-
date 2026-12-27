@@ -1,0 +1,1715 @@
+{
+ "chapter": 8,
+ "pages": [
+  71,
+  80
+ ],
+ "sections": [
+  {
+   "id": "c08-s01",
+   "chapter": "Chapter 8 · Overwintering Pests, Nuisance Pests, and Spider Management",
+   "title": "Chapter goals, overwintering pests and nuisance pests",
+   "pages": [
+    71,
+    72
+   ],
+   "body": [
+    {
+     "box": "Key Terms",
+     "p": [
+      "You should be able to discuss each term after studying this chapter."
+     ],
+     "list": [
+      "Carapace",
+      "Nuisance or occasional pests",
+      "Overwintering pests"
+     ]
+    },
+    {
+     "box": "Learning Objectives",
+     "p": [
+      "After studying this chapter, you should be able to:"
+     ],
+     "ol": [
+      "Describe the appearance, behavior, biology, and damage of brown marmorated stink bugs, crickets, house centipedes, and millipedes.",
+      "Discuss how common species of overwintering and nuisance or occasional pests are managed.",
+      "Describe the appearance, behavior, biology, and damage of long-bodied cellar spiders, sac spiders, and wolf spiders.",
+      "Discuss how common species of pest spiders are managed."
+     ]
+    },
+    {
+     "h": "Part 1: Overwintering and Nuisance or Occasional Pests"
+    },
+    {
+     "p": [
+      "**Overwintering pests** like brown marmorated stink bugs, boxelder bugs, and Asian lady beetles are insects that live **outdoors most of the year** when temperatures are mild.",
+      "Then they temporarily move inside structures to seek **shelter during the winter**.",
+      "They move into wall voids, cracks, and other protected, warm areas to survive cold temperatures.",
+      "Any time temperatures rise throughout the winter, they become active and **emerge inside structures**, often in large numbers, becoming a nuisance."
+     ]
+    },
+    {
+     "p": [
+      "**Nuisance or occasional pests** is a general term that describes pests that enter structures **randomly or seasonally** seeking a more favorable environment, often in response to outdoor environmental conditions such as **drought**.",
+      "These pests prefer **dark and damp** areas and include pests like crickets, millipedes, centipedes, sowbugs, earwigs, and ants.",
+      "These pests are active **year-round** and, like the overwintering pests, spend most of their life outdoors."
+     ]
+    },
+    {
+     "p": [
+      "Both overwintering and nuisance pests **do not harm humans**, but some have offensive odors and may stain fabrics and other objects.",
+      "These pests are annoying because they can be unsightly or congregate in overwhelming numbers."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c08-s01-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is a nuisance or occasional pest?",
+     "choices": [
+      "A pest that enters structures randomly, seasonally, or because of conditions outside, and does little or no harm",
+      "A pest that lives its whole life inside walls",
+      "A pest that spreads serious disease every summer"
+     ],
+     "answer": 0,
+     "ref": "p. 80, Putting It Together question 2, and p. 72, 'Part 1'",
+     "why": "They may be unsightly or overwhelming in number, but they cause minimal or no harm to humans."
+    },
+    {
+     "id": "c08-s01-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which of these is an overwintering pest?",
+     "choices": [
+      "Brown marmorated stink bug",
+      "Millipede",
+      "Cricket"
+     ],
+     "answer": 0,
+     "ref": "p. 72, 'Part 1'",
+     "why": "Boxelder bugs and Asian lady beetles are overwintering pests too."
+    },
+    {
+     "id": "c08-s01-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why do overwintering pests move into structures?",
+     "choices": [
+      "For shelter during the winter",
+      "To feed on stored grain",
+      "To lay eggs in carpets"
+     ],
+     "answer": 0,
+     "ref": "p. 72, 'Part 1'",
+     "why": "They hide in wall voids, cracks, and other protected, warm areas."
+    },
+    {
+     "id": "c08-s01-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "On a warm day in January, dozens of lady beetles appear at a window indoors. Where did they come from?",
+     "choices": [
+      "They were overwintering in the structure and became active",
+      "They flew in from outside that morning",
+      "They hatched in the kitchen"
+     ],
+     "answer": 0,
+     "ref": "p. 72, 'Part 1'",
+     "why": "When temperatures rise in winter, overwintering pests become active and emerge inside."
+    },
+    {
+     "id": "c08-s01-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of nuisance or occasional pests?",
+     "choices": [
+      "They cause serious harm to humans",
+      "They prefer dark and damp areas",
+      "They may enter during a drought",
+      "They are active year-round"
+     ],
+     "answer": 0,
+     "ref": "p. 72, 'Part 1'",
+     "why": "Overwintering and nuisance pests do not harm humans."
+    }
+   ]
+  },
+  {
+   "id": "c08-s02",
+   "chapter": "Chapter 8 · Overwintering Pests, Nuisance Pests, and Spider Management",
+   "title": "Brown marmorated stink bugs",
+   "pages": [
+    72,
+    73
+   ],
+   "body": [
+    {
+     "h": "Brown Marmorated Stink Bugs"
+    },
+    {
+     "p": [
+      "The scientific name is Halyomorpha halys."
+     ]
+    },
+    {
+     "h": "Identification"
+    },
+    {
+     "p": [
+      "The **brown marmorated stink bug** was first introduced into Pennsylvania in the mid-1990s and has spread into many other parts of the United States.",
+      "Adults are **shield-shaped** and about **1/2 to 5/8 inch** long.",
+      "They are **marbled brown with patches of white**, especially on the antennae and sides of the body.",
+      "Juveniles vary in size up to 1/2 inch and are dark brown with red, orange, or yellow banding, with white bands on the legs.",
+      "Young nymphs have distinct **red eyes**."
+     ]
+    },
+    {
+     "fig": "p73-stinkbug"
+    },
+    {
+     "h": "Biology"
+    },
+    {
+     "p": [
+      "Brown marmorated stink bugs have an **incomplete life cycle**.",
+      "This species of stink bug typically has a **single generation per year** in Pennsylvania, although warm spring and summer temperatures could produce two or three generations.",
+      "Adults begin to search for overwintering sites from **September through mid-October**."
+     ]
+    },
+    {
+     "h": "Damage"
+    },
+    {
+     "p": [
+      "Although brown marmorated stink bugs are a nuisance pest inside and outside structures, they are also a **significant agricultural pest** in many different crops.",
+      "In late summer, brown marmorated stink bugs will congregate on shrubs and trees near structures, especially on plants with berries or fruits.",
+      "They are attracted to structures for overwintering and will move indoors through **gaps and openings under siding and along conduits**.",
+      "Indoors, they will become active during winter on warmer, sunny days and toward the end of winter as they emerge in spring."
+     ]
+    },
+    {
+     "p": [
+      "These insects are **not known to harm humans**, although homeowners become alarmed when they enter their homes and fly around noisily.",
+      "Stink bugs will **not reproduce inside structures** or cause damage.",
+      "If large numbers are crushed or pulled into a vacuum cleaner, their **smell** can be strong and unpleasant."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p73-stinkbug",
+     "title": "Figure 8.1: Marmorated stink bugs are shield-shaped and marbled brown with patches of white, especially on the antennae and sides of the body.",
+     "page": "p. 73",
+     "imgFile": "p73-stinkbug.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c08-s02-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What do adult brown marmorated stink bugs look like?",
+     "choices": [
+      "Shield-shaped and marbled brown with patches of white",
+      "Round and bright red with black spots",
+      "Long and thin with a green body"
+     ],
+     "answer": 0,
+     "ref": "p. 72, 'Brown Marmorated Stink Bugs: Identification'",
+     "why": "The white patches are especially on the antennae and the sides of the body."
+    },
+    {
+     "id": "c08-s02-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "When do adult stink bugs start to look for overwintering sites?",
+     "choices": [
+      "September through mid-October",
+      "May through June",
+      "January through February"
+     ],
+     "answer": 0,
+     "ref": "p. 72, 'Brown Marmorated Stink Bugs: Biology'",
+     "why": "That is why control has to come in late summer to early fall."
+    },
+    {
+     "id": "c08-s02-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "How many generations per year does this stink bug typically have in Pennsylvania?",
+     "choices": [
+      "One",
+      "Six",
+      "Twelve"
+     ],
+     "answer": 0,
+     "ref": "p. 72, 'Brown Marmorated Stink Bugs: Biology'",
+     "why": "Warm spring and summer temperatures could produce two or three."
+    },
+    {
+     "id": "c08-s02-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A homeowner fears that stink bugs in the attic will breed there all winter. What do you say?",
+     "choices": [
+      "Stink bugs do not reproduce inside structures",
+      "They will double in number every week",
+      "They lay eggs in the insulation"
+     ],
+     "answer": 0,
+     "ref": "p. 72, 'Brown Marmorated Stink Bugs: Damage'",
+     "why": "They only shelter there, and they do not cause damage to the structure."
+    },
+    {
+     "id": "c08-s02-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of brown marmorated stink bugs?",
+     "choices": [
+      "Their bite spreads disease",
+      "They are an agricultural pest",
+      "They smell strongly when crushed",
+      "They enter through gaps under siding"
+     ],
+     "answer": 0,
+     "ref": "p. 72, 'Brown Marmorated Stink Bugs: Damage'",
+     "why": "They are not known to harm humans."
+    }
+   ]
+  },
+  {
+   "id": "c08-s03",
+   "chapter": "Chapter 8 · Overwintering Pests, Nuisance Pests, and Spider Management",
+   "title": "Managing overwintering pests",
+   "pages": [
+    72,
+    73
+   ],
+   "body": [
+    {
+     "h": "Exclusion"
+    },
+    {
+     "p": [
+      "**Mechanical exclusion is the best method** to keep overwintering pests from entering homes and buildings.",
+      "Cracks around windows, doors, siding, and utility pipes, behind chimneys, underneath wood fascia, and other exterior openings should be sealed with good-quality **silicone or silicone-latex caulk**.",
+      "Damaged screens on doors and windows should be repaired or replaced."
+     ]
+    },
+    {
+     "p": [
+      "If large numbers of stink bugs are entering living areas of the home or structure, attempt to **locate the openings** where they are gaining access.",
+      "Typically, they will emerge from cracks under or behind baseboards, around window and door trim, and around exhaust fans or ceiling lights.",
+      "Seal these openings with caulk or other suitable materials to prevent the insects from crawling inside."
+     ]
+    },
+    {
+     "p": [
+      "Both live and dead insects can be removed from interior areas with a **vacuum cleaner**, but stink bugs may cause the vacuum to smell of stink bugs for some time."
+     ]
+    },
+    {
+     "h": "Chemical Control"
+    },
+    {
+     "p": [
+      "**Exterior applications** of insecticides may offer **minor relief** from infestations where completely sealing the exterior is difficult or impossible.",
+      "Because overwintering pests fly to structure walls and crawl upward into cracks and crevices, a targeted pesticide application should be made in **late summer to early fall**."
+     ]
+    },
+    {
+     "p": [
+      "A **liquid repellent or dust** pesticide formulation should be applied into cracks and voids of the structure.",
+      "A **barrier application**, which is made around a structure, can also be effective if the pest comes into contact with the insecticide granules while crawling on the ground toward the structure."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c08-s03-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is the best method to keep overwintering pests out of buildings?",
+     "choices": [
+      "Mechanical exclusion",
+      "A monthly indoor spray",
+      "Bait stations"
+     ],
+     "answer": 0,
+     "ref": "p. 72, 'Overwintering Pest Management Strategies'",
+     "why": "Seal cracks around windows, doors, siding, and utility pipes."
+    },
+    {
+     "id": "c08-s03-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What should be used to seal exterior cracks?",
+     "choices": [
+      "Good-quality silicone or silicone-latex caulk",
+      "Newspaper",
+      "Masking tape"
+     ],
+     "answer": 0,
+     "ref": "pp. 72-73, 'Overwintering Pest Management Strategies'",
+     "why": "Damaged screens should be repaired or replaced as well."
+    },
+    {
+     "id": "c08-s03-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "When should a targeted exterior application against overwintering pests be made?",
+     "choices": [
+      "Late summer to early fall",
+      "The middle of winter",
+      "Early spring"
+     ],
+     "answer": 0,
+     "ref": "p. 73, 'Overwintering Pest Management Strategies'",
+     "why": "The pests crawl up the walls into cracks at that time."
+    },
+    {
+     "id": "c08-s03-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Stink bugs come into a living room around a ceiling light. What do you do about the opening?",
+     "choices": [
+      "Seal it with caulk or another suitable material",
+      "Leave it open so that they can leave",
+      "Pour a liquid insecticide into the light"
+     ],
+     "answer": 0,
+     "ref": "p. 73, 'Overwintering Pest Management Strategies'",
+     "why": "Find the openings where they get in, and seal them."
+    },
+    {
+     "id": "c08-s03-t5",
+     "src": "test",
+     "kind": "tf",
+     "q": "Exterior insecticide applications usually solve an overwintering pest problem completely.",
+     "answer": false,
+     "ref": "p. 73, 'Overwintering Pest Management Strategies'",
+     "why": "They may offer only minor relief. Exclusion is the best method."
+    }
+   ]
+  },
+  {
+   "id": "c08-s04",
+   "chapter": "Chapter 8 · Overwintering Pests, Nuisance Pests, and Spider Management",
+   "title": "Nuisance pests: habitat, exclusion, and sticky traps",
+   "pages": [
+    73,
+    73
+   ],
+   "body": [
+    {
+     "h": "Cultural Control"
+    },
+    {
+     "p": [
+      "**Habitat modification is a long-term solution** for managing nuisance or occasional pests.",
+      "**Reduce moisture around the foundation** of structures by eliminating debris, boards, piles of wood, mulch, and dense landscaping adjacent to the building.",
+      "Indoors, remove cardboard, elevate items from basement floors, and **reduce the humidity**.",
+      "Replace exterior white lights with **yellow or sodium vapor lighting**."
+     ]
+    },
+    {
+     "h": "Exclusion and Nonchemical Control"
+    },
+    {
+     "p": [
+      "For **exclusion**, seal holes that allow pest entry, especially around basement doors.",
+      "Install **door sweeps**, fix screens, and close openings around pipes and along masonry.",
+      "For nonchemical control, use **sticky traps** to determine what pests may be present.",
+      "Many can be eliminated by **vacuuming**."
+     ]
+    },
+    {
+     "h": "Chemical Control Starts in Spring"
+    },
+    {
+     "p": [
+      "In some cases, pesticide applications can greatly decrease pressure from nuisance or occasional pests.",
+      "The treatment should begin in the **spring** using a **perimeter or barrier application** of a granular or liquid insecticide.",
+      "These applications are particularly effective in preventing crawling pests from entering structures."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c08-s04-r4",
+     "src": "review",
+     "kind": "mc",
+     "q": "An effective long-term measure for controlling nuisance or occasional pests is to:",
+     "choices": [
+      "Apply residual insecticide sprays",
+      "Reduce moisture around foundations",
+      "Replace exterior lighting with LED lights"
+     ],
+     "answer": 1,
+     "ref": "p. 80, Review question 4",
+     "why": "Habitat modification is the long-term solution. The lighting advice is yellow or sodium vapor lights."
+    },
+    {
+     "id": "c08-s04-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What kind of exterior lighting does the manual recommend against nuisance pests?",
+     "choices": [
+      "Yellow or sodium vapor lights",
+      "Bright white lights",
+      "Ultraviolet lights"
+     ],
+     "answer": 0,
+     "ref": "p. 73, 'Nuisance or Occasional Pest Management Strategies'",
+     "why": "Replace exterior white lights."
+    },
+    {
+     "id": "c08-s04-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "When should perimeter treatments against nuisance pests begin?",
+     "choices": [
+      "In the spring",
+      "In the middle of winter",
+      "Only after the first snow"
+     ],
+     "answer": 0,
+     "ref": "p. 73, 'Nuisance or Occasional Pest Management Strategies'",
+     "why": "For overwintering pests the time is late summer to early fall."
+    },
+    {
+     "id": "c08-s04-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A damp basement holds cardboard boxes on the floor and many crickets. What do you recommend first?",
+     "choices": [
+      "Remove the cardboard, raise items off the floor, and reduce the humidity",
+      "Add more boxes to hide the crickets",
+      "Open the basement door at night"
+     ],
+     "answer": 0,
+     "ref": "p. 73, 'Nuisance or Occasional Pest Management Strategies'",
+     "why": "Nuisance pests prefer dark, damp areas."
+    },
+    {
+     "id": "c08-s04-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT part of habitat modification?",
+     "choices": [
+      "Adding mulch next to the foundation",
+      "Removing piles of wood",
+      "Clearing dense landscaping next to the building",
+      "Eliminating debris and boards"
+     ],
+     "answer": 0,
+     "ref": "p. 73, 'Nuisance or Occasional Pest Management Strategies'",
+     "why": "Mulch holds moisture next to the building, so it should go."
+    }
+   ]
+  },
+  {
+   "id": "c08-s05",
+   "chapter": "Chapter 8 · Overwintering Pests, Nuisance Pests, and Spider Management",
+   "title": "Nuisance pests: choosing the right formulation",
+   "pages": [
+    73,
+    74
+   ],
+   "body": [
+    {
+     "h": "Choosing a Formulation"
+    },
+    {
+     "p": [
+      "An important consideration in the control strategy for these pests is selecting the **appropriate formulation for the site** where it will be used."
+     ]
+    },
+    {
+     "h": "Granular Bait"
+    },
+    {
+     "p": [
+      "**Granular bait** insecticide formulations are effective and can provide **long-term control** for many perimeter pests, especially crawling pests, such as **crickets**, that feed on plant and animal matter.",
+      "These applications should be made to the soil as a **continuous band** around the structure.",
+      "However, their effectiveness is dependent on the presence of **water**."
+     ]
+    },
+    {
+     "h": "Liquids"
+    },
+    {
+     "p": [
+      "Applications using **liquid, non-repellent insecticides** do not last as long as granular bait but do provide **quick control**, especially when there is direct contact with the pest.",
+      "**Repellent insecticides** can also provide effective control as a perimeter treatment since they will help keep pests **away from foundations**."
+     ]
+    },
+    {
+     "h": "Microencapsulated, Polymer, and Wettable Powder"
+    },
+    {
+     "p": [
+      "Applications using **microencapsulated, polymer, and wettable powder** insecticide formulations can be used on **foundations and in basements, boiler rooms, and crawl spaces**.",
+      "These insecticides should be applied to entry points and sites where perimeter pests are suspected, such as cracks and crevices in concrete slabs and block walls."
+     ]
+    },
+    {
+     "h": "Dusts"
+    },
+    {
+     "p": [
+      "Synthetic pyrethroid insecticides, along with **dust formulations including boric acid and diatomaceous earth**, both of which are low-risk pesticides, can be applied into **cracks and crevices** of slabs, block walls, and other sites suspected of harboring these pests."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c08-s05-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How should granular bait be applied around a structure?",
+     "choices": [
+      "To the soil as a continuous band",
+      "In one pile near the door",
+      "On the foundation wall"
+     ],
+     "answer": 0,
+     "ref": "p. 74, 'Nuisance or Occasional Pest Management Strategies'",
+     "why": "Its effectiveness depends on the presence of water."
+    },
+    {
+     "id": "c08-s05-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is an advantage of liquid, non-repellent insecticides over granular bait?",
+     "choices": [
+      "They give quick control",
+      "They last longer",
+      "They need no label"
+     ],
+     "answer": 0,
+     "ref": "p. 74, 'Nuisance or Occasional Pest Management Strategies'",
+     "why": "They do not last as long as granular bait but work quickly on contact."
+    },
+    {
+     "id": "c08-s05-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What do repellent insecticides do in a perimeter treatment?",
+     "choices": [
+      "They help keep pests away from foundations",
+      "They attract pests to a trap",
+      "They fertilize the soil"
+     ],
+     "answer": 0,
+     "ref": "p. 74, 'Nuisance or Occasional Pest Management Strategies'",
+     "why": "As a perimeter treatment they provide effective control in this way."
+    },
+    {
+     "id": "c08-s05-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You want to treat cracks in a block wall with a low-risk dust. Which product fits?",
+     "choices": [
+      "Boric acid",
+      "Methoprene",
+      "A total release aerosol"
+     ],
+     "answer": 0,
+     "ref": "p. 74, 'Nuisance or Occasional Pest Management Strategies'",
+     "why": "Boric acid and diatomaceous earth are both low-risk pesticides that go into cracks and crevices."
+    },
+    {
+     "id": "c08-s05-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT a site named for microencapsulated and wettable powder formulations?",
+     "choices": [
+      "Kitchen counters",
+      "Foundations",
+      "Boiler rooms",
+      "Crawl spaces"
+     ],
+     "answer": 0,
+     "ref": "p. 74, 'Nuisance or Occasional Pest Management Strategies'",
+     "why": "They go on foundations and in basements, boiler rooms, and crawl spaces."
+    }
+   ]
+  },
+  {
+   "id": "c08-s06",
+   "chapter": "Chapter 8 · Overwintering Pests, Nuisance Pests, and Spider Management",
+   "title": "Crickets",
+   "pages": [
+    74,
+    74
+   ],
+   "body": [
+    {
+     "h": "Crickets"
+    },
+    {
+     "p": [
+      "Crickets belong to the order Orthoptera, which has various families and species, including field and camel crickets."
+     ]
+    },
+    {
+     "h": "Identification"
+    },
+    {
+     "p": [
+      "**Crickets** are generally characterized by their **large hind legs**, which allow them to jump great distances."
+     ]
+    },
+    {
+     "p": [
+      "**House crickets** are **tan to light brown** and **less than an inch** long."
+     ]
+    },
+    {
+     "p": [
+      "**Field crickets** are **dark brown to black with lighter wings**. They are generally 1/2 to over 1 inch long as adults."
+     ]
+    },
+    {
+     "p": [
+      "The **camel cricket** is **medium brown, up to 1 1/4 inch** long, and has a **humpbacked shape**, which makes it easily distinguishable from other crickets."
+     ]
+    },
+    {
+     "gallery": [
+      "p74-housecricket",
+      "p74-fieldcricket",
+      "p74-camelcricket"
+     ]
+    },
+    {
+     "h": "Biology"
+    },
+    {
+     "p": [
+      "Crickets have an **incomplete life cycle**. The nymphs are smaller versions of the adults but have no wings.",
+      "Crickets naturally occur in the landscape and prefer to hide in areas with **damp soil** or environments like mulch and vegetation or around rocks and wood.",
+      "They tend to be **nocturnal**, and **males chirp** to attract females.",
+      "Crickets commonly find their way indoors in the **fall** as the weather gets colder."
+     ]
+    },
+    {
+     "h": "Damage"
+    },
+    {
+     "p": [
+      "People may be bothered by the **sound** of a cricket chirping inside the home or garage.",
+      "Outside, they feed on plants, insect eggs and larvae, and dead insects."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p74-housecricket",
+     "title": "Figure 8.2: House crickets are tan to light brown and less than an inch long.",
+     "page": "p. 74",
+     "imgFile": "p74-housecricket.jpg"
+    },
+    {
+     "id": "p74-fieldcricket",
+     "title": "Figure 8.3: Field crickets are dark brown to black with lighter wings and generally 1/2 to more than 1 inch long as adults.",
+     "page": "p. 74",
+     "imgFile": "p74-fieldcricket.jpg"
+    },
+    {
+     "id": "p74-camelcricket",
+     "title": "Figure 8.4: Camel crickets are medium brown and up to 1 1/4 inch long with a very distinct humpbacked shape.",
+     "page": "p. 74",
+     "imgFile": "p74-camelcricket.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c08-s06-r3",
+     "src": "review",
+     "kind": "mc",
+     "q": "What species of cricket is medium brown and about 1 1/4 inches long?",
+     "choices": [
+      "Camel cricket",
+      "Field cricket",
+      "House cricket"
+     ],
+     "answer": 0,
+     "ref": "p. 80, Review question 3",
+     "why": "The camel cricket also has a humpbacked shape."
+    },
+    {
+     "id": "c08-s06-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which cricket is dark brown to black with lighter wings?",
+     "choices": [
+      "Field cricket",
+      "House cricket",
+      "Camel cricket"
+     ],
+     "answer": 0,
+     "ref": "p. 74, 'Crickets: Identification'",
+     "why": "House crickets are tan to light brown, and camel crickets are medium brown."
+    },
+    {
+     "id": "c08-s06-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why do male crickets chirp?",
+     "choices": [
+      "To attract females",
+      "To scare birds",
+      "To warn of rain"
+     ],
+     "answer": 0,
+     "ref": "p. 74, 'Crickets: Biology'",
+     "why": "Crickets tend to be nocturnal, so the sound bothers people at night."
+    },
+    {
+     "id": "c08-s06-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A client finds a brown, humpbacked insect with long hind legs in the basement. What is it?",
+     "choices": [
+      "A camel cricket",
+      "A house centipede",
+      "A field cricket"
+     ],
+     "answer": 0,
+     "ref": "p. 74, 'Crickets: Identification'",
+     "why": "The humpbacked shape makes the camel cricket easy to tell from other crickets."
+    },
+    {
+     "id": "c08-s06-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of crickets?",
+     "choices": [
+      "They have a pupa stage",
+      "They have large hind legs",
+      "They prefer damp soil and mulch",
+      "They often come indoors in the fall"
+     ],
+     "answer": 0,
+     "ref": "p. 74, 'Crickets: Biology'",
+     "why": "Crickets have an incomplete life cycle, so there is no pupa."
+    }
+   ]
+  },
+  {
+   "id": "c08-s07",
+   "chapter": "Chapter 8 · Overwintering Pests, Nuisance Pests, and Spider Management",
+   "title": "House centipedes and millipedes",
+   "pages": [
+    74,
+    75
+   ],
+   "body": [
+    {
+     "h": "House Centipedes"
+    },
+    {
+     "p": [
+      "The scientific name is Scutigera coleoptrata.",
+      "**House centipedes** are elongated, flattened arthropods with **15 pairs of legs, one pair per body segment**.",
+      "The house centipede has especially long legs and antennae, with the last pair of legs on adult females nearly twice the length of their bodies.",
+      "The body is tan with **three longitudinal dark stripes** and legs that are banded light and dark."
+     ]
+    },
+    {
+     "fig": "p75-centipede"
+    },
+    {
+     "p": [
+      "House centipedes have an incomplete metamorphosis life cycle.",
+      "Newly hatched centipedes are rarely seen and only have four pairs of legs, with the number of pairs increasing with age."
+     ]
+    },
+    {
+     "p": [
+      "House centipedes are **predators** and feed on many different arthropods, including silverfish, carpet beetle larvae, cockroaches, and spiders.",
+      "They prefer **dark, damp areas** for hiding and may be found in cement block walls, basements, floor drains, and crawl spaces or beneath concrete slabs and piles of damp cardboard.",
+      "House centipedes are common but do **not cause damage**.",
+      "Although centipedes are venomous, people are rarely bitten (although it is actually a sting), and the reaction to a bite is **minimal**.",
+      "Typically, people are disgusted by the fast, darting movement of centipedes and how they bolt out from under objects."
+     ]
+    },
+    {
+     "h": "Millipedes"
+    },
+    {
+     "p": [
+      "Millipedes belong to the class Diplopoda.",
+      "**Millipedes** vary in size, but the household invaders are usually **1 inch** long and brownish to blackish.",
+      "In moist, wooded areas in the Northeast, large species may measure up to 4 1/2 inches.",
+      "Millipedes have **two pairs of legs per segment** (except for the first and last segments), with 30 to 90 pairs of legs."
+     ]
+    },
+    {
+     "fig": "p75-millipede"
+    },
+    {
+     "p": [
+      "They should not be confused with centipedes, which have one pair of legs per segment and longer antennae.",
+      "**Centipedes are fast-moving, venomous predators, while millipedes are slow-moving scavengers.**"
+     ]
+    },
+    {
+     "p": [
+      "Millipedes also have an incomplete metamorphosis life cycle.",
+      "Millipedes need **moisture** and live, feed, and breed in moist soil and decaying leaf litter.",
+      "Females can lay 20 to 300 eggs during summer, and the young may not reach maturity until the second year.",
+      "Both the adults and young overwinter.",
+      "As a defense mechanism, millipedes secrete chemicals with a **repulsive smell** that are toxic to many arthropods and some small animals."
+     ]
+    },
+    {
+     "p": [
+      "Large populations of millipedes can develop in the landscape when moisture and temperature conditions are ideal.",
+      "In some cases, changes in weather (**drought or saturating rains**) can force large numbers of millipedes out of their harborages and into buildings.",
+      "Millipedes tend to crawl up objects and may crawl up the side of a building or under siding.",
+      "However, they are **harmless and do not survive indoors for more than a few days**."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p75-centipede",
+     "title": "Figure 8.5: House centipedes are elongated, flattened arthropods with long antennae and 15 pairs of long legs with one pair per body segment.",
+     "page": "p. 75",
+     "imgFile": "p75-centipede.jpg"
+    },
+    {
+     "id": "p75-millipede",
+     "title": "Figure 8.6: Millipedes are usually 1 inch long, brownish to blackish, with two pairs of legs per body segment (except for the first and last segments). They have a total of 30 to 90 pairs of legs.",
+     "page": "p. 75",
+     "imgFile": "p75-millipede.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c08-s07-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How many pairs of legs does a millipede have on most body segments?",
+     "choices": [
+      "Two",
+      "One",
+      "Four"
+     ],
+     "answer": 0,
+     "ref": "p. 75, 'Millipedes: Identification'",
+     "why": "Centipedes have one pair per segment."
+    },
+    {
+     "id": "c08-s07-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How many pairs of legs does an adult house centipede have?",
+     "choices": [
+      "15",
+      "30 to 90",
+      "4"
+     ],
+     "answer": 0,
+     "ref": "p. 74, 'House Centipedes: Identification'",
+     "why": "Newly hatched centipedes have only four pairs."
+    },
+    {
+     "id": "c08-s07-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which statement fits a centipede?",
+     "choices": [
+      "Fast-moving, venomous predator",
+      "Slow-moving scavenger",
+      "Plant-feeding insect with wings"
+     ],
+     "answer": 0,
+     "ref": "p. 75, 'Millipedes: Identification'",
+     "why": "Millipedes are the slow-moving scavengers."
+    },
+    {
+     "id": "c08-s07-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "After days of heavy rain, hundreds of millipedes crawl into a building. What do you tell the client?",
+     "choices": [
+      "They are harmless and will not survive indoors for more than a few days",
+      "They will breed in the walls all winter",
+      "Their bites need immediate medical attention"
+     ],
+     "answer": 0,
+     "ref": "p. 75, 'Millipedes: Damage'",
+     "why": "Drought or saturating rains can force large numbers into buildings."
+    },
+    {
+     "id": "c08-s07-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of house centipedes?",
+     "choices": [
+      "They eat holes in wood",
+      "They feed on cockroaches and spiders",
+      "They prefer dark, damp areas",
+      "Their body is tan with three dark stripes"
+     ],
+     "answer": 0,
+     "ref": "p. 74, 'House Centipedes'",
+     "why": "House centipedes are predators and do not cause damage."
+    }
+   ]
+  },
+  {
+   "id": "c08-s08",
+   "chapter": "Chapter 8 · Overwintering Pests, Nuisance Pests, and Spider Management",
+   "title": "Spiders: which ones matter",
+   "pages": [
+    76,
+    76
+   ],
+   "body": [
+    {
+     "h": "Part 2: Spiders"
+    },
+    {
+     "p": [
+      "Spiders, along with ticks, mites, and scorpions, belong to the class **Arachnida**.",
+      "They are **beneficial** animals that feed on various arthropods, including insects.",
+      "About 3,000 species of spiders are found in the United States.",
+      "Spiders rarely bite people, and **most species are harmless**.",
+      "However, some people may be allergic to a spider's bite, and bites from a few species of spiders may have serious medical implications."
+     ]
+    },
+    {
+     "p": [
+      "Two of the more medically important types in the United States are the **black widow spider** and the **brown recluse spider** and its relatives, which are **rarely encountered in Pennsylvania**.",
+      "Although **black widows are native** to Pennsylvania, **brown recluse spiders must be introduced** and cannot survive in Pennsylvania's climate unless they remain inside heated structures."
+     ]
+    },
+    {
+     "p": [
+      "Many spiders that are native to Pennsylvania will enter homes, mostly during the **autumn**.",
+      "Most cannot survive long or reproduce indoors, but a few species routinely live and reproduce inside buildings."
+     ]
+    },
+    {
+     "h": "Web Spinners and Hunters"
+    },
+    {
+     "p": [
+      "While all spiders produce silk, only about **half use webs** to capture prey.",
+      "This group is referred to as the **web-spinning spiders** and includes **cellar spiders**.",
+      "The other group is the **hunting spiders**, which includes **sac spiders and wolf spiders**.",
+      "These spiders either sit and wait to ambush their prey or actively hunt for prey."
+     ]
+    },
+    {
+     "box": "Breakout Box 8.1: Toxic and Poisonous Venoms",
+     "p": [
+      "Venoms from all spiders are toxic to their prey, but most have little to no effect on humans.",
+      "If a spider can pose a serious risk to humans with its venom, it and its bite are described as **medically significant**.",
+      "The United States is home to only two small groups of medically important spiders: the **black widows** and the **brown recluses**.",
+      "You must get **immediate medical attention** if you are bitten by either one of these spiders.",
+      "Most spiders have jaws that are too small to penetrate human skin.",
+      "However, some larger species can bite if handled roughly.",
+      "Bites from non-medically significant spiders may cause localized pain, itching, burning, or swelling that usually subsides quickly and generally do not require medical attention."
+     ]
+    },
+    {
+     "fig": "p76-widow-recluse"
+    }
+   ],
+   "figures": [
+    {
+     "id": "p76-widow-recluse",
+     "title": "Breakout Box 8.1: The black widow (left) and the brown recluse (right).",
+     "page": "p. 76",
+     "imgFile": "p76-widow-recluse.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c08-s08-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which two groups of spiders are medically important in the United States?",
+     "choices": [
+      "Black widows and brown recluses",
+      "Wolf spiders and cellar spiders",
+      "Sac spiders and house spiders"
+     ],
+     "answer": 0,
+     "ref": "p. 76, Breakout Box 8.1",
+     "why": "A bite from either one needs immediate medical attention."
+    },
+    {
+     "id": "c08-s08-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which statement about these spiders in Pennsylvania is true?",
+     "choices": [
+      "Black widows are native, but brown recluses must be introduced",
+      "Brown recluses are native, but black widows must be introduced",
+      "Neither spider can live in the United States"
+     ],
+     "answer": 0,
+     "ref": "p. 76, 'Part 2: Spiders'",
+     "why": "Brown recluses survive here only inside heated structures."
+    },
+    {
+     "id": "c08-s08-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which spider is a web-spinning spider?",
+     "choices": [
+      "Cellar spider",
+      "Wolf spider",
+      "Sac spider"
+     ],
+     "answer": 0,
+     "ref": "p. 76, 'Part 2: Spiders'",
+     "why": "Wolf and sac spiders are hunting spiders."
+    },
+    {
+     "id": "c08-s08-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A coworker is bitten by a black widow. What must happen?",
+     "choices": [
+      "Get immediate medical attention",
+      "Wait a week to see if it swells",
+      "Put a bandage on it and go on working"
+     ],
+     "answer": 0,
+     "ref": "p. 76, Breakout Box 8.1",
+     "why": "Bites of black widows and brown recluses are medically significant."
+    },
+    {
+     "id": "c08-s08-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of spiders?",
+     "choices": [
+      "All spiders catch prey in webs",
+      "All spiders produce silk",
+      "Most species are harmless",
+      "They belong to the class Arachnida"
+     ],
+     "answer": 0,
+     "ref": "p. 76, 'Part 2: Spiders'",
+     "why": "Only about half of all spiders use webs to capture prey."
+    }
+   ]
+  },
+  {
+   "id": "c08-s09",
+   "chapter": "Chapter 8 · Overwintering Pests, Nuisance Pests, and Spider Management",
+   "title": "Managing spiders",
+   "pages": [
+    76,
+    77
+   ],
+   "body": [
+    {
+     "h": "Safety First"
+    },
+    {
+     "p": [
+      "Avoid bites by wearing **gloves** when inspecting for spiders.",
+      "Be careful when reaching under stones, logs, or firewood or behind undisturbed household items such as cabinets, furniture, and boxes.",
+      "Black widows, brown recluses, and other spiders can also inhabit these undisturbed areas."
+     ]
+    },
+    {
+     "h": "Cultural and Nonchemical Control"
+    },
+    {
+     "p": [
+      "**Reducing a spider's habitat is the best control method** for them.",
+      "The client should reduce the number of potential nesting sites around the structure, such as woodpiles, lumber stacks, rock piles, brush, high weeds and grasses, and discarded items.",
+      "**Frequent cleaning and moving of stored items** in basements, storage areas, and garages will reduce the number of spiders by disturbing their habitats.",
+      "**Vacuum** spiders and their webs from behind objects, under tables, and from wall and ceiling corners."
+     ]
+    },
+    {
+     "h": "Exclusion"
+    },
+    {
+     "p": [
+      "Seal openings in exterior walls and install weather stripping and door sweeps on the bottom of doors.",
+      "**Firewood should be left outside** until it is ready to be used.",
+      "Firewood stored inside, even for short periods, will begin to warm, and overwintering spiders may crawl out from under the bark and crevices in the wood."
+     ]
+    },
+    {
+     "p": [
+      "Some spiders will collect in large numbers on buildings with **bright exterior lighting**.",
+      "The lights attract a variety of flying insects on which the spiders feed.",
+      "Spider populations can be reduced by spraying a **high-pressure water stream** onto the building and switching exterior lights from **mercury vapor to sodium vapor**."
+     ]
+    },
+    {
+     "h": "Chemical Control"
+    },
+    {
+     "p": [
+      "Unfortunately, **most insecticide sprays do little** to control or prevent spiders from entering, whether they are applied to the interior or exterior of a building.",
+      "If spiders are sprayed with an insecticide, they will eventually die.",
+      "However, removing those spiders in the ways previously mentioned, rather than by applying a pesticide, is still advisable."
+     ]
+    },
+    {
+     "p": [
+      "In the highly unlikely situation that either **black widows or brown recluse** spiders are reproducing in a structure, apply a **residual insecticide to cracks and crevices** in garages, sheds, attached outbuildings, under storage cabinets, and in attics and similar locations where these species hide."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c08-s09-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is the best control method for spiders?",
+     "choices": [
+      "Reducing their habitat",
+      "Spraying the outside of the building",
+      "Placing bait stations"
+     ],
+     "answer": 0,
+     "ref": "p. 76, 'Spider Management Strategies'",
+     "why": "Remove woodpiles, brush, and clutter, and move stored items often."
+    },
+    {
+     "id": "c08-s09-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How well do most insecticide sprays keep spiders from entering?",
+     "choices": [
+      "They do little",
+      "They stop all spiders for a year",
+      "They work only on wolf spiders"
+     ],
+     "answer": 0,
+     "ref": "p. 77, 'Spider Management Strategies'",
+     "why": "Removing spiders by hand or vacuum is advised over spraying."
+    },
+    {
+     "id": "c08-s09-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A building with bright mercury vapor lights has hundreds of spiders on its walls. What do you recommend?",
+     "choices": [
+      "Wash them off with a high-pressure water stream and switch to sodium vapor lights",
+      "Add more bright lights",
+      "Spray the walls every night"
+     ],
+     "answer": 0,
+     "ref": "p. 77, 'Spider Management Strategies'",
+     "why": "The lights attract flying insects, and the spiders feed on them."
+    },
+    {
+     "id": "c08-s09-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "When does the manual call for a residual insecticide against spiders?",
+     "choices": [
+      "When black widows or brown recluses are reproducing in a structure",
+      "Whenever one spider is seen indoors",
+      "Every autumn, as prevention"
+     ],
+     "answer": 0,
+     "ref": "p. 77, 'Spider Management Strategies'",
+     "why": "It goes into cracks and crevices in garages, sheds, attics, and similar places."
+    },
+    {
+     "id": "c08-s09-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT good advice against spiders?",
+     "choices": [
+      "Store firewood in the living room all winter",
+      "Wear gloves when inspecting",
+      "Vacuum webs from ceiling corners",
+      "Install door sweeps"
+     ],
+     "answer": 0,
+     "ref": "pp. 76-77, 'Spider Management Strategies'",
+     "why": "Overwintering spiders may crawl out when the wood warms up."
+    }
+   ]
+  },
+  {
+   "id": "c08-s10",
+   "chapter": "Chapter 8 · Overwintering Pests, Nuisance Pests, and Spider Management",
+   "title": "Long-bodied cellar spiders (daddy longlegs)",
+   "pages": [
+    77,
+    78
+   ],
+   "body": [
+    {
+     "h": "Long-Bodied Cellar Spiders"
+    },
+    {
+     "p": [
+      "The scientific name is Pholcus phalangioides.",
+      "The **long-bodied cellar spider**, commonly called **daddy longlegs**, is the most common of the Pholcidae family in the United States.",
+      "It has extremely long legs and is found in many types of buildings throughout the year.",
+      "Although these spiders can develop large populations in protected locations, they are **not known to be harmful** in any way.",
+      "This spider is commonly found in **cellars, warehouses, garages, caves**, and other dark, quiet, protected spots.",
+      "Also, both male and female spiders can be found in heated structures any time of the year."
+     ]
+    },
+    {
+     "h": "Identification"
+    },
+    {
+     "p": [
+      "The females are from 9/23 inch to 5/16 inch long and the males are 1/4 inch.",
+      "Note: the manual prints 9/23, which is probably a misprint.",
+      "These spiders have **extremely long legs**, are pale tan or yellow with a **gray mark in the center of the carapace**, and a cylindrically shaped abdomen that is about **three times as long as it is wide**.",
+      "The **carapace** is the hard plate-like structure that covers the top of a spider's cephalothorax.",
+      "The webs are an **irregular mesh** of threads."
+     ]
+    },
+    {
+     "gallery": [
+      "p77-carapace",
+      "p77-cellar"
+     ]
+    },
+    {
+     "h": "Biology"
+    },
+    {
+     "p": [
+      "These spiders take approximately **one year to mature**, and they can live for at least another 2 years.",
+      "The eggs are deposited in clusters of 25 to 60 and wrapped in a thin layer of silk.",
+      "The female holds the sac in her **chelicerae** (mouthparts of arachnids, which contain venom and are used for grasping) as she hangs upside down in her web.",
+      "These spiders will rapidly **whirl in a circle** in the web if threatened, making it difficult to see them."
+     ]
+    },
+    {
+     "h": "Damage (Medical Importance)"
+    },
+    {
+     "p": [
+      "These spiders are **not known to bite people** and are not a medically important species."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p77-carapace",
+     "title": "Figure 8.7: The carapace is a hard plate-like structure that covers the top of a spider's cephalothorax.",
+     "page": "p. 77",
+     "imgFile": "p77-carapace.jpg"
+    },
+    {
+     "id": "p77-cellar",
+     "title": "Figure 8.8: Long-bodied cellar spiders have extremely long legs, are pale tan or yellow with a gray mark in the center of the carapace, and have a cylindrically shaped abdomen about three times as long as it is wide.",
+     "page": "p. 77",
+     "imgFile": "p77-cellar.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c08-s10-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is the common name of the long-bodied cellar spider?",
+     "choices": [
+      "Daddy longlegs",
+      "Brown recluse",
+      "Yellow sac spider"
+     ],
+     "answer": 0,
+     "ref": "p. 77, 'Long-Bodied Cellar Spiders'",
+     "why": "This is also one of the state's sample exam questions."
+    },
+    {
+     "id": "c08-s10-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is a carapace?",
+     "choices": [
+      "The hard plate-like structure over the top of a spider's cephalothorax",
+      "The silk sac that holds the eggs",
+      "The fang of a spider"
+     ],
+     "answer": 0,
+     "ref": "p. 77, 'Long-Bodied Cellar Spiders: Identification'",
+     "why": "In the cellar spider it has a gray mark in the center."
+    },
+    {
+     "id": "c08-s10-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What do cellar spiders do when threatened?",
+     "choices": [
+      "They whirl rapidly in a circle in the web",
+      "They bite",
+      "They jump at the attacker"
+     ],
+     "answer": 0,
+     "ref": "p. 77, 'Long-Bodied Cellar Spiders: Biology'",
+     "why": "The whirling makes them difficult to see."
+    },
+    {
+     "id": "c08-s10-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A client is afraid of the thin spiders with very long legs in the cellar. What can you say?",
+     "choices": [
+      "They are not known to bite people or to be harmful",
+      "Their bite needs a hospital visit",
+      "They are brown recluses"
+     ],
+     "answer": 0,
+     "ref": "pp. 77-78, 'Long-Bodied Cellar Spiders'",
+     "why": "They are not a medically important species."
+    },
+    {
+     "id": "c08-s10-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of long-bodied cellar spiders?",
+     "choices": [
+      "They hunt on the ground at night without a web",
+      "They like dark, quiet, protected spots",
+      "Their web is an irregular mesh of threads",
+      "The female holds the egg sac in her chelicerae"
+     ],
+     "answer": 0,
+     "ref": "p. 77, 'Long-Bodied Cellar Spiders'",
+     "why": "Cellar spiders are web spinners. Wolf and sac spiders hunt."
+    }
+   ]
+  },
+  {
+   "id": "c08-s11",
+   "chapter": "Chapter 8 · Overwintering Pests, Nuisance Pests, and Spider Management",
+   "title": "Sac spiders",
+   "pages": [
+    78,
+    79
+   ],
+   "body": [
+    {
+     "h": "Sac Spiders"
+    },
+    {
+     "p": [
+      "Sac spiders belong to the genus Cheiracanthium.",
+      "**Sac spiders** can be found on foliage, under leaf litter, stones, and boards, on buildings, under windowsills and siding, and in the **corners of walls and ceilings** within structures.",
+      "Two species of sac spiders, commonly referred to as **yellow sac spiders**, include one that is native to much of the United States (Cheiracanthium inclusum) and an introduced species from Europe (Cheiracanthium mildei), which is found throughout much of the Northeast."
+     ]
+    },
+    {
+     "h": "Identification"
+    },
+    {
+     "p": [
+      "Both species of sac spiders are of similar size (3/16 inch to 3/8 inch) and coloration.",
+      "Sac spiders are **light yellow to cream**.",
+      "Cheiracanthium mildei has a slightly greenish tinge to its abdomen and a pale-yellow cephalothorax.",
+      "Both spiders have a slightly darker dorsal stripe running lengthwise down their abdomens.",
+      "The **front pair of legs** on the sac spiders are **longer** than the other three pairs."
+     ]
+    },
+    {
+     "fig": "p78-sac"
+    },
+    {
+     "h": "Biology"
+    },
+    {
+     "p": [
+      "Sac spiders build **retreats** (holes or tunnels) that may be found under objects outdoors or in corners of walls and ceilings indoors.",
+      "Sac spiders get their name from the **silken tubes or sacs** they build inside these retreats in which they lay their eggs and hide during the day.",
+      "The retreats may go unnoticed in homes with light, neutral-colored walls and ceilings since they are small and blend in with the background.",
+      "Prowling sac spiders are **active hunters**, searching for prey rather than capturing it in a web.",
+      "During these **nighttime** ventures, the spiders will bite when **trapped between a person's skin and sheets, clothing, shoes**, or other items."
+     ]
+    },
+    {
+     "h": "Damage (Medical Importance)"
+    },
+    {
+     "p": [
+      "Sac spiders account for a **significant number of human bites**.",
+      "Although most of these bites are initially **very painful**, they normally do not result in any serious medical conditions.",
+      "The bite usually develops redness, swelling, and intense itching.",
+      "Some individuals may exhibit systemic reactions with fever, malaise, muscle cramps, nausea, sore throat, tremors, and vision changes.",
+      "These symptoms are similar to those from a black widow bite but much less severe.",
+      "An area of dead tissue rarely occurs and is much smaller and less severe than a brown recluse bite.",
+      "Symptoms normally subside in **6 to 9 days**."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p78-sac",
+     "title": "Figure 8.9: Both species of sac spiders, Cheiracanthium inclusum (left) and Cheiracanthium mildei (right), are of similar size and coloration with a slightly darker dorsal stripe running lengthwise down the abdomen.",
+     "page": "p. 78",
+     "imgFile": "p78-sac.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c08-s11-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which common spider accounts for a significant number of human bites?",
+     "choices": [
+      "Sac spider",
+      "Long-bodied cellar spider",
+      "Brown recluse"
+     ],
+     "answer": 0,
+     "ref": "p. 78, 'Sac Spiders: Damage'",
+     "why": "The bites are painful at first but normally do not lead to serious conditions."
+    },
+    {
+     "id": "c08-s11-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How did sac spiders get their name?",
+     "choices": [
+      "From the silken sacs in which they lay eggs and hide",
+      "From the shape of their abdomen",
+      "From the bags of grain they live in"
+     ],
+     "answer": 0,
+     "ref": "p. 78, 'Sac Spiders: Biology'",
+     "why": "The silken tubes or sacs are inside their retreats."
+    },
+    {
+     "id": "c08-s11-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What color are sac spiders?",
+     "choices": [
+      "Light yellow to cream",
+      "Shiny black with a red mark",
+      "Dark brown with gray hairs"
+     ],
+     "answer": 0,
+     "ref": "p. 78, 'Sac Spiders: Identification'",
+     "why": "Their front pair of legs is longer than the other three pairs."
+    },
+    {
+     "id": "c08-s11-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Someone puts on a shoe in the morning and is bitten by a small, pale yellow spider. Which spider is it most likely?",
+     "choices": [
+      "Sac spider",
+      "Cellar spider",
+      "Black widow"
+     ],
+     "answer": 0,
+     "ref": "p. 78, 'Sac Spiders: Biology'",
+     "why": "Sac spiders bite when trapped between skin and sheets, clothing, or shoes."
+    },
+    {
+     "id": "c08-s11-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of sac spiders?",
+     "choices": [
+      "They catch prey in large webs",
+      "They hunt at night",
+      "They hide in corners of walls and ceilings",
+      "Symptoms of the bite normally subside in 6 to 9 days"
+     ],
+     "answer": 0,
+     "ref": "pp. 78-79, 'Sac Spiders'",
+     "why": "They search for prey rather than capture it in a web."
+    }
+   ]
+  },
+  {
+   "id": "c08-s12",
+   "chapter": "Chapter 8 · Overwintering Pests, Nuisance Pests, and Spider Management",
+   "title": "Wolf spiders",
+   "pages": [
+    79,
+    79
+   ],
+   "body": [
+    {
+     "h": "Wolf Spiders"
+    },
+    {
+     "p": [
+      "Wolf spiders belong to the family Lycosidae.",
+      "There are 13 genera of wolf spiders in the United States.",
+      "The genus **Hogna** contains numerous species and some of **Pennsylvania's largest wolf spiders**."
+     ]
+    },
+    {
+     "h": "Identification"
+    },
+    {
+     "p": [
+      "**Carolina wolf spider** females are 7/8 inch to 1 3/8 inch long, and the males are 11/16 inch to 13/16 inch.",
+      "The carapace is **dark brown with scattered gray hairs** that are typically not arranged in any obvious pattern.",
+      "The abdomen is similarly colored, with a somewhat darker dorsal stripe. They have **solid-colored legs**."
+     ]
+    },
+    {
+     "p": [
+      "A second species, **T. aspersa**, has females that are 11/16 inch to 1 inch long and males that are 5/8 inch to 11/16 inch.",
+      "They are similar to the Carolina wolf spider in body color but have a distinct **narrow line of yellow hairs on the carapace near the eyes**.",
+      "The legs are **banded** with a lighter brown at the joints.",
+      "Males are much lighter than females, and only their third and fourth pairs of legs are banded with a lighter color."
+     ]
+    },
+    {
+     "fig": "p79-wolf"
+    },
+    {
+     "h": "Biology"
+    },
+    {
+     "p": [
+      "Both of these spiders are found in similar habitats and have similar habits.",
+      "Hogna spiders build retreats in the soil, under and between boards, stones, and firewood, under siding, and in similar protected areas.",
+      "These are **hunting spiders** that only come out at **night** to look for prey."
+     ]
+    },
+    {
+     "p": [
+      "Mating occurs in the autumn, and **males die before the onset of winter**.",
+      "The fertilized females overwinter in protected locations, including buildings, and produce egg cocoons the following May or June.",
+      "The **spiderlings** (immature stage) hatch in June or July and will reach half of their full size by the following winter.",
+      "They, too, will overwinter in protected sites and complete their development the following spring and summer.",
+      "The females may live for several years after they reach maturity.",
+      "It is common for females to **carry their spiderlings on their backs** in the summer."
+     ]
+    },
+    {
+     "h": "Damage (Medical Importance)"
+    },
+    {
+     "p": [
+      "Wolf spiders will bite if **handled or trapped next to the skin**.",
+      "However, their venom is **not very harmful** to humans.",
+      "Typical reactions include initial pain and redness, which subsides with time.",
+      "No serious medical consequences of these bites have been noted."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p79-wolf",
+     "title": "Figure 8.10: Wolf spiders are large with a dark brown carapace that has scattered gray hairs and a similarly colored abdomen with a somewhat darker dorsal stripe.",
+     "page": "p. 79",
+     "imgFile": "p79-wolf.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c08-s12-r1",
+     "src": "review",
+     "kind": "mc",
+     "q": "Which of the following is one of the largest spiders encountered in Pennsylvania?",
+     "choices": [
+      "Long-bodied cellar spider",
+      "Sac spider",
+      "Wolf spider"
+     ],
+     "answer": 2,
+     "ref": "p. 80, Review question 1",
+     "why": "Carolina wolf spider females reach 1 3/8 inches."
+    },
+    {
+     "id": "c08-s12-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How does a female wolf spider care for her young in the summer?",
+     "choices": [
+      "She carries the spiderlings on her back",
+      "She leaves them in a web",
+      "She feeds them in a nest of leaves"
+     ],
+     "answer": 0,
+     "ref": "p. 79, 'Wolf Spiders: Biology'",
+     "why": "The spiderlings hatch in June or July."
+    },
+    {
+     "id": "c08-s12-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "When do wolf spiders look for prey?",
+     "choices": [
+      "At night",
+      "At noon",
+      "Only at dawn"
+     ],
+     "answer": 0,
+     "ref": "p. 79, 'Wolf Spiders: Biology'",
+     "why": "They are hunting spiders that hide in retreats during the day."
+    },
+    {
+     "id": "c08-s12-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A client finds a large, dark brown, hairy spider under stored firewood and asks if its bite is deadly. What do you answer?",
+     "choices": [
+      "It is likely a wolf spider, and its venom is not very harmful to humans",
+      "It is a brown recluse and needs a hospital visit",
+      "It is a cellar spider and cannot bite"
+     ],
+     "answer": 0,
+     "ref": "p. 79, 'Wolf Spiders'",
+     "why": "No serious medical consequences of wolf spider bites have been noted."
+    },
+    {
+     "id": "c08-s12-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of wolf spiders?",
+     "choices": [
+      "They spin webs to catch their prey",
+      "They build retreats under stones and boards",
+      "Males die before winter",
+      "They bite if trapped next to the skin"
+     ],
+     "answer": 0,
+     "ref": "p. 79, 'Wolf Spiders'",
+     "why": "Wolf spiders belong to the hunting spiders."
+    }
+   ]
+  }
+ ]
+}

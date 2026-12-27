@@ -1,0 +1,1145 @@
+{
+ "chapter": 7,
+ "pages": [
+  63,
+  69
+ ],
+ "sections": [
+  {
+   "id": "c07-s01",
+   "chapter": "Chapter 7 · Fly Management",
+   "title": "Chapter goals, and what flies have in common",
+   "pages": [
+    63,
+    64
+   ],
+   "body": [
+    {
+     "box": "Key Terms",
+     "p": [
+      "You should be able to discuss each term after studying this chapter."
+     ],
+     "list": [
+      "Filth flies",
+      "Maggot"
+     ]
+    },
+    {
+     "box": "Learning Objectives",
+     "p": [
+      "After studying this chapter, you should be able to:"
+     ],
+     "ol": [
+      "Describe the appearance, behavior, biology, and damage of bottle and blow flies, fruit or vinegar flies, and house flies.",
+      "Discuss how common species of pest flies are managed."
+     ]
+    },
+    {
+     "h": "Flies"
+    },
+    {
+     "p": [
+      "Flies are the most common insects that only have **one pair of wings**.",
+      "They undergo **complete metamorphosis** and the larvae of many pest fly species are **maggots** (worm-like larvae that lack definite heads, eyes, antennae, or legs).",
+      "Flies can be generally grouped as **biting flies**, such as horse and deer flies, or **nonbiting flies**, such as fruit or vinegar flies and house flies.",
+      "Although the biting flies are a nuisance, they are very difficult to control and will not be discussed."
+     ]
+    },
+    {
+     "h": "Filth Flies"
+    },
+    {
+     "p": [
+      "The most destructive nonbiting pest flies are the **filth flies**, which are named for their tendency to feed and breed on filthy, decomposing materials like dung, garbage, or dead animals.",
+      "They carry bacteria and other disease-causing organisms on their bodies and can easily contaminate food or food areas.",
+      "Filth flies can be divided into two groups: large filth flies and small filth flies."
+     ]
+    },
+    {
+     "p": [
+      "**Large filth flies** include **bottle and blow flies, flesh flies, and house flies**. They are all similar in body shape and typically around **1/4 inch** long or larger."
+     ]
+    },
+    {
+     "p": [
+      "**Small filth flies** include **fruit or vinegar flies, moth or drain flies, phorid flies, and fungus gnats**, and they tend to be around **1/8 inch** long or smaller.",
+      "The fruit or vinegar flies are attracted to rotting fruits and vegetables or beer and wine.",
+      "Moth or drain flies, phorid flies, and fungus gnats typically feed on decaying organic matter and require damp environments."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c07-s01-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How many pairs of wings do flies have?",
+     "choices": [
+      "One",
+      "Two",
+      "None"
+     ],
+     "answer": 0,
+     "ref": "p. 64, 'Fly Management'",
+     "why": "Flies are the most common insects that have only one pair of wings."
+    },
+    {
+     "id": "c07-s01-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is a maggot?",
+     "choices": [
+      "A worm-like fly larva without a definite head, eyes, antennae, or legs",
+      "An adult fly without wings",
+      "The egg of a beetle"
+     ],
+     "answer": 0,
+     "ref": "p. 64, 'Fly Management'",
+     "why": "The larvae of many pest fly species are maggots."
+    },
+    {
+     "id": "c07-s01-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which of these is a small filth fly?",
+     "choices": [
+      "Fungus gnat",
+      "House fly",
+      "Bottle fly"
+     ],
+     "answer": 0,
+     "ref": "p. 64, 'Fly Management'",
+     "why": "Small filth flies also include fruit flies, moth or drain flies, and phorid flies."
+    },
+    {
+     "id": "c07-s01-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "How did filth flies get their name?",
+     "choices": [
+      "They feed and breed on filthy, decomposing materials",
+      "They are covered with dirt after hatching",
+      "They live only in dirty clothes"
+     ],
+     "answer": 0,
+     "ref": "p. 64, 'Fly Management'",
+     "why": "They use dung, garbage, or dead animals."
+    },
+    {
+     "id": "c07-s01-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A bar has tiny flies around the beer taps and old fruit. Which group fits?",
+     "choices": [
+      "Fruit or vinegar flies",
+      "Flesh flies",
+      "Horse flies"
+     ],
+     "answer": 0,
+     "ref": "p. 64, 'Fly Management'",
+     "why": "Fruit or vinegar flies are attracted to rotting fruits and vegetables or beer and wine."
+    }
+   ]
+  },
+  {
+   "id": "c07-s02",
+   "chapter": "Chapter 7 · Fly Management",
+   "title": "General fly management and diagnosing a fly problem",
+   "pages": [
+    64,
+    64
+   ],
+   "body": [
+    {
+     "box": "General Fly Management",
+     "p": [
+      "The four principles of fly management, listed in **order of importance and lasting effectiveness**, are:"
+     ],
+     "ol": [
+      "Sanitation",
+      "Exclusion",
+      "Nonchemical measures",
+      "Chemical methods"
+     ]
+    },
+    {
+     "h": "Diagnosing a Fly Problem"
+    },
+    {
+     "p": [
+      "Flies may be difficult to eliminate because they breed in **unsanitary conditions** and larval **breeding areas may be hard to find**.",
+      "When diagnosing a fly problem, a good starting point is to **identify the species**.",
+      "This information will provide clues about where to start looking for breeding sites and areas to inspect.",
+      "Since many pest species depend on unsanitary conditions, take a step back and evaluate the site, conditions, and possible scenarios."
+     ]
+    },
+    {
+     "p": [
+      "For example, **large numbers of flies outdoors, with only a few inside**, suggest an **outdoor breeding area** and the need to exclude flies from the structure."
+     ]
+    },
+    {
+     "p": [
+      "**Large populations in a structure** will point to an unsanitary condition, moisture problem, sewage pipe break, or a dead animal."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c07-s02-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which principle of fly management is the most important?",
+     "choices": [
+      "Sanitation",
+      "Chemical methods",
+      "Exclusion"
+     ],
+     "answer": 0,
+     "ref": "p. 64, 'General Fly Management'",
+     "why": "The order is sanitation, exclusion, nonchemical measures, and then chemical methods."
+    },
+    {
+     "id": "c07-s02-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is a good starting point when you diagnose a fly problem?",
+     "choices": [
+      "Identify the species",
+      "Fog the building",
+      "Hang flypaper in every room"
+     ],
+     "answer": 0,
+     "ref": "p. 64, 'Fly Management'",
+     "why": "The species gives clues about the breeding site."
+    },
+    {
+     "id": "c07-s02-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Hundreds of flies are outside a building, but only a few are inside. What does this suggest?",
+     "choices": [
+      "An outdoor breeding area and the need to exclude flies",
+      "A broken sewage pipe inside the building",
+      "A dead animal in a wall"
+     ],
+     "answer": 0,
+     "ref": "p. 64, 'Fly Management'",
+     "why": "Large populations inside would point to a problem inside the structure."
+    },
+    {
+     "id": "c07-s02-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A large number of flies is found inside a structure. Which cause does the manual name?",
+     "choices": [
+      "A sewage pipe break",
+      "A new coat of paint",
+      "Too much daylight"
+     ],
+     "answer": 0,
+     "ref": "p. 64, 'Fly Management'",
+     "why": "Other causes are an unsanitary condition, a moisture problem, or a dead animal."
+    },
+    {
+     "id": "c07-s02-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT one of the four principles of fly management?",
+     "choices": [
+      "Relocation",
+      "Sanitation",
+      "Exclusion",
+      "Nonchemical measures"
+     ],
+     "answer": 0,
+     "ref": "p. 64, 'General Fly Management'",
+     "why": "The remaining principle is chemical methods, which comes last."
+    }
+   ]
+  },
+  {
+   "id": "c07-s03",
+   "chapter": "Chapter 7 · Fly Management",
+   "title": "Bottle and blow flies: identification, biology, damage",
+   "pages": [
+    65,
+    65
+   ],
+   "body": [
+    {
+     "h": "Part 1: Bottle and Blow Flies"
+    },
+    {
+     "p": [
+      "Bottle and blow flies belong to the family Calliphoridae."
+     ]
+    },
+    {
+     "h": "Identification"
+    },
+    {
+     "p": [
+      "**Bottle and blow flies** have a large variety of species.",
+      "Adults are up to 5/8 inch long and usually a **bright metallic green, blue, or bronze**, but they may be black.",
+      "Mature larvae are 3/8 to 7/8 inch long, creamy white, and tapered at the head end with a visible **black mouth hook**.",
+      "These flies may appear **suddenly and in large numbers**."
+     ]
+    },
+    {
+     "fig": "p64-bottle"
+    },
+    {
+     "h": "Biology"
+    },
+    {
+     "p": [
+      "Adult female flies of most species lay batches of dozens to hundreds of eggs in suitable larval food materials, such as **animal carcasses, excrement, and sewage**.",
+      "They will feed on decaying plant matter, such as rotting lawn clippings, when meat is not available.",
+      "Under the best conditions, larvae hatch within hours, feed on the food source, then burrow into it.",
+      "They pupate beneath the food source or just below the soil surface, often emerging in huge numbers at once."
+     ]
+    },
+    {
+     "h": "Damage"
+    },
+    {
+     "p": [
+      "Bottle and blow flies are **large filth flies**.",
+      "They have mouthparts adapted for **sponging up liquids**, so they feed on solid food by **regurgitating saliva** on it.",
+      "The saliva liquifies the solid material, which is then sponged up with the **proboscis** (an elongated tube used by some insects to feed).",
+      "These flies are attracted to feces and are usually the **first to appear on carcasses**, so they are significant vectors of illness, carrying up to **100 disease organisms**.",
+      "These flies are a nuisance pest to people outside and will go indoors when warmth or odors attract them.",
+      "Bottle and blow flies can be a major sanitation issue indoors, particularly in restaurants."
+     ]
+    },
+    {
+     "p": [
+      "Bottle flies are also a major species responsible for **myiasis**, or fly larvae infestation of tissues or cavities.",
+      "Ironically, one species of green bottle fly is used for maggot therapy in medical wound healing, where sterile maggots are introduced into a nonhealing wound.",
+      "The maggots feed only on dead tissue and bacteria, leaving living tissues intact and reducing infection quickly."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p64-bottle",
+     "title": "Figure 7.1: Bottle and blow flies are usually bright metallic green (left), blue, or bronze (right).",
+     "page": "p. 64",
+     "imgFile": "p64-bottle.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c07-s03-r1",
+     "src": "review",
+     "kind": "mc",
+     "q": "What filth fly is bright metallic green, blue, or bronze and can suddenly appear in large numbers?",
+     "choices": [
+      "Bottle fly",
+      "Cluster fly",
+      "Red-eyed fruit fly"
+     ],
+     "answer": 0,
+     "ref": "p. 69, Review question 1",
+     "why": "The bright metallic color is the mark of bottle and blow flies."
+    },
+    {
+     "id": "c07-s03-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Where do bottle and blow flies mostly lay their eggs?",
+     "choices": [
+      "On animal carcasses, excrement, and sewage",
+      "On clean fabric",
+      "In stored flour"
+     ],
+     "answer": 0,
+     "ref": "p. 65, 'Bottle and Blow Flies: Biology'",
+     "why": "When meat is not available, decaying plant matter such as rotting lawn clippings will do."
+    },
+    {
+     "id": "c07-s03-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How do bottle flies eat solid food?",
+     "choices": [
+      "They regurgitate saliva on it and sponge up the liquid",
+      "They bite off small pieces",
+      "They pierce it and suck out the juice"
+     ],
+     "answer": 0,
+     "ref": "p. 65, 'Bottle and Blow Flies: Damage'",
+     "why": "Their sponging mouthparts can take up only liquids."
+    },
+    {
+     "id": "c07-s03-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is myiasis?",
+     "choices": [
+      "An infestation of tissues or cavities by fly larvae",
+      "An allergic reaction to fly bites",
+      "A disease of fruit"
+     ],
+     "answer": 0,
+     "ref": "p. 65, 'Bottle and Blow Flies: Damage'",
+     "why": "Bottle flies are a major species responsible for it."
+    },
+    {
+     "id": "c07-s03-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Shiny green flies appear in an attic overnight in large numbers. What should you suspect?",
+     "choices": [
+      "A dead animal in or near the structure",
+      "A spilled bag of sugar",
+      "A leaking gas pipe"
+     ],
+     "answer": 0,
+     "ref": "p. 65, 'Bottle and Blow Flies: Management Strategies'",
+     "why": "Bottle flies breed on carcasses and often emerge in huge numbers at once."
+    }
+   ]
+  },
+  {
+   "id": "c07-s04",
+   "chapter": "Chapter 7 · Fly Management",
+   "title": "Bottle and blow flies: management",
+   "pages": [
+    65,
+    66
+   ],
+   "body": [
+    {
+     "h": "Sanitation"
+    },
+    {
+     "p": [
+      "Identify the species and breeding area.",
+      "Look for adult flies resting on surfaces to narrow down the breeding site.",
+      "Remove whatever substance is being used and improve sanitation around the infested area.",
+      "Indoors, focus on **garbage-handling areas and compactor rooms**.",
+      "Clean and inspect waste receptacles frequently.",
+      "Consider whether an **animal has died** within or near the structure, especially if flies are noticed around a chimney, attic windows, or doors."
+     ]
+    },
+    {
+     "h": "Exclusion"
+    },
+    {
+     "p": [
+      "Exclusion is a good management approach for bottle and blow flies.",
+      "Well-fitting doors and windows, screens in good condition, and **air curtains** are very effective at excluding flies, and they are especially important in food service establishments."
+     ]
+    },
+    {
+     "h": "Nonchemical Measures"
+    },
+    {
+     "p": [
+      "The use of **ultraviolet (UV) lights** is an effective control method for flies.",
+      "Commercial UV light traps for flies should be installed in kitchens at the correct height (about **5 to 6 feet** high) and serviced regularly.",
+      "Most have sticky traps to capture flies lured in by the light.",
+      "**Bug zappers should not be used indoors** because they vaporize the bodies of insects, scattering body parts and disease organisms."
+     ]
+    },
+    {
+     "fig": "p65-lighttrap"
+    },
+    {
+     "p": [
+      "Old-fashioned **sticky traps (flypaper)** are useful and inexpensive.",
+      "Sticky traps can also be used to monitor changes in fly populations.",
+      "**Container traps** baited with food attractants for flies are also available.",
+      "Outdoors, these can capture and destroy thousands of flies, but they may also attract flies in a greater area.",
+      "**Avoid using rodenticides within buildings** since thousands of flies can breed on the carcasses of dead rodents."
+     ]
+    },
+    {
+     "h": "Chemical Control"
+    },
+    {
+     "p": [
+      "Insecticides can be applied to interior spaces as contact aerosols, fogs, or ultralow-volume (ULV) treatments to **knock down** a large population of bottle or blow flies.",
+      "**Residual or microencapsulated** insecticide formulations can be applied to surfaces where flies rest **outdoors**."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p65-lighttrap",
+     "title": "Figure 7.2: Light traps that use ultraviolet light are effective in kitchens when installed at a height of 5 to 6 feet. They must be serviced regularly.",
+     "page": "p. 65",
+     "imgFile": "p65-lighttrap.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c07-s04-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "At what height should UV light traps be installed in a kitchen?",
+     "choices": [
+      "About 5 to 6 feet",
+      "About 1 foot",
+      "At least 10 feet"
+     ],
+     "answer": 0,
+     "ref": "p. 65, 'Bottle and Blow Flies: Management Strategies'",
+     "why": "They must also be serviced regularly."
+    },
+    {
+     "id": "c07-s04-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why should bug zappers not be used indoors?",
+     "choices": [
+      "They scatter body parts and disease organisms",
+      "They attract mice",
+      "They are too bright for customers"
+     ],
+     "answer": 0,
+     "ref": "p. 65, 'Bottle and Blow Flies: Management Strategies'",
+     "why": "Zappers vaporize the insects. Light traps with sticky surfaces keep them in one place."
+    },
+    {
+     "id": "c07-s04-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You used a rodenticide inside a building, and weeks later it is full of bottle flies. Why?",
+     "choices": [
+      "The flies bred on the carcasses of dead rodents",
+      "The flies ate the rodenticide",
+      "The rodenticide attracts flies by its color"
+     ],
+     "answer": 0,
+     "ref": "p. 66, 'Bottle and Blow Flies: Management Strategies'",
+     "why": "This is why the manual says to avoid rodenticides within buildings."
+    },
+    {
+     "id": "c07-s04-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is a drawback of outdoor container traps?",
+     "choices": [
+      "They may attract flies from a greater area",
+      "They work only in winter",
+      "They catch only one fly at a time"
+     ],
+     "answer": 0,
+     "ref": "pp. 65-66, 'Bottle and Blow Flies: Management Strategies'",
+     "why": "They can destroy thousands of flies, but the bait also draws more in."
+    },
+    {
+     "id": "c07-s04-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT an exclusion measure for flies?",
+     "choices": [
+      "A ULV treatment",
+      "Screens in good condition",
+      "Air curtains",
+      "Well-fitting doors and windows"
+     ],
+     "answer": 0,
+     "ref": "p. 65, 'Bottle and Blow Flies: Management Strategies'",
+     "why": "ULV treatments are chemical control. Exclusion keeps flies out."
+    }
+   ]
+  },
+  {
+   "id": "c07-s05",
+   "chapter": "Chapter 7 · Fly Management",
+   "title": "Fruit or vinegar flies: red-eyed and dark-eyed",
+   "pages": [
+    66,
+    66
+   ],
+   "body": [
+    {
+     "h": "Part 2: Fruit or Vinegar Flies"
+    },
+    {
+     "p": [
+      "Fruit or vinegar flies belong to the genus Drosophila."
+     ]
+    },
+    {
+     "h": "Identification"
+    },
+    {
+     "p": [
+      "This family of flies is typically called **fruit flies**, but technically, they are **vinegar flies**.",
+      "Because this name is so commonly used, they will be referred to as fruit flies in this chapter.",
+      "Adult fruit flies are **slow-flying, 1/8 inch** long, and cream or yellow to dull medium brown.",
+      "Some commonly encountered species of fruit flies have **red or orange eyes**.",
+      "Another group of fruit fly species, the **dark-eyed** fruit flies, are slightly larger with dark brown eyes and a darker, heavier body.",
+      "Larvae of both types of fruit flies are tiny cream-colored maggots that can be as long as 1/4 to 3/8 inch with no eyes or legs.",
+      "Pupae are about the size of the adults and are light tan."
+     ]
+    },
+    {
+     "gallery": [
+      "p66-redeyed",
+      "p66-darkeyed"
+     ]
+    },
+    {
+     "h": "Biology"
+    },
+    {
+     "p": [
+      "Fruit flies, or vinegar flies, get their name because of their strong attraction to **over-ripened fruits and vegetables**.",
+      "They lay their eggs on the surface of their food source, where they hatch quickly.",
+      "The larvae feed on the food source, which is based on the type of fruit fly."
+     ]
+    },
+    {
+     "p": [
+      "The **red-eyed** species will lay its eggs on **fermenting or rotting fruits, vegetables, and other foods**, as well as in wet mops, garbage cans and recycling bins, food containers, and any fermenting substance.",
+      "The larvae of this species feed on the **yeast** created by fermentation.",
+      "Within 5 days, they are ready to pupate but will typically move away from the food source."
+     ]
+    },
+    {
+     "p": [
+      "The **dark-eyed** fruit fly prefers **wet sites with decaying organic matter**.",
+      "This includes locations such as inside **drains**, cracks, and crevices around food service areas, under damaged floor tiles, and other areas where **bacterial slime** develops.",
+      "Larvae develop in the slime found in these sites, where they feed on **bacteria**.",
+      "When the larva is ready to pupate, it leaves the food source for a drier location.",
+      "Both the red-eyed and dark-eyed types of fruit flies reproduce very quickly."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p66-redeyed",
+     "title": "Figure 7.3: Some commonly encountered fruit flies have red or orange eyes.",
+     "page": "p. 66",
+     "imgFile": "p66-redeyed.jpg"
+    },
+    {
+     "id": "p66-darkeyed",
+     "title": "Figure 7.4: Other fruit fly species are slightly larger with dark brown eyes and a darker, heavier body.",
+     "page": "p. 66",
+     "imgFile": "p66-darkeyed.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c07-s05-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What do the larvae of red-eyed fruit flies feed on?",
+     "choices": [
+      "Yeast created by fermentation",
+      "Bacteria in slime",
+      "Blood"
+     ],
+     "answer": 0,
+     "ref": "p. 69, Putting It Together question 2, and p. 66, 'Fruit or Vinegar Flies: Biology'",
+     "why": "They are laid on fermenting or rotting fruits, vegetables, and other fermenting substances."
+    },
+    {
+     "id": "c07-s05-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What do the larvae of dark-eyed fruit flies feed on?",
+     "choices": [
+      "Bacteria in the slime of wet sites such as drains",
+      "Yeast in rotting fruit",
+      "Dry flour"
+     ],
+     "answer": 0,
+     "ref": "p. 69, Putting It Together question 2, and p. 66, 'Fruit or Vinegar Flies: Biology'",
+     "why": "Dark-eyed fruit flies prefer drains, cracks and crevices, and damaged floor tiles with bacterial slime."
+    },
+    {
+     "id": "c07-s05-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is the technically correct name of fruit flies?",
+     "choices": [
+      "Vinegar flies",
+      "Drain flies",
+      "Fungus gnats"
+     ],
+     "answer": 0,
+     "ref": "p. 66, 'Fruit or Vinegar Flies: Identification'",
+     "why": "The name fruit fly is simply more common."
+    },
+    {
+     "id": "c07-s05-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A restaurant has no fruit lying around, but small flies with dark eyes sit near a floor drain. What is the likely breeding place?",
+     "choices": [
+      "Slime inside the drain or under damaged floor tiles",
+      "A wool carpet",
+      "A dry storage shelf"
+     ],
+     "answer": 0,
+     "ref": "p. 66, 'Fruit or Vinegar Flies: Biology'",
+     "why": "Dark-eyed fruit flies breed where bacterial slime develops."
+    },
+    {
+     "id": "c07-s05-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of dark-eyed fruit flies?",
+     "choices": [
+      "They are smaller and lighter than the red-eyed ones",
+      "They have dark brown eyes",
+      "They have a darker, heavier body",
+      "They reproduce very quickly"
+     ],
+     "answer": 0,
+     "ref": "p. 66, 'Fruit or Vinegar Flies: Identification'",
+     "why": "They are slightly larger than the red-eyed fruit flies."
+    }
+   ]
+  },
+  {
+   "id": "c07-s06",
+   "chapter": "Chapter 7 · Fly Management",
+   "title": "Fruit flies: damage and management",
+   "pages": [
+    66,
+    67
+   ],
+   "body": [
+    {
+     "h": "Damage"
+    },
+    {
+     "p": [
+      "The **red-eyed** fruit flies are common pests in restaurants, bars, homes, composting areas, and recycling areas or containers, and they can be found outdoors.",
+      "They are a nuisance but also indicate an issue with **rotting or decaying foods or liquids**, such as wine and beer."
+     ]
+    },
+    {
+     "p": [
+      "On the other hand, the **dark-eyed** fruit flies are a frequent pest of restaurants, bars, and catering halls and indicate a **lack of sanitation** near food-handling areas, particularly **beverage taps or bathrooms**.",
+      "They will land on walls and other vertical surfaces close to breeding sites, where they may defecate, leaving **small black spots** that make the site unpleasant for clients."
+     ]
+    },
+    {
+     "h": "Sanitation"
+    },
+    {
+     "p": [
+      "**Identification of the type of fruit fly** is critical to locating the breeding source.",
+      "The **most effective control measure** for fruit flies is to **eliminate conditions that permit fly breeding** by cleaning and recommending changes in sanitation practices, recycling procedures, or food-handling methods to reduce breeding sites."
+     ]
+    },
+    {
+     "h": "Nonchemical Measures"
+    },
+    {
+     "p": [
+      "Fill in cracks and crevices that collect grime and moisture.",
+      "Maintain **drains**, especially beneath beer and soda taps and other areas that remain wet.",
+      "Also, adult fruit flies can sometimes be caught using commercial or homemade **baited fruit fly traps**."
+     ]
+    },
+    {
+     "h": "Chemical Control"
+    },
+    {
+     "p": [
+      "Using **enzymatic and microbial products**, which are **not pesticides**, to remove drain scum is useful to control dark-eyed fruit flies.",
+      "These products are applied to drains as a **foam** and can be used on floors and hard-to-reach places where flies breed.",
+      "**Aerosols or ULV (ultralow volume) sprays** can eliminate some adults but will only provide **temporary relief** and will not offer long-term control.",
+      "Recognize that the key to long-term control of these pests is correcting **sanitation and structural issues** and then maintaining those levels."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c07-s06-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is the most effective control measure for fruit flies?",
+     "choices": [
+      "Eliminating the conditions that let them breed",
+      "A weekly aerosol spray",
+      "Bug zappers"
+     ],
+     "answer": 0,
+     "ref": "p. 66, 'Fruit or Vinegar Flies: Management Strategies'",
+     "why": "Sprays give only temporary relief."
+    },
+    {
+     "id": "c07-s06-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why must you identify the type of fruit fly?",
+     "choices": [
+      "It is critical to locating the breeding source",
+      "The label asks for the species name",
+      "Only one type can be controlled"
+     ],
+     "answer": 0,
+     "ref": "p. 66, 'Fruit or Vinegar Flies: Management Strategies'",
+     "why": "Red-eyed flies point to fermenting food. Dark-eyed flies point to drains and slime."
+    },
+    {
+     "id": "c07-s06-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What are enzymatic and microbial products used for?",
+     "choices": [
+      "Removing drain scum where dark-eyed fruit flies breed",
+      "Killing adult flies in the air",
+      "Repelling flies from doors"
+     ],
+     "answer": 0,
+     "ref": "p. 67, 'Fruit or Vinegar Flies: Management Strategies'",
+     "why": "They are applied to drains as a foam and are not pesticides."
+    },
+    {
+     "id": "c07-s06-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A bar owner sprays an aerosol every night, but the fruit flies always come back. What do you explain?",
+     "choices": [
+      "Sprays kill some adults, but the breeding sites must be cleaned",
+      "The spray must be used twice a night",
+      "The flies are resistant to all control"
+     ],
+     "answer": 0,
+     "ref": "p. 67, 'Fruit or Vinegar Flies: Management Strategies'",
+     "why": "Long-term control comes from correcting sanitation and structural issues."
+    },
+    {
+     "id": "c07-s06-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT a sign or place of dark-eyed fruit flies named in the manual?",
+     "choices": [
+      "Holes chewed in wood",
+      "Small black spots on walls",
+      "Beverage taps",
+      "Bathrooms"
+     ],
+     "answer": 0,
+     "ref": "p. 66, 'Fruit or Vinegar Flies: Damage'",
+     "why": "The black spots are droppings left near the breeding site."
+    }
+   ]
+  },
+  {
+   "id": "c07-s07",
+   "chapter": "Chapter 7 · Fly Management",
+   "title": "House flies: identification, biology, damage",
+   "pages": [
+    67,
+    67
+   ],
+   "body": [
+    {
+     "h": "Part 3: House Flies"
+    },
+    {
+     "p": [
+      "The house fly's scientific name is Musca domestica."
+     ]
+    },
+    {
+     "h": "Identification"
+    },
+    {
+     "p": [
+      "**House flies** are the **most common fly** and can be easily identified by the **four dark, longitudinal stripes** on top of the thorax or middle body region.",
+      "They vary in length from 1/8 to 1/4 of an inch."
+     ]
+    },
+    {
+     "fig": "p67-housefly"
+    },
+    {
+     "h": "Biology"
+    },
+    {
+     "p": [
+      "House flies typically have a short lifespan but a **high reproductive rate**, which can lead to large populations.",
+      "The eggs are deposited in **decaying matter** such as grass clippings, garbage, and human and animal excrement.",
+      "**Horse manure is the preferred material** used for breeding."
+     ]
+    },
+    {
+     "p": [
+      "About **100 to 150 eggs** are deposited by each female on an appropriate food source.",
+      "Eggs may hatch in 7 1/2 hours when temperatures are high (about 99 degrees Fahrenheit), or up to 2 days if the temperature is only 59 degrees Fahrenheit.",
+      "Eggs hatch into maggots with bodies that are pointed at the front end and gradually widen at the rear.",
+      "The maggots feed on material from the site where the eggs were laid.",
+      "This species goes through **three larval molts**.",
+      "Mature larvae stop feeding and burrow for protection in drier surrounding areas, where they pupate.",
+      "The **pupa** is a chestnut brown, oval protective covering in which the larva changes into an adult house fly.",
+      "Adults mate within 1 to 2 days after emerging from their pupal cases."
+     ]
+    },
+    {
+     "p": [
+      "The life cycle from egg to adult may take as little as **1 week** but normally requires **3 weeks** for completion.",
+      "House flies usually live about 2 1/2 weeks during the summer, but they can survive up to 3 months at lower temperatures.",
+      "Some overwinter outdoors in protected locations or crevices in buildings.",
+      "Flies normally stay within **1/2 to 2 miles** of where their eggs were laid but have been known to travel as far as 20 miles to find food and breeding sites."
+     ]
+    },
+    {
+     "p": [
+      "Similarly to the bottle and blow flies, house flies feed on solid food by **regurgitating saliva** to liquefy it before sponging it up with their mouthparts.",
+      "They require water since they are continually salivating and voiding liquids.",
+      "Small spots, called **fly specks**, as seen on many surfaces visited by house flies, are their excreted wastes."
+     ]
+    },
+    {
+     "h": "Damage"
+    },
+    {
+     "p": [
+      "House flies are strongly suspected of transmitting at least **65 diseases** to humans, including **dysentery, cholera, tularemia, and tuberculosis**.",
+      "Flies regurgitate and excrete wherever they rest and thereby automatically transmit disease organisms.",
+      "They are also an annoying nuisance pest."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p67-housefly",
+     "title": "Figure 7.5: House flies are easily identified by their gray body with four dark, longitudinal stripes on their thorax.",
+     "page": "p. 67",
+     "imgFile": "p67-housefly.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c07-s07-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How do you recognize a house fly?",
+     "choices": [
+      "Four dark, longitudinal stripes on the thorax",
+      "A bright metallic green body",
+      "Red eyes and a yellow body"
+     ],
+     "answer": 0,
+     "ref": "p. 67, 'House Flies: Identification'",
+     "why": "The body is gray with four dark stripes on the thorax."
+    },
+    {
+     "id": "c07-s07-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is the house fly's preferred breeding material?",
+     "choices": [
+      "Horse manure",
+      "Fresh fruit",
+      "Dry sawdust"
+     ],
+     "answer": 0,
+     "ref": "p. 67, 'House Flies: Biology'",
+     "why": "They also use grass clippings, garbage, and human and animal excrement."
+    },
+    {
+     "id": "c07-s07-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "How long does the house fly's life cycle normally take from egg to adult?",
+     "choices": [
+      "3 weeks",
+      "1 day",
+      "6 months"
+     ],
+     "answer": 0,
+     "ref": "p. 67, 'House Flies: Biology'",
+     "why": "It can take as little as 1 week in good conditions."
+    },
+    {
+     "id": "c07-s07-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Small dark spots cover the light fixtures in a barn office. What are they likely to be?",
+     "choices": [
+      "Fly specks, the excreted wastes of house flies",
+      "House fly eggs",
+      "Mold from the ceiling"
+     ],
+     "answer": 0,
+     "ref": "p. 67, 'House Flies: Biology'",
+     "why": "House flies excrete wherever they rest, which also spreads disease organisms."
+    },
+    {
+     "id": "c07-s07-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT a disease the manual links to house flies?",
+     "choices": [
+      "Malaria",
+      "Dysentery",
+      "Cholera",
+      "Tuberculosis"
+     ],
+     "answer": 0,
+     "ref": "p. 67, 'House Flies: Damage'",
+     "why": "The manual lists dysentery, cholera, tularemia, and tuberculosis among at least 65 diseases."
+    }
+   ]
+  },
+  {
+   "id": "c07-s08",
+   "chapter": "Chapter 7 · Fly Management",
+   "title": "House flies: management",
+   "pages": [
+    67,
+    68
+   ],
+   "body": [
+    {
+     "h": "Sanitation"
+    },
+    {
+     "p": [
+      "House flies cannot breed in large numbers if their **food sources are limited**.",
+      "Do not accumulate materials such as manure, garbage, grass clippings, weed piles, or other decaying organic matter.",
+      "Keep trash cans **clean and tightly covered**.",
+      "Be careful not to wash garbage cans where the rinse water might drain into the soil since house flies can breed in **soil that has organic matter** in it.",
+      "Garbage containing maggots should be dried out or disposed of in fly-proof containers or landfills."
+     ]
+    },
+    {
+     "h": "Exclusion"
+    },
+    {
+     "p": [
+      "Flies can be kept out of buildings with **window and door screens**.",
+      "Make sure screens are tight-fitting without holes.",
+      "Keep doors closed with no openings at the top or bottom.",
+      "Caulk or plug any openings around water or gas pipes or electrical conduits entering the building.",
+      "**Ventilation holes** can be another way for flies to enter a building.",
+      "Although ventilation is important to maintaining adequate air circulation within the building, **screening must be used** to exclude flies."
+     ]
+    },
+    {
+     "h": "Nonchemical Measures"
+    },
+    {
+     "p": [
+      "Using **air movement and devices like ultraviolet light** are effective ways to eliminate many flies from inside a structure.",
+      "**Sticky traps, baited fly traps, and fly swatters** are other effective measures.",
+      "A fly swatter is an economical control method for the occasional fly."
+     ]
+    },
+    {
+     "h": "Chemical Control"
+    },
+    {
+     "p": [
+      "Exterior applications of insecticides may offer some relief from infestations where the ability to completely seal the exterior is difficult or impossible.",
+      "Once flies begin to appear, a **residual insecticide** can be applied to areas where they rest near breeding sources.",
+      "Some residual insecticides can be applied inside **dumpsters**, which are important breeding sites.",
+      "Unfortunately, because insecticides are **broken down by sunlight**, the residual effect of the material will be greatly decreased and may not kill flies much beyond several days or a week."
+     ]
+    },
+    {
+     "p": [
+      "If flies are numerous inside the structure, a **space spray (aerosol)** labeled for flying insects can be used.",
+      "Most space sprays contain **pyrethrins** for quick knockdown.",
+      "However, aerosols will only give **temporary relief**.",
+      "If a significant number of flies are found inside the structure, it is important to **find out why they are inside** so sanitation and exclusion issues can be corrected to provide effective long-term control."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c07-s08-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why should garbage cans not be rinsed out over soil?",
+     "choices": [
+      "House flies can breed in soil that has organic matter in it",
+      "Water makes the cans rust",
+      "Soil attracts mosquitoes"
+     ],
+     "answer": 0,
+     "ref": "pp. 67-68, 'House Flies: Management Strategies'",
+     "why": "The rinse water carries organic matter into the soil."
+    },
+    {
+     "id": "c07-s08-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why does an outdoor residual insecticide stop working after several days or a week?",
+     "choices": [
+      "Sunlight breaks it down",
+      "House flies eat it",
+      "It evaporates within minutes"
+     ],
+     "answer": 0,
+     "ref": "p. 68, 'House Flies: Management Strategies'",
+     "why": "The residual effect is greatly decreased by sunlight."
+    },
+    {
+     "id": "c07-s08-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What do most space sprays for flying insects contain?",
+     "choices": [
+      "Pyrethrins",
+      "Boric acid",
+      "Silica gel"
+     ],
+     "answer": 0,
+     "ref": "p. 68, 'House Flies: Management Strategies'",
+     "why": "Pyrethrins give quick knockdown, but the relief is only temporary."
+    },
+    {
+     "id": "c07-s08-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A kitchen is suddenly full of house flies. You use a space spray, and most of them die. What is still missing?",
+     "choices": [
+      "Finding out why the flies were inside, and correcting it",
+      "A second spray one hour later",
+      "Closing the kitchen for a month"
+     ],
+     "answer": 0,
+     "ref": "p. 68, 'House Flies: Management Strategies'",
+     "why": "Long-term control comes from fixing sanitation and exclusion issues."
+    },
+    {
+     "id": "c07-s08-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT good advice against house flies?",
+     "choices": [
+      "Close all ventilation holes for good",
+      "Screen ventilation holes",
+      "Keep trash cans tightly covered",
+      "Caulk openings around pipes"
+     ],
+     "answer": 0,
+     "ref": "p. 68, 'House Flies: Management Strategies'",
+     "why": "Ventilation is important, so the holes are screened, not closed."
+    }
+   ]
+  }
+ ]
+}

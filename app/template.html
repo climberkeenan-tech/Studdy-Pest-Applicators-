@@ -2191,7 +2191,7 @@ function viewHome() {
 
   ${FLASH.length ? `<section class="panel" id="flash-panel">
     <div class="row" style="justify-content:space-between"><h2>Flashcards</h2><span class="mono">${FLASH.filter(c => flashLearned(c.id)).length} / ${FLASH.length} learned</span></div>
-    <p class="muted" style="font-size:15px">The basic terms from your cards, such as active ingredient, wettable powder and granules: ${FLASH.length} in all. Turn each card over to see what it means, or turn the cards into 4-choice questions. A wrong answer shows the right meaning and what you mixed it up with.</p>
+    <p class="muted" style="font-size:15px">The basic terms from your cards, such as ${esc((C.manual || {}).flashExamples || 'active ingredient, wettable powder and granules')}: ${FLASH.length} in all. Turn each card over to see what it means, or turn the cards into 4-choice questions. A wrong answer shows the right meaning and what you mixed it up with.</p>
     <button class="btn primary" data-act="flash">Open the flashcards</button>
   </section>` : ''}
 

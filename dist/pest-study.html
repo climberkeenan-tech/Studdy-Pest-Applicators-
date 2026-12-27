@@ -490,7 +490,7 @@ const pauseFor = n => Math.min(300000, 20000 * Math.pow(2, Math.min(Math.max(n, 
 /* ----- field log: what the real store did on this device. One small document per device in the viewer's own
    private space, for whoever maintains this page (CLAUDE.md, "Field log"). It holds counts, timings and error
    codes, never answers or progress, and nothing in it can stop a save. */
-const BUILD = '6c139e1fd2';
+const BUILD = '25da901da5';
 const LOG_KEY = 'pas-fieldlog-v1';
 const flog = (() => { const d = lsGet(LOG_KEY); return isMap(d) && d.v === 1 && typeof d.dev === 'string' && isMap(d.n) ? d : { v: 1, dev: Math.random().toString(36).slice(2, 10), first: Date.now(), loads: 0, n: {} }; })();
 flog.loads++;
@@ -2193,7 +2193,7 @@ function viewHome() {
 
   ${FLASH.length ? `<section class="panel" id="flash-panel">
     <div class="row" style="justify-content:space-between"><h2>Flashcards</h2><span class="mono">${FLASH.filter(c => flashLearned(c.id)).length} / ${FLASH.length} learned</span></div>
-    <p class="muted" style="font-size:15px">The basic terms from your cards, such as active ingredient, wettable powder and granules: ${FLASH.length} in all. Turn each card over to see what it means, or turn the cards into 4-choice questions. A wrong answer shows the right meaning and what you mixed it up with.</p>
+    <p class="muted" style="font-size:15px">The basic terms from your cards, such as ${esc((C.manual || {}).flashExamples || 'active ingredient, wettable powder and granules')}: ${FLASH.length} in all. Turn each card over to see what it means, or turn the cards into 4-choice questions. A wrong answer shows the right meaning and what you mixed it up with.</p>
     <button class="btn primary" data-act="flash">Open the flashcards</button>
   </section>` : ''}
 

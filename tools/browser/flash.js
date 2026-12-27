@@ -1,12 +1,17 @@
 // The flashcards: basic terms with their meaning, a button that turns them into 4-choice questions, a wrong answer
 // that is corrected, a missed term that comes back, "learned" after two right answers in a row. And the progress
 // that was there before must still be there afterwards: flashcards give no XP, are no study day, reset nothing.
-// usage: node flash.js <site dir>      (the dir holds pest-study.html)
+// usage: node flash.js <site dir>      (the dir holds pest-study.html). MANUAL=household checks the page of the second
+// manual (put dist/household-study.html into the dir under the name pest-study.html).
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
 const serve = require('./serve.js');
 const SITE = process.argv[2];
-const CARDS = JSON.parse(fs.readFileSync(path.join(__dirname, '../../content/flashcards.json'), 'utf8')).cards;
+const HH = process.env.MANUAL === 'household';
+const CARDS = JSON.parse(fs.readFileSync(path.join(__dirname, HH ? '../../manuals/household/flashcards.json' : '../../content/flashcards.json'), 'utf8')).cards;
+// A term of Chapter 4 to ask, a sentence of its card, a word of the first Chapter 4 card, and a chapter with two terms.
+const T = HH ? { term: 'Budding', says: 'Budding is when a mated queen and some workers leave the original colony to form a new nest.', word: /Node/, few: '07' }
+  : { term: 'Wettable powder', says: 'Wettable powders are dry, finely ground solid materials.', word: /Formulation/, few: '09' };
 const DEF = Object.fromEntries(CARDS.map(c => [c.term, c.def]));
 const results = [];
 const check = (name, ok, detail) => { results.push(!!ok); console.log((ok ? 'PASS ' : 'FAIL ') + name + (detail !== undefined ? '  ' + JSON.stringify(detail).slice(0, 420) : '')); };
@@ -44,15 +49,15 @@ const BEFORE = { v: 1, updatedAt: 1795000000000, xp: 340, bestCombo: 6, days: { 
   // Chapter 4: the formulations (wettable powder, granules ...)
   await page.selectOption('#sel-flash-ch', '04'); await page.waitForSelector('#flashcard');
   const n4 = CARDS.filter(c => c.sid.startsWith('c04')).length;
-  check('one chapter can be picked: Chapter 4 has its ' + n4 + ' terms', (await page.textContent('.qhead .mono')).trim() === '1 / ' + n4 && /Formulation/.test(await page.textContent('#flashcard')));
-  for (let i = 0; i < 20 && !/Wettable powder/.test(await page.textContent('#flashcard')); i++) await page.click('[data-act="flash-next"]');
+  check('one chapter can be picked: Chapter 4 has its ' + n4 + ' terms', (await page.textContent('.qhead .mono')).trim() === '1 / ' + n4 && T.word.test(await page.textContent('#flashcard')));
+  for (let i = 0; i < 20 && !(await page.textContent('#flashcard')).includes(T.term); i++) await page.click('[data-act="flash-next"]');
   await page.click('#btn-flash-mode'); await page.waitForSelector('#flashq');
   let x = await q();
-  check('the button turns the card on screen into a 4-choice question: the term, four meanings, one of them right', /Wettable powder/.test(x.term) && x.opts.length === 4 && x.opts.filter(o => o === DEF[x.term]).length === 1 && new Set(x.opts).size === 4 && x.opts.every(o => Object.values(DEF).includes(o)), x);
+  check('the button turns the card on screen into a 4-choice question: the term, four meanings, one of them right', x.term.includes(T.term) && x.opts.length === 4 && x.opts.filter(o => o === DEF[x.term]).length === 1 && new Set(x.opts).size === 4 && x.opts.every(o => Object.values(DEF).includes(o)), x);
   const wp = x.term;
   let r = await answer(false);
   const pickedTerm = Object.keys(DEF).find(t => DEF[t] === r.picked);
-  check('a wrong answer is told and corrected: the right meaning, the term whose meaning was picked, the manual\'s sentence', /Wrong/.test(r.after.band) && r.after.fb.includes(wp + ' means: ' + DEF[wp]) && r.after.fb.includes('the meaning of ' + pickedTerm) && r.after.fb.includes('Wettable powders are dry, finely ground solid materials.'), r.after.fb.slice(0, 200));
+  check('a wrong answer is told and corrected: the right meaning, the term whose meaning was picked, the manual\'s sentence', /Wrong/.test(r.after.band) && r.after.fb.includes(wp + ' means: ' + DEF[wp]) && r.after.fb.includes('the meaning of ' + pickedTerm) && r.after.fb.includes(T.says), r.after.fb.slice(0, 200));
   let p = await prof();
   const wpId = CARDS.find(c => c.term === wp).id;
   check('... and it is saved: one answer, none right', p.attempts['@' + wpId] && p.attempts['@' + wpId].n === 1 && p.attempts['@' + wpId].best === 0 && p.attempts['@' + wpId].last === 0, p.attempts['@' + wpId]);
@@ -62,8 +67,8 @@ const BEFORE = { v: 1, updatedAt: 1795000000000, xp: 340, bestCombo: 6, days: { 
   r = await answer(true);
   check('a right answer says so', /Right/.test(r.after.band) && !/Learned/.test(r.after.band) && /once more in a row/.test(r.after.fb), r.after.band);
 
-  // A short set, start to finish: Chapter 9 has two terms
-  await page.selectOption('#sel-flash-ch', '09'); await page.waitForSelector('#flashq');
+  // A short set, start to finish: a chapter with two terms
+  await page.selectOption('#sel-flash-ch', T.few); await page.waitForSelector('#flashq');
   x = await q();
   check('a chapter with few terms still gets four meanings to pick from', x.opts.length === 4 && x.count.trim() === '1 / 2', { count: x.count });
   const first = x.term;
@@ -89,7 +94,7 @@ const BEFORE = { v: 1, updatedAt: 1795000000000, xp: 340, bestCombo: 6, days: { 
   await page.goto(base + 'pest-study.html'); await page.waitForSelector('#flash-panel');       // the page is opened again
   check('after a reload the learned term is still counted, and the cards on the home page are as before', (await page.textContent('#flash-panel')).includes('1 / ' + CARDS.length + ' learned') && (await page.locator('.pill.pass').count()) >= 1, (await page.textContent('#flash-panel')).slice(0, 60));
   await page.click('[data-act="flash"]'); await page.waitForSelector('#flashq, #flashcard');
-  check('the flashcards open where they were left: same chapter, same mode', (await page.inputValue('#sel-flash-ch')) === '09' && !!(await page.$('#flashq')));
+  check('the flashcards open where they were left: same chapter, same mode', (await page.inputValue('#sel-flash-ch')) === T.few && !!(await page.$('#flashq')));
   check('no page errors', errs.length === 0, errs.slice(0, 3));
 
   await browser.close(); srv.close();

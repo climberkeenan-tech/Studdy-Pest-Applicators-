@@ -8,10 +8,11 @@
   "deadline": "2027-01-03",
   "edition": null,
   "publisher": "Pesticide Education Program, The Pennsylvania State University",
-  "complete": false,
+  "complete": true,
   "chapters": 14,
   "planStart": "2026-12-28",
-  "cardsPlanned": 163
+  "cardsPlanned": 179,
+  "flashExamples": "harborage, ootheca and tracking powder"
  },
  "sections": [
   {

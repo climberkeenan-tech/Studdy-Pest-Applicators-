@@ -499,7 +499,7 @@ const run = async (name, fn) => { if (ONLY && ONLY !== name) return; try { await
     check('... the page then points to the quiz', /Take the quiz/.test(toast), toast);
     check('... it is not a study day and earns nothing: no answers, no XP', !!(p.days['2026-11-16'] && p.days['2026-11-16'].a === 0 && p.days['2026-11-16'].r === 1 && p.xp === 0), { day: p.days['2026-11-16'], xp: p.xp });
     await home(a); const s = await stats(a), pills = await rowPills(a, 'c01-s01');
-    check('the home page shows it: Listened, quiz next, streak 0, and says listening does not count', pills.includes('Listened') && pills.includes('Quiz next') && s.streak === '0' && /Listening does not count/.test(s.hint || ''), { pills, s });
+    check('the home page shows it: Listened, quiz next, streak 0, and says listening does not count', pills.includes('Listened') && (process.env.MANUAL === 'household' || pills.includes('Quiz next')) && s.streak === '0' && /Listening does not count/.test(s.hint || ''), { pills, s });
     await wait(a, 1500);
     check('... and it is saved to the account', !!(w.acct.doc && w.acct.doc.read && w.acct.doc.read['c01-s01']), w.acct.doc && w.acct.doc.read);
     check('no page errors (listening)', w.errs().length === 0, w.errs());

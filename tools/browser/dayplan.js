@@ -16,6 +16,31 @@ const LINE = i => Math.ceil(TOTAL * (i + 1) / N);          // cards passed at th
 (async () => {
   const { srv, base } = await serve(path.dirname(PAGE));
   const browser = await chromium.launch();
+  // The card map: what a tap, a second tap, the arrow keys and "Open this card" do, and the look of each state.
+  const cardMap = async page => {
+    const o = {}, info = () => page.evaluate(() => (document.querySelector('#cardmap .cm-info') || { innerText: '' }).innerText.replace(/\s+/g, ' '));
+    const cls = id => page.evaluate(id => document.querySelector(`#cardmap [data-sid="${id}"].sq`).className, id);
+    await page.evaluate(([l, f]) => { const p = JSON.parse(localStorage.getItem('pas-profile-v1')); p.read[l] = { n: 1, at: Date.now() }; p.attempts[f] = { n: 1, best: 60, last: 60, at: Date.now() }; p.updatedAt = Date.now(); localStorage.setItem('pas-profile-v1', JSON.stringify(p)); }, [IDS[20], IDS[21]]);
+    await page.reload(); await page.waitForSelector('#cardmap');
+    o.before = await page.evaluate(() => localStorage.getItem('pas-profile-v1'));
+    o.cls = [await cls(IDS[0]), await cls(IDS[14]), await cls(IDS[20]), await cls(IDS[21]), await cls(IDS[40])];
+    o.tabs = await page.evaluate(() => document.querySelectorAll('#cardmap .sq[tabindex="0"]').length);
+    const y = await page.evaluate(() => { document.querySelector('#cardmap').scrollIntoView(); return scrollY; });
+    await page.click(`#cardmap .sq[data-sid="${IDS[0]}"]`); o.first = await info();
+    o.moved = await page.evaluate(() => scrollY) - y;
+    await page.click(`#cardmap .sq[data-sid="${IDS[21]}"]`); o.failed = await info();
+    await page.keyboard.press('ArrowLeft'); o.heard = await info();
+    o.focus = await page.evaluate(() => document.activeElement.dataset.sid);
+    await page.click(`#cardmap .sq[data-sid="${IDS[20]}"]`); o.closed = await info();
+    o.same = o.before === await page.evaluate(() => localStorage.getItem('pas-profile-v1')); delete o.before;
+    await page.click(`#cardmap .sq[data-sid="${IDS[21]}"]`);
+    if (SHOTS) await (await page.$('section.panel:has(.daybar)')).screenshot({ path: path.join(SHOTS, 'cardmap.png') });
+    const want = await page.evaluate(() => document.querySelector('#cardmap .cm-info b').textContent);
+    await page.click('#cardmap .cm-info [data-act="open"]'); await page.waitForSelector('#reading');
+    o.opened = (await page.evaluate(() => document.querySelector('main').innerText)).toLowerCase().includes(want.toLowerCase());
+    await page.click('[data-act="home"]'); await page.waitForSelector('#today-goal');
+    return o;
+  };
   // `passed`: how many cards were passed on which day, in the page's own card order
   const run = async (name, now, passed, scheme) => {
     const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, colorScheme: scheme || 'light', timezoneId: 'America/New_York' });
@@ -34,6 +59,9 @@ const LINE = i => Math.ceil(TOTAL * (i + 1) / N);          // cards passed at th
       labels: [...document.querySelectorAll('.daylabels span')].map(x => x.innerText.replace(/\s+/g, ' ')), text: document.querySelector('#today-goal').innerText.replace(/\s+/g, ' '),
       wide: document.documentElement.scrollWidth > innerWidth, boxes: [...document.querySelectorAll('.daylabels span')].map(x => { const b = x.getBoundingClientRect(); return [b.left, b.right]; }) }));
     r.errs = errs; r.overlap = r.boxes.some((b, i) => i && b[0] < r.boxes[i - 1][1]) || r.boxes.some(b => b[0] < 0 || b[1] > 390);
+    r.sq = await page.evaluate(() => [...document.querySelectorAll('#cardmap .cm-day')].map(g => ({ n: g.querySelectorAll('.sq').length, pass: g.querySelectorAll('.sq.pass').length, count: g.querySelector('.mono').innerText })));
+    r.ids = await page.evaluate(() => [...document.querySelectorAll('#cardmap [data-act="sq"]')].map(x => x.dataset.sid));
+    if (name === 'day2') r.map = await cardMap(page);
     if (SHOTS) await (await page.$('section.panel:has(.daybar)')).screenshot({ path: path.join(SHOTS, 'dayplan-' + name + '.png') });
     if (SHOTS && name === 'day2') await page.screenshot({ path: path.join(SHOTS, 'dayplan-home.png') });
     await ctx.close(); return r;
@@ -54,6 +82,13 @@ const LINE = i => Math.ceil(TOTAL * (i + 1) / N);          // cards passed at th
   check('day 2 after a bad day: the missed cards are in the goal', goal(c).join() === [4, LINE(1) - 10].join() && c.text.includes(`${LINE(0) - 10} cards left over from earlier`), c.text);
   check('today reached', /line is reached/.test(d.text) && /100%/.test(d.text), d.text);
   check('exam day: no goal any more', e.now === 0 && e.text.includes(`${TOTAL - 10} cards still not passed`), e.text);
+  check('the card map: one square for each card, in order, grouped by day', a.ids.join() === IDS.join() && a.sq.length === N && a.sq.every((g, i) => g.n === LINE(i) - (i ? LINE(i - 1) : 0)), a.sq.map(g => g.n));
+  check('... passed cards are filled in and counted', c.sq[0].pass === 14 && c.sq[0].count === '14/' + LINE(0) && d.sq.reduce((s, g) => s + g.pass, 0) === 40, c.sq[0]);
+  const m = c.map;
+  check('... passed, next, listened, failed and new look different', /pass/.test(m.cls[0]) && /next/.test(m.cls[1]) && /read/.test(m.cls[2]) && /fail/.test(m.cls[3]) && /^sq new$/.test(m.cls[4]) && m.tabs === 1, m.cls);
+  check('... a tap names the card and its state, and the page stays where it is', /Passed Dec 28/.test(m.first) && /last score 60%/.test(m.failed) && Math.abs(m.moved) < 2, [m.first, m.failed, m.moved]);
+  check('... an arrow key goes to the next square, a second tap closes it', /Listened, quiz not taken yet/.test(m.heard) && m.focus === IDS[20] && m.closed === '', [m.heard, m.closed]);
+  check('... "Open this card" opens it, and looking around changed no progress', m.opened && m.same, [m.opened, m.same]);
   await browser.close(); srv.close();
   console.log(results.every(Boolean) ? `ALL ${results.length} PASS` : 'SOME FAILED'); process.exit(results.every(Boolean) ? 0 : 1);
 })().catch(e => { console.error(e); process.exit(2); });

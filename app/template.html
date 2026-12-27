@@ -113,6 +113,27 @@ p{margin:0}
 .daylabels span:last-child{transform:translateX(-72%)}
 .daylabels b{display:block;font-weight:700}
 .daylabels .now{color:var(--ink)}
+/* one slice of the bar for each card */
+.daybar::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/var(--n) - var(--gap)),var(--card) calc(100%/var(--n) - var(--gap)) calc(100%/var(--n)));--gap:.6px;pointer-events:none}
+@media(min-width:640px){.daybar::before{--gap:1px}}
+/* the card map: one square for each card, one group for each day */
+.cardmap{display:flex;flex-direction:column;gap:14px;border-top:1px solid var(--line);padding-top:12px}
+.cm-key{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--muted)}
+.cm-key span{display:inline-flex;align-items:center;gap:6px}
+.cm-day{display:flex;flex-direction:column;gap:6px}
+.cm-head{display:flex;justify-content:space-between;gap:10px;font-size:15px}
+.cm-head .muted{font-size:14px}
+.cm-grid{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:3px}
+@media(min-width:640px){.cm-grid{grid-template-columns:repeat(30,minmax(0,1fr))}}
+.sq{display:block;height:24px;min-width:0;padding:0;border:0;border-radius:4px;background:var(--line);touch-action:manipulation}
+.sq.pass{background:var(--field)}
+.sq.read{background:linear-gradient(to top,var(--field) 45%,var(--line) 45%)}
+.sq.fail{background:var(--bad-bg);box-shadow:inset 0 0 0 2px var(--bad)}
+.sq.next{outline:2px solid var(--ink);outline-offset:0}
+.sq.sel{outline:3px solid var(--hi);outline-offset:0;box-shadow:0 0 0 4px var(--ink);position:relative;z-index:1}
+.cm-key .sq{width:16px;height:16px;flex:none}
+.cm-info{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 12px;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-top:4px}
+.cm-info p{min-width:0;flex:1 1 200px}
 .todaygoal{display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--line);padding-top:12px}
 .todaygoal .meter{height:14px}
 .result .todaygoal{width:100%;border-top:0;padding-top:0;text-align:left}
@@ -815,13 +836,39 @@ function todayText(pl) {
 }
 function dayPanel(pl) {
   const every = Math.ceil(pl.n / 7), show = i => (pl.n - 1 - i) % every === 0;      // at most 7 labels: more do not fit on a phone
-  return `<div class="dayplan"><div class="daybar" role="img" aria-label="${Math.round(pl.done / pl.total * 100)}% done. ${pl.lines.map(l => dayName(l.d) + ' ' + Math.round(l.frac * 100) + '%').join(', ')}"><i style="width:${(pl.done / pl.total * 100).toFixed(1)}%"></i>${dayTicks(pl)}</div>
+  return `<div class="dayplan"><div class="daybar" style="--n:${pl.total}" role="img" aria-label="${Math.round(pl.done / pl.total * 100)}% done. ${pl.lines.map(l => dayName(l.d) + ' ' + Math.round(l.frac * 100) + '%').join(', ')}"><i style="width:${(pl.done / pl.total * 100).toFixed(1)}%"></i>${dayTicks(pl)}</div>
     <div class="daylabels" aria-hidden="true">${pl.lines.map((l, i) => show(i) ? `<span class="${l.now ? 'now' : ''}" style="left:${(l.frac * 100).toFixed(1)}%"><b>${l.now ? 'Today' : dayName(l.d)}</b>${Math.round(l.frac * 100)}%</span>` : '').join('')}</div></div>
     <p class="muted" style="font-size:15px">Each line is one day. Be at or past that day's line before you go to bed. ${pl.done} of ${pl.total} cards passed.</p>`;
 }
 function todayGoal(pl) {
   const f = pl.goal ? Math.min(100, Math.floor(pl.today / pl.goal * 100)) : pl.active ? 100 : 0;
   return `<div class="todaygoal" id="today-goal">${pl.active ? `<div class="row" style="justify-content:space-between"><h3>Today</h3><span class="mono">${pl.today} of ${pl.goal} cards · ${f}%</span></div><div class="meter yellow"><i style="width:${f}%"></i></div>` : ''}<p style="font-size:15px">${esc(todayText(pl))}</p></div>`;
+}
+/* The card map under the progress bar (the student asked to see each card there): one square for each card, in the
+   manual's order, in a group for each day of the plan. A tap says which card it is and offers to open it. */
+const SQ = { pass: 'passed', fail: 'quiz not passed', read: 'listened', new: 'not started' };
+const sqState = s => { const st = secStatus(s); return st === 'new' && P.read[s.id] ? 'read' : st; };
+function sqInfo(s, nx) {
+  const st = sqState(s), weak = (s.questions || []).filter(q => P.q[q.id] && P.q[q.id].open).length;
+  const txt = st === 'pass' ? 'Passed' + (P.passed[s.id].at ? ' ' + new Date(P.passed[s.id].at).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) : '') : st === 'fail' ? `Quiz not passed yet, last score ${P.attempts[s.id].last}%` : st === 'read' ? 'Listened, quiz not taken yet' : 'Not started';
+  return `<div class="cm-info" role="status"><p><b>${esc(s.title)}</b><br><span class="muted" style="font-size:15px">${esc([(/^Chapter \d+/.exec(s.chapter || '') || [''])[0], pagesLabel(s), txt + (weak ? `, ${weak} weak` : '')].filter(Boolean).join(' · '))}${nx && nx.id === s.id ? ' · Next' : ''}</span></p><button class="btn small" data-act="open" data-sid="${esc(s.id)}">Open this card</button></div>`;
+}
+function cardMap(pl) {
+  const nx = nextSection(), sel = REAL.some(s => s.id === S.mapSel) ? S.mapSel : null, tab = sel || (nx && nx.id) || REAL[0].id;
+  const key = [['pass', 'Passed'], ['read', 'Listened'], ['fail', 'Quiz not passed'], ['new', 'Not started'], ['new next', 'Next']];
+  const days = pl.lines.map((l, i) => ({ l, list: REAL.slice(i ? pl.lines[i - 1].cards : 0, l.cards) })).filter(d => d.list.length);
+  return `<div class="cardmap" id="cardmap"><h3>Every card</h3><p class="muted" style="font-size:15px">One square is one card. Tap a square to see which card it is.</p>
+    <div class="cm-key">${key.map(([c, t]) => `<span><i class="sq ${c}"></i>${t}</span>`).join('')}</div>
+    ${days.map(({ l, list }) => {
+      const ch = [...new Set(list.map(s => (/^Chapter (\d+)/.exec(s.chapter || '') || [])[1]).filter(Boolean))];
+      return `<div class="cm-day"><div class="cm-head"><span><b>${l.now ? 'Today' : dayName(l.d)}</b> <span class="muted">${ch.length ? (ch.length > 1 ? 'Chapters ' + ch[0] + ' to ' + ch[ch.length - 1] : 'Chapter ' + ch[0]) : ''}</span></span><span class="mono">${list.filter(s => P.passed[s.id]).length}/${list.length}</span></div>
+      <div class="cm-grid">${list.map(s => { const st = sqState(s), n = nx && nx.id === s.id; return `<button class="sq ${st}${n ? ' next' : ''}${sel === s.id ? ' sel' : ''}" data-act="sq" data-sid="${esc(s.id)}" title="${esc(s.title)}" aria-label="${esc(s.title)}: ${SQ[st]}${n ? ', next' : ''}" aria-pressed="${sel === s.id}" tabindex="${tab === s.id ? 0 : -1}"></button>`; }).join('')}</div>${sel && list.some(s => s.id === sel) ? sqInfo(SEC[sel], nx) : ''}</div>`;
+    }).join('')}</div>`;
+}
+function mapPick(sid, on) {                 // sid: the square to choose, or null to close it. on: the square that keeps the focus
+  const m = $('#cardmap'), pl = dayPlan(); if (!m || !pl) return;
+  S.mapSel = sid; m.outerHTML = cardMap(pl);
+  const b = $(`#cardmap [data-act="sq"][data-sid="${sid || on}"]`); if (b) b.focus({ preventScroll: true });
 }
 function manualProgress() {
   const total = C.manual && C.manual.totalPages;
@@ -2179,7 +2226,7 @@ function viewHome() {
 
   <section class="panel">
     <div class="row" style="justify-content:space-between"><h2>Manual progress</h2><span class="mono">${Math.round(mp.frac * 100)}%</span></div>
-    ${mp.plan ? dayPanel(mp.plan) + todayGoal(mp.plan) : `<div class="meter" style="height:14px"><i style="width:${(mp.frac * 100).toFixed(1)}%"></i></div>
+    ${mp.plan ? dayPanel(mp.plan) + todayGoal(mp.plan) + cardMap(mp.plan) : `<div class="meter" style="height:14px"><i style="width:${(mp.frac * 100).toFixed(1)}%"></i></div>
     <p class="muted" style="font-size:15px">${esc(mp.text)}${mp.total || (C.manual && C.manual.complete) ? (C.manual && C.manual.chapters ? ' across ' + C.manual.chapters + ' chapters.' : '.') : '. Total manual size not set yet.'}</p>`}
   </section>
 
@@ -2540,6 +2587,7 @@ const ACT = {
   continue: () => { if (S.quiz) go('quiz'); else goNext(); },
   'end-session': () => endSession(),
   open: b => openSection(b.dataset.sid),
+  sq: b => mapPick(S.mapSel === b.dataset.sid ? null : b.dataset.sid, b.dataset.sid),
   quiz: b => { const s = SEC[b.dataset.sid]; if (s) startQuiz('section', s.id, sectionQuizIds(s)); },
   pick: b => pick(parseInt(b.dataset.k, 10)),
   tf: b => pick(b.dataset.v === 'true'),
@@ -2617,6 +2665,9 @@ document.addEventListener('keydown', e => {
     } else if (e.key === 'ArrowRight') flashNext(1);
     else if (e.key === 'ArrowLeft') flashNext(-1);
     else if ((e.key === ' ' || e.key === 'Enter') && !(e.target.closest && e.target.closest('button'))) { e.preventDefault(); flashFlip(); }
+  } else if (S.view === 'home' && e.target.matches && e.target.matches('#cardmap .sq')) {
+    const to = REAL[REAL.findIndex(s => s.id === e.target.dataset.sid) + (e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0)];
+    if (/^Arrow(Left|Right)$/.test(e.key) && to) { e.preventDefault(); mapPick(to.id); }
   } else if (S.view === 'study' && e.key === ' ' && !(e.target.closest && e.target.closest('button'))) { e.preventDefault(); playToggle(); }
 });
 

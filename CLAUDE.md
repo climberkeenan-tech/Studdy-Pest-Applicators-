@@ -55,6 +55,10 @@ www.paplants.pa.gov (Pesticide Programs, Certification Exam Locations) or pennsy
 - `study.json`: `planStart`, `deadline` and `cardsPlanned` draw the **day lines** on the progress bar (the user asked
   for a line per day with its percentage). `tools/browser/dayplan.js` tests them. `flashExamples` is the text of the
   flashcard panel. If the exam date moves, change `deadline` and update the page.
+- **Card map** (the user asked to see each card on the progress bar): the bar has one slice for each card, and under it
+  `cardMap` draws one square for each card, grouped by the day it is planned for (passed, listened, quiz not passed,
+  not started, next). A tap names the card and offers to open it. Only drawn with a day plan, so Core is unchanged.
+  The bar and the day lines count passed cards, the squares show which ones. `dayplan.js` tests this too.
 - `tools/mk_household.py` turns a short typed form into chapter JSON, `tools/add_questions.py` adds questions to cards
   that exist. Both were for the first typing. **Now edit the JSON directly.**
 - `tools/crop_household.py` cuts the pictures (`manuals/household/crops/chNN.json` holds the boxes).

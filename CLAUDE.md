@@ -3,6 +3,24 @@
 Live study page (artifact): https://claude.ai/artifact/1uWpmvZdD47qMje9MtvAE6
 Republish to that URL every session. Never create a second artifact.
 
+## Second manual (started 2026-12-27): Household and Health Related
+The user **passed the Core exam on 2026-12-27** (they reported 74%). They now want "the exact same thing" for
+the category manual they call "Household and Health Related", and have about a week (they go back to college
+around 2027-01-03, and the next chance after that is summer). The exam slot was not booked yet when this was written.
+- Its content lives in `manuals/household/` with the same layout as `content/` (`study.json`, `chapters/`,
+  `figures/`, `images/`, later `answer-key.json`, `narration.json`, `flashcards.json`). Every rule below
+  applies to it unchanged: only from the user's photos, typed text, review questions first, `ref` on everything.
+- Build it with `MANUAL=household python3 tools/build.py` (page: `dist/household-study.html`). Record with
+  `MANUAL=household <venv python> tools/narrate.py` (audio: `dist/audio-household/`), check with
+  `MANUAL=household node tools/check_narration.js`. Without `MANUAL` everything means the Core manual.
+- **It gets its own artifact** (its own link and its own saved progress), so the Core page and the Core progress
+  are never touched by it. The rule "never create a second artifact" below is about the Core page. Put the new
+  page's URL here once it exists: (not published yet).
+- The same card ids (`c01-s01` ...) are fine there: the two pages do not share storage.
+- `study.json` there has a provisional deadline (2027-01-03) and a placeholder title: set both from the cover
+  photo and the booked exam date.
+- With a week to go, publish chapter by chapter as each is typed, so studying starts on the first day.
+
 ## Mission
 The user is studying for a pesticide applicator license. Deadline: about **January 11, 2027**.
 The license is required for a summer internship. Be blunt. If they fail, say so.

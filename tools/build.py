@@ -19,9 +19,13 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-CONTENT = ROOT / "content"
+# MANUAL=<name> builds another manual: its content is in manuals/<name>/ (same layout as content/), its page is
+# dist/<name>-study.html and its recordings are in dist/audio-<name>/. Without it: the Core manual, as always.
+import os
+MANUAL = os.environ.get("MANUAL", "").strip()
+CONTENT = ROOT / "manuals" / MANUAL if MANUAL else ROOT / "content"
 TEMPLATE = ROOT / "app" / "template.html"
-OUT = ROOT / "dist" / "pest-study.html"
+OUT = ROOT / "dist" / (f"{MANUAL}-study.html" if MANUAL else "pest-study.html")
 
 errors, warnings = [], []
 BLOCK_KINDS = ("h", "box", "p", "list", "ol", "fig", "gallery")

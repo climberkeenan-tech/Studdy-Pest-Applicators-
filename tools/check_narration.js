@@ -10,7 +10,7 @@
 */
 const fs = require('fs'), path = require('path'), vm = require('vm'), cp = require('child_process');
 const ROOT = path.resolve(__dirname, '..');
-const html = fs.readFileSync(path.join(ROOT, 'dist', 'pest-study.html'), 'utf8');
+const html = fs.readFileSync(path.join(ROOT, 'dist', process.env.MANUAL ? process.env.MANUAL + '-study.html' : 'pest-study.html'), 'utf8');
 const C = JSON.parse(html.match(/<script id="content" type="application\/json">([\s\S]*?)<\/script>/)[1]);
 const js = html.slice(html.indexOf('<script>\n(() => {'));
 

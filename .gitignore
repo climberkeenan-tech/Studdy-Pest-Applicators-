@@ -2,3 +2,4 @@ photos/*
 !photos/.gitkeep
 __pycache__/
 dist/audio/
+dist/audio-*/

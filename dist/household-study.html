@@ -1,0 +1,2575 @@
+<title>Pest Applicator Study</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+/* Layout: one 720px reading column. Sticky status bar on top, a fixed reading dock under study cards.
+   Verdicts are full-width bands styled like the signal-word panel on a pesticide label. */
+:root{
+  --paper:#f4f6ef; --card:#ffffff; --ink:#17221b; --muted:#55645a; --line:#d6ddd1;
+  --field:#1d5c40; --field-2:#e3eee6; --on-field:#ffffff;
+  --hi:#ffdc33; --hi-soft:#fff3b0; --hi-ink:#17221b;
+  --ok:#16703d; --ok-bg:#e0f1e5; --bad:#b42318; --bad-bg:#fce6e2; --warn:#8a5800; --warn-bg:#fbefd2;
+  --shadow:0 1px 0 rgba(23,34,27,.05),0 10px 24px -16px rgba(23,34,27,.35);
+  --f-display:"Barlow Condensed","Arial Narrow","Roboto Condensed",system-ui,sans-serif;
+  --f-body:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#0e1411; --card:#151e19; --ink:#e5ebe6; --muted:#9bada1; --line:#28352d;
+  --field:#6cc195; --field-2:#1a2b21; --on-field:#0c1410;
+  --hi:#ffdc33; --hi-soft:#3b3510; --hi-ink:#16140a;
+  --ok:#6ad197; --ok-bg:#132e1e; --bad:#ff8c80; --bad-bg:#3a1613; --warn:#f2b64a; --warn-bg:#33270d;
+  --shadow:0 1px 0 rgba(0,0,0,.3),0 10px 24px -16px rgba(0,0,0,.8);
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --paper:#0e1411; --card:#151e19; --ink:#e5ebe6; --muted:#9bada1; --line:#28352d;
+  --field:#6cc195; --field-2:#1a2b21; --on-field:#0c1410;
+  --hi:#ffdc33; --hi-soft:#3b3510; --hi-ink:#16140a;
+  --ok:#6ad197; --ok-bg:#132e1e; --bad:#ff8c80; --bad-bg:#3a1613; --warn:#f2b64a; --warn-bg:#33270d;
+  --shadow:0 1px 0 rgba(0,0,0,.3),0 10px 24px -16px rgba(0,0,0,.8);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.5;min-height:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--card)}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--hi);outline-offset:2px;border-radius:6px}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* ---------- top bar */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--card);border-bottom:1px solid var(--line)}
+.bar-in{display:flex;align-items:center;gap:10px;padding-block:10px;flex-wrap:wrap}
+.brand{background:none;border:0;padding:0;display:flex;flex-direction:column;align-items:flex-start;line-height:.9;font-family:var(--f-display);font-weight:800;letter-spacing:.04em;font-size:19px;text-transform:uppercase}
+.brand small{font-size:12px;font-weight:700;letter-spacing:.18em;color:var(--field)}
+.chips{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.chip{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:999px;padding:3px 10px 3px 8px;font-family:var(--f-mono);font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap;background:var(--paper)}
+.chip svg{width:15px;height:15px;flex:none}
+.chip.hot{border-color:var(--hi);background:var(--hi-soft)}
+.chip.bump{animation:bump .35s ease}
+@keyframes bump{40%{transform:scale(1.18)}}
+.bar-prog{height:4px;background:var(--line)}
+.bar-prog i{display:block;height:100%;background:var(--field);transition:width .5s ease}
+
+main{padding-block:20px 120px}
+.view{display:flex;flex-direction:column;gap:18px}
+
+/* ---------- type */
+.eyebrow{font-family:var(--f-display);font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--field)}
+h1,h2,h3{text-wrap:balance;margin:0}
+.display{font-family:var(--f-display);font-weight:800;line-height:.95;letter-spacing:.01em;text-transform:uppercase}
+.muted{color:var(--muted)}
+.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+p{margin:0}
+
+/* ---------- buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1.5px solid var(--line);background:var(--card);border-radius:10px;padding:10px 16px;font-weight:700;min-height:46px;text-decoration:none}
+.btn:hover{border-color:var(--field)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.primary{background:var(--field);border-color:var(--field);color:var(--on-field)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.big{min-height:60px;font-size:20px;padding:12px 22px;font-family:var(--f-display);letter-spacing:.06em;text-transform:uppercase}
+.btn.hi{background:var(--hi);border-color:var(--hi);color:var(--hi-ink)}
+.btn.small{min-height:36px;padding:6px 12px;font-size:15px}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.row>.grow{flex:1 1 200px}
+.linkish{background:none;border:0;padding:0;color:var(--field);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- home */
+.mission{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.mission-top{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;padding:18px}
+.countdown{font-family:var(--f-display);font-weight:800;font-size:72px;line-height:.8;color:var(--field);font-variant-numeric:tabular-nums}
+.countdown small{display:block;font-size:15px;letter-spacing:.14em;color:var(--muted);margin-top:8px}
+.mission-copy{display:flex;flex-direction:column;gap:6px;min-width:0}
+.mission-copy h1{font-family:var(--f-display);font-weight:800;font-size:28px;text-transform:uppercase;line-height:1}
+.mission-cta{padding:0 18px 18px;display:flex;flex-direction:column;gap:8px}
+.mission-cta .btn{width:100%}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (min-width:640px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.stat b{font-family:var(--f-display);font-size:30px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.stat .lbl{font-size:13px;color:var(--muted);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.meter{height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.meter i{display:block;height:100%;background:var(--field);border-radius:99px;transition:width .5s ease}
+.meter.yellow i{background:var(--hi)}
+.dots{display:flex;gap:4px}
+.dots i{width:12px;height:12px;border-radius:3px;background:var(--line)}
+.dots i.on{background:var(--hi);box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
+.dots i.today{outline:2px solid var(--field);outline-offset:1px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.panel h2{font-family:var(--f-display);font-weight:800;font-size:22px;text-transform:uppercase;letter-spacing:.03em}
+.secgroup{display:flex;flex-direction:column;gap:6px}
+.secgroup h3{font-family:var(--f-display);font-weight:700;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.chap{border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.chap+.chap{margin-top:-4px}
+.chap summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:12px}
+.chap summary::-webkit-details-marker{display:none}
+.chap summary::before{content:"";width:9px;height:9px;border-right:2.5px solid var(--field);border-bottom:2.5px solid var(--field);transform:rotate(-45deg);transition:transform .15s;justify-self:center}
+.chap[open] summary::before{transform:rotate(45deg)}
+.chap-t{font-family:var(--f-display);font-weight:800;font-size:19px;letter-spacing:.03em;text-transform:uppercase;line-height:1.15;min-width:0}
+.chap-n{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.chap-n .mono{font-size:14px;font-weight:600}
+.chap summary .meter{grid-column:2 / -1;height:6px}
+.chap[open] summary{border-bottom:1px solid var(--line)}
+.chap .secgroup{padding:10px}
+.secrow{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;text-align:left;width:100%;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.secrow:hover{border-color:var(--field)}
+.secrow .t{font-weight:700;min-width:0}
+.secrow .m{font-size:14px;color:var(--muted)}
+.pill{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;border:1px solid transparent}
+.pill.pass{background:var(--ok-bg);color:var(--ok);border-color:var(--ok)}
+.pill.fail{background:var(--bad-bg);color:var(--bad);border-color:var(--bad)}
+.pill.new{background:var(--paper);color:var(--muted);border-color:var(--line)}
+.pill.next{background:var(--hi);color:var(--hi-ink)}
+.pill.weak{background:var(--warn-bg);color:var(--warn);border-color:var(--warn)}
+.pill.review{background:var(--field-2);color:var(--field);border-color:var(--field)}
+.pill.retry{background:var(--warn-bg);color:var(--warn);border-color:var(--warn)}
+.pill.read{background:var(--field-2);color:var(--field);border-color:var(--field)}
+.pills{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.empty{border:2px dashed var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.weaklist{display:flex;flex-direction:column;gap:6px;margin:0;padding:0;list-style:none}
+.weaklist li{border-left:4px solid var(--warn);padding:4px 10px;background:var(--paper);border-radius:0 8px 8px 0;font-size:15px}
+.foot{display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-size:14px;color:var(--muted)}
+
+/* ---------- study card (styled like a label panel) */
+.label{background:var(--card);border:2px solid var(--ink);border-radius:6px;overflow:hidden}
+.label-band{background:var(--field);color:var(--on-field);padding:10px 16px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-family:var(--f-display);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:15px}
+.label-head{padding:16px 16px 4px;display:flex;flex-direction:column;gap:6px}
+.label-head h1{font-family:var(--f-display);font-weight:800;font-size:34px;line-height:1;text-transform:uppercase}
+.label-meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--muted)}
+.voicebar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:10px 16px;border-block:1px solid var(--line);margin-top:10px;font-size:14px;background:var(--paper)}
+.voicebar label{display:inline-flex;gap:6px;align-items:center;font-weight:700}
+.voicebar select{border:1px solid var(--line);border-radius:8px;padding:4px 8px;background:var(--card)}
+.voicebar .tick{font-weight:400;gap:8px;min-height:32px}
+.voicebar .tick input{width:20px;height:20px;accent-color:var(--field);flex:none;margin:0}
+.voicenote{flex-basis:100%;color:var(--muted)}
+#reading{padding:16px;font-size:19px;line-height:1.7;display:flex;flex-direction:column;gap:14px}
+#reading .rh{font-family:var(--f-display);font-weight:800;font-size:22px;letter-spacing:.04em;text-transform:uppercase;line-height:1.2;border-bottom:2px solid var(--line);padding-bottom:4px;margin-top:6px}
+#reading ul,#reading ol{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:6px}
+#reading ol li::marker{font-family:var(--f-display);font-weight:800;color:var(--field)}
+.mbox{background:var(--field-2);border:2px solid var(--field);border-radius:8px;padding:12px 16px;display:flex;flex-direction:column;gap:8px}
+.mbox h4{margin:0;font-family:var(--f-display);font-weight:800;font-size:19px;letter-spacing:.06em;text-transform:uppercase;color:var(--field);line-height:1.25}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.gallery .fig{margin:0}
+.gallery .fig figcaption{font-size:15px;line-height:1.45;padding:8px 10px}
+.fig-art img{border-radius:6px}
+@media (max-width:560px){.fig-art svg{min-width:520px}}
+.sent{border-radius:4px;transition:background-color .15s;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.sent:hover{background:color-mix(in srgb,var(--hi-soft) 55%,transparent)}
+.sent.on{background:var(--hi-soft)}
+.w{border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.w.on{background:var(--hi);color:var(--hi-ink);box-shadow:0 0 0 2px var(--hi)}
+.term{font-weight:700}
+.fig{margin:6px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--paper)}
+.fig-art{padding:12px;overflow-x:auto;background:var(--card)}
+.fig-art svg,.fig-art img{display:block;width:100%;max-width:100%;height:auto}
+.fig figcaption{padding:10px 12px;font-size:17px;line-height:1.6;display:flex;flex-direction:column;gap:4px}
+.fig-ref{font-size:14px;color:var(--muted);font-family:var(--f-mono)}
+.f-ink{fill:var(--ink)} .f-muted{fill:var(--muted)} .f-on{fill:var(--on-field)}
+.f-card{fill:var(--card);stroke:var(--ink);stroke-width:2}
+.f-field{fill:var(--field)} .f-hi{fill:var(--hi)} .f-line{fill:var(--line)}
+.f-ok{fill:var(--ok)} .f-bad{fill:var(--bad)}
+.f-arrow{stroke:var(--ink)} .s-ink{stroke:var(--ink)} .s-field{stroke:var(--field)} .s-muted{stroke:var(--muted)}
+.terms{margin:0 16px 16px;border-top:2px solid var(--ink);padding-top:10px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.terms h3{font-family:var(--f-display);font-size:18px;letter-spacing:.1em;text-transform:uppercase}
+.terms dl{margin:0;display:grid;gap:8px}
+.terms dt{font-weight:700}
+.terms dd{margin:0;color:var(--muted)}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:15;background:var(--card);border-top:1px solid var(--line);padding-top:10px;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));box-shadow:0 -8px 24px -18px rgba(0,0,0,.5)}
+.dock-in{max-width:728px;margin:0 auto;display:flex;gap:8px;align-items:center}
+.dock .spacer{flex:1}
+.dock .btn{min-height:50px}
+.dock-time{font-size:13px;font-weight:600;white-space:nowrap;color:var(--muted)}
+@media (max-width:480px){.dock .btn{padding-inline:12px}.dock-stop span{display:none}}
+@media (max-width:339px){.dock-time{display:none}}
+.speaking-dot{width:10px;height:10px;border-radius:50%;background:var(--hi);box-shadow:0 0 0 0 var(--hi);animation:pulse 1.2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px transparent}}
+
+/* ---------- quiz */
+.qhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.qbar{height:10px;border-radius:99px;background:var(--line);overflow:hidden}
+.qbar i{display:block;height:100%;background:var(--hi);transition:width .3s ease}
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:14px;box-shadow:var(--shadow)}
+.qtext{font-size:22px;line-height:1.35;font-weight:700}
+.choices{display:flex;flex-direction:column;gap:8px}
+.choice{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center;text-align:left;width:100%;min-height:54px;background:var(--paper);border:1.5px solid var(--line);border-radius:10px;padding:8px 12px;font-size:18px}
+.choice:hover:not([disabled]){border-color:var(--field)}
+.choice .k{font-family:var(--f-mono);font-weight:600;width:30px;height:30px;border-radius:7px;display:grid;place-items:center;border:1.5px solid var(--line);background:var(--card)}
+.choice.right{background:var(--ok-bg);border-color:var(--ok)}
+.choice.right .k{background:var(--ok);color:var(--card);border-color:var(--ok)}
+.choice.wrong{background:var(--bad-bg);border-color:var(--bad)}
+.choice.wrong .k{background:var(--bad);color:var(--card);border-color:var(--bad)}
+.choice.dim{opacity:.5}
+.choice[disabled]{cursor:default}
+.tf{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tf .choice{grid-template-columns:1fr;justify-items:center;font-family:var(--f-display);font-weight:800;font-size:24px;letter-spacing:.08em;text-transform:uppercase}
+.short{display:flex;gap:8px;flex-wrap:wrap}
+.short input{flex:1 1 220px;min-width:0;min-height:54px;border:1.5px solid var(--line);border-radius:10px;padding:10px 14px;font-size:19px;background:var(--paper)}
+.short input:focus{border-color:var(--field);outline:none}
+.typed{padding:10px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--paper);font-size:18px}
+.typed.right{border-color:var(--ok);background:var(--ok-bg)}
+.typed.wrong{border-color:var(--bad);background:var(--bad-bg)}
+.band{font-family:var(--f-display);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:26px;padding:8px 14px;border-radius:8px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.band.ok{background:var(--ok);color:var(--card)}
+.band.bad{background:var(--bad);color:var(--card)}
+.band.wait{background:var(--line);color:var(--ink)}
+.band .xp{font-family:var(--f-mono);font-size:16px;letter-spacing:0;background:rgba(255,255,255,.2);padding:2px 10px;border-radius:99px}
+.fb{display:flex;flex-direction:column;gap:8px;font-size:17px}
+.fb .ans{font-weight:700}
+.fb .src{font-family:var(--f-mono);font-size:14px;color:var(--muted)}
+.combo{display:inline-flex;align-items:center;gap:6px;font-family:var(--f-display);font-weight:800;font-size:20px;letter-spacing:.06em;text-transform:uppercase}
+.combo svg{width:20px;height:20px}
+.combo.on{color:var(--warn)}
+.hint{font-size:13px;color:var(--muted)}
+
+/* ---------- results */
+.result{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 18px;display:flex;flex-direction:column;gap:14px;align-items:flex-start;box-shadow:var(--shadow)}
+.stamp{font-family:var(--f-display);font-weight:800;font-size:54px;line-height:1;letter-spacing:.08em;text-transform:uppercase;border:5px solid currentColor;border-radius:8px;padding:6px 16px 2px;transform:rotate(-5deg);animation:stamp .5s cubic-bezier(.2,1.5,.4,1)}
+.stamp.ok{color:var(--ok)} .stamp.bad{color:var(--bad)}
+@keyframes stamp{0%{transform:rotate(-5deg) scale(1.8);opacity:0}100%{transform:rotate(-5deg) scale(1);opacity:1}}
+.bigscore{font-family:var(--f-display);font-weight:800;font-size:40px;line-height:1;font-variant-numeric:tabular-nums}
+.flashbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.flashbar select{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--card);min-width:0;max-width:100%;flex:1 1 200px}
+.flashcard{min-height:230px;justify-content:center;cursor:pointer;text-align:center}
+.flashcard .qtext{font-size:30px}
+.flashcard.back{text-align:left;justify-content:flex-start}
+.flashdef{font-size:20px;line-height:1.4;margin:0}
+.flashquote{margin:0;border-left:4px solid var(--line);padding:4px 0 4px 12px;font-size:15px}
+.bookby{width:100%;border-collapse:collapse;font-size:15px}
+.bookby td{padding:7px 4px;border-bottom:1px solid var(--line);text-align:left}
+.bookby td:last-child{text-align:right;white-space:nowrap}
+.bookby tr.bad td:last-child{color:var(--bad);font-weight:700}
+.bookby tr.ok td:last-child{color:var(--ok);font-weight:700}
+.misslist{display:flex;flex-direction:column;gap:10px;width:100%;margin:0;padding:0;list-style:none}
+.misslist li{border:1px solid var(--line);border-left:5px solid var(--bad);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:4px;background:var(--paper)}
+.misslist .src{font-family:var(--f-mono);font-size:13px;color:var(--muted)}
+.sumgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%}
+@media (min-width:640px){.sumgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.sumlist{margin:0;padding-left:1.1em;display:flex;flex-direction:column;gap:4px}
+
+.toast{position:fixed;left:50%;bottom:calc(86px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) translateY(20px);opacity:0;pointer-events:none;z-index:40;background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:10px;font-weight:700;max-width:min(92vw,520px);text-align:center;transition:opacity .2s,transform .2s}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+@media (max-width:420px){
+  .countdown{font-size:58px}
+  .mission-copy h1{font-size:24px}
+  .label-head h1{font-size:28px}
+  .qtext{font-size:20px}
+  #reading{font-size:18px}
+  .brand{font-size:17px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <button class="brand" data-act="home" aria-label="Home">Pest Applicator<small>Study</small></button>
+    <div class="chips" id="chips"></div>
+  </div>
+  <div class="bar-prog" aria-hidden="true"><i id="barprog" style="width:0%"></i></div>
+</header>
+<main class="wrap" id="app" aria-live="polite"></main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script id="content" type="application/json">{"manual":{"title":"Household and Health Related (category manual; exact title to be read from the cover photo)","state":"Pennsylvania","category":"Household and Health Related","brand":"Household Pests","totalPages":null,"deadline":"2027-01-03","edition":null,"publisher":null,"complete":false,"chapters":null},"sections":[{"id":"practice","practice":true,"chapter":"Practice card","title":"How this study tool works","pages":null,"photos":[],"body":[{"p":["This card is practice. It is **not** from your manual, and it does not count toward your progress.","A card starts reading out loud as soon as you open it.","**Pause** and **Play** are at the bottom of the screen.","The **yellow highlight** follows the voice, word by word.","Tap any sentence to hear it from that spot."]},{"h":"How you pass"},{"p":["After each card, you get a quiz, one question at a time.","The manual's own review questions come first.","Then come new questions written like the real test, including scenario questions and **NOT** questions.","You pass a card only at **100 percent**."]},{"h":"How misses work"},{"p":["Every question you miss comes back later in the session.","It comes back again next session.","It stays on your weak list until you get it right **twice in a row**."]},{"h":"How a session runs"},{"list":["Each session starts with a **5-question rapid round** from old cards.","Then you study the next card and take its quiz.","Each session ends with what you mastered, what you are weak on, and what is next."]},{"fig":"loop"}],"figures":[{"id":"loop","title":"Figure: The study loop","photo":null,"svg":"<svg viewBox=\"0 0 640 150\" role=\"img\" aria-label=\"Rapid round, then study card, then quiz, then pass at 100 percent or retake\"><g font-family=\"var(--f-display)\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\"><rect class=\"f-card\" x=\"6\" y=\"40\" width=\"130\" height=\"64\" rx=\"8\"/><text class=\"f-ink\" x=\"71\" y=\"79\">RAPID ROUND<\/text><rect class=\"f-card\" x=\"170\" y=\"40\" width=\"130\" height=\"64\" rx=\"8\"/><text class=\"f-ink\" x=\"235\" y=\"79\">STUDY CARD<\/text><rect class=\"f-card\" x=\"334\" y=\"40\" width=\"130\" height=\"64\" rx=\"8\"/><text class=\"f-ink\" x=\"399\" y=\"79\">QUIZ<\/text><rect class=\"f-ok\" x=\"498\" y=\"18\" width=\"136\" height=\"50\" rx=\"8\"/><text class=\"f-on\" x=\"566\" y=\"50\">100% = PASS<\/text><rect class=\"f-bad\" x=\"498\" y=\"82\" width=\"136\" height=\"50\" rx=\"8\"/><text class=\"f-on\" x=\"566\" y=\"114\">MISS = RETAKE<\/text><\/g><g class=\"f-arrow\" stroke-width=\"3\" fill=\"none\"><path d=\"M138 72h26\"/><path d=\"M302 72h26\"/><path d=\"M466 64l26-20\"/><path d=\"M466 80l26 20\"/><\/g><\/svg>","explain":["The loop is simple: rapid round, study card, quiz.","A perfect quiz passes the card. Any miss means you retake it."]}],"terms":[{"term":"Weak list","def":"Questions you missed that you have not yet answered right twice in a row."},{"term":"Rapid round","def":"Five quick questions from old cards at the start of every session."}],"questions":[{"id":"practice-q1","src":"test","kind":"mc","q":"What score do you need to pass a card?","choices":["80 percent","90 percent","100 percent","70 percent"],"answer":2,"ref":"Practice card, 'How you pass'","why":"Anything under 100 percent is a fail."},{"id":"practice-q2","src":"test","kind":"tf","q":"A missed question leaves your weak list after you answer it right once.","answer":false,"ref":"Practice card, 'How misses work'","why":"You have to get it right twice in a row."},{"id":"practice-q3","src":"test","kind":"mc","style":"not","q":"Which of these is NOT part of a study session?","choices":["A 5-question rapid round from old cards","A quiz after each card","A timed two-hour mock exam","A summary of what you mastered and what is weak"],"answer":2,"ref":"Practice card, 'How a session runs'","why":"Sessions are rapid round, cards, quizzes, and a summary. There is no timed mock exam."},{"id":"practice-q4","src":"test","kind":"short","q":"Type it: how many times in a row must you get a missed question right to clear it?","answer":"twice","accept":["2","two","two times","2 times","twice in a row","two in a row"],"ref":"Practice card, 'How misses work'","why":"Twice in a row clears it."}]}]}</script>
+<script>
+(() => {
+'use strict';
+
+/* ================= content ================= */
+const C = JSON.parse(document.getElementById('content').textContent);
+try { if (C.manual && C.manual.brand) { const b = document.querySelector('.brand'); if (b && b.firstChild) b.firstChild.textContent = C.manual.brand; } } catch (e) {}      // another manual than Core says which one it is
+const SECTIONS = C.sections || [];
+const SEC = Object.fromEntries(SECTIONS.map(s => [s.id, s]));
+const REAL = SECTIONS.filter(s => !s.practice);
+const Q = {};
+for (const s of SECTIONS) for (const q of (s.questions || [])) Q[q.id] = Object.assign({ sid: s.id }, q);
+const DEADLINE = new Date((C.manual?.deadline || '2027-01-11') + 'T00:00:00');
+const DAILY_GOAL = 25;
+const RANKS = [[0,'Trainee'],[250,'Apprentice'],[750,'Technician'],[1600,'Field Tech'],[3000,'Lead Applicator'],[5000,'Crew Chief']];
+
+/* ================= utils ================= */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+const plain = s => String(s ?? '').replace(/\*\*/g, '');
+const dayKey = (d = new Date()) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const fmt = n => Number(n || 0).toLocaleString('en-US');
+const pct = (a, b) => b ? Math.round(100 * a / b) : 0;
+const LET = 'ABCDEF';
+const reduced = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+const pagesLabel = s => !s.pages ? '' : (s.pages[0] === s.pages[1] || s.pages.length === 1 ? 'p. ' + s.pages[0] : 'pp. ' + s.pages[0] + '–' + s.pages[1]);
+
+const ICON = {
+  bolt: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>',
+  flame: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-6 1-9.5z"/></svg>',
+  cal: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+  clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+  play: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>',
+  pause: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>',
+  stop: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/></svg>',
+  arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+  back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>',
+};
+
+/* ================= profile + storage ================= */
+const LS_KEY = 'pas-profile-v1';
+const lsGet = k => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
+let lsOk = true;      // false once this browser has refused to store the profile (a private window, blocked site data)
+const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); if (k === LS_KEY) lsOk = true; } catch (e) { if (k === LS_KEY) lsOk = false; } };
+try { localStorage.setItem(LS_KEY + '-probe', '1'); localStorage.removeItem(LS_KEY + '-probe'); } catch (e) { lsOk = false; }
+function blank() { return { v: 1, updatedAt: 0, xp: 0, bestCombo: 0, days: {}, passed: {}, attempts: {}, q: {}, read: {}, sessions: [], settingsAt: 0, settings: { voice: 'buttery', rate: 1, sound: true, engine: 'auto', autoplay: true, chain: false } }; }
+const isMap = x => !!x && typeof x === 'object' && !Array.isArray(x);
+function normalize(p) {
+  const b = blank();
+  if (!isMap(p)) return b;
+  for (const k of Object.keys(b)) if (p[k] === undefined || p[k] === null) p[k] = b[k];
+  for (const k of ['days', 'passed', 'attempts', 'q', 'read']) if (!isMap(p[k])) p[k] = {};
+  p.settings = Object.assign(b.settings, isMap(p.settings) ? p.settings : {});
+  p.sessions = (Array.isArray(p.sessions) ? p.sessions : []).filter(x => isMap(x) && x.id);
+  delete p.base;                                  // a mark an older version of this page kept on the device
+  return p;
+}
+
+/* ---------- joining two copies of the profile ----------
+   Every open tab and every device edits the same profile, and the store only knows "the last write wins".
+   So one copy never replaces another: they are joined, and nothing either copy holds is dropped.
+   - Counts only grow, so the larger count wins. A card passed anywhere stays passed.
+   - Per question the later answer decides the run. If both copies answered it since they last agreed,
+     a miss on either keeps it on the weak list (it still takes two right in a row to clear).
+   - Joining a copy with an older version of itself gives the newer one back unchanged, so a device that is
+     merely behind changes nothing.
+   tools/check_join.js tests these rules. Keep it passing. */
+const clone = x => (x === undefined ? undefined : JSON.parse(JSON.stringify(x)));
+const num = v => (typeof v === 'number' && isFinite(v) ? v : 0);
+const bothKeys = (x, y) => [...new Set([...Object.keys(x || {}), ...Object.keys(y || {})])];
+/* A stable text form of a value (keys sorted): two copies with the same content give the same text. */
+const sig = v => JSON.stringify(v, (k, x) => isMap(x) ? Object.keys(x).sort().reduce((o, key) => { o[key] = x[key]; return o; }, {}) : x);
+const sigP = p => sig(Object.assign({}, p, { updatedAt: 0 }));
+/* Two records of counts: the larger of each. */
+function joinMax(x, y) {
+  if (!isMap(x) || !isMap(y)) return clone(isMap(x) ? x : isMap(y) ? y : {});
+  const out = {};
+  for (const k of bothKeys(x, y)) {
+    if (typeof x[k] === 'number' || typeof y[k] === 'number') out[k] = Math.max(num(x[k]), num(y[k]));
+    else out[k] = clone(x[k] === undefined ? y[k] : y[k] === undefined ? x[k] : sig(x[k]) >= sig(y[k]) ? x[k] : y[k]);
+  }
+  return out;
+}
+/* One question's record: { seen, right, wrong, run, open, last, miss }. `miss` is the time of the last wrong
+   answer the copy knows of (records from before 2026-11-16 have none). */
+function joinQ(x, y) {
+  if (!isMap(x) || !isMap(y)) return clone(isMap(x) ? x : isMap(y) ? y : {});
+  const key = r => [num(r.last), num(r.seen), num(r.right), num(r.wrong), num(r.run), r.open ? 1 : 0];
+  const kx = key(x), ky = key(y);
+  let d = 0; for (let i = 0; i < kx.length && !d; i++) d = kx[i] - ky[i];
+  const late = d >= 0 ? x : y, early = d >= 0 ? y : x;
+  const out = joinMax(x, y);
+  out.seen = Math.max(num(out.seen), num(out.right) + num(out.wrong));
+  out.last = num(late.last); out.run = num(late.run); out.open = !!late.open;
+  const covers = num(late.seen) >= num(early.seen) && num(late.right) >= num(early.right) && num(late.wrong) >= num(early.wrong);
+  if (!covers && early.open && !late.open) { out.open = true; out.run = Math.min(out.run, 1); }      // both answered it: the miss stands
+  // A miss newer than any the later copy knows of stands too (a device that answered while it could not sync).
+  if (!out.open && early.open && num(early.miss) > num(late.miss)) { out.open = true; out.run = Math.min(out.run, 1); }
+  // Cleared by a copy that knew the newest miss anywhere: it stays cleared, whatever a page left open still shows.
+  const top = Math.max(num(x.miss), num(y.miss));
+  if (out.open && top && [x, y].some(r => !r.open && num(r.miss) === top)) { out.open = false; out.run = Math.max(num(x.run), num(y.run)); }
+  return out;
+}
+/* Every tie below is settled by content alone (never by which copy came first or was saved last),
+   so joining in any order, any number of times, ends at the same result. */
+const pickOne = (p, q) => (p === undefined || p === null ? (q === undefined ? null : q) : q === undefined || q === null ? p : sig(p) >= sig(q) ? p : q);
+/* A list of ids. One list holding everything in the other is used as it is; otherwise both, without repeats. */
+function joinList(p, q) {
+  const a = Array.isArray(p) ? p : [], b = Array.isArray(q) ? q : [];
+  const [first, second] = sig(a) >= sig(b) ? [a, b] : [b, a];
+  if (second.every(v => first.includes(v))) return first.slice();
+  if (first.every(v => second.includes(v))) return second.slice();
+  return [...first, ...second.filter(v => !first.includes(v))];
+}
+function joinSession(x, y) {
+  if (!isMap(x) || !isMap(y)) return clone(isMap(x) ? x : y);
+  const out = {};
+  for (const k of bothKeys(x, y)) {
+    const p = x[k], q = y[k];
+    if (Array.isArray(p) || Array.isArray(q)) out[k] = joinList(p, q);
+    else if (typeof p === 'number' && typeof q === 'number') out[k] = Math.max(p, q);
+    else out[k] = clone(pickOne(p, q));
+  }
+  out.start = Math.min(num(x.start) || num(y.start), num(y.start) || num(x.start));
+  out.end = num(x.end) || num(y.end) ? Math.max(num(x.end), num(y.end)) : null;      // ended on either copy: ended ...
+  if (out.end && num(out.touch) > out.end) out.end = null;      // ... unless a copy shows it in use after that (a page with an old copy closed it by the 3-hour rule)
+  return out;
+}
+const KNOWN = new Set(Object.keys(blank()));
+function joinProfiles(a, b) {
+  a = normalize(clone(a)); b = normalize(clone(b));
+  const out = {};
+  for (const k of bothKeys(a, b)) if (!KNOWN.has(k)) out[k] = clone(pickOne(a[k], b[k]));      // something a later version of this page adds is carried along
+  out.v = 1;
+  out.updatedAt = Math.max(num(a.updatedAt), num(b.updatedAt));
+  out.bestCombo = Math.max(num(a.bestCombo), num(b.bestCombo));
+  out.days = {}; for (const k of bothKeys(a.days, b.days)) out.days[k] = joinMax(a.days[k], b.days[k]);
+  out.read = {}; for (const k of bothKeys(a.read, b.read)) out.read[k] = joinMax(a.read[k], b.read[k]);
+  out.q = {}; for (const k of bothKeys(a.q, b.q)) out.q[k] = joinQ(a.q[k], b.q[k]);
+  out.passed = {};
+  for (const k of bothKeys(a.passed, b.passed)) {
+    const x = a.passed[k], y = b.passed[k];
+    out.passed[k] = clone(!isMap(x) ? (y || x) : !isMap(y) ? x : (num(x.at) - num(y.at) || num(x.tries) - num(y.tries)) <= 0 ? x : y);      // the first pass stands
+  }
+  out.attempts = {};
+  for (const k of bothKeys(a.attempts, b.attempts)) {
+    const x = a.attempts[k], y = b.attempts[k];
+    if (!isMap(x) || !isMap(y)) { out.attempts[k] = clone(isMap(x) ? x : isMap(y) ? y : {}); continue; }
+    const m = joinMax(x, y);                           // n and best: the larger
+    m.last = num(x.n) !== num(y.n) ? num((num(x.n) > num(y.n) ? x : y).last) : Math.max(num(x.last), num(y.last));
+    out.attempts[k] = m;
+  }
+  const byId = {};
+  for (const x of [...a.sessions, ...b.sessions]) byId[x.id] = byId[x.id] ? joinSession(byId[x.id], x) : clone(x);
+  out.sessions = Object.values(byId).sort((x, y) => num(y.start) - num(x.start) || (String(y.id) > String(x.id) ? 1 : String(y.id) < String(x.id) ? -1 : 0)).slice(0, 30);
+  // settings: the copy that changed its settings last
+  const dflt = sig(blank().settings), own = c => (sig(c.settings) === dflt ? 0 : 1);      // same age: settings somebody chose beat untouched defaults
+  const sNew = num(a.settingsAt) - num(b.settingsAt) || own(a) - own(b) || (sig(a.settings) >= sig(b.settings) ? 1 : -1);
+  out.settings = clone((sNew >= 0 ? a : b).settings);
+  out.settingsAt = Math.max(num(a.settingsAt), num(b.settingsAt));
+  out.xp = Math.max(num(a.xp), num(b.xp), Object.values(out.days).reduce((t, d) => t + num(d.xp), 0));
+  return out;
+}
+
+let P = normalize(lsGet(LS_KEY));
+/* loaded: the account copy has been read. Nothing is written to the account before that.
+   seenAt: when this tab last read or wrote the account. triedAt: when it last asked, answered or not.
+   acctAt: when the account copy was last saved, by any device. */
+let profRef = null, sync = 'local', dirty = false, saving = false, saveT = null, loaded = false, seenAt = 0, triedAt = 0, acctAt = 0;
+let fails = 0;        // tries the page made by itself and that failed, in a row: the pause before the next one grows with it
+let held = null;      // a write that got no answer in time and may still land: the next write waits for it
+let silent = 0;       // writes in a row that got no answer at all: no extra tries while the store is like that
+let lateAnswers = 0;  // answers that came after the page had stopped waiting for them
+let lookT = null;     // a second look at the account a few seconds after a write
+let pollWait = 30000; // how long a page that stays in view waits between two looks at the account: it grows while they bring nothing new
+let writing = false;  // a write is on its way (the footer must not say "saved" yet)
+let unproven = false; // a write of this page went out and no write has been answered since: only an answer proves a save
+/* A call to the account that gets no answer must not hold everything up: after `ms` it counts as failed. */
+const timed = (p, ms) => new Promise((ok, no) => { const t = setTimeout(() => no({ code: 'unavailable', message: 'no answer', late: true }), ms); Promise.resolve(p).then(v => { clearTimeout(t); ok(v); }, e => { clearTimeout(t); no(e); }); });
+/* What a failed call means for the footer: full (a storage cap), off (this view may not use the account), error (try again). */
+const failKind = e => { const c = e && e.code; return c === 'quota_exceeded' ? 'full' : c === 'revoked' || c === 'not_granted' || c === 'capability_disabled' || c === 'capability_removed' ? 'off' : 'error'; };
+/* How long ago, in ms. A time that lies in the future (the device clock was set back) counts as long ago:
+   otherwise every wait measured from it would last until the clock had caught up. */
+const since = t => { const d = Date.now() - t; return d < 0 ? Infinity : d; };
+/* The pause before the page tries again by itself: 20 s, 40 s ... 5 min. */
+const pauseFor = n => Math.min(300000, 20000 * Math.pow(2, Math.min(Math.max(n, 1) - 1, 4)));
+
+/* ----- field log: what the real store did on this device. One small document per device in the viewer's own
+   private space, for whoever maintains this page (CLAUDE.md, "Field log"). It holds counts, timings and error
+   codes, never answers or progress, and nothing in it can stop a save. */
+const BUILD = 'e5174c4303';
+const LOG_KEY = 'pas-fieldlog-v1';
+const flog = (() => { const d = lsGet(LOG_KEY); return isMap(d) && d.v === 1 && typeof d.dev === 'string' && isMap(d.n) ? d : { v: 1, dev: Math.random().toString(36).slice(2, 10), first: Date.now(), loads: 0, n: {} }; })();
+flog.loads++;
+let logRef = null, logSig = '', logAt = 0, logBusy = false;
+function logNote(key, n) { try { flog.n[key] = (flog.n[key] || 0) + (n === undefined ? 1 : n); } catch (e) {} }
+function logMax(key, v) { try { if (!(flog.n[key] >= v)) flog.n[key] = Math.round(v); } catch (e) {} }
+/* One call to the store: how long it took, how it ended, and whether the reply was a confirmed one. */
+function logCall(op, t0, err, snap) {
+  try {
+    logNote(op);
+    if (err) { logNote('err_' + op + '_' + String(err.late ? 'no_answer' : err.code || 'unknown').replace(/[^a-z_]/gi, '').slice(0, 30)); return; }
+    const ms = Math.max(0, Date.now() - t0);
+    logNote(op + '_ok'); logNote(op + '_ms', ms); logMax(op + '_max', ms);
+    const m = snap && snap.metadata;
+    if (m && m.fromCache) logNote('get_cache');
+    if (m && m.hasPendingWrites) logNote('get_pending');
+    if (snap && !snap.exists) logNote('get_none');
+  } catch (e) {}
+}
+/* Store the log: on this device always. In the account when the page is left (now), and otherwise every five
+   minutes at most, and only when something other than a plain read has been counted since: a page that sits
+   idle and looks at the account now and then writes nothing. */
+function logSave(now) {
+  try {
+    lsSet(LOG_KEY, flog);
+    if (!loaded || saving || held) return;      // like the progress: nothing is written before the account has been read, and never two writes of this page at once
+    if (!logRef || logRef === profRef || logBusy) return;      // a store that hands out one reference for every path: never write the log into the progress
+    const sig = JSON.stringify([Object.keys(flog.n).filter(k => !/^get(_ok|_ms|_max|_none)?$/.test(k)).sort().map(k => [k, flog.n[k]]), flog.loads, sync]);
+    if (sig === logSig || (!now && since(logAt) < 300000)) return;
+    logSig = sig; logAt = Date.now(); logBusy = true;
+    const free = () => { logBusy = false; };
+    setTimeout(free, 30000);
+    Promise.resolve(logRef.set({ v: 1, dev: flog.dev, build: BUILD, first: flog.first, at: Date.now(), loads: flog.loads, sync, dirty, n: clone(flog.n),
+      ua: String(typeof navigator !== 'undefined' && navigator.userAgent || '').slice(0, 240) })).then(free, free);
+  } catch (e) {}
+}
+
+function save() {
+  P.updatedAt = Date.now();
+  lsSet(LS_KEY, P);
+  dirty = true;
+  clearTimeout(lookT);
+  clearTimeout(saveT);
+  saveT = setTimeout(() => flush(), 700);
+  renderFoot();
+}
+function saveSettings() { P.settingsAt = Math.max(Date.now(), num(P.settingsAt) + 1); save(); }
+/* Make `next` the profile in use. The session in progress is an object inside the profile: find it again. */
+function adopt(next) {
+  const id = S.sess && S.sess.id;
+  P = next;
+  lsSet(LS_KEY, P);
+  if (id) S.sess = P.sessions.find(x => x.id === id && !x.end) || null;
+  else if (S.view === 'home') resumeSession();
+}
+/* The account copy has just been read: join it into the profile in use.
+   news: this tab now holds something it did not. need: this tab holds something the account copy does not. */
+function takeIn(snap) {
+  if (!snap || !snap.exists) return { news: false, need: !!P.updatedAt };
+  const raw = snap.data();
+  if (isMap(raw) && typeof raw.dev === 'string' && isMap(raw.n) && !isMap(raw.q)) {
+    // The progress document holds a field log: this store keeps one document for every path. Never log again
+    // on this device, take nothing from that reply, and put the progress back.
+    flog.off = true; logRef = null; logNote('log_in_progress'); lsSet(LOG_KEY, flog);
+    return { news: false, need: !!P.updatedAt };
+  }
+  const remote = normalize(clone(raw));
+  acctAt = Math.max(acctAt, num(remote.updatedAt));
+  const before = sigP(P), joined = joinProfiles(P, remote), after = sigP(joined);
+  if (after !== before) { adopt(joined); pollWait = 30000; }      // another device is saving: a page in view looks again soon
+  return { news: after !== before, need: after !== sigP(remote) };
+}
+/* News from another device is taken in at once, but the home page is not redrawn under a hand that is about to
+   click: the rows would move, or the button being pressed would be replaced and the click lost. The redraw waits
+   until the pointer has rested for half a second (5 seconds at most). A click meanwhile acts on the new numbers:
+   only the drawing is late. The numbers in the header change at once. */
+let newsT = null, newsAt = 0, ptrDown = false, ptrAt = 0;
+function remoteNews() {
+  clearTimeout(newsT);
+  if (S.view !== 'home') { newsAt = 0; renderChips(); return; }
+  if (!newsAt) newsAt = Date.now();
+  if ((ptrDown || since(ptrAt) < 500) && since(newsAt) < 5000) { renderChips(); newsT = setTimeout(remoteNews, 250); return; }
+  newsAt = 0;
+  render();
+}
+/* A reply the store has not confirmed: a copy from a cache, or one that includes this page's own unanswered write
+   (db.d.ts, SnapshotMetadata). It is joined in like any other, but it proves nothing about the account. */
+const unsure = snap => !!(snap && snap.metadata && (snap.metadata.fromCache || snap.metadata.hasPendingWrites));
+/* One read of the account copy. "No document" that comes from a cache is not an answer: writing on the strength
+   of it could put this device's copy over an account copy the cache has not seen. */
+async function readAcct() {
+  const t0 = triedAt = Date.now();
+  let snap;
+  try { snap = await timed(profRef.get(), 15000); } catch (e) { logCall('get', t0, e); throw e; }
+  logCall('get', t0, null, snap);
+  if (snap && !snap.exists && snap.metadata && snap.metadata.fromCache) throw { code: 'unavailable', message: 'not confirmed by the store' };
+  return snap;
+}
+/* auto: the page tries again by itself (a timer). Only those tries make the next pause longer: six answers
+   given during a short outage are six failed saves, and must not mean a wait of five minutes afterwards. */
+async function flush(auto) {
+  if (!loaded) { if (dirty && sync === 'error') initDb(); return; }      // initDb gave up earlier: try the read again
+  if (held) { held.want = true; return; }                                 // a write is still out: the hold starts this again when it ends
+  if (!profRef || saving || !dirty) return;
+  saving = writing = true;
+  let news = false, wrote = false;
+  const answers = lateAnswers;
+  try {
+    // Another tab or device may have saved since this one last looked: read, join, then write. Never overwrite.
+    const snap = await readAcct(), t = takeIn(snap);
+    news = t.news;
+    dirty = false;
+    // "Nothing to write" is taken from the reply only if the reply can be believed. After a write that got no
+    // answer, or on a reply the store has not confirmed, the reply may show this page's own write that never
+    // arrived: then the page writes again, and only the answer to that write counts as saved.
+    const force = !t.need && (unproven || unsure(snap));
+    if (force) logNote('forced_write');
+    if (t.need || force) {
+      let body = JSON.stringify(P), cut = false;
+      while (body.length > 200000 && P.sessions.length > 3) { P.sessions.pop(); body = JSON.stringify(P); cut = true; }
+      if (cut) lsSet(LS_KEY, P);      // the device keeps the same trimmed copy, or every visit would write it again
+      logMax('doc_chars', body.length);
+      wrote = true;
+      const w0 = Date.now(), sent = profRef.set(JSON.parse(body));
+      try { await timed(sent, 15000); logCall('set', w0); silent = 0; unproven = false; }
+      catch (e) {
+        logCall('set', w0, e);
+        if (e && e.late) {
+          // No answer yet, but the write may still land: the next write waits for it, 20 s at most (the first
+          // retry is due then anyway). What ends the wait decides what follows:
+          silent++; unproven = true;
+          // ... and it may land minutes later, on top of a newer write, without a word. So for three minutes the
+          // page looks at the account now and then, in view or not, and saves again if something has gone missing.
+          for (const ms of [45000, 80000, 125000, 185000]) setTimeout(() => { if (!dirty && !saving) refresh(); }, ms);
+          const mine = held = { want: false };
+          const lift = () => { const was = held === mine; if (was) held = null; return was; };
+          const again = () => { clearTimeout(saveT); saveT = setTimeout(() => flush(), 700); };
+          Promise.resolve(sent).then(
+            () => { lift(); silent = 0; unproven = false; lateAnswers++; dirty = true; logNote('set_late_ok'); logMax('set_late_max', Date.now() - w0); again(); },      // it landed after all, perhaps on top of a newer write: read and save again now
+            () => { silent = 0; logNote('set_late_no'); if (lift() && mine.want) again(); });      // it failed after all: the retry that is already set will do
+          setTimeout(() => { if (lift() && mine.want) again(); }, 20000);      // still no answer: stop waiting. A save that was asked for meanwhile goes out now, else the retry does it
+        }
+        throw e;
+      }
+      acctAt = Date.now();
+      // The store keeps whichever write lands last. If another device read the account just before this write
+      // and writes after it, this write is gone from the account. So look again, 6 s on and once more 35 s on
+      // (a slow read and a slow write elsewhere can take that long): refresh() joins what is there and saves
+      // again if the account lacks something this page holds.
+      clearTimeout(lookT); lookT = setTimeout(() => { refresh(); lookT = setTimeout(refresh, 29000); }, 6000);
+    }
+    sync = 'synced'; seenAt = Date.now(); fails = 0;
+    if (lateAnswers !== answers) dirty = true;      // a write this page had given up on was answered meanwhile: what was just read may be older than the account is now
+  } catch (e) {
+    dirty = true; sync = failKind(e); fails = auto ? fails + 1 : Math.max(fails, 1);
+    if (!wrote) silent = 0;      // it failed before any write went out: the store is not swallowing writes just now
+  }
+  saving = writing = false;
+  if (news) remoteNews();
+  renderFoot();
+  clearTimeout(saveT);
+  // Changed meanwhile: save again. Failed: try again later, less and less often (20 s, 40 s ... 5 min). Full or off: retrying cannot help.
+  if (dirty && sync === 'synced') saveT = setTimeout(() => flush(), 700);
+  else if (dirty && sync === 'error') saveT = setTimeout(() => flush(true), pauseFor(fails));
+}
+/* A look at the account: the tab is back in view, or it is time to see what another device saved. */
+let seeT = null, seeFails = 0;
+async function refresh() {
+  if (!loaded || !profRef || saving || sync === 'off') return;
+  saving = true;
+  let news = false, failed = false;
+  try {
+    const snap = await readAcct(), t = takeIn(snap);
+    news = t.news;
+    if (t.need) { dirty = true; pollWait = 30000; }      // the account lacks something this page holds: another device wrote over it. Save again, and keep looking
+    if (unsure(snap)) failed = true;      // a copy the store has not confirmed: joined, but not a look at the account
+    else { seenAt = Date.now(); seeFails = 0; if (sync === 'error') { sync = 'synced'; fails = 0; } }
+  } catch (e) { const k = failKind(e); if (k === 'off') sync = 'off'; failed = k === 'error'; }      // off: this view may no longer use the account, so the looks stop
+  saving = false;
+  if (news) remoteNews();
+  renderFoot();
+  clearTimeout(seeT);
+  if (dirty) flush();
+  else if (failed) seeT = setTimeout(refresh, pauseFor(++seeFails));      // the read failed: look again later, less and less often
+}
+/* The calendar day the screen was last drawn for. A page left open overnight must not go on saying
+   "Today is counted": when the day changes, the home page (or, elsewhere, the header) is drawn again. */
+let shownDay = dayKey();
+function newDay() { if (shownDay === dayKey()) return; shownDay = dayKey(); if (S.view === 'home') render(); else { renderChips(); renderFoot(); } }
+setInterval(newDay, 30000);
+/* The page is back in view, or the connection is back: look at the calendar and at the account. */
+function wake() {
+  newDay();
+  if (!loaded) { if (sync === 'error') initDb(); return; }      // the account was never read: try that first
+  if (dirty) flush(); else if (since(seenAt) > 20000) refresh();
+}
+/* Another tab of this page on the same device stored its copy: join it. Without this the two tabs would
+   overwrite each other on the device whenever the account cannot be reached. */
+window.addEventListener('storage', e => {
+  if (e.key !== LS_KEY || !e.newValue) return;
+  let other = null; try { other = JSON.parse(e.newValue); } catch (x) { return; }
+  const joined = joinProfiles(P, other);
+  if (sigP(joined) === sigP(P)) return;
+  adopt(joined); dirty = true; clearTimeout(saveT); saveT = setTimeout(() => flush(), 700); remoteNews(); renderFoot();
+});
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') { flush(); logSave(true); } else wake(); });
+window.addEventListener('focus', () => { if (document.visibilityState !== 'hidden') wake(); });
+window.addEventListener('online', wake);
+/* Every half minute, on a page that is in view (a laptop on the desk, a phone with the screen on):
+   - Progress that could not be saved does not wait out a pause of minutes: one try a minute. (Not while the store
+     swallows writes without an answer: every further try would be one more write on its way.)
+   - With nothing to save, the page looks at the account by itself. It shows what another device saved, and it
+     repairs the account if a save from elsewhere landed on top of its own. Half a minute after the last look at
+     first; every such look doubles the wait, up to 2 minutes, and news from another device brings the half minute
+     back (takeIn). The wait counts from the last try, answered or not, so a store that cannot be reached is not
+     asked 120 times an hour. */
+setInterval(() => {
+  if (document.visibilityState === 'hidden') return;
+  logSave();
+  if (!loaded) { if (sync === 'error' && since(triedAt) > 55000) initDb(); return; }      // the account was never read: the same, one try a minute
+  if (saving || held) return;
+  if (dirty) { if (sync === 'error' && !silent && since(triedAt) > 55000) { logNote('rescue'); flush(true); } return; }
+  if (sync !== 'synced' || since(Math.max(seenAt, triedAt)) < pollWait - 10000) return;
+  pollWait = Math.min(pollWait * 2, 120000);
+  refresh();
+}, 30000);
+/* The mouse moves again over a page that nobody touched for a minute: the student is back at this device (after
+   the phone, say). Do at once what a tab coming back into view does: save what is waiting, or look at the account,
+   so that the click that follows acts on today's numbers. Mouse only: it moves before it clicks, which gives the
+   read a head start. A phone comes back through wake(). */
+let lastMove = Date.now();
+window.addEventListener('pointermove', e => {
+  const away = since(lastMove) > 60000;
+  ptrAt = lastMove = Date.now();
+  if (away && e.pointerType === 'mouse') wake();
+}, { passive: true });
+window.addEventListener('pointerdown', () => { ptrDown = true; ptrAt = Date.now(); }, { passive: true, capture: true });
+for (const ev of ['pointerup', 'pointercancel']) window.addEventListener(ev, () => { ptrDown = false; ptrAt = Date.now(); }, { passive: true, capture: true });
+
+async function initDb() {
+  if (!window.claude || !claude.use) return;
+  sync = 'loading'; renderFoot();
+  triedAt = Date.now();
+  let slow = setTimeout(() => { if (sync === 'loading') { sync = 'slow'; renderFoot(); } }, 10000);
+  try {
+    const [db, user] = await Promise.all([claude.use('db'), claude.use('user')]);
+    const id = user ? await user.id() : null;
+    if (!db || !id) { clearTimeout(slow); sync = 'local'; renderFoot(); return; }
+    profRef = db.doc('data/users/' + id + '/profile');
+    try { logRef = flog.off ? null : db.doc('data/users/' + id + '/fieldlog-' + flog.dev); } catch (e) { logRef = null; }
+    const snap = await readAcct();
+    clearTimeout(slow);
+    dirty = takeIn(snap).need;                         // taps made before this point are kept: they were joined in
+    loaded = true;
+    sync = 'synced'; seenAt = Date.now();
+    if (dirty) flush();
+    if (S.view === 'home') render(); else { renderChips(); renderFoot(); }
+  } catch (e) {
+    clearTimeout(slow);
+    // The first read failed (a connection hiccup). Nothing is saved to the account until it has been read,
+    // so try a few more times before settling for this device's copy.
+    if (failKind(e) === 'off') { sync = 'off'; renderFoot(); return; }      // this view may not use the account: the device's copy is all there is
+    if (!loaded && (initDb.tries = (initDb.tries || 0) + 1) <= 3) { setTimeout(initDb, 1500 * initDb.tries + Math.random() * 1000); return; }
+    sync = 'error'; renderFoot();
+    // The footer says "Trying again": do it, less and less often (20 s, 40 s ... 5 min). wake() tries at once.
+    clearTimeout(initDb.t);
+    initDb.t = setTimeout(() => { if (!loaded && sync === 'error') initDb(); }, pauseFor(initDb.tries - 3));
+  }
+}
+
+/* ================= derived stats ================= */
+const qs = id => P.q[id] || (P.q[id] = { seen: 0, right: 0, wrong: 0, run: 0, open: false, last: 0 });
+const today = () => P.days[dayKey()] || (P.days[dayKey()] = { a: 0, c: 0, xp: 0 });
+function dayStreak() {
+  let n = 0; const d = new Date();
+  if (!(P.days[dayKey(d)] && P.days[dayKey(d)].a)) d.setDate(d.getDate() - 1);
+  while (P.days[dayKey(d)] && P.days[dayKey(d)].a) { n++; d.setDate(d.getDate() - 1); }
+  return n;
+}
+const isReal = qid => Q[qid] && SEC[Q[qid].sid] && !SEC[Q[qid].sid].practice;
+const openMisses = () => Object.keys(P.q).filter(id => P.q[id].open && isReal(id)).sort((a, b) => (P.q[a].last || 0) - (P.q[b].last || 0));
+function rank(xp = P.xp) {
+  let i = 0; for (let k = 0; k < RANKS.length; k++) if (xp >= RANKS[k][0]) i = k;
+  const next = RANKS[i + 1];
+  return { name: RANKS[i][1], next: next ? next[1] : null, frac: next ? (xp - RANKS[i][0]) / (next[0] - RANKS[i][0]) : 1, need: next ? next[0] - xp : 0 };
+}
+function daysLeft() { const t = new Date(); t.setHours(0, 0, 0, 0); return Math.max(0, Math.round((DEADLINE - t) / 864e5)); }
+function secStatus(s) {
+  if (P.passed[s.id]) return 'pass';
+  if (P.attempts[s.id] && P.attempts[s.id].n) return 'fail';
+  return 'new';
+}
+const nextSection = () => REAL.find(s => !P.passed[s.id]) || null;
+function manualProgress() {
+  const total = C.manual && C.manual.totalPages;
+  const passedN = REAL.filter(s => P.passed[s.id]).length;
+  if (total) {
+    const byPage = {};
+    for (const s of REAL) if (s.pages) for (let p = s.pages[0]; p <= (s.pages[1] || s.pages[0]); p++) { (byPage[p] = byPage[p] || []).push(s.id); }
+    const done = Object.keys(byPage).filter(p => byPage[p].every(id => P.passed[id])).length;
+    return { frac: done / total, text: done + ' of ' + total + ' manual pages passed', passedN, pagesDone: done, total };
+  }
+  return { frac: REAL.length ? passedN / REAL.length : 0, text: passedN + ' of ' + REAL.length + ' cards passed', passedN, total: null };
+}
+
+/* ================= session ================= */
+const S = { view: 'home', sid: null, quiz: null, result: null, combo: 0, sess: null };
+function resumeSession() {
+  const now = Date.now();
+  for (const x of P.sessions) if (!x.end && now - (x.touch || x.start) > 3 * 3600e3) x.end = x.touch || x.start;
+  S.sess = P.sessions.find(x => !x.end) || null;
+}
+resumeSession();
+function touchSess() { if (S.sess) S.sess.touch = Date.now(); }
+function startSession() {
+  if (!REAL.length) { toast('No manual pages loaded yet. Try the practice card while you wait.'); openSection('practice'); return; }
+  S.sess = { id: 's' + Date.now(), start: Date.now(), touch: Date.now(), end: null, a: 0, c: 0, xp: 0, best: 0, passed: [], cleared: [], failed: [], missed: [], studied: [], rapid: null };
+  P.sessions.unshift(S.sess);
+  P.sessions = P.sessions.slice(0, 30);
+  save();
+  const pool = rapidPool();
+  if (pool.length) startQuiz('rapid', null, pool.slice(0, 5));
+  else { toast('No old cards yet, so no rapid round. Straight to studying.'); goNext(); }
+}
+function endSession() {
+  Reader.stop();
+  if (!S.sess) { go('home'); return; }
+  S.sess.end = Date.now();
+  save(); flush();
+  S.summary = S.sess; S.sess = null; S.quiz = null;
+  go('summary');
+}
+function goNext() {
+  const n = nextSection();
+  if (n) openSection(n.id);
+  else if (openMisses().length) startQuiz('drill', null, openMisses().slice(0, 15));
+  else { toast(REAL.length ? 'Every loaded card is passed. Send Claude your next pages.' : 'No manual pages loaded yet. Send Claude photos of your pages.'); go('home'); }
+}
+function rapidPool() {
+  const studied = REAL.filter(s => P.attempts[s.id] && P.attempts[s.id].n);
+  const all = []; for (const s of studied) for (const q of s.questions) all.push(q.id);
+  const last = id => (P.q[id] && P.q[id].last) || 0;
+  const open = shuffle(all.filter(id => P.q[id] && P.q[id].open)).sort((a, b) => last(a) - last(b));
+  const rest = shuffle(all.filter(id => !(P.q[id] && P.q[id].open))).sort((a, b) => last(a) - last(b));
+  return [...open, ...rest];
+}
+
+/* ================= quiz engine ================= */
+function startQuiz(mode, sid, ids) {
+  Reader.stop();
+  if (!ids.length) { toast('No questions here yet.'); return; }
+  S.quiz = { mode, sid, items: ids.map(id => ({ id, retry: false })), i: 0, first: {}, reins: {}, cur: null };
+  prepCur();
+  go('quiz');
+}
+/* The book test: the manual's own review questions and nothing else, all of them, in the manual's order, each
+   asked once, with the choices in the manual's A, B, C order (the letters match Appendix A). One score at the
+   end. Every answer is saved like any other answer. The place in the test is kept on this device (BOOK_KEY), so
+   the test can be left and taken up again. The scores are in P.attempts['@book'] (n, best, last), which the
+   join of two copies already handles like a card's attempts. */
+const BOOK_KEY = 'pas-booktest-v1', BOOK_AT = '@book', BOOK_PASS = 70;
+const lsDel = k => { try { localStorage.removeItem(k); } catch (e) {} };
+const bookNo = q => { const m = /Review question (\d+)/.exec(q.ref || '') || /-r(\d+)$/.exec(q.id); return m ? +m[1] : 0; };
+const bookCh = q => { const m = /^c(\d+)-/.exec(q.id); return m ? +m[1] : 0; };
+const BOOK = (() => { const all = []; for (const s of REAL) for (const q of s.questions || []) if (q.src === 'review' && q.kind === 'mc') all.push(q); return all.sort((a, b) => bookCh(a) - bookCh(b) || bookNo(a) - bookNo(b)).map(q => q.id); })();
+function bookSaved() {
+  const d = lsGet(BOOK_KEY);
+  return isMap(d) && d.n === BOOK.length && Number.isInteger(d.i) && d.i > 0 && d.i <= BOOK.length && isMap(d.first) ? d : null;
+}
+function bookKeep() {
+  const quiz = S.quiz; if (!quiz || quiz.mode !== 'book') return;
+  lsSet(BOOK_KEY, { n: BOOK.length, i: quiz.i + (quiz.cur && quiz.cur.result ? 1 : 0), first: quiz.first });
+}
+function startBook(fresh) {
+  if (!BOOK.length) { toast('No review questions loaded yet.'); return; }
+  if (fresh) lsDel(BOOK_KEY);
+  const d = fresh ? null : bookSaved();
+  startQuiz('book', null, BOOK);
+  if (!d || !S.quiz) return;
+  for (const id of BOOK.slice(0, d.i)) S.quiz.first[id] = d.first[id] === true;
+  if (d.i >= BOOK.length) return finishQuiz();
+  S.quiz.i = d.i; prepCur(); render();
+}
+/* ================= flashcards =================
+   The basic terms (content/flashcards.json): a term on the front, its meaning on the back, and a button that turns
+   the cards into 4-choice questions (the term, four meanings to pick from). A wrong pick is answered with the
+   right meaning, the term whose meaning was picked instead, and the card's own sentences. A missed term comes
+   back a few cards later. Two right answers in a row mark a term learned.
+   What is kept: P.attempts['@' + card id] = { n: answers, best: right answers, last: right in a row now }. That is
+   the shape of a card's attempts, so the join of two copies already handles it and no rule for saving or joining
+   changed (the book test does the same with '@book'). Flashcards give no XP and are not a study day. */
+const FLASH = (C.flash || []).filter(c => SEC[c.sid]);
+const FL = Object.fromEntries(FLASH.map(c => [c.id, c]));
+const FLASH_KEY = 'pas-flash-v1';
+const flashCh = c => c.sid.slice(1, 3);
+const flashSt = id => (isMap(P.attempts['@' + id]) ? P.attempts['@' + id] : { n: 0, best: 0, last: 0 });
+const flashLearned = id => num(flashSt(id).last) >= 2;
+const flashIn = ch => FLASH.filter(c => ch === 'all' || flashCh(c) === ch);
+function flashChapters() {
+  const out = [], seen = {};
+  for (const c of FLASH) { const k = flashCh(c); if (!seen[k]) { seen[k] = { ch: k, label: SEC[c.sid].chapter || 'Chapter ' + parseInt(k, 10), n: 0 }; out.push(seen[k]); } seen[k].n++; }
+  return out;
+}
+/* The deck: in the manual's order as flashcards, and as questions the terms not learned yet first. */
+function flashDeck(ch, mode, first) {
+  const ids = flashIn(ch).map(c => c.id);
+  if (mode !== 'mc') return ids;
+  const rest = ids.filter(id => id !== first);
+  return [...(first ? [first] : []), ...shuffle(rest.filter(id => !flashLearned(id))), ...shuffle(rest.filter(id => flashLearned(id)))];
+}
+function flashOpen(ch, mode, only) {
+  Reader.stop();
+  const was = lsGet(FLASH_KEY);
+  ch = ch || (isMap(was) && was.ch) || 'all'; mode = mode || (isMap(was) && was.mode) || 'card';
+  if (!flashIn(ch).length) ch = 'all';
+  if (mode !== 'mc') mode = 'card';
+  const deck = only && only.length ? shuffle(only) : flashDeck(ch, mode);
+  if (!deck.length) { toast('No flashcards loaded yet.'); return; }
+  S.flash = { ch, mode, deck, n: deck.length, i: 0, flipped: false, mc: null, first: {}, back: {}, done: false };
+  if (mode === 'mc') flashAsk();
+  lsSet(FLASH_KEY, { ch, mode });
+  go('flash');
+}
+function flashMode() {
+  const f = S.flash; if (!f) return;
+  const cur = f.done ? null : f.deck[f.i];
+  f.mode = f.mode === 'card' ? 'mc' : 'card';
+  f.deck = flashDeck(f.ch, f.mode, f.mode === 'mc' ? cur : null); f.n = f.deck.length;
+  f.i = f.mode === 'card' && cur ? Math.max(0, f.deck.indexOf(cur)) : 0;
+  f.flipped = false; f.first = {}; f.back = {}; f.done = false; f.mc = null;
+  if (f.mode === 'mc') flashAsk();
+  lsSet(FLASH_KEY, { ch: f.ch, mode: f.mode });
+  render();
+}
+/* Four meanings to pick from: the right one and three of other terms, from the same chapter where it has enough. */
+function flashAsk() {
+  const f = S.flash, id = f.deck[f.i], c = FL[id];
+  let pool = FLASH.filter(x => x.id !== id && flashCh(x) === flashCh(c));
+  if (pool.length < 3) pool = FLASH.filter(x => x.id !== id);
+  f.mc = { opts: shuffle([id, ...shuffle(pool.map(x => x.id)).slice(0, 3)]), picked: null, ok: false, learnedNow: false };
+}
+function flashPick(k) {
+  const f = S.flash; if (!f || f.mode !== 'mc' || !f.mc || f.mc.picked !== null || !(k >= 0 && k < f.mc.opts.length)) return;
+  const id = f.deck[f.i], ok = f.mc.opts[k] === id;
+  const st = isMap(P.attempts['@' + id]) ? P.attempts['@' + id] : (P.attempts['@' + id] = { n: 0, best: 0, last: 0 });
+  const was = num(st.last) >= 2;
+  st.n = num(st.n) + 1;
+  if (ok) { st.best = num(st.best) + 1; st.last = num(st.last) + 1; } else st.last = 0;
+  f.mc.picked = k; f.mc.ok = ok; f.mc.learnedNow = ok && !was && st.last >= 2;
+  if (f.first[id] === undefined) f.first[id] = ok;
+  if (!ok) { const n = f.back[id] || 0; if (n < 3) { f.back[id] = n + 1; f.deck.splice(Math.min(f.deck.length, f.i + 4), 0, id); } }      // it comes back a few cards later
+  save();
+  beep(ok ? 'ok' : 'bad');
+  render();
+  const nx = $('#btn-flash-next'); if (nx) nx.focus({ preventScroll: true });
+}
+function flashNext(d) {
+  const f = S.flash; if (!f || f.done) return;
+  if (f.mode === 'mc') {
+    if (!f.mc || f.mc.picked === null) return;
+    f.i++;
+    if (f.i >= f.deck.length) { f.done = true; f.mc = null; } else flashAsk();
+  } else { f.i = (f.i + d + f.deck.length) % f.deck.length; f.flipped = false; }
+  render(); window.scrollTo(0, 0);
+}
+function flashFlip() { const f = S.flash; if (!f || f.mode !== 'card') return; f.flipped = !f.flipped; render(); }
+function flashSource(c) {
+  const s = SEC[c.sid];
+  return `<p class="src">The manual's words:</p><blockquote class="flashquote">${c.quote.map(q => esc(q)).join(' ')}</blockquote>
+    <p class="src">Source: ${esc(pagesLabel(s))} · card "${esc(s.title)}"</p>`;
+}
+function viewFlash() {
+  const f = S.flash; if (!f) return viewHome();
+  const inCh = flashIn(f.ch), learned = inCh.filter(c => flashLearned(c.id)).length;
+  const chs = flashChapters();
+  const bar = `<div class="flashbar">
+    <select id="sel-flash-ch" aria-label="Which terms">
+      <option value="all"${f.ch === 'all' ? ' selected' : ''}>All chapters (${FLASH.length} terms)</option>
+      ${chs.map(x => `<option value="${x.ch}"${f.ch === x.ch ? ' selected' : ''}>${esc(x.label)} (${x.n})</option>`).join('')}
+    </select>
+    <button class="btn" data-act="flash-mode" id="btn-flash-mode">${f.mode === 'card' ? 'Turn into 4-choice questions' : 'Back to flashcards'}</button>
+  </div>`;
+  const foot = `<p class="hint" id="flash-learned">${learned} of ${inCh.length} terms learned here (right twice in a row as a 4-choice question). Flashcards give no XP and do not count as a study day.</p>
+  <div class="row"><button class="btn small" data-act="home">${ICON.back} Home</button></div>`;
+  if (f.done) {
+    const ids = Object.keys(f.first), right = ids.filter(id => f.first[id]).length, missed = ids.filter(id => !f.first[id]);
+    return `<div class="view"><section class="result" id="flash-result">
+      <span class="eyebrow">Flashcards as questions</span>
+      <div class="bigscore">${right} / ${ids.length} · ${pct(right, ids.length)}%</div>
+      <p>${missed.length ? 'Right the first time on ' + right + '. ' + (missed.length === 1 ? 'This one you missed at least once:' : 'These ' + missed.length + ' you missed at least once:') : 'Every term right the first time.'}</p>
+      ${missed.length ? `<ul class="misslist">${missed.map(id => `<li><span><b>${esc(FL[id].term)}</b></span><b>${esc(FL[id].def)}</b><span class="src">${esc(pagesLabel(SEC[FL[id].sid]))}</span></li>`).join('')}</ul>` : ''}
+      <p class="hint" id="saved-line">${esc(syncText())}</p>
+      ${missed.length ? `<button class="btn primary big" data-act="flash-missed">Again: only the ${missed.length} I missed</button>` : ''}
+      <button class="btn${missed.length ? '' : ' primary big'}" data-act="flash-again">The whole set again</button>
+      <button class="btn" data-act="flash-cards">Back to flashcards</button>
+      <button class="btn" data-act="home">Home</button>
+    </section></div>`;
+  }
+  const c = FL[f.deck[f.i]], s = SEC[c.sid];
+  const head = `<div class="qhead"><span class="eyebrow">${f.mode === 'card' ? 'Flashcards' : 'Flashcards as questions'} · ${esc(f.ch === 'all' ? 'all chapters' : (chs.find(x => x.ch === f.ch) || {}).label || '')}</span><span class="mono">${Math.min(f.i + 1, f.deck.length)} / ${f.deck.length}</span></div>
+  <div class="qbar" role="progressbar" aria-valuemin="0" aria-valuemax="${f.deck.length}" aria-valuenow="${f.i}"><i style="width:${pct(f.i + (f.mode === 'mc' && f.mc && f.mc.picked !== null ? 1 : 0), f.deck.length)}%"></i></div>`;
+  if (f.mode === 'card') {
+    return `<div class="view">${head}${bar}
+    <section class="qcard flashcard${f.flipped ? ' back' : ''}" id="flashcard" data-act="flash-flip" role="button" tabindex="0" aria-label="Flashcard. Activate to turn it over.">
+      ${f.flipped
+        ? `<span class="eyebrow">${esc(c.term)}${flashLearned(c.id) ? ' · learned' : ''}</span><p class="flashdef">${esc(c.def)}</p><div class="fb">${flashSource(c)}</div>`
+        : `<span class="eyebrow">What does this mean?</span><h2 class="qtext">${esc(c.term)}</h2><span class="hint">Tap the card to turn it over.</span>`}
+    </section>
+    <div class="row"><button class="btn" data-act="flash-prev">${ICON.back} Back</button><button class="btn primary grow" data-act="flash-flip">${f.flipped ? 'Show the term' : 'Show the meaning'}</button><button class="btn" data-act="flash-next" id="btn-flash-next">Next ${ICON.arrow}</button></div>
+    ${f.flipped ? `<div class="row"><button class="btn small" data-act="open" data-sid="${esc(c.sid)}">Read the card this comes from</button></div>` : ''}
+    ${foot}</div>`;
+  }
+  const m = f.mc, R = m.picked !== null;
+  const other = R && !m.ok ? FL[m.opts[m.picked]] : null;
+  return `<div class="view">${head}${bar}
+  <section class="qcard" id="flashq">
+    <div class="row" style="gap:6px"><span class="pill new">What does this term mean?</span>${f.back[c.id] && f.first[c.id] === false && !R ? '<span class="pill retry">Missed earlier</span>' : ''}</div>
+    <h2 class="qtext">${esc(c.term)}</h2>
+    <div class="choices">${m.opts.map((id, pos) => {
+      let cls = 'choice';
+      if (R) { if (id === c.id) cls += ' right'; else if (pos === m.picked) cls += ' wrong'; else cls += ' dim'; }
+      return `<button class="${cls}" data-act="flash-pick" data-k="${pos}" ${R ? 'disabled' : ''}><span class="k">${LET[pos]}</span><span>${esc(FL[id].def)}</span></button>`;
+    }).join('')}</div>
+    ${R ? `<div class="band ${m.ok ? 'ok' : 'bad'}"><span>${m.ok ? 'Right' : 'Wrong'}</span>${m.learnedNow ? '<span class="xp">Learned</span>' : ''}</div>
+    <div class="fb" id="flash-fb">
+      ${m.ok ? '' : `<p class="ans">${esc(c.term)} means: ${esc(c.def)}</p><p>What you picked is the meaning of <b>${esc(other.term)}</b>.</p>`}
+      ${flashSource(c)}
+      ${m.ok ? (m.learnedNow ? '<p class="hint">Right twice in a row: this term counts as learned.</p>' : flashLearned(c.id) ? '' : '<p class="hint">Get it right once more in a row and it counts as learned.</p>') : '<p class="hint">This term comes back in a few cards. Get it right twice in a row to mark it learned.</p>'}
+    </div>
+    <button class="btn primary big" data-act="flash-next" id="btn-flash-next">${f.i + 1 >= f.deck.length ? 'See how you did' : 'Next'} ${ICON.arrow}</button>
+    <span class="hint">Press Enter for next.</span>` : `<span class="hint">Keys A to ${LET[m.opts.length - 1]} work too.</span>`}
+  </section>
+  ${R ? `<div class="row"><button class="btn small" data-act="open" data-sid="${esc(c.sid)}">Read the card this comes from</button></div>` : ''}
+  ${foot}</div>`;
+}
+function sectionQuizIds(s) {
+  const qsx = s.questions || [];
+  return [...qsx.filter(q => q.src === 'review').map(q => q.id), ...shuffle(qsx.filter(q => q.src !== 'review')).map(q => q.id)];
+}
+function prepCur() {
+  const it = S.quiz.items[S.quiz.i];
+  const q = Q[it.id];
+  let order = null;
+  if (q.kind === 'mc') { order = q.choices.map((_, k) => k); if (!q.fixed && S.quiz.mode !== 'book') order = shuffle(order); }      // the book test keeps the manual's A, B, C
+  S.quiz.cur = { id: it.id, retry: it.retry, order, picked: null, typed: '', result: null, grading: false };
+}
+function record(ok, extra) {
+  const quiz = S.quiz, cur = quiz.cur, q = Q[cur.id];
+  const practice = !isReal(cur.id);
+  const rBefore = rank().name;
+  let gain = 0, cleared = false, broke = 0;
+  if (practice) { /* nothing on the practice card counts: it leaves the answer streak alone too */ }
+  else if (ok) { S.combo++; gain = 10 + Math.min(S.combo - 1, 5) * 2; }
+  else { broke = S.combo; S.combo = 0; }
+  if (!practice) {
+    const st = qs(cur.id); st.seen++; st.last = Math.max(Date.now(), num(st.last) + 1);      // always later than the answer before it, even if the device clock was moved back
+    if (ok) { st.right++; st.run++; if (st.open && st.run >= 2) { st.open = false; cleared = true; gain += 25; if (S.sess && !S.sess.cleared.includes(cur.id)) S.sess.cleared.push(cur.id); } }
+    else { st.wrong++; st.run = 0; st.open = true; st.miss = st.last; if (S.sess && !S.sess.missed.includes(cur.id)) S.sess.missed.push(cur.id); }
+    const d = today(); d.a++; if (ok) d.c++; d.xp += gain;
+    P.xp += gain; P.bestCombo = Math.max(P.bestCombo, S.combo);
+    if (S.sess) { S.sess.a++; if (ok) S.sess.c++; S.sess.xp += gain; S.sess.best = Math.max(S.sess.best, S.combo); touchSess(); }
+    save();
+  }
+  if (!cur.retry && quiz.first[cur.id] === undefined) quiz.first[cur.id] = ok;
+  if (!ok && quiz.mode !== 'book') {      // the book test asks each question once
+    const n = quiz.reins[cur.id] || 0;
+    if (n < 3) { quiz.reins[cur.id] = n + 1; const pos = Math.min(quiz.items.length, quiz.i + 4); quiz.items.splice(pos, 0, { id: cur.id, retry: true }); }
+  }
+  cur.result = Object.assign({ ok, gain, cleared, broke, practice }, extra || {});
+  if (quiz.mode === 'book') bookKeep();
+  beep(ok ? 'ok' : 'bad');
+  render();
+  bumpChips();
+  if (cleared) toast('Cleared from your weak list: right twice in a row. +25 XP');
+  const rAfter = rank().name;
+  if (!practice && rAfter !== rBefore) setTimeout(() => toast('Rank up: ' + rAfter), cleared ? 1800 : 0);
+}
+function pick(k) {
+  const cur = S.quiz && S.quiz.cur; if (!cur || cur.result) return;
+  const q = Q[cur.id];
+  if (q.kind === 'mc') { cur.picked = k; record(k === q.answer); }
+  else if (q.kind === 'tf') { cur.picked = k; record(k === q.answer); }
+}
+async function submitShort() {
+  const cur = S.quiz && S.quiz.cur; if (!cur || cur.result || cur.grading) return;
+  const inp = $('#short-in'); const text = (inp ? inp.value : '').trim();
+  if (!text) { toast('Type an answer first.'); return; }
+  cur.typed = text; cur.grading = true; render();
+  const g = await gradeShort(Q[cur.id], text);
+  if (S.quiz && S.quiz.cur === cur) { cur.grading = false; record(g.ok, { why2: g.why, by: g.by }); }
+}
+function nextQ() {
+  const quiz = S.quiz; if (!quiz || !quiz.cur || !quiz.cur.result) return;
+  quiz.i++;
+  if (quiz.i >= quiz.items.length) return finishQuiz();
+  prepCur(); render();
+  const f = $('#short-in'); if (f) f.focus();
+}
+function finishQuiz() {
+  const quiz = S.quiz;
+  const ids = Object.keys(quiz.first);
+  const right = ids.filter(id => quiz.first[id]).length, total = ids.length, score = pct(right, total);
+  const missed = ids.filter(id => !quiz.first[id]);
+  const res = { mode: quiz.mode, sid: quiz.sid, right, total, score, missed, firstPass: false };
+  const practice = quiz.sid && SEC[quiz.sid] && SEC[quiz.sid].practice;
+  if (quiz.mode === 'section' && !practice) {
+    const sid = quiz.sid;
+    const at = P.attempts[sid] || (P.attempts[sid] = { n: 0, best: 0, last: 0 });
+    at.n++; at.best = Math.max(at.best, score); at.last = score;
+    if (score === 100) {
+      if (!P.passed[sid]) { P.passed[sid] = { at: Date.now(), tries: at.n }; P.xp += 50; today().xp += 50; if (S.sess) S.sess.xp += 50; res.firstPass = true; }
+      if (S.sess && !S.sess.passed.includes(sid)) S.sess.passed.push(sid);
+    } else if (S.sess && !S.sess.failed.includes(sid)) S.sess.failed.push(sid);
+    save();
+  }
+  if (quiz.mode === 'book') {
+    const at = P.attempts[BOOK_AT] || (P.attempts[BOOK_AT] = { n: 0, best: 0, last: 0 });
+    at.n++; at.best = Math.max(at.best, score); at.last = score; at.at = Date.now();
+    const by = {};
+    for (const id of BOOK) { const c = bookCh(Q[id]), x = by[c] || (by[c] = { ch: c, title: (SEC[Q[id].sid] || {}).chapter || 'Chapter ' + c, right: 0, total: 0 }); x.total++; if (quiz.first[id]) x.right++; }
+    res.byCh = Object.values(by).sort((a, b) => a.ch - b.ch);
+    res.right = BOOK.filter(id => quiz.first[id]).length; res.total = BOOK.length; res.score = pct(res.right, res.total);
+    res.missed = BOOK.filter(id => !quiz.first[id]);
+    at.best = Math.max(at.best, res.score); at.last = res.score;
+    lsDel(BOOK_KEY);
+    save();
+  }
+  if (quiz.mode === 'rapid') {
+    if (S.sess) S.sess.rapid = { right, total };
+    if (score === 100 && total >= 3) { P.xp += 20; today().xp += 20; if (S.sess) S.sess.xp += 20; res.bonus = 20; }
+    save();
+  }
+  S.result = res;
+  S.quiz = null;
+  beep(score === 100 ? 'pass' : 'bad');
+  go('result');
+}
+
+/* ================= grading typed answers ================= */
+const NEG = /\b(not|no|never|isn'?t|don'?t|doesn'?t|cannot|can'?t|without)\b/;
+// "50%" reads as "50 percent"; a period only survives inside a number (0.5, .04), so "Rats." equals "rats".
+const norm = s => plain(s).toLowerCase().replace(/[‘’]/g, "'").replace(/(\d)\s*%/g, '$1 percent').replace(/\.(?!\d)/g, ' ').replace(/[^a-z0-9%.'\s-]/g, ' ').replace(/\s+/g, ' ').trim();
+function lev(a, b) {
+  if (a === b) return 0; if (!a.length) return b.length; if (!b.length) return a.length;
+  let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    prev = cur;
+  }
+  return prev[b.length];
+}
+// Typo tolerant, but "vertebrates" never passes for "invertebrates", nor "selective" for "nonselective".
+function close(a, b) {
+  if (a === b) return true;
+  if (a.endsWith(b) || b.endsWith(a)) return false;
+  const L = Math.max(a.length, b.length);
+  const allowed = L <= 3 ? 0 : L <= 7 ? 1 : L <= 14 ? 2 : Math.floor(L * 0.15);
+  return Math.abs(a.length - b.length) <= allowed && lev(a, b) <= allowed;
+}
+// Word position (from `from` on) where the phrase appears in the answer, or -1.
+function phrasePos(phrase, ans, from) {
+  const target = norm(phrase); if (!target) return -1;
+  const p = target.split(' '), a = norm(ans).split(' ');
+  for (let i = from || 0; i < a.length; i++) {
+    for (let len = Math.max(1, p.length - 1); len <= p.length + 1; len++) {
+      if (i + len > a.length) continue;
+      const w = a.slice(i, i + len).join(' ');
+      if (/\d/.test(target)) { if (w.replace(/\s/g, '') === target.replace(/\s/g, '')) return i; continue; }
+      if (close(w, target)) return i;
+    }
+  }
+  return -1;
+}
+const phraseIn = (phrase, ans) => phrasePos(phrase, ans, 0) >= 0;
+function localGrade(q, text) {
+  const t = norm(text); if (!t) return false;
+  const acc = [q.answer, ...(q.accept || [])].filter(x => x !== undefined && x !== null && x !== '').map(String);
+  if (acc.some(a => norm(a) === t)) return true;
+  const keys = (q.keys || []).map(g => [].concat(g));
+  // A "not"/"no" in the answer fails it, unless an accepted wording or a key itself uses a negation.
+  const negTrap = NEG.test(t) && !acc.some(a => NEG.test(norm(a))) && !keys.some(g => g.some(a => NEG.test(norm(a))));
+  if (negTrap) return false;
+  // With required points, every point must be there; whole-answer fuzziness would let list answers slide.
+  if (keys.length) {
+    if (!q.ordered) return keys.every(g => g.some(alt => phraseIn(alt, text)));
+    // "ordered": the points must come in the listed order (for "in order" questions).
+    let from = 0;
+    for (const g of keys) {
+      let best = -1;
+      for (const alt of g) { const at = phrasePos(alt, text, from); if (at >= 0 && (best < 0 || at < best)) best = at; }
+      if (best < 0) return false;
+      from = best + 1;
+    }
+    return true;
+  }
+  for (const a of acc) { const na = norm(a); if (/\d/.test(na) ? t === na : close(t, na)) return true; }
+  return acc.some(a => phraseIn(a, text));
+}
+let samplerOff = false;
+const sampleP = (window.claude && claude.use) ? claude.use('sample').catch(() => null) : Promise.resolve(null);
+async function gradeShort(q, text) {
+  if (localGrade(q, text)) return { ok: true, by: 'match' };
+  const sample = samplerOff ? null : await sampleP;
+  if (sample) {
+    const s = SEC[q.sid];
+    const source = s ? collectPlain(s).slice(0, 5000) : '';
+    const prompt = [
+      'You are grading one answer on a pesticide applicator license study quiz.',
+      'Grade by meaning. Ignore spelling mistakes, typos, grammar and capitalization.',
+      'Mark it correct only if the student gives the same fact as the correct answer' + (q.keys && q.keys.length ? ' and covers every required point' : '') + '.',
+      'Mark it wrong if it is vague, incomplete, or says anything that contradicts the correct answer.',
+      'Judge only against the information below. Do not use outside knowledge.',
+      '', 'Question: ' + plain(q.q),
+      'Correct answer: ' + plain(q.answer),
+      q.accept && q.accept.length ? 'Also acceptable: ' + q.accept.map(plain).join(' | ') : '',
+      q.keys && q.keys.length ? 'Required points: ' + q.keys.map(g => [].concat(g).join(' or ')).join('; ') : '',
+      q.ordered ? 'The question asks for an order: the points must be given in the order listed above.' : '',
+      q.ref ? 'Where it is in the manual: ' + plain(q.ref) : '',
+      source ? 'Manual text for this card:\n' + source : '',
+      '', 'Student answer: """' + text.slice(0, 600) + '"""',
+      '', 'Reply with only JSON: {"correct": true or false, "why": "one short sentence for the student"}'
+    ].filter(Boolean).join('\n');
+    try {
+      const r = await sample.json(prompt, { modelTier: 'quick' });
+      if (r && typeof r.correct === 'boolean') return { ok: r.correct, by: 'claude', why: String(r.why || '').slice(0, 240) };
+    } catch (e) {
+      if (e && ['not_granted', 'sampling_disabled', 'not_declared', 'capability_disabled', 'capability_removed'].includes(e.code)) samplerOff = true;
+    }
+  }
+  return { ok: false, by: 'match' };
+}
+function collectPlain(s) {
+  const out = [];
+  const fig = id => { const f = (s.figures || []).find(f => f.id === id); if (f) out.push(plain(f.title) + ' ' + (f.explain || []).map(plain).join(' ')); };
+  for (const b of s.body || []) {
+    if (b.h) out.push(plain(b.h));
+    if (b.box !== undefined) out.push(plain(b.box) + ':');
+    if (b.p) out.push(b.p.map(plain).join(' '));
+    if (b.list) out.push(b.list.map(plain).join(' '));
+    if (b.ol) out.push(b.ol.map(plain).join(' '));
+    if (b.fig) fig(b.fig);
+    if (b.gallery) b.gallery.forEach(fig);
+  }
+  for (const t of s.terms || []) out.push(plain(t.term) + ': ' + plain(t.def));
+  return out.join('\n');
+}
+
+/* ================= sound ================= */
+let AC = null, acT = 0;
+/* A browser lets sound start only from a tap, a click or a key. The audio element is asked again for every
+   recording, and browsers built on WebKit (Safari, DuckDuckGo, every browser on an iPhone) may say no when the
+   page itself moves on to the next card: on 2026-11-25 that left a student's second card silent. Web Audio is
+   different: a context that was started inside a tap may play at any time afterwards. So every tap makes sure
+   there is one and that it runs, and the reader falls back on it when the audio element is refused (recLoad).
+   It makes no sound by itself. */
+function audioUp() {
+  try {
+    const K = window.AudioContext || window.webkitAudioContext; if (!K) return;
+    if (!AC) { AC = new K(); logNote('ac_made'); }
+    if (AC.state !== 'running') { const p = AC.resume(); if (p && p.catch) p.catch(() => {}); }
+    acRest();
+  } catch (e) {}
+}
+const acRuns = () => { try { return !!AC && AC.state === 'running'; } catch (e) { return false; } };
+/* The page is not on screen (another tab, a covered or minimised window). */
+const pageHidden = () => { try { return document.visibilityState === 'hidden'; } catch (e) { return false; } };
+/* A WebKit browser (Safari, DuckDuckGo, every iPhone browser). Its rules for sound that nobody tapped for are
+   stricter than any test here can show: on 2026-11-25 the student's browser, with the page in the background, gave
+   no answer at all to a start of the audio element (no sound, no refusal). There is no way to ask a browser for
+   these rules, so the engine is told from its name. */
+const WEBKIT = (() => { try { const u = navigator.userAgent || ''; return /AppleWebKit\//.test(u) && !/Chrome\/|Chromium\//.test(u); } catch (e) { return false; } })();
+/* A context that runs keeps the sound hardware awake. Half a minute after the last tap it is put to rest, unless
+   a card is being read: reading on to the next card may need it at once. The next tap wakes it. */
+function acRest() {
+  clearTimeout(acT);
+  acT = setTimeout(() => { try { if (AC && AC.state === 'running' && Reader.state !== 'speaking') AC.suspend(); } catch (e) {} }, 30000);
+}
+for (const ev of ['pointerdown', 'pointerup', 'mousedown', 'click', 'keydown', 'touchend']) window.addEventListener(ev, e => { if (e.isTrusted) audioUp(); }, { capture: true, passive: true });
+/* On an iPhone the ring switch silences Web Audio, but not a recording played by the audio element. While the
+   recording goes through Web Audio, tell the phone that it is playback, not a sound effect (Safari 16.4 and later). */
+function voiceSession(on) { try { if (navigator.audioSession) navigator.audioSession.type = on ? 'playback' : 'auto'; } catch (e) {} }
+function beep(kind) {
+  if (!P.settings.sound) return;
+  try {
+    AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+    const now = AC.currentTime + 0.01;
+    const seq = kind === 'ok' ? [[660, 0, .09], [990, .08, .14]] : kind === 'bad' ? [[196, 0, .26]] : kind === 'pass' ? [[523, 0, .1], [659, .1, .1], [784, .2, .1], [1047, .3, .3]] : [[880, 0, .08]];
+    for (const [f, t, d] of seq) {
+      const o = AC.createOscillator(), g = AC.createGain();
+      o.type = kind === 'bad' ? 'triangle' : 'sine'; o.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, now + t);
+      g.gain.exponentialRampToValueAtTime(0.13, now + t + 0.012);
+      g.gain.exponentialRampToValueAtTime(0.0001, now + t + d);
+      o.connect(g); g.connect(AC.destination); o.start(now + t); o.stop(now + t + d + 0.03);
+    }
+  } catch (e) {}
+}
+
+/* ================= reader (voice + highlight) =================
+   Three voices share one highlighter:
+   rec    - narration recorded ahead of time by tools/narrate.py: one MP3 per card, published next to this
+            page, with the start of every line and every word in C.narration. Plays in every browser and app.
+   claude - the live Claude voice (the tts capability). Only where the platform offers it.
+   device - the browser's own speech voice. Last resort. */
+const NARR = (C.narration && C.narration.cards) || {};
+function fnv(str) { let h = 0x811c9dc5; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return ('0000000' + h.toString(16)).slice(-8); }
+const flat = t => plain(t).split(/\s+/).filter(Boolean).join(' ');
+/* Every sentence the card shows, in order. tools/narrate.py has the same function: the two must agree. */
+function spokenLines(s) {
+  const out = [];
+  const fig = id => { const f = (s.figures || []).find(f => f.id === id); if (!f) return; out.push(f.title + (/[.!?:]$/.test(f.title) ? '' : '.')); for (const e of f.explain || []) out.push(e); };
+  for (const b of s.body || []) {
+    if (b.h) out.push(b.h);
+    else if (b.box !== undefined) { out.push(b.box); for (const k of ['p', 'list', 'ol']) for (const t of b[k] || []) out.push(t); }
+    else if (b.p) out.push(...b.p);
+    else if (b.list) out.push(...b.list);
+    else if (b.ol) out.push(...b.ol);
+    else if (b.fig) fig(b.fig);
+    else if (b.gallery) b.gallery.forEach(fig);
+  }
+  return out.map(flat);
+}
+const hashMemo = {};
+/* The card's recording, but only while it still matches the card's text. */
+function narr(sid) {
+  const n = NARR[sid], s = SEC[sid];
+  if (!n || !s) return null;
+  if (!(sid in hashMemo)) hashMemo[sid] = fnv(spokenLines(s).join('\n'));
+  return hashMemo[sid] === n.h ? n : null;
+}
+
+const Reader = {
+  tts: 'pending',          // pending | ready | none | off (the viewer turned reading aloud off)
+  t: null, engine: null,   // engine: the voice speaking now (rec | claude | device)
+  state: 'idle', lines: [], cur: -1, wordEl: null, done: false, cgen: 0, resumeAt: 0,
+  blocked: false,          // the browser allowed no sound without a tap, and the voice waits for one: a tap anywhere on the card starts it
+  heard: new Set(),        // the sentences started since this card was opened
+  msPerUnit: 62, lastMs: 0, note: '', voices: ['buttery', 'airy', 'glassy', 'rounded'], devVoice: null,
+  stop() { if (this.state === 'idle' && !this.engine) return; halt(null); this.setState('idle', 'stopped'); },
+  setState(state, reason) {
+    this.state = state;
+    if (state === 'idle') { clearHi(); this.done = reason === 'completed'; }
+    if (state !== 'speaking') acRest();
+    renderDock();
+    if (state === 'idle' && reason === 'completed') readingDone();
+  },
+};
+const rate = () => P.settings.rate || 1;
+const fmtClock = sec => { sec = Math.max(0, Math.round(sec)); return Math.floor(sec / 60) + ':' + String(sec % 60).padStart(2, '0'); };
+
+/* ----- which voice */
+/* A recording that failed to load once (a dropped connection) is tried again by the next Play, a few seconds
+   later. One that failed twice is left alone, so Play moves on to another voice instead of failing each time.
+   Opening the card again, or picking the recorded voice in the Voice menu, always tries once more. */
+const DIFFER = 'the recording and the card differ';
+const recBad = sid => !!Rec.bad[sid] && (Rec.bad[sid] === DIFFER || (Rec.fails[sid] || 0) >= 2 || Date.now() - (Rec.badAt[sid] || 0) < 8000);
+const recRetry = sid => { if (Rec.bad[sid] && Rec.bad[sid] !== DIFFER) { delete Rec.bad[sid]; Rec.fails[sid] = Math.min(Rec.fails[sid] || 0, 1); } };
+function canUse(sid) {
+  return {
+    rec: !!narr(sid) && !recBad(sid) && typeof Audio !== 'undefined',
+    claude: Reader.tts === 'ready',
+    device: Reader.tts !== 'off' && 'speechSynthesis' in window,
+  };
+}
+function pickEngine(sid) {
+  const can = canUse(sid), pref = P.settings.engine || 'auto';
+  if (pref !== 'auto' && can[pref]) return pref;
+  // The viewer turned reading aloud off for this page: nothing speaks unless they pick the recording themselves.
+  if (Reader.tts === 'off') return null;
+  // Reading on into the next cards needs a voice with no hourly limit that keeps playing with the screen off.
+  const order = pref === 'auto' && !P.settings.chain ? ['claude', 'rec', 'device'] : ['rec', 'claude', 'device'];
+  return order.find(e => can[e]) || null;
+}
+const offNote = () => 'Reading aloud is turned off for this page. To turn it back on, use the artifact’s Permissions menu, then close and reopen this page.' + (canUse(S.sid).rec ? ' Or pick Recorded voice in the Voice menu.' : '');
+const ENGINE_SAYS = { rec: 'the recorded voice', claude: 'the Claude voice', device: 'this device’s voice' };
+
+/* ----- the live Claude voice */
+const ttsP = (window.claude && claude.use) ? claude.use('tts').catch(() => null) : Promise.resolve(null);
+ttsP.then(t => {
+  if (t) {
+    Reader.t = t; Reader.tts = 'ready';
+    // The end of a reading is taken from its own speak() promise (see claudePlay). State events only move
+    // between speaking and paused, so a late event from an older reading cannot end a newer one.
+    t.onState(({ state, reason }) => {
+      if (state === 'idle') {
+        if (reason === 'not_granted') {
+          Reader.tts = 'off';
+          // The viewer said no. A voice this page could no longer start by its own rules must stop too.
+          if (Reader.engine && Reader.engine !== 'claude' && pickEngine(S.sid) !== Reader.engine) { Reader.stop(); Reader.note = offNote(); }
+          if (S.view === 'study') { renderVoiceBar(); renderDock(); }
+        }
+        return;
+      }
+      if (Reader.engine !== 'claude') return;
+      Reader.setState(state === 'starting' ? 'speaking' : state);
+    });
+    t.onLine(({ id }) => { if (Reader.engine === 'claude') onLine(id); });
+    t.onPosition(({ ms, id }) => { if (Reader.engine === 'claude') onPos(id, ms); });
+    try { const r = t.setRate && t.setRate(rate()); if (r && r.catch) r.catch(() => {}); } catch (e) {}
+    t.voices().then(v => { if (Array.isArray(v) && v.length) { Reader.voices = v; if (S.view === 'study') renderVoiceBar(); } }).catch(() => {});
+  } else {
+    Reader.tts = 'none';
+    if ('speechSynthesis' in window) { try { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => { Reader.devVoice = null; }; } catch (e) {} }
+  }
+  if (S.view === 'study') { renderVoiceBar(); renderDock(); }
+});
+function claudePlay(from) {
+  const gen = ++Reader.cgen;
+  const lines = Reader.lines.slice(from, from + 100).map((L, k) => ({ text: L.say.slice(0, 2000), id: gen + 'L' + (from + k) }));
+  Reader.engine = 'claude'; logNote('voice_claude');
+  Reader.lastMs = 0; setCur(from);          // the place asked for, known even if the platform refuses this call
+  Reader.setState('speaking');
+  const mine = () => gen === Reader.cgen && Reader.engine === 'claude';
+  Reader.t.speak(lines, { voice: P.settings.voice, rate: rate(), language: 'en' }).then(
+    () => { if (mine()) { if (from + 100 < Reader.lines.length) claudePlay(from + 100); else claudeEnded('completed'); } },
+    e => {
+      if (!mine()) return;
+      const c = e && e.code;
+      // A refused call leaves an older reading playing. This page now treats the Claude voice as ended, so end it.
+      if (c !== 'stopped') Reader.t.stop().catch(() => {});
+      claudeEnded(c === 'stopped' ? (e.reason || 'stopped') : (c || 'upstream_error'));
+    });
+}
+function claudeEnded(reason) {
+  if (Reader.engine !== 'claude') return;
+  Reader.engine = null;
+  // a reason this page does not know is treated as a fault in the speech service, as the platform asks
+  if (!['completed', 'stopped', 'replaced', 'viewer_stopped', 'interrupted', 'hidden', 'time_limit', 'rate_limited', 'not_granted', 'unavailable', 'upstream_error', 'no_gesture', 'busy', 'invalid_argument'].includes(reason)) reason = 'upstream_error';
+  if (reason === 'not_granted') Reader.tts = 'off';
+  if (reason === 'unavailable') Reader.tts = 'none';
+  const at = Math.max(0, Reader.cur);
+  // The limit, or a fault in the speech service: carry on with the recording. Never when the viewer said no.
+  if (['rate_limited', 'upstream_error', 'unavailable'].includes(reason) && S.view === 'study' && canUse(S.sid).rec) {
+    Reader.note = reason === 'rate_limited' ? 'The Claude voice reached its limit for now, so the recorded voice took over.' : 'The Claude voice cut out, so the recorded voice took over.';
+    recPlay(S.sid, at, true); renderVoiceBar(); return;      // nobody tapped for this start
+  }
+  Reader.note = {
+    not_granted: offNote(),
+    unavailable: 'The Claude voice is not available right now.',
+    rate_limited: 'The Claude voice reached its limit for now. Read on screen and try Play again later.',
+    upstream_error: 'The voice cut out. Press Play to try again.',
+    no_gesture: 'Tap anywhere on the card to start the voice.',
+    busy: 'Finish dictating first, then press Play.',
+    invalid_argument: 'The voice could not read this card. Press Play to try again.',
+    time_limit: 'The voice stopped after a long pause. Press Play to go on from the same sentence.',
+    hidden: 'The voice stopped when you left the page. Press Play to go on from the same sentence.',
+    interrupted: 'The voice was interrupted. Press Play to go on from the same sentence.',
+  }[reason] || '';
+  // the platform ended it part-way: Play picks up at the same sentence, not at the top
+  Reader.resumeAt = ['time_limit', 'hidden', 'interrupted', 'no_gesture', 'busy'].includes(reason) ? at : 0;
+  if (reason === 'no_gesture') Reader.blocked = true;      // a tap anywhere on the card will do
+  Reader.setState('idle', reason);
+  renderVoiceBar();
+}
+
+/* ----- the recorded voice */
+const Rec = { el: null, gen: 0, sid: null, n: null, mode: null, loading: false, bad: {}, badAt: {}, fails: {}, why: '', raf: 0, li: 0, blob: null, shown: '', at0: 0,
+  buf: null, bsrc: null, boff: 0, bt0: 0, brate: 1, brun: false,
+  strict: false,           // this browser has refused to start the audio element without a tap
+  aloneAt: 0,              // when the audio element last started without a tap (0: it did not)
+  alone: 0,                // when the load now running was begun without a tap (0: somebody tapped)
+  elGen: 0,                // counts the starts asked of the audio element: an older one must not act on a newer one
+  pre: null,               // the next card, decoded ahead for Web Audio: { sid, p (promise of the buffer, or of null) }
+  spans: [], span0: 0,     // what Web Audio really played of this card, in seconds of the recording: [from, to]
+  iv: 0 };
+const recUrl = (sid, n) => 'audio/' + sid + '.' + n.p + '.mp3';
+/* Where in the recording a sentence starts, in seconds. The first sentence plays from the very top. */
+const lineStart = (n, i) => i > 0 ? Math.max(0, n.t[2 * i] / 1000 - 0.03) : 0;
+function recEl() {
+  if (Rec.el) return Rec.el;
+  const el = Rec.el = new Audio();
+  el.preload = 'auto';
+  // Where a newly loaded file should start. Kept in one place (Rec.at0), so a jump asked for one load can
+  // never be applied to the next file.
+  el.addEventListener('loadedmetadata', () => { const a = Rec.at0; Rec.at0 = 0; if (a > 0.01) { try { el.currentTime = a; } catch (e) {} } });
+  el.addEventListener('ended', () => { if (Reader.engine === 'rec' && Rec.mode === 'el' && !Rec.loading) recEnded(); });
+  // No animation frame runs while the page is not on screen (another tab, a locked phone), but the audio's own clock
+  // still reports. Follow it from there too, so the sentences heard are counted and the highlight is in place on return.
+  el.addEventListener('timeupdate', () => { if (Reader.engine === 'rec' && Rec.mode === 'el' && Reader.state !== 'idle') recTick(); });
+  // The phone's own media buttons can pause and resume the element too.
+  el.addEventListener('pause', () => {
+    if (!(Reader.engine === 'rec' && Rec.mode === 'el' && !Rec.loading && Reader.state === 'speaking' && el.paused && !el.ended)) return;
+    // Paused by the browser within seconds of a start that nobody tapped for: it is taking that start back.
+    // Read on through Web Audio, which it cannot take back, from the sentence the voice was at.
+    if (Rec.aloneAt && Date.now() - Rec.aloneAt < 4000 && acRuns() && Rec.sid && Rec.n) {
+      const sid = Rec.sid, n = Rec.n, from = Math.max(0, Rec.li);
+      Rec.aloneAt = 0; Rec.strict = true; logNote('rec_el_taken_back'); Rec.sid = null; Rec.mode = null;
+      recLoad(sid, n, from, true); return;
+    }
+    Reader.setState('paused');
+  });
+  el.addEventListener('play', () => { if (Reader.engine === 'rec' && Rec.mode === 'el' && !Rec.loading && Reader.state === 'paused' && !el.paused) { Reader.setState('speaking'); recLoop(); } });
+  // The file stopped arriving part-way through (the connection dropped).
+  el.addEventListener('error', () => {
+    if (Rec.mode !== 'el' || Rec.loading) return;
+    Rec.sid = null; Rec.mode = null;          // whoever plays next loads the file again, even if nothing is reading now
+    if (Reader.engine !== 'rec') return;
+    Reader.engine = null; cancelAnimationFrame(Rec.raf);
+    Reader.note = 'The recorded voice stopped loading. Press Play to try again.';
+    Reader.setState('idle', 'error'); renderVoiceNote();
+  });
+  return el;
+}
+function bufStart() {
+  const src = AC.createBufferSource();
+  src.buffer = Rec.buf; src.playbackRate.value = rate(); src.connect(AC.destination);
+  src.onended = () => { if (Rec.bsrc === src && Rec.brun && Rec.time() >= Rec.buf.duration - 0.08) { Rec.spans.push([Rec.span0, Rec.buf.duration]); Rec.brun = false; Rec.boff = 0; voiceSession(false); if (Reader.engine === 'rec' && Rec.mode === 'buf') recEnded(); } };
+  src.start(0, Math.max(0, Math.min(Rec.boff, Rec.buf.duration - 0.01)));
+  Rec.bsrc = src; Rec.bt0 = AC.currentTime; Rec.brate = rate(); Rec.brun = true; Rec.span0 = Rec.boff;
+  voiceSession(true);
+}
+function bufHalt() {
+  if (Rec.brun) { Rec.boff = Rec.time(); Rec.spans.push([Rec.span0, Rec.boff]); }
+  Rec.brun = false;
+  const s = Rec.bsrc; Rec.bsrc = null;
+  if (s) { s.onended = null; try { s.stop(); } catch (e) {} }
+  voiceSession(false);
+}
+Rec.time = () => Rec.mode === 'el' ? Rec.el.currentTime : Rec.mode === 'buf' ? (Rec.brun ? Rec.boff + (AC.currentTime - Rec.bt0) * Rec.brate : Rec.boff) : 0;
+Rec.total = () => Rec.n ? Rec.n.d / 1000 : 0;
+Rec.seek = s => {
+  if (Rec.mode === 'el') { if (Rec.el.readyState < 1) Rec.at0 = s; try { Rec.el.currentTime = s; } catch (e) {} }
+  else if (Rec.mode === 'buf') { const run = Rec.brun; bufHalt(); Rec.boff = s; if (run) bufStart(); }
+};
+Rec.pause = () => { if (Rec.mode === 'el') Rec.el.pause(); else if (Rec.mode === 'buf') bufHalt(); };
+Rec.resume = async () => {
+  if (Rec.mode === 'el') {
+    const el = Rec.el; el.playbackRate = rate();
+    try { await el.play(); return 'ok'; }
+    catch (e) { const nm = e && e.name; return nm === 'NotAllowedError' ? 'gesture' : nm === 'AbortError' ? 'abort' : 'fail'; }
+  }
+  if (Rec.mode === 'buf') {
+    const g = Rec.gen;
+    try { await Promise.race([AC.resume(), new Promise(r => setTimeout(r, 500))]); } catch (e) {}
+    if (g !== Rec.gen || Reader.state !== 'speaking') return 'abort';      // stopped, paused or replaced during the wait
+    if (AC.state !== 'running') return 'gesture';
+    if (!Rec.brun) bufStart();
+    return 'ok';
+  }
+  return 'fail';
+};
+/* The audio element was pointed at the file, but nothing of it has arrived (Pause pressed in the first seconds of
+   a slow load, or the browser wanted a tap first). A bare play() would wait on that one request for good, so
+   Play and Resume go through the loader instead: it has the time limit and the other routes. A fetched copy
+   (Rec.blob) is never cold: it is in memory, and starting it must stay inside the tap. */
+const recCold = () => {
+  const el = Rec.el;
+  if (Rec.mode !== 'el' || Rec.blob || !el) return false;
+  try { return el.readyState < 2 && el.buffered.length === 0; } catch (e) { return false; }
+};
+Rec.setRate = () => {
+  if (Rec.mode === 'el') Rec.el.playbackRate = Rec.el.defaultPlaybackRate = rate();
+  else if (Rec.mode === 'buf' && Rec.brun) { Rec.boff = Rec.time(); Rec.bt0 = AC.currentTime; Rec.brate = rate(); Rec.bsrc.playbackRate.value = rate(); }
+};
+/* Play a source in the audio element from second `at`. Resolves 'ok' (sound started), 'gesture' (the browser
+   wants a tap first), 'abort' (something newer took over) or 'fail'. */
+function elPlay(src, at, alone) {
+  return new Promise(done => {
+    const el = recEl(), my = ++Rec.elGen;
+    let settled = false;
+    const fin = v => { if (settled) return; settled = true; el.removeEventListener('error', onErr); clearTimeout(tm); clearInterval(wd); done(v); };
+    const onErr = () => { if (my !== Rec.elGen) return fin('abort'); Rec.why = 'this browser could not play the file'; Rec.code = 'media error ' + (el.error ? el.error.code : '?'); fin('fail'); };
+    // Nothing arrived in 15 seconds: give up on this request, and cancel it so it cannot start playing later.
+    const tm = setTimeout(() => {
+      if (my !== Rec.elGen) return fin('abort');      // the element was given another start since: this one is over
+      if (el.readyState >= 2) {
+        // Data is there, nobody tapped for this start, and it still has no answer: a refusal without a word.
+        if (alone && (el.paused || el.currentTime < at + 0.05)) { logNote('rec_el_silent'); fin('gesture'); try { el.pause(); } catch (e) {} }
+        return;
+      }
+      Rec.why = 'the connection is too slow'; Rec.code = 'timeout'; fin('fail');
+      try { el.pause(); el.removeAttribute('src'); el.load(); } catch (e) {}
+    }, 15000);
+    // The file is there, nothing sounds, and the browser has not said why: some refuse a start without a tap in
+    // silence. Three seconds of that count as a refusal, so that the next route (or a tap) gets its turn. The
+    // start that was asked for is taken back, so it cannot come to life later on top of another route.
+    let quiet = 0;
+    const wd = setInterval(() => {
+      if (settled) return clearInterval(wd);
+      if (my !== Rec.elGen) return fin('abort');
+      quiet = el.readyState >= 3 && el.currentTime < at + 0.05 ? quiet + 1 : 0;
+      if (quiet >= 3) { logNote('rec_el_silent'); fin('gesture'); try { el.pause(); } catch (e) {} }
+    }, 1000);
+    el.addEventListener('error', onErr);
+    try {
+      el.src = src;
+      el.playbackRate = el.defaultPlaybackRate = rate();
+      Rec.at0 = at;
+      try { el.currentTime = 0; } catch (e) {}      // a new file: drop any start position the browser kept from the last one
+      const p = el.play();
+      if (p && p.then) p.then(() => fin('ok'), e => { const nm = e && e.name; if (nm === 'NotAllowedError') fin('gesture'); else if (nm === 'AbortError') fin('abort'); else { Rec.why = 'this browser could not play the file'; Rec.code = nm || 'play failed'; logNote('rec_el_err_' + String(nm || 'unknown').replace(/[^A-Za-z]/g, '').slice(0, 24)); fin('fail'); } });
+      else fin('ok');
+    } catch (e) { Rec.why = 'this browser could not play the file'; Rec.code = 'play threw'; fin('fail'); }
+  });
+}
+/* The file fetched by script. It gives up when nothing has arrived for `quiet` ms, so a dead connection cannot
+   hold the reader for minutes; a slow one that keeps delivering is left to finish. */
+async function fetchSound(url, quiet) {
+  const ctl = typeof AbortController === 'function' ? new AbortController() : null;
+  let tm = 0;
+  const arm = () => { clearTimeout(tm); tm = setTimeout(() => { try { if (ctl) ctl.abort(); } catch (e) {} }, quiet); };
+  arm();
+  try {
+    const res = await fetch(url, ctl ? { signal: ctl.signal } : {});
+    if (!res.ok) return { status: res.status };
+    if (!res.body || !res.body.getReader) return { blob: await res.blob() };
+    const rd = res.body.getReader(), parts = [];
+    for (;;) { arm(); const x = await rd.read(); if (x.done) break; parts.push(x.value); }
+    return { blob: new Blob(parts, { type: (res.headers && res.headers.get('content-type')) || 'audio/mpeg' }) };
+  } finally { clearTimeout(tm); }
+}
+/* The recording decoded for Web Audio: from a file already fetched, or fetched here. */
+async function bufOf(blob) {
+  AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+  const data = await blob.arrayBuffer();
+  return new Promise((ok, no) => { const p = AC.decodeAudioData(data, ok, no); if (p && p.catch) p.catch(no); });
+}
+async function recDecode(url) {
+  const got = await fetchSound(url, 15000);
+  if (!got.blob || got.blob.size <= 1000) { const e = new Error('no file'); e.status = got.status || 0; throw e; }
+  return bufOf(got.blob);
+}
+/* In a browser that refuses the audio element without a tap, reading on to the next card goes through Web Audio.
+   That card is fetched and decoded while this one is being read, so the voice goes on without a gap and nothing
+   has to be fetched at the moment the page moves on. One card ahead: in WebKit always, elsewhere only once the
+   browser has shown that it refuses. */
+function recAhead() {
+  try {
+    if (!P.settings.chain || !(Rec.strict || WEBKIT) || !acRuns() || S.view !== 'study') return;
+    const nx = nextCardId(S.sid), n = nx && narr(nx);
+    if (!n || recBad(nx) || (Rec.pre && Rec.pre.sid === nx)) return;
+    logNote('rec_ahead');
+    Rec.pre = { sid: nx, p: recDecode(recUrl(nx, n)).catch(() => null) };
+  } catch (e) {}
+}
+/* Back on screen. A start of the audio element asked for while the page was in the background can still be
+   waiting for an answer that never comes (the student's third card, 2026-11-25). Drop it and start the card
+   again, now that the page may sound: through Web Audio if that runs, else the element once more. */
+document.addEventListener('visibilitychange', () => {
+  try {
+    if (pageHidden() || Reader.engine !== 'rec' || !Rec.loading || !Rec.alone || Rec.mode !== 'el' || Reader.state !== 'speaking') return;
+    if (Date.now() - Rec.alone < 1500) return;
+    const el = Rec.el; if (el && !el.paused && el.currentTime > Rec.at0 + 0.05) return;      // it is sounding after all
+    const sid = Rec.sid, n = Rec.n, from = Math.max(0, Rec.li);
+    if (!sid || !n) return;
+    logNote('rec_el_stuck'); Rec.strict = true;
+    recLoad(sid, n, from, true);
+  } catch (e) {}
+});
+/* No sound may start without a tap, and nobody tapped. Say so where the student looks, and let a tap anywhere on
+   the card start the reading (the click handler), not only the Play button. `alone`: the page was moving on by itself. */
+function needTap(from, alone) {
+  Reader.note = alone ? 'This browser wants a tap before the voice goes on. Tap anywhere on the card.' : 'Tap anywhere on the card to start the voice.';
+  Reader.resumeAt = from; Reader.engine = null; Reader.blocked = true;
+  logNote('rec_needs_tap');
+  Reader.setState('idle', 'blocked'); renderVoiceNote();
+  if (alone) toast('Tap anywhere to go on reading.');
+}
+/* `alone`: nobody tapped for this start (the page moved on to the next card by itself, or another voice handed over). */
+async function recLoad(sid, n, from, alone) {
+  const gen = ++Rec.gen, live = () => gen === Rec.gen && Reader.engine === 'rec';
+  const at = lineStart(n, from), url = recUrl(sid, n);
+  Rec.loading = true; Rec.sid = sid; Rec.n = n; Rec.mode = 'el'; Rec.why = ''; Rec.code = ''; Rec.buf = null; Rec.shown = ''; Rec.spans = [];
+  Rec.alone = alone ? Date.now() : 0;
+  if (Rec.blob) { try { URL.revokeObjectURL(Rec.blob); } catch (e) {} Rec.blob = null; }
+  const pre = Rec.pre && Rec.pre.sid === sid ? Rec.pre.p : null; Rec.pre = null;      // this card, decoded ahead (or nothing)
+  const viaBuf = buf => { Rec.buf = buf; Rec.mode = 'buf'; Rec.boff = at; Rec.brun = false; return Rec.resume(); };
+  let elHas = false;        // the audio element holds this card's file (loaded or loading)
+  // 1. Straight from the file: starts quickest, and keeps the voice's pitch at any speed.
+  const askEl = async () => {
+    let x = await elPlay(url, at, alone);
+    if (!live()) return x;
+    elHas = x !== 'fail';
+    // Nobody tapped and nobody paused, and yet the start was cut short: a browser can end an unasked start that way too.
+    if (x === 'abort' && alone && Reader.state === 'speaking') { logNote('rec_el_cut_short'); x = 'gesture'; }
+    if (x === 'gesture') { Rec.strict = true; logNote('rec_el_refused'); }
+    return x;
+  };
+  if (alone) { logNote('alone_ac_' + (AC ? String(AC.state) : 'none')); if (pageHidden()) logNote('alone_hidden'); }
+  /* Nobody tapped for this start. The audio element is not asked at all where it has refused before, and in WebKit
+     when the page is in the background or the speed is normal: Web Audio is already running there (every tap wakes
+     it), and a sound started on it passes no gate. At another speed WebKit's element is tried first while the page
+     is on screen, because Web Audio changes the pitch with the speed. */
+  const quietly = !!alone && acRuns() && (Rec.strict || (WEBKIT && (pageHidden() || rate() === 1)));
+  let r;
+  if (quietly) { r = 'gesture'; logNote('rec_quiet_start'); }
+  else { r = await askEl(); if (!live()) return; }
+  if (r === 'gesture' && acRuns()) {
+    // 1b. The browser wants a tap before the audio element may sound, and nobody tapped: the page moved on by
+    //     itself, or the start came after a wait. Web Audio needs no tap once its context runs, so the file is
+    //     decoded (it may have been, ahead of time) and played there. Reading on must not stop for a tap.
+    let buf = null;
+    try { buf = (pre && await pre) || await recDecode(url); } catch (e) { Rec.code = e && e.status ? 'http ' + e.status : 'fetch or decode failed'; }
+    if (!live()) return;
+    if (buf) {
+      try { r = await viaBuf(buf); } catch (e) { r = 'gesture'; }
+      if (!live()) return;
+      if (r === 'ok' && elHas) { elHas = false; try { const el = Rec.el; el.pause(); el.removeAttribute('src'); el.load(); } catch (e) {} }      // the element is not needed: stop it loading the same file
+    } else if (quietly) { r = await askEl(); if (!live()) return; }      // Web Audio got no file to play: the audio element after all
+  } else if (r === 'fail') {
+    // 2. The same file fetched by script and played from memory.
+    let blob = null;
+    try {
+      const got = await fetchSound(url, 15000);
+      if (got.blob) blob = got.blob;
+      else { Rec.why = got.status === 404 ? 'the sound file is missing' : 'the server did not send the sound file'; Rec.code = 'http ' + got.status; }
+    } catch (e) {
+      const slow = e && e.name === 'AbortError';
+      Rec.why = slow ? 'the connection is too slow' : 'no connection'; Rec.code = slow ? 'fetch timeout' : 'fetch failed';
+    }
+    if (!live()) return;
+    if (blob && blob.size > 1000) {
+      Rec.blob = URL.createObjectURL(blob);
+      r = await elPlay(Rec.blob, at, alone);
+      if (!live()) return;
+      elHas = r !== 'fail';
+      if (r === 'gesture') { Rec.strict = true; logNote('rec_el_refused'); }      // the fetch took the start out of the tap
+      if (r === 'fail' || (r === 'gesture' && acRuns())) {
+        // 3. Decoded by the Web Audio engine, which does not use the audio element at all.
+        const was = r;
+        try {
+          const buf = await bufOf(blob);
+          if (!live()) return;
+          r = await viaBuf(buf);
+          if (!live()) return;
+        } catch (e) { if (!live()) return; r = was; if (was === 'fail') { Rec.why = 'this browser could not play the file'; Rec.code = 'decode failed'; } }
+      }
+    }
+  }
+  Rec.loading = false; Rec.alone = 0;
+  if (r === 'ok') {
+    delete Rec.bad[sid]; Rec.fails[sid] = 0;
+    logNote(Rec.mode === 'buf' ? 'rec_ok_webaudio' : Rec.blob ? 'rec_ok_fetched' : 'rec_ok');
+    if (Reader.state === 'paused') { Rec.pause(); return; }       // Pause was pressed while the file was still arriving
+    Rec.aloneAt = alone && Rec.mode === 'el' ? Date.now() : 0;      // a start nobody tapped for: see the 'pause' listener
+    // Some phones ignore a jump asked for before the first sound: ask again once it is playing.
+    if (Rec.mode === 'el' && at > 0.5 && Math.abs(Rec.el.currentTime - at) > 1.5) { try { Rec.el.currentTime = at; } catch (e) {} }
+    recLoop(); mediaMeta(); recAhead(); return;
+  }
+  if (r === 'abort') {      // the phone paused the element while it was loading (a call, headphones pulled out)
+    if (Rec.mode === 'el' && Rec.el.paused && Reader.state === 'speaking') Reader.setState('paused');
+    return;
+  }
+  if (r === 'gesture') {            // nothing may sound here without a tap
+    // What the tap will find: the decoded recording (Web Audio), the file in the audio element, or nothing loaded.
+    if (!(Rec.mode === 'buf' && Rec.buf) && !elHas) { Rec.sid = null; Rec.mode = null; }
+    needTap(from, alone); return;
+  }
+  // The recording cannot be played here: remember that for this card and use the next best voice.
+  const why = Rec.why || 'this browser could not play the file';
+  try { console.warn('recorded voice failed:', sid, why, Rec.code); } catch (e) {}
+  Rec.bad[sid] = why; Rec.badAt[sid] = Date.now(); Rec.fails[sid] = (Rec.fails[sid] || 0) + 1; Rec.sid = null; Rec.mode = null; Reader.engine = null; logNote('voice_rec_failed');
+  const next = pickEngine(sid);
+  if (!next) delete Rec.bad[sid];           // no other voice here: let Play try the recording again
+  const held = Reader.state === 'paused';          // Pause was pressed while the file was still arriving: no other voice starts by itself
+  Reader.note = 'The recorded voice could not load (' + why + ').' + (next && !held ? ' Using ' + ENGINE_SAYS[next] + ' instead.' : ' Press Play to try again.');
+  if (held) { Reader.resumeAt = from; Reader.setState('idle', 'error'); }
+  else if (next === 'claude') claudePlay(from); else if (next === 'device') devicePlay(from); else Reader.setState('idle', 'error');
+  renderVoiceBar();
+}
+function recPlay(sid, from, alone) {
+  const n = narr(sid);
+  if (!n || n.t.length !== Reader.lines.length * 2) { Rec.bad[sid] = DIFFER; return play(from); }
+  Reader.engine = 'rec'; Rec.li = from; logNote('voice_rec');
+  if (alone) logNote('rec_by_itself');
+  if (Rec.sid !== sid) Rec.shown = '';
+  Reader.setState('speaking');
+  setCur(from); hiWord(from, 0);
+  if (Rec.sid === sid && Rec.mode && !Rec.loading && !recCold()) {      // this card is already loaded: jump and go
+    Rec.seek(lineStart(n, from));
+    const gen = ++Rec.gen;
+    Rec.resume().then(r => {
+      if (gen !== Rec.gen || Reader.engine !== 'rec') return;
+      if (r === 'ok') { recLoop(); mediaMeta(); recAhead(); }
+      else if (r === 'gesture') {
+        // The element is refused without a tap: load the card again by the route that needs none, if there is one.
+        if (Rec.mode === 'el' && acRuns()) { Rec.strict = true; logNote('rec_el_refused'); Rec.sid = null; Rec.mode = null; recLoad(sid, n, from, true); }
+        else needTap(from, alone);
+      }
+      else if (r === 'fail') { Rec.sid = null; Rec.mode = null; recLoad(sid, n, from, alone); }
+    });
+    recLoop();
+    return;
+  }
+  recLoad(sid, n, from, alone);
+}
+function recStop() {
+  if (Rec.loading) Rec.sid = null;          // the load did not finish: this card is not loaded
+  Rec.gen++; Rec.loading = false; Rec.alone = 0;
+  cancelAnimationFrame(Rec.raf); clearInterval(Rec.iv); Rec.iv = 0;
+  try { Rec.pause(); } catch (e) {}
+}
+function recEnded() {
+  cancelAnimationFrame(Rec.raf); clearInterval(Rec.iv); Rec.iv = 0;
+  // Every sentence whose start really played counts as heard, even if neither a frame nor an event reported it
+  // (a locked phone can hold both back). A tap near the end plays only the end, so it still does not count.
+  // The audio element keeps its own record of what played; for Web Audio the page keeps one (Rec.spans).
+  try {
+    const n = Rec.n, pl = Rec.mode === 'el' && Rec.el ? Rec.el.played : null, sp = Rec.mode === 'buf' ? Rec.spans : null;
+    if (n && (pl || sp)) for (let i = 0; i < n.t.length / 2; i++) {
+      const at = n.t[2 * i] / 1000 + 0.05;
+      if (pl) { for (let k = 0; k < pl.length; k++) if (pl.start(k) <= at && at < pl.end(k)) { Reader.heard.add(i); break; } }
+      else if (sp.some(x => x[0] <= at && at < x[1])) Reader.heard.add(i);
+    }
+  } catch (e) {}
+  Reader.engine = null; Reader.setState('idle', 'completed');
+}
+function recLoop() {
+  cancelAnimationFrame(Rec.raf); clearInterval(Rec.iv); Rec.iv = 0;
+  const on = () => Reader.engine === 'rec' && Reader.state !== 'idle';
+  const step = () => {
+    if (!on()) return;
+    recTick();
+    Rec.raf = requestAnimationFrame(step);
+  };
+  Rec.raf = requestAnimationFrame(step);
+  // The audio element reports its own clock (timeupdate). Web Audio reports nothing, so where no animation frame
+  // runs (a tab behind another, a screen that is off) a timer keeps the highlight and the count of sentences heard.
+  if (Rec.mode === 'buf') Rec.iv = setInterval(() => { if (!on() || Rec.mode !== 'buf') { clearInterval(Rec.iv); Rec.iv = 0; } else if (Reader.state === 'speaking') recTick(); }, 500);
+}
+/* Move the highlight to where the recording is: the line from its start time, the word from its own start. */
+function recTick() {
+  const n = Rec.n; if (!n || Rec.loading) return;
+  const T = n.t, last = T.length / 2 - 1, sec = Rec.time(), ms = sec * 1000;
+  let i = Math.max(0, Math.min(Rec.li, last));
+  while (i > 0 && T[2 * i] - 100 > ms) i--;        // a jump lands 30 ms before its sentence: still that sentence
+  while (i < last && T[2 * i + 2] <= ms) i++;
+  Rec.li = i;
+  setCur(i);
+  const L = Reader.lines[i], W = n.w[i], rel = ms - T[2 * i];
+  if (L) {
+    if (ms > T[2 * i + 1] + 140) { if (Reader.wordEl) { Reader.wordEl.classList.remove('on'); Reader.wordEl = null; } }      // the pause after a line
+    else if (W && W.length === L.words.length) {
+      let k = 0; while (k + 1 < W.length && W[k + 1] <= rel) k++;
+      while (k > 0 && L.words[k].mark) k--;          // a full stop set apart from its word never lights up alone
+      hiWord(i, k);
+    }
+    else hiWord(i, wordAtUnits(L, Math.max(0, rel) / Math.max(1, T[2 * i + 1] - T[2 * i]) * L.total));
+  }
+  const clock = innerWidth < 412 ? fmtClock(sec) : fmtClock(sec) + ' / ' + fmtClock(Rec.total());       // a narrow dock has room for one number
+  if (clock !== Rec.shown) { Rec.shown = clock; const el = $('#dock-time'); if (el) el.textContent = clock; }
+}
+function mediaMeta() {
+  try {
+    if (!('mediaSession' in navigator) || !window.MediaMetadata) return;
+    const s = SEC[S.sid]; if (!s) return;
+    const ms = navigator.mediaSession;
+    ms.metadata = new MediaMetadata({ title: s.title, artist: s.practice ? 'Practice card' : (s.chapter || ''), album: 'Pest Applicator Study' });
+    ms.setActionHandler('play', () => { if (Reader.state === 'paused') pauseResume(); else if (Reader.state === 'idle' && S.view === 'study') play(0); });
+    ms.setActionHandler('pause', () => { if (Reader.state === 'speaking') pauseResume(); });
+    // With the screen off no animation frame runs, so take the place from the audio clock before stepping back.
+    ms.setActionHandler('previoustrack', () => { if (S.view !== 'study') return; if (Reader.engine === 'rec' && Reader.state !== 'idle') recTick(); play(Math.max(0, Reader.cur - 1)); });
+    ms.setActionHandler('nexttrack', () => { const nx = nextCardId(S.sid); if (nx && S.view === 'study') openSection(nx, true); });
+  } catch (e) {}
+}
+
+/* ----- lines, highlight */
+function buildLines() {
+  Reader.lines = $$('#reading .sent').map(el => {
+    const words = $$('.w', el).map(w => ({ el: w, t: w.textContent, mark: !/[A-Za-z0-9]/.test(w.textContent) }));
+    const say = el.textContent.replace(/\s+/g, ' ').trim();
+    const cum = [], starts = []; let u = 0, pos = 0;
+    for (const w of words) {
+      const at = say.indexOf(w.t, pos); starts.push(at < 0 ? pos : at); pos = (at < 0 ? pos : at) + w.t.length;
+      u += w.t.length + 1 + (/[,;:]$/.test(w.t) ? 3 : /[.!?)]$/.test(w.t) ? 5 : 0); cum.push(u);
+    }
+    return { el, words, say, cum, starts, total: u || 1 };
+  });
+  Reader.cur = -1;
+}
+let handScroll = 0;
+for (const ev of ['wheel', 'touchmove']) window.addEventListener(ev, () => { handScroll = Date.now(); }, { passive: true });
+function setCur(i) {
+  if (Reader.cur === i) return;
+  const old = Reader.lines[Reader.cur]; if (old) old.el.classList.remove('on');
+  if (Reader.wordEl) { Reader.wordEl.classList.remove('on'); Reader.wordEl = null; }
+  Reader.cur = i;
+  const L = Reader.lines[i]; if (!L) return;
+  Reader.heard.add(i);
+  L.el.classList.add('on');
+  if (Date.now() - handScroll < 5000) return;        // the student is scrolling by hand (reaching for a control): leave the page alone
+  const r = L.el.getBoundingClientRect(), behavior = reduced() ? 'auto' : 'smooth';
+  if (i === 0 && r.top >= 90) {                      // a card just opened: show the first sentence without throwing the title off screen
+    if (r.bottom > innerHeight - 110) window.scrollBy({ top: r.bottom - (innerHeight - 130), behavior });
+  } else if (r.top < 90 || r.bottom > innerHeight - 110) L.el.scrollIntoView({ block: 'center', behavior });
+}
+function hiWord(i, k) {
+  const L = Reader.lines[i]; if (!L) return;
+  const w = L.words[Math.max(0, Math.min(k, L.words.length - 1))];
+  const el = w && w.el; if (Reader.wordEl === el) return;
+  if (Reader.wordEl) Reader.wordEl.classList.remove('on');
+  Reader.wordEl = el; if (el) el.classList.add('on');
+}
+function clearHi() {
+  const L = Reader.lines[Reader.cur]; if (L) L.el.classList.remove('on');
+  if (Reader.wordEl) Reader.wordEl.classList.remove('on');
+  Reader.wordEl = null; Reader.cur = -1;
+}
+/* A line id is "<reading number>L<sentence>". Reports from any reading but the current one are dropped. */
+const idIdx = id => { const m = /^(\d+)L(\d+)$/.exec(id || ''); return m && +m[1] === Reader.cgen ? +m[2] : -1; };
+function onLine(id) {
+  const i = idIdx(id); if (i < 0) return;
+  const prev = Reader.lines[Reader.cur];
+  if (prev && Reader.lastMs > 400) {
+    const est = Reader.lastMs * rate() / prev.total;
+    Reader.msPerUnit = Math.max(35, Math.min(120, Reader.msPerUnit * 0.55 + est * 0.45));
+  }
+  Reader.lastMs = 0; setCur(i); hiWord(i, 0);
+}
+function wordAtUnits(L, units) { let k = 0; while (k < L.cum.length - 1 && L.cum[k] < units) k++; return k; }
+function onPos(id, ms) {
+  const i = idIdx(id); if (i < 0) return;
+  if (i !== Reader.cur) { Reader.lastMs = 0; setCur(i); }
+  Reader.lastMs = ms;
+  const L = Reader.lines[i]; if (!L) return;
+  const units = Math.max(0, ms - 90) / (Reader.msPerUnit / rate());
+  hiWord(i, wordAtUnits(L, units));
+}
+
+/* ----- play, pause, stop */
+/* Silence whatever is speaking. `next` is the voice about to start: the same voice is left to replace itself. */
+function halt(next) {
+  const e = Reader.engine;
+  if (e === 'rec') { if (next === 'rec') { cancelAnimationFrame(Rec.raf); clearInterval(Rec.iv); Rec.iv = 0; Rec.gen++; } else recStop(); }
+  else if (e === 'claude') { Reader.cgen++; if (next !== 'claude' && Reader.t) Reader.t.stop().catch(() => {}); }
+  else if (e === 'device') { clearInterval(devTick.timer); try { speechSynthesis.cancel(); } catch (x) {} }
+  Reader.engine = null;
+}
+/* `alone`: the page starts this by itself (it moved on to the next card): no tap stands behind it. */
+function play(from, alone) {
+  if (S.view !== 'study') return;
+  if (!Reader.lines.length) buildLines();
+  if (!Reader.lines.length) return;
+  from = Math.max(0, Math.min(from || 0, Reader.lines.length - 1));
+  const eng = pickEngine(S.sid);
+  // The Claude voice may still be answering: wait for it only when there is no recording to play at once.
+  if (Reader.tts === 'pending' && eng !== 'rec') { const sid = S.sid; ttsP.then(() => { if (S.view === 'study' && S.sid === sid && Reader.state === 'idle') play(from, true); }); return; }
+  Reader.done = false; Reader.note = ''; Reader.resumeAt = 0; Reader.blocked = false;
+  halt(eng);
+  if (eng === 'rec') recPlay(S.sid, from, alone);
+  else if (eng === 'claude') claudePlay(from);
+  else if (eng === 'device') devicePlay(from);
+  else { Reader.setState('idle', 'none'); }
+  // A tap can change the voice (the live voice arrived, or "keep going" was ticked or unticked, mid-reading): the Style menu follows it.
+  if (!!$('#sel-voice') !== (Reader.engine === 'claude')) renderVoiceBar(); else renderVoiceNote();
+}
+function pickDeviceVoice() {
+  if (Reader.devVoice) return Reader.devVoice;
+  let best = null, bs = -1;
+  try {
+    for (const v of speechSynthesis.getVoices()) {
+      if (!/^en/i.test(v.lang)) continue;
+      let s = 0; const n = v.name;
+      if (/natural|neural/i.test(n)) s += 6; if (/premium/i.test(n)) s += 5; if (/enhanced/i.test(n)) s += 4;
+      if (/google/i.test(n)) s += 2; if (/samantha|ava|allison|aria|jenny|zoe|evan|nathan/i.test(n)) s += 2;
+      if (/en[-_]US/i.test(v.lang)) s += 1; if (/compact|espeak/i.test(n)) s -= 5;
+      if (s > bs) { bs = s; best = v; }
+    }
+  } catch (e) {}
+  return (Reader.devVoice = best);
+}
+const devTick = { timer: null, run: 0 };
+function devicePlay(from) {
+  try { speechSynthesis.cancel(); } catch (e) {}
+  clearInterval(devTick.timer);
+  const voice = pickDeviceVoice();
+  const tick = { i: -1, t0: 0, boundary: false };
+  const end = Reader.lines.length;
+  Reader.engine = 'device'; logNote('voice_device');
+  const run = ++devTick.run, mine = () => Reader.engine === 'device' && run === devTick.run;
+  let began = false;
+  // Some phones drop speech that was not asked for by a tap, without any event. Do not sit on "Pause" in silence.
+  const blocked = () => {
+    if (!mine() || began) return;
+    halt(null);
+    if (Rec.bad[S.sid] && Rec.bad[S.sid] !== DIFFER) Rec.fails[S.sid] = 2;      // the tap asked for next must reach this voice, not retry the recording
+    Reader.note = 'Tap anywhere on the card to start the voice.'; Reader.resumeAt = from; Reader.blocked = true; Reader.setState('idle', 'blocked'); renderVoiceNote();
+  };
+  for (let i = from; i < end; i++) {
+    const L = Reader.lines[i];
+    const u = new SpeechSynthesisUtterance(L.say);
+    if (voice) u.voice = voice; u.lang = (voice && voice.lang) || 'en-US'; u.rate = rate();
+    u.onstart = () => {
+      if (!mine()) return;
+      began = true;
+      clearInterval(devTick.timer); tick.i = i; tick.t0 = performance.now(); tick.boundary = false;
+      setCur(i); hiWord(i, 0);
+      devTick.timer = setInterval(() => {
+        if (tick.boundary || Reader.state !== 'speaking' || !mine()) return;
+        const units = (performance.now() - tick.t0) / (70 / rate());
+        hiWord(i, wordAtUnits(L, units));
+      }, 120);
+    };
+    u.onboundary = e => {
+      if (!mine() || (e.name && e.name !== 'word')) return;
+      tick.boundary = true;
+      let k = 0; while (k < L.starts.length - 1 && L.starts[k + 1] <= e.charIndex) k++;
+      hiWord(i, k);
+    };
+    u.onend = () => { if (mine() && i === end - 1) { clearInterval(devTick.timer); Reader.engine = null; Reader.setState('idle', 'completed'); } };
+    u.onerror = e => { if (e.error === 'not-allowed') blocked(); else if (e.error === 'interrupted' || e.error === 'canceled') clearInterval(devTick.timer); };
+    speechSynthesis.speak(u);
+  }
+  Reader.setState('speaking');
+  setTimeout(blocked, 3000);
+}
+function pauseResume() {
+  const e = Reader.engine;
+  if (e === 'claude' && Reader.t) {
+    if (Reader.state === 'paused') Reader.t.resume().catch(() => {}); else Reader.t.pause().catch(() => {});
+  } else if (e === 'device') {
+    try { if (Reader.state === 'paused') { speechSynthesis.resume(); Reader.setState('speaking'); } else { speechSynthesis.pause(); Reader.setState('paused'); } } catch (x) {}
+  } else if (e === 'rec') {
+    if (Reader.state === 'paused') {
+      Reader.setState('speaking');
+      if (recCold()) { recLoad(S.sid, Rec.n, Math.max(0, Rec.li)); return; }      // nothing had arrived when Pause was pressed
+      Rec.resume().then(r => { if (Reader.engine !== 'rec') return; if (r === 'ok') recLoop(); else if (r !== 'abort') { Reader.setState('paused'); if (r === 'gesture') { Reader.note = 'Tap Play to start the voice.'; renderVoiceNote(); } } });
+    } else { Rec.pause(); Reader.setState('paused'); }
+  }
+}
+function playToggle() {
+  if (Reader.state === 'idle') { const at = Reader.resumeAt || 0; Reader.resumeAt = 0; play(at); } else pauseResume();
+}
+/* A card was read to its end. With "keep going" on, open the next card and read that too. */
+function nextCardId(sid) { const i = REAL.findIndex(s => s.id === sid); return i >= 0 && i + 1 < REAL.length ? REAL[i + 1].id : null; }
+/* A card was listened to the end. That is remembered and shown, but it is not a pass and it does not count
+   as a study day: only answered questions do. */
+function markRead(sid) {
+  const r = P.read[sid] || (P.read[sid] = { n: 0, at: 0 });
+  r.n++; r.at = Date.now();
+  const d = today(); d.r = (d.r || 0) + 1;
+  save();
+}
+function readingDone() {
+  const s = SEC[S.sid];
+  if (S.view !== 'study' || !s || s.practice) return;
+  if (Reader.heard.size >= Math.ceil(Reader.lines.length * 0.8)) { markRead(s.id); Reader.heard = new Set(); }      // most of the card, not just a tap on its last line
+  if (!P.settings.chain) { if (!P.passed[s.id]) toast('Card finished. Take the quiz to make it count.'); return; }
+  const nx = nextCardId(S.sid);
+  if (!nx) { toast('That was the last card.'); return; }
+  openSection(nx, true);
+}
+
+/* ================= navigation ================= */
+function go(view) {
+  if (view !== 'study') {
+    Reader.stop();
+    // Leaving the cards: let go of the recordings decoded for Web Audio (tens of megabytes each). Play loads again.
+    Rec.pre = null; Rec.buf = null; if (Rec.mode === 'buf') { Rec.sid = null; Rec.mode = null; }
+  }
+  S.view = view; render(); window.scrollTo(0, 0);
+}
+/* Open a card. It starts reading at once (the tap that opened it is what lets the browser play sound),
+   unless "read to me when a card opens" is off. `auto` is the reader moving on to the next card by itself. */
+function openSection(sid, auto) {
+  Reader.stop();
+  Reader.done = false;
+  Reader.heard = new Set();
+  Reader.note = '';
+  Reader.resumeAt = 0;
+  Reader.blocked = false;
+  if (Rec.pre && Rec.pre.sid !== sid) Rec.pre = null;      // decoded ahead for another card: not needed
+  recRetry(sid);
+  S.sid = sid;
+  if (S.sess && !S.sess.studied.includes(sid) && !SEC[sid].practice) { S.sess.studied.push(sid); touchSess(); save(); }
+  go('study');
+  if (!auto) handScroll = 0;          // a scroll of the home list is not a scroll of this card
+  if (auto || P.settings.autoplay !== false) play(0, !!auto);
+}
+
+/* ================= rendering ================= */
+function renderChips() {
+  const dl = daysLeft(), ds = dayStreak();
+  $('#chips').innerHTML =
+    `<span class="chip" title="Days left until ${esc(C.manual.deadline)}">${ICON.clock}${dl}d</span>` +
+    `<span class="chip" id="chip-xp" title="XP">${ICON.bolt}${fmt(P.xp)}</span>` +
+    `<span class="chip${S.combo >= 3 ? ' hot' : ''}" id="chip-combo" title="Answer streak">${ICON.flame}${S.combo}</span>` +
+    `<span class="chip" title="Days in a row studied">${ICON.cal}${ds}</span>`;
+  $('#barprog').style.width = (manualProgress().frac * 100).toFixed(1) + '%';
+}
+function bumpChips() {
+  renderChips();
+  for (const id of ['chip-xp', 'chip-combo']) { const el = document.getElementById(id); if (el) { el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump'); } }
+}
+function render() {
+  shownDay = dayKey();
+  renderChips();
+  const v = S.view;
+  const html = v === 'study' ? viewStudy() : v === 'flash' ? viewFlash() : v === 'quiz' ? viewQuiz() : v === 'result' ? viewResult() : v === 'summary' ? viewSummary() : viewHome();
+  const vb0 = $('#voicebar'), keep = v === 'study' && vb0 && vb0.contains(document.activeElement) ? document.activeElement.id : '';
+  $('#app').innerHTML = html;
+  document.body.dataset.view = v;
+  if (v === 'study') { buildLines(); renderVoiceBar(); renderDock(); if (keep) { const f = document.getElementById(keep); if (f) f.focus({ preventScroll: true }); } } else removeDock();
+  if (v === 'home') renderFoot();
+  if (v === 'quiz') { const f = $('#short-in'); if (f && !S.quiz.cur.result && !S.quiz.cur.grading) setTimeout(() => f.focus(), 30); }
+}
+
+function viewHome() {
+  const dl = daysLeft(), mp = manualProgress(), r = rank(), d = P.days[dayKey()] || { a: 0, c: 0 };
+  const nx = nextSection(), misses = openMisses();
+  let pace = '';
+  if (C.manual && C.manual.complete) {
+    const left = REAL.length - mp.passedN;
+    if (!left) pace = 'Every card is passed. Keep drilling weak spots until exam day.';
+    else if (dl > 21) pace = `Pace needed: <b>${Math.ceil(left / (dl - 14))} cards a day</b> passes all ${REAL.length} cards with two weeks left to review. ${Math.ceil(left / dl)} a day finishes right at the deadline.`;
+    else if (dl > 0) pace = `Pace needed: <b>${Math.ceil(left / dl)} cards a day</b> to pass the ${left} cards left by ${esc(fmtDate(DEADLINE))}.`;
+    else pace = `${left} cards still not passed.`;
+  }
+  else if (mp.total) { const left = mp.total - mp.pagesDone; pace = left > 0 && dl > 0 ? `Pace needed: <b>${Math.ceil(left / dl)} pages a day</b> to finish the manual by ${esc(fmtDate(DEADLINE))}.` : ''; }
+  else pace = 'Tell Claude how many pages your manual has, and this will show your daily pace.';
+  const ctaSub = S.sess ? 'Session in progress. Pick up where you left off.' : (rapidPool().length ? '5-question rapid round first, then ' : 'Next up: ') + (nx ? '<b>' + esc(nx.title) + '</b>' : (REAL.length ? 'drilling your weak spots' : 'the practice card'));
+  const totalA = Object.values(P.days).reduce((s, x) => s + (x.a || 0), 0), totalC = Object.values(P.days).reduce((s, x) => s + (x.c || 0), 0);
+  const streakN = dayStreak();
+  const streakHint = d.a ? 'Today is counted.' : (d.r ? 'Listening does not count. ' : '') + 'Answer 1 question today to ' + (streakN ? 'keep it.' : 'start it.');
+  const week = []; for (let k = 6; k >= 0; k--) { const dd = new Date(); dd.setDate(dd.getDate() - k); const rec = P.days[dayKey(dd)]; week.push(`<i class="${rec && rec.a ? 'on' : ''}${k === 0 ? ' today' : ''}" title="${dayKey(dd)}"></i>`); }
+  return `<div class="view">
+  <section class="mission">
+    <div class="mission-top">
+      <div class="countdown">${dl}<small>DAYS LEFT</small></div>
+      <div class="mission-copy">
+        <span class="eyebrow">Deadline ${esc(fmtDate(DEADLINE))}</span>
+        <h1>Pass the license. Land the internship.</h1>
+        <p class="muted" style="font-size:15px">${pace}</p>
+      </div>
+    </div>
+    <div class="mission-cta">
+      ${S.sess
+        ? `<div class="row"><button class="btn primary big grow" data-act="continue">${ICON.play} Continue session</button><button class="btn" data-act="end-session">End session</button></div>`
+        : `<button class="btn primary big" data-act="start-session">${ICON.play} Start session</button>`}
+      <p class="muted" style="font-size:15px">${ctaSub}</p>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="Your stats">
+    <div class="stat"><span class="lbl">Rank</span><b style="font-size:24px">${esc(r.name)}</b><div class="meter yellow"><i style="width:${(r.frac * 100).toFixed(0)}%"></i></div><span class="hint">${r.next ? fmt(r.need) + ' XP to ' + esc(r.next) : 'Top rank'}</span></div>
+    <div class="stat"><span class="lbl">Day streak</span><b>${streakN}</b><div class="dots">${week.join('')}</div><span class="hint" id="streak-hint">${esc(streakHint)}</span></div>
+    <div class="stat"><span class="lbl">Today</span><b>${d.a}<span class="muted" style="font-size:18px"> / ${DAILY_GOAL}</span></b><div class="meter"><i style="width:${Math.min(100, pct(d.a, DAILY_GOAL))}%"></i></div><span class="hint">questions answered</span></div>
+    <div class="stat"><span class="lbl">Accuracy</span><b>${totalA ? pct(totalC, totalA) + '%' : '—'}</b><span class="hint">${fmt(totalA)} answered · best streak ${P.bestCombo}</span></div>
+  </section>
+
+  <section class="panel">
+    <div class="row" style="justify-content:space-between"><h2>Manual progress</h2><span class="mono">${Math.round(mp.frac * 100)}%</span></div>
+    <div class="meter" style="height:14px"><i style="width:${(mp.frac * 100).toFixed(1)}%"></i></div>
+    <p class="muted" style="font-size:15px">${esc(mp.text)}${mp.total || (C.manual && C.manual.complete) ? (C.manual && C.manual.chapters ? ' across ' + C.manual.chapters + ' chapters.' : '.') : '. Total manual size not set yet.'}</p>
+  </section>
+
+  ${BOOK.length ? (() => { const at = P.attempts[BOOK_AT], sv = bookSaved(); return `<section class="panel" id="book-panel">
+    <div class="row" style="justify-content:space-between"><h2>Book test</h2>${at && at.n ? `<span class="mono">best ${at.best}% · last ${at.last}%</span>` : ''}</div>
+    <p class="muted" style="font-size:15px">Only the manual's own review questions: all ${BOOK.length}, chapter by chapter, each asked once, with the choices in the book's A, B, C order. One score at the end.</p>
+    <div class="row"><button class="btn primary" data-act="book-test">${sv ? (sv.i >= BOOK.length ? 'See your score' : 'Continue at question ' + (sv.i + 1) + ' of ' + BOOK.length) : at && at.n ? 'Take the book test again' : 'Start the book test'}</button>${sv ? '<button class="btn" data-act="book-fresh">Start over</button>' : ''}</div>
+  </section>`; })() : ''}
+
+  ${FLASH.length ? `<section class="panel" id="flash-panel">
+    <div class="row" style="justify-content:space-between"><h2>Flashcards</h2><span class="mono">${FLASH.filter(c => flashLearned(c.id)).length} / ${FLASH.length} learned</span></div>
+    <p class="muted" style="font-size:15px">The basic terms from your cards, such as active ingredient, wettable powder and granules: ${FLASH.length} in all. Turn each card over to see what it means, or turn the cards into 4-choice questions. A wrong answer shows the right meaning and what you mixed it up with.</p>
+    <button class="btn primary" data-act="flash">Open the flashcards</button>
+  </section>` : ''}
+
+  ${misses.length ? `<section class="panel">
+    <div class="row" style="justify-content:space-between"><h2>Weak spots</h2><span class="pill weak">${misses.length} open</span></div>
+    <ul class="weaklist">${misses.slice(0, 5).map(id => `<li>${md(Q[id].q)}</li>`).join('')}</ul>
+    <button class="btn" data-act="drill">Drill weak spots now</button>
+  </section>` : ''}
+
+  <section class="panel">
+    <h2>Study cards</h2>
+    ${REAL.length ? groupSections(REAL, nx) : `<div class="empty"><b>No manual pages loaded yet.</b><span class="muted">Send Claude photos of your manual pages. Each batch becomes study cards here, with a quiz after each one.</span></div>`}
+    <div class="secgroup"><h3>Practice</h3>${SECTIONS.filter(s => s.practice).map(s => secRow(s, null)).join('')}</div>
+  </section>
+
+  <div class="foot" id="foot"></div>
+</div>`;
+}
+const OPEN_KEY = 'pas-open-chapters-v1';
+const chapOpen = lsGet(OPEN_KEY) || {};
+function groupSections(list, nx) {
+  const groups = [];
+  for (const s of list) {
+    const g = groups[groups.length - 1];
+    if (g && g.ch === s.chapter) g.secs.push(s); else groups.push({ ch: s.chapter || 'Cards', secs: [s] });
+  }
+  if (groups.length === 1) return `<div class="secgroup"><h3>${esc(groups[0].ch)}</h3>${groups[0].secs.map(s => secRow(s, nx)).join('')}</div>`;
+  return groups.map(g => {
+    const n = g.secs.length, passed = g.secs.filter(s => P.passed[s.id]).length;
+    const failed = g.secs.filter(s => !P.passed[s.id] && P.attempts[s.id] && P.attempts[s.id].n).length;
+    const weak = g.secs.reduce((k, s) => k + (s.questions || []).filter(q => P.q[q.id] && P.q[q.id].open).length, 0);
+    const hasNext = !!(nx && g.secs.some(s => s.id === nx.id));
+    const open = chapOpen[g.ch] !== undefined ? chapOpen[g.ch] : hasNext;
+    const pills = (passed === n ? '<span class="pill pass">Done</span>' : hasNext ? '<span class="pill next">Next</span>' : '') + (failed ? `<span class="pill fail">${failed} failed</span>` : '') + (weak ? `<span class="pill weak">${weak} weak</span>` : '');
+    return `<details class="chap" data-ch="${esc(g.ch)}"${open ? ' open' : ''}><summary><span class="chap-t">${esc(g.ch)}</span><span class="chap-n">${pills}<span class="mono">${passed}/${n}</span></span><div class="meter"><i style="width:${pct(passed, n)}%"></i></div></summary><div class="secgroup">${g.secs.map(s => secRow(s, nx)).join('')}</div></details>`;
+  }).join('');
+}
+function secRow(s, nx) {
+  const st = s.practice ? 'practice' : secStatus(s);
+  const weak = (s.questions || []).filter(q => P.q[q.id] && P.q[q.id].open).length;
+  const isNext = nx && nx.id === s.id;
+  let pill = st === 'pass' ? '<span class="pill pass">Passed</span>' : st === 'fail' ? `<span class="pill fail">Failed ${P.attempts[s.id].last}%</span>` : st === 'practice' ? '<span class="pill new">Try it</span>'
+    : P.read[s.id] ? `<span class="pills"><span class="pill read">Listened</span>${isNext ? '<span class="pill next">Quiz next</span>' : ''}</span>`
+    : (isNext ? '<span class="pill next">Next</span>' : '<span class="pill new">New</span>');
+  if (weak && !s.practice) pill = `<span class="pills">${pill}<span class="pill weak">${weak} weak</span></span>`;
+  return `<button class="secrow" data-act="open" data-sid="${esc(s.id)}"><span style="min-width:0"><span class="t">${esc(s.title)}</span><br><span class="m">${esc([pagesLabel(s), (s.questions || []).length + ' questions'].filter(Boolean).join(' · '))}</span></span>${pill}</button>`;
+}
+/* When the account copy was last saved: "1:25 PM" today, "Nov 14, 1:25 PM" before that. */
+const fmtWhen = ms => {
+  const d = new Date(ms), t = d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+  return dayKey(d) === dayKey() ? t : d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) + ', ' + t;
+};
+function syncText() {
+  if (sync === 'synced') return dirty || writing ? 'Saving to your account…' : !acctAt ? 'Your account is connected. Nothing to save yet.' : 'Progress saved to your account' + (acctAt <= Date.now() + 60000 ? ' · last saved ' + fmtWhen(acctAt) : '');      // never a time in the future (a clock that was wrong)
+  const txt = { local: 'Progress saved on this device', loading: 'Loading your progress…', slow: 'Can’t reach saved progress yet. Using this device’s copy.', error: 'Could not reach your account. Saved on this device. Trying again.', full: 'Account storage is full. Saved on this device.', off: 'Saving to your account is not available here. Saved on this device.' }[sync] || '';
+  // "on this device" is only true if the browser stored it
+  return lsOk ? txt : txt.replace(/(Progress saved|Saved) on this device\.?/, 'This browser is not storing your progress: it lasts only while this page stays open.');
+}
+function renderFoot() {
+  const txt = syncText();
+  const line = $('#saved-line'); if (line) line.textContent = txt;
+  const f = $('#foot'); if (!f) return;
+  f.innerHTML = `<span id="sync-text">${esc(txt)}</span><button class="linkish" data-act="sound">${P.settings.sound ? 'Sound on' : 'Sound off'}</button>`;
+}
+function fmtDate(d) { return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }); }
+
+/* ----- study card */
+function sentence(t, i) {
+  let out = '';
+  for (const seg of String(t).split(/(\*\*[^*]+\*\*)/)) {
+    if (!seg) continue;
+    const bold = seg.startsWith('**') && seg.endsWith('**');
+    const txt = bold ? seg.slice(2, -2) : seg;
+    for (const p of txt.split(/(\s+)/)) {
+      if (!p) continue;
+      if (/^\s+$/.test(p)) { out += ' '; continue; }
+      out += `<span class="w${bold ? ' term' : ''}">${esc(p)}</span>`;
+    }
+  }
+  return `<span class="sent" data-i="${i}">${out.trim()}</span>`;
+}
+function figureHtml(s, f, next) {
+  if (!f) return '';
+  const art = f.svg ? f.svg : f.img ? `<img src="${esc(f.img)}" alt="${esc(f.alt || plain(f.title))}" loading="lazy">` : '';
+  const ref = f.page ? 'Manual, ' + f.page : f.photo ? 'In your manual: ' + f.photo : '';
+  return `<figure class="fig">${art ? `<div class="fig-art">${art}</div>` : ''}<figcaption>${sentence(f.title + (/[.!?:]$/.test(f.title) ? '' : '.'), next())}${ref ? `<span class="fig-ref">${esc(ref)}</span>` : ''}${(f.explain || []).length ? `<p>${f.explain.map(x => sentence(x, next())).join(' ')}</p>` : ''}</figcaption></figure>`;
+}
+const findFig = (s, id) => (s.figures || []).find(f => f.id === id);
+function blockHtml(s, b, next) {
+  const ul = arr => `<ul>${arr.map(t => `<li>${sentence(t, next())}</li>`).join('')}</ul>`;
+  const ol = arr => `<ol>${arr.map(t => `<li>${sentence(t, next())}</li>`).join('')}</ol>`;
+  const para = arr => `<p>${arr.map(t => sentence(t, next())).join(' ')}</p>`;
+  if (b.h) return `<h3 class="rh">${sentence(b.h, next())}</h3>`;
+  if (b.box !== undefined) {
+    let inner = `<h4>${sentence(b.box, next())}</h4>`;
+    if (b.p) inner += para(b.p);
+    if (b.list) inner += ul(b.list);
+    if (b.ol) inner += ol(b.ol);
+    return `<aside class="mbox">${inner}</aside>`;
+  }
+  if (b.p) return para(b.p);
+  if (b.list) return ul(b.list);
+  if (b.ol) return ol(b.ol);
+  if (b.fig) return figureHtml(s, findFig(s, b.fig), next);
+  if (b.gallery) return `<div class="gallery">${b.gallery.map(id => figureHtml(s, findFig(s, id), next)).join('')}</div>`;
+  return '';
+}
+function viewStudy() {
+  const s = SEC[S.sid]; if (!s) return viewHome();
+  let i = 0; const next = () => i++;
+  let body = '';
+  for (const b of s.body || []) body += blockHtml(s, b, next);
+  const words = collectPlain(s).split(/\s+/).length;
+  const st = s.practice ? null : secStatus(s);
+  return `<div class="view">
+  <div class="row" style="justify-content:space-between">
+    <button class="btn small" data-act="home">${ICON.back} Home</button>
+    ${S.sess ? '<button class="btn small" data-act="end-session">End session</button>' : ''}
+  </div>
+  <article class="label">
+    <div class="label-band"><span>${esc(s.practice ? 'Practice card' : 'Study card')}</span><span>${esc(s.practice ? 'Not from the manual' : (s.chapter || ''))}</span></div>
+    <div class="label-head">
+      <h1>${esc(s.title)}</h1>
+      <div class="label-meta">
+        ${s.pages ? `<span class="mono">${esc(pagesLabel(s))}</span>` : ''}
+        ${s.photos && s.photos.length ? `<span>From ${esc(s.photos.join(', '))}</span>` : ''}
+        <span>About ${Math.max(1, Math.round(words / 150))} min read</span>
+        <span>${(s.questions || []).length} questions</span>
+        ${st === 'pass' ? '<span class="pill pass">Passed</span>' : st === 'fail' ? '<span class="pill fail">Failed last try</span>' : st && P.read[s.id] ? '<span class="pill read">Listened · quiz not passed</span>' : ''}
+      </div>
+    </div>
+    <div class="voicebar" id="voicebar"></div>
+    <div id="reading">${body}</div>
+    ${(s.terms || []).length ? `<div class="terms"><h3>Key terms</h3><dl>${s.terms.map(t => `<div><dt>${md(t.term)}</dt><dd>${md(t.def)}</dd></div>`).join('')}</dl></div>` : ''}
+  </article>
+  <button class="btn primary big" data-act="quiz" data-sid="${esc(s.id)}">Quiz me on this card ${ICON.arrow}</button>
+</div>`;
+}
+function renderVoiceBar() {
+  const vb = $('#voicebar'); if (!vb) return;
+  const fid = vb.contains(document.activeElement) ? document.activeElement.id : '';
+  const eng = (Reader.state !== 'idle' && Reader.engine) || pickEngine(S.sid), pref = P.settings.engine || 'auto';
+  const opts = [['auto', 'Best available']];
+  if (narr(S.sid)) opts.push(['rec', 'Recorded voice']);
+  if (Reader.tts === 'ready') opts.push(['claude', 'Claude voice']);
+  if (Reader.tts !== 'off' && 'speechSynthesis' in window) opts.push(['device', 'This device’s voice']);
+  const sel = opts.some(o => o[0] === pref) ? pref : 'auto';
+  vb.innerHTML = `<label for="sel-engine">Voice <select id="sel-engine">${opts.map(([v, l]) => `<option value="${v}"${v === sel ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select></label>
+    ${eng === 'claude' ? `<label for="sel-voice">Style <select id="sel-voice">${Reader.voices.map(v => `<option value="${esc(v)}"${v === P.settings.voice ? ' selected' : ''}>${esc(v[0].toUpperCase() + v.slice(1))}</option>`).join('')}</select></label>` : ''}
+    <label for="sel-rate">Speed ${rateSelect()}</label>
+    <label class="tick" for="chk-auto"><input type="checkbox" id="chk-auto"${P.settings.autoplay !== false ? ' checked' : ''}> Read to me when a card opens</label>
+    <label class="tick" for="chk-chain"><input type="checkbox" id="chk-chain"${P.settings.chain ? ' checked' : ''}> Keep going to the next card</label>
+    <span class="voicenote" id="voicenote"></span>`;
+  if (fid) { const f = document.getElementById(fid); if (f) f.focus({ preventScroll: true }); }
+  renderVoiceNote();
+}
+function rateSelect() { return `<select id="sel-rate">${[0.8, 0.9, 1, 1.15, 1.3].map(r => `<option value="${r}"${r === P.settings.rate ? ' selected' : ''}>${r}×</option>`).join('')}</select>`; }
+function renderVoiceNote() {
+  const n = $('#voicenote'); if (!n) return;
+  if (Reader.note) { n.textContent = Reader.note; n.style.color = 'var(--warn)'; return; }
+  n.style.color = '';
+  const eng = (Reader.state !== 'idle' && Reader.engine) || pickEngine(S.sid), bad = recBad(S.sid) ? Rec.bad[S.sid] : '';
+  n.textContent = eng === 'rec' ? 'Recorded voice. Tap any sentence to hear it from there.'
+    : eng === 'claude' ? 'Claude voice. Tap any sentence to hear it from there.'
+    : eng === 'device' ? (bad ? 'The recorded voice could not load (' + bad + '), so Play uses this device’s voice.' + (bad === DIFFER ? '' : ' Open the card again to try the recording.')
+      : narr(S.sid) ? 'Play uses this device’s voice.'
+      : 'This card has no recording yet and the Claude voice is not offered in this browser or app, so Play uses this device’s voice.')
+    : Reader.tts === 'pending' ? 'Loading the voice…'
+    : Reader.tts === 'off' ? offNote()
+    : 'Reading aloud is not available in this browser.';
+}
+function renderDock() {
+  if (S.view !== 'study') return;
+  let d = $('#dock');
+  if (!d) { d = document.createElement('div'); d.className = 'dock'; d.id = 'dock'; document.body.appendChild(d); }
+  const can = !!pickEngine(S.sid) || Reader.tts === 'pending';
+  const st = Reader.state;
+  const fa = d.contains(document.activeElement) ? document.activeElement.dataset.act : '';
+  const label = st === 'idle' ? 'Play' : st === 'paused' ? 'Resume' : 'Pause';
+  const icon = st === 'speaking' ? ICON.pause : ICON.play;
+  d.innerHTML = `<div class="dock-in">
+    <button class="btn primary" data-act="play" ${can || st !== 'idle' ? '' : 'disabled'} aria-label="${label}">${icon} ${label}</button>
+    ${st !== 'idle' ? `<button class="btn dock-stop" data-act="stop" aria-label="Stop reading">${ICON.stop}<span> Stop</span></button>` : ''}
+    ${st === 'speaking' && Reader.engine !== 'rec' ? '<span class="speaking-dot" aria-hidden="true"></span>' : ''}
+    ${st !== 'idle' && Reader.engine === 'rec' ? `<span class="mono dock-time" id="dock-time">${esc(Rec.shown)}</span>` : ''}
+    <span class="spacer"></span>
+    <button class="btn${Reader.done ? ' hi' : ''}" id="dock-quiz" data-act="quiz" data-sid="${esc(S.sid)}">Quiz ${ICON.arrow}</button>
+  </div>`;
+  if (fa) { const f = d.querySelector('[data-act="' + fa + '"]'); if (f) f.focus({ preventScroll: true }); }
+}
+function removeDock() { const d = $('#dock'); if (d) d.remove(); }
+
+/* ----- quiz */
+function viewQuiz() {
+  const quiz = S.quiz; if (!quiz) return viewHome();
+  const cur = quiz.cur, q = Q[cur.id], s = SEC[q.sid];
+  const title = quiz.mode === 'book' ? 'Book test · Chapter ' + bookCh(q) + ', question ' + bookNo(q) : quiz.mode === 'rapid' ? 'Rapid round' : quiz.mode === 'drill' ? 'Weak-spot drill' : 'Card quiz';
+  const done = quiz.i + (cur.result ? 1 : 0);
+  const tags = [];
+  if (q.src === 'review') tags.push('<span class="pill review">Manual review question</span>');
+  else tags.push('<span class="pill new">Test-style</span>');
+  if (q.style === 'scenario') tags.push('<span class="pill new">Scenario</span>');
+  if (q.style === 'not') tags.push('<span class="pill new">NOT question</span>');
+  if (cur.retry) tags.push('<span class="pill retry">Missed earlier</span>');
+  else if (P.q[cur.id] && P.q[cur.id].open && isReal(cur.id)) tags.push('<span class="pill weak">Weak spot</span>');
+  let body = '';
+  const R = cur.result;
+  if (q.kind === 'mc') {
+    body = `<div class="choices">${cur.order.map((k, pos) => {
+      let cls = 'choice';
+      if (R) { if (k === q.answer) cls += ' right'; else if (k === cur.picked) cls += ' wrong'; else cls += ' dim'; }
+      return `<button class="${cls}" data-act="pick" data-k="${k}" ${R ? 'disabled' : ''}><span class="k">${LET[pos]}</span><span>${md(q.choices[k])}</span></button>`;
+    }).join('')}</div>`;
+  } else if (q.kind === 'tf') {
+    body = `<div class="tf">${[true, false].map(v => {
+      let cls = 'choice';
+      if (R) { if (v === q.answer) cls += ' right'; else if (v === cur.picked) cls += ' wrong'; else cls += ' dim'; }
+      return `<button class="${cls}" data-act="tf" data-v="${v}" ${R ? 'disabled' : ''}>${v ? 'True' : 'False'}</button>`;
+    }).join('')}</div>`;
+  } else {
+    body = R || cur.grading
+      ? `<div class="typed ${R ? (R.ok ? 'right' : 'wrong') : ''}">${esc(cur.typed)}</div>`
+      : `<form class="short" data-form="short" autocomplete="off"><input id="short-in" type="text" placeholder="Type your answer" aria-label="Your answer" autocapitalize="off" spellcheck="false" enterkeyhint="done"><button class="btn primary" type="submit">Check</button></form>`;
+  }
+  let fb = '';
+  if (cur.grading) fb = `<div class="band wait">Checking…</div><p class="hint">Claude is reading your answer. Spelling does not count.</p>`;
+  else if (R) {
+    const correctText = q.kind === 'mc' ? `${LET[cur.order.indexOf(q.answer)]}. ${q.choices[q.answer]}` : q.kind === 'tf' ? (q.answer ? 'True' : 'False') : q.answer;
+    fb = `<div class="band ${R.ok ? 'ok' : 'bad'}"><span>${R.ok ? 'Right' : 'Wrong'}</span>${R.practice ? '<span class="xp">Practice · not counted</span>' : R.gain ? `<span class="xp">+${R.gain} XP</span>` : ''}</div>
+    <div class="fb">
+      ${R.ok ? '' : `<p class="ans">Correct answer: ${md(correctText)}</p>`}
+      ${R.why2 ? `<p>${esc(R.why2)}</p>` : ''}
+      ${q.why ? `<p>${md(q.why)}</p>` : ''}
+      <p class="src">Source: ${esc(q.ref || 'not given')}${s && s.pages && !s.practice ? ' · ' + esc(pagesLabel(s)) : ''}</p>
+      ${!R.ok && R.broke >= 3 ? `<p><b>Streak broken at ${R.broke}.</b></p>` : ''}
+      ${!R.ok && !R.practice ? `<p class="hint">${quiz.mode === 'book' ? 'It is on your weak list now. Get it right twice in a row there to clear it.' : 'This one comes back later. Get it right twice in a row to clear it.'}</p>` : ''}
+      ${R.by === 'match' && q.kind === 'short' && !R.ok ? '<p class="hint">Graded by matching key words because Claude grading is not available in this view.</p>' : ''}
+    </div>
+    <button class="btn primary big" data-act="next" id="btn-next">${quiz.i + 1 >= quiz.items.length ? 'See results' : 'Next'} ${ICON.arrow}</button>
+    <span class="hint">Press Enter for next.</span>`;
+  }
+  return `<div class="view">
+  <div class="qhead"><span class="eyebrow">${esc(title)}${quiz.sid && SEC[quiz.sid] ? ' · ' + esc(SEC[quiz.sid].title) : ''}</span><span class="row" style="gap:12px"><span class="combo${S.combo >= 3 ? ' on' : ''}">${ICON.flame}${S.combo}</span><span class="mono">${Math.min(quiz.i + 1, quiz.items.length)} / ${quiz.items.length}</span></span></div>
+  <div class="qbar" role="progressbar" aria-valuemin="0" aria-valuemax="${quiz.items.length}" aria-valuenow="${done}"><i style="width:${pct(done, quiz.items.length)}%"></i></div>
+  <section class="qcard">
+    <div class="row" style="gap:6px">${tags.join('')}</div>
+    <h2 class="qtext">${md(q.q)}</h2>
+    ${body}
+    ${fb}
+    ${!R && !cur.grading && q.kind !== 'short' ? `<span class="hint">${q.kind === 'mc' ? 'Keys A to ' + LET[q.choices.length - 1] + ' work too.' : 'Keys T and F work too.'}</span>` : ''}
+  </section>
+  <div class="row"><button class="btn small" data-act="quit-quiz">${ICON.back} ${quiz.mode === 'book' ? 'Leave the test (your place is kept)' : 'Leave quiz'}</button></div>
+</div>`;
+}
+
+/* ----- results */
+function missList(ids) {
+  return `<ul class="misslist">${ids.map(id => {
+    const q = Q[id]; const a = q.kind === 'mc' ? q.choices[q.answer] : q.kind === 'tf' ? (q.answer ? 'True' : 'False') : q.answer;
+    return `<li><span>${md(q.q)}</span><b>Answer: ${md(a)}</b><span class="src">${esc(q.ref || '')}</span></li>`;
+  }).join('')}</ul>`;
+}
+function viewResult() {
+  const r = S.result; if (!r) return viewHome();
+  const nx = nextSection();
+  const s = r.sid ? SEC[r.sid] : null;
+  const nextBtn = nx ? `<button class="btn primary big" data-act="next-section">Next card: ${esc(nx.title)} ${ICON.arrow}</button>` : (openMisses().length ? `<button class="btn primary big" data-act="drill">Drill weak spots ${ICON.arrow}</button>` : '');
+  const endBtn = S.sess ? '<button class="btn" data-act="end-session">End session and see summary</button>' : '<button class="btn" data-act="home">Home</button>';
+  if (r.mode === 'section') {
+    const pass = r.score === 100;
+    return `<div class="view"><section class="result">
+      <span class="eyebrow">${esc(s ? s.title : 'Card quiz')}</span>
+      <div class="stamp ${pass ? 'ok' : 'bad'}">${pass ? 'Passed' : 'Failed'}</div>
+      <div class="bigscore">${r.right} / ${r.total} · ${r.score}%</div>
+      <p>${pass ? (r.firstPass ? 'Perfect. Card passed. +50 XP.' : 'Perfect again.') : `You missed ${r.total - r.right}. You need 100% to pass. Study the misses, then retake it.`}</p>
+      ${r.missed.length ? missList(r.missed) : ''}
+      <div class="row" style="width:100%">
+        ${pass ? '' : `<button class="btn primary big grow" data-act="quiz" data-sid="${esc(r.sid)}">Retake quiz</button><button class="btn" data-act="open" data-sid="${esc(r.sid)}">Reread the card</button>`}
+      </div>
+      ${s && s.practice ? '<p class="hint" id="practice-note">This was the practice card. Nothing on it counts toward progress, XP or your day streak.</p>' : `<p class="hint" id="saved-line">${esc(syncText())}</p>`}
+      ${pass ? nextBtn : (nx && nx.id !== r.sid ? `<button class="btn" data-act="next-section">Move on for now (stays failed)</button>` : '')}
+      ${endBtn}
+    </section></div>`;
+  }
+  if (r.mode === 'book') {
+    const pass = r.score >= BOOK_PASS, at = P.attempts[BOOK_AT] || {};
+    return `<div class="view"><section class="result" id="book-result">
+      <span class="eyebrow">Book test · the manual's ${r.total} review questions</span>
+      <div class="stamp ${pass ? 'ok' : 'bad'}">${pass ? 'Above the pass mark' : 'Below the pass mark'}</div>
+      <div class="bigscore">${r.right} / ${r.total} · ${r.score}%</div>
+      <p>${pass ? 'The state exam needs ' + BOOK_PASS + '%. You are over it on the book questions.' + (r.score < 90 ? ' That is not a safe margin yet: aim for 90%.' : '') : 'The state exam needs ' + BOOK_PASS + '%. On this score you would fail it. Study the misses below and take the test again.'}</p>
+      <table class="bookby"><tbody>${(r.byCh || []).map(x => `<tr class="${x.right === x.total ? 'ok' : pct(x.right, x.total) < BOOK_PASS ? 'bad' : ''}"><td>${esc(x.title)}</td><td class="mono">${x.right} / ${x.total}</td></tr>`).join('')}</tbody></table>
+      ${at.n > 1 ? `<p class="hint">Taken ${at.n} times. Best ${at.best}%.</p>` : ''}
+      ${r.missed.length ? missList(r.missed) : '<p>No misses.</p>'}
+      <p class="hint" id="saved-line">${esc(syncText())}</p>
+      <button class="btn primary big" data-act="book-fresh">Take the book test again</button>
+      ${openMisses().length ? `<button class="btn" data-act="drill">Drill weak spots ${ICON.arrow}</button>` : ''}
+      ${endBtn}
+    </section></div>`;
+  }
+  const label = r.mode === 'rapid' ? 'Rapid round' : 'Weak-spot drill';
+  return `<div class="view"><section class="result">
+    <span class="eyebrow">${label}</span>
+    <div class="bigscore">${r.right} / ${r.total} · ${r.score}%</div>
+    <p>${r.score === 100 ? 'Clean sweep.' + (r.bonus ? ' +' + r.bonus + ' XP bonus.' : '') : 'Missed ' + (r.total - r.right) + '. Those stay on your weak list until you get each right twice in a row.'}</p>
+    ${r.missed.length ? missList(r.missed) : ''}
+    <p class="hint" id="saved-line">${esc(syncText())}</p>
+    ${nextBtn || ''}
+    ${endBtn}
+  </section></div>`;
+}
+function viewSummary() {
+  const x = S.summary; if (!x) return viewHome();
+  const mins = Math.max(1, Math.round(((x.end || Date.now()) - x.start) / 60000));
+  const weak = openMisses();
+  const failedNow = (x.failed || []).filter(id => !P.passed[id]);
+  const rapidWeak = rapidPool().slice(0, 5).filter(id => P.q[id] && P.q[id].open).length;      // the weak questions the next rapid round will really ask: startSession() takes the first 5 of this pool
+  const nx = nextSection();
+  const li = arr => arr.length ? `<ul class="sumlist">${arr.join('')}</ul>` : '<p class="muted">Nothing.</p>';
+  return `<div class="view"><section class="result">
+    <span class="eyebrow">Session summary · ${mins} min</span>
+    <h1 class="display" style="font-size:40px">${x.a ? (pct(x.c, x.a) >= 90 ? 'Strong session.' : pct(x.c, x.a) >= 70 ? 'Decent. Not good enough yet.' : 'Rough session. Fix the misses.') : 'No questions answered.'}</h1>
+    <div class="sumgrid">
+      <div class="stat"><span class="lbl">Answered</span><b>${x.a}</b></div>
+      <div class="stat"><span class="lbl">Accuracy</span><b>${x.a ? pct(x.c, x.a) + '%' : '—'}</b></div>
+      <div class="stat"><span class="lbl">XP earned</span><b>+${fmt(x.xp)}</b></div>
+      <div class="stat"><span class="lbl">Best streak</span><b>${x.best}</b></div>
+    </div>
+    <div class="panel" style="width:100%"><h2>Mastered</h2>${li([...(x.passed || []).map(id => SEC[id] ? `<li>Passed card: <b>${esc(SEC[id].title)}</b></li>` : ''), ...(x.cleared || []).filter(isReal).map(id => `<li>Cleared: ${md(Q[id].q)}</li>`)].filter(Boolean))}</div>
+    <div class="panel" style="width:100%"><h2>Weak on</h2>${li([...failedNow.map(id => SEC[id] ? `<li>Card not passed: <b>${esc(SEC[id].title)}</b></li>` : ''), ...weak.slice(0, 10).map(id => `<li>${md(Q[id].q)} <span class="muted">(${esc(Q[id].ref || '')})</span></li>`)].filter(Boolean))}${weak.length > 10 ? `<p class="muted">Plus ${weak.length - 10} more on your weak list.</p>` : ''}</div>
+    <div class="panel" style="width:100%"><h2>Next</h2><p>${nx ? `Card: <b>${esc(nx.title)}</b> (${esc(pagesLabel(nx))}).` : REAL.length ? 'Every loaded card is passed. Send Claude the next pages of your manual.' : 'Send Claude photos of your first manual pages.'}${rapidWeak ? ` Your next session opens with a rapid round that hits ${rapidWeak < weak.length ? rapidWeak + ' of your ' + weak.length + ' weak questions' : 'your ' + rapidWeak + ' weak question' + (rapidWeak === 1 ? '' : 's')} first.` : ''}</p></div>
+    <p class="hint" id="saved-line">${esc(syncText())}</p>
+    <button class="btn primary" data-act="home">Back to home</button>
+  </section></div>`;
+}
+
+/* ================= toast ================= */
+let toastT = null;
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2600); }
+
+/* ================= events ================= */
+const ACT = {
+  home: () => go('home'),
+  'start-session': () => startSession(),
+  continue: () => { if (S.quiz) go('quiz'); else goNext(); },
+  'end-session': () => endSession(),
+  open: b => openSection(b.dataset.sid),
+  quiz: b => { const s = SEC[b.dataset.sid]; if (s) startQuiz('section', s.id, sectionQuizIds(s)); },
+  pick: b => pick(parseInt(b.dataset.k, 10)),
+  tf: b => pick(b.dataset.v === 'true'),
+  next: () => nextQ(),
+  'quit-quiz': () => { const book = S.quiz && S.quiz.mode === 'book' && bookSaved(); S.quiz = null; go('home'); if (book) toast('Your place in the book test is kept on this device.'); },
+  flash: () => flashOpen(),
+  'flash-mode': () => flashMode(),
+  'flash-flip': () => flashFlip(),
+  'flash-next': () => flashNext(1),
+  'flash-prev': () => flashNext(-1),
+  'flash-pick': b => flashPick(parseInt(b.dataset.k, 10)),
+  'flash-again': () => flashOpen(S.flash && S.flash.ch, 'mc'),
+  'flash-missed': () => { const f = S.flash; if (f) flashOpen(f.ch, 'mc', Object.keys(f.first).filter(id => !f.first[id])); },
+  'flash-cards': () => flashOpen(S.flash && S.flash.ch, 'card'),
+  'book-test': () => startBook(false),
+  'book-fresh': () => startBook(true),
+  'next-section': () => goNext(),
+  drill: () => startQuiz('drill', null, openMisses().slice(0, 15)),
+  play: () => playToggle(),
+  stop: () => Reader.stop(),
+  sound: () => { P.settings.sound = !P.settings.sound; saveSettings(); renderFoot(); },
+};
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-act]');
+  if (b && !b.disabled) { ACT[b.dataset.act] && ACT[b.dataset.act](b, e); return; }
+  const sent = e.target.closest('#reading .sent');
+  if (sent && S.view === 'study') { play(parseInt(sent.dataset.i, 10)); return; }
+  // The voice waits for a tap (the browser allowed no sound without one): a tap anywhere on the card will do.
+  if (S.view === 'study' && Reader.blocked && Reader.state === 'idle' && !e.target.closest('a, button, input, select, textarea, label, summary')) { logNote('tap_resume'); playToggle(); }
+});
+document.addEventListener('toggle', e => {
+  const d = e.target;
+  if (!d || !d.matches || !d.matches('details.chap')) return;
+  chapOpen[d.dataset.ch] = d.open; lsSet(OPEN_KEY, chapOpen);
+}, true);
+document.addEventListener('submit', e => { if (e.target.matches('[data-form="short"]')) { e.preventDefault(); submitShort(); } });
+document.addEventListener('change', e => {
+  const id = e.target.id;
+  if (id === 'sel-flash-ch') { flashOpen(e.target.value, S.flash ? S.flash.mode : 'card'); return; }
+  if (id === 'sel-engine') {
+    P.settings.engine = e.target.value; saveSettings();
+    if (e.target.value === 'rec') recRetry(S.sid);
+    const at = Reader.state !== 'idle' ? Math.max(0, Reader.cur) : -1;
+    Reader.note = '';
+    if (at >= 0) play(at);
+    renderVoiceBar(); renderDock();
+  }
+  if (id === 'sel-voice') { P.settings.voice = e.target.value; saveSettings(); if (Reader.engine === 'claude' && Reader.state !== 'idle' && Reader.cur >= 0) play(Reader.cur); }
+  if (id === 'sel-rate') {
+    P.settings.rate = parseFloat(e.target.value) || 1; saveSettings();
+    if (Reader.t && Reader.t.setRate) { try { const r = Reader.t.setRate(P.settings.rate); if (r && r.catch) r.catch(() => {}); } catch (x) {} }
+    if (Reader.engine === 'device' && Reader.state !== 'idle' && Reader.cur >= 0) play(Reader.cur);
+    if (Reader.engine === 'rec') Rec.setRate();
+  }
+  if (id === 'chk-auto') { P.settings.autoplay = e.target.checked; saveSettings(); }
+  if (id === 'chk-chain') { P.settings.chain = e.target.checked; saveSettings(); if (!P.settings.chain) Rec.pre = null; if (Reader.state === 'idle') { renderVoiceBar(); renderDock(); } else recAhead(); }
+});
+document.addEventListener('keydown', e => {
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.target.matches && e.target.matches('input, textarea, select')) return;
+  if (S.view === 'quiz' && S.quiz) {
+    const cur = S.quiz.cur, q = Q[cur.id];
+    if (!cur.result && !cur.grading) {
+      const k = e.key.toLowerCase();
+      if (q.kind === 'mc') {
+        let pos = LET.toLowerCase().indexOf(k); if (pos < 0 && /^[1-6]$/.test(k)) pos = parseInt(k, 10) - 1;
+        if (pos >= 0 && pos < cur.order.length) { e.preventDefault(); pick(cur.order[pos]); }
+      } else if (q.kind === 'tf') { if (k === 't') pick(true); if (k === 'f') pick(false); }
+    } else if (cur.result && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); nextQ(); }
+  } else if (S.view === 'flash' && S.flash && !S.flash.done) {
+    const f = S.flash, k = e.key.toLowerCase();
+    if (f.mode === 'mc' && f.mc) {
+      if (f.mc.picked === null) { let pos = 'abcd'.indexOf(k); if (pos < 0 && /^[1-4]$/.test(k)) pos = parseInt(k, 10) - 1; if (pos >= 0 && pos < f.mc.opts.length) { e.preventDefault(); flashPick(pos); } }
+      else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flashNext(1); }
+    } else if (e.key === 'ArrowRight') flashNext(1);
+    else if (e.key === 'ArrowLeft') flashNext(-1);
+    else if ((e.key === ' ' || e.key === 'Enter') && !(e.target.closest && e.target.closest('button'))) { e.preventDefault(); flashFlip(); }
+  } else if (S.view === 'study' && e.key === ' ' && !(e.target.closest && e.target.closest('button'))) { e.preventDefault(); playToggle(); }
+});
+
+/* ================= boot (with hot reload state) ================= */
+function snapshotState() { return { view: S.view, sid: S.sid, quiz: S.quiz, result: S.result, summary: S.summary, combo: S.combo }; }
+function start(data) {
+  try {
+    if (data && data.view) {
+      const okQuiz = !data.quiz || data.quiz.items.every(it => Q[it.id]);
+      if (okQuiz && (!data.sid || SEC[data.sid])) { Object.assign(S, { view: data.view, sid: data.sid, quiz: data.quiz, result: data.result, summary: data.summary, combo: data.combo || 0 }); if (S.view === 'quiz' && !S.quiz) S.view = 'home'; if (S.quiz && S.quiz.cur) S.quiz.cur.grading = false; }
+    }
+  } catch (e) { S.view = 'home'; }
+  render();
+  initDb();
+}
+try { const h = window.claude && window.claude.hot; if (h && typeof h.snapshot === 'function') h.snapshot(snapshotState); } catch (e) {}
+let started = false;
+const startOnce = data => { if (started) return; started = true; start(data); };
+const hot = window.claude && window.claude.hot;
+if (hot && typeof hot.ready === 'function') { try { hot.ready(startOnce); } catch (e) {} setTimeout(() => startOnce({}), 1500); }
+else startOnce((hot && hot.data) || {});
+})();
+</script>

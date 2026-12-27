@@ -33,8 +33,9 @@ import sys
 import time
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-OUT = ROOT / 'dist' / 'audio'
-MANIFEST = ROOT / 'content' / 'narration.json'
+MANUAL = os.environ.get('MANUAL', '').strip()      # another manual than Core: see tools/build.py
+OUT = ROOT / 'dist' / ('audio-' + MANUAL if MANUAL else 'audio')
+MANIFEST = (ROOT / 'manuals' / MANUAL if MANUAL else ROOT / 'content') / 'narration.json'
 HOME = pathlib.Path(os.environ.get('NARRATE_HOME', pathlib.Path.home() / '.cache' / 'pest-study-tts'))
 # The v1.1 export reports how long every phoneme lasts. That is what gives each word an exact start time.
 MODEL_URL = 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/'
@@ -637,7 +638,7 @@ def main():
             if cur and (size + n > a.files * 1e6 or len(cur) >= 200):
                 batches.append(cur)
                 cur, size = {}, 0
-            cur[published_name(sid, e)] = {'from': f'dist/audio/{sid}.mp3', 'contentType': 'audio/mpeg'}
+            cur[published_name(sid, e)] = {'from': f'dist/{OUT.name}/{sid}.mp3', 'contentType': 'audio/mpeg'}
             size += n
         if cur:
             batches.append(cur)

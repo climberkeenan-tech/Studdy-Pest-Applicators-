@@ -282,6 +282,7 @@ p{margin:0}
 
 /* ================= content ================= */
 const C = JSON.parse(document.getElementById('content').textContent);
+try { if (C.manual && C.manual.brand) { const b = document.querySelector('.brand'); if (b && b.firstChild) b.firstChild.textContent = C.manual.brand; } } catch (e) {}      // another manual than Core says which one it is
 const SECTIONS = C.sections || [];
 const SEC = Object.fromEntries(SECTIONS.map(s => [s.id, s]));
 const REAL = SECTIONS.filter(s => !s.practice);

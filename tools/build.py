@@ -318,6 +318,15 @@ def add_flashcards(data):
     print(f"flashcards: {len(keep)} terms")
 
 
+FRAME = ('<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover">'
+         '<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}'
+         'html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}'
+         'img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>')
+SEARCH = ("A study page for a pesticide applicator certification manual. It shows the manual as short study cards that are read aloud, "
+          "asks quiz questions after each card, and keeps the reader's progress, weak questions and day streak. "
+          "It also has a test made of the manual's own review questions and flashcards for key terms. A quiz app, flashcard deck and audiobook in one.")
+
+
 def main():
     data = load()
     check(data)
@@ -338,6 +347,15 @@ def main():
         print("ERROR: the template must hold __BUILD__ exactly once")
         sys.exit(1)
     html = html.replace("__BUILD__", hashlib.sha1(html.encode("utf-8")).hexdigest()[:10], 1)
+    # The artifact server takes a whole HTML document. This is the frame the first publishing tool put around the
+    # page (read back from the live Core page on 2026-12-27), so a page published now looks the same as before.
+    brand = (data.get("manual") or {}).get("brand")
+    title = f"{brand} Study" if brand else "Pest Applicator Study"
+    if html.count("<title>Pest Applicator Study</title>") != 1:
+        print("ERROR: the template must hold its <title> exactly once")
+        sys.exit(1)
+    html = html.replace("<title>Pest Applicator Study</title>", f"<title>{title}</title>\n<meta name=\"claude:search\" content=\"{SEARCH}\">", 1)
+    html = FRAME + "\n" + html.rstrip("\n") + "\n</body></html>\n"
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(html, encoding="utf-8")
     real = [s for s in data["sections"] if not s.get("practice")]

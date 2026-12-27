@@ -1,0 +1,23 @@
+[
+ {
+  "n": 1,
+  "type": "mc",
+  "q": "What filth fly (pictured) is bright metallic green, blue, or bronze and can suddenly appear in large numbers?",
+  "choices": [
+   "Bottle fly",
+   "Cluster fly",
+   "Red-eyed fruit fly"
+  ],
+  "page": 69
+ },
+ {
+  "n": 2,
+  "type": "fill",
+  "q": "What are the food sources of red-eyed and dark-eyed fruit flies?",
+  "items": [
+   "Red-eyed",
+   "Dark-eyed"
+  ],
+  "page": 69
+ }
+]

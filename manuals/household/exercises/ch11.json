@@ -1,0 +1,69 @@
+[
+ {
+  "n": 1,
+  "type": "fill",
+  "q": "What are the functions of the tank, pump unit, and wand assembly of a compressed air sprayer?",
+  "items": [
+   "Tank",
+   "Pump unit",
+   "Wand assembly"
+  ],
+  "page": 111
+ },
+ {
+  "n": 2,
+  "type": "mc",
+  "q": "What part of a compressed air sprayer is often the cause of a malfunction?",
+  "choices": [
+   "Pump",
+   "Tank",
+   "Wand"
+  ],
+  "page": 111
+ },
+ {
+  "n": 3,
+  "type": "match",
+  "q": "For each piece of application equipment, select the areas and/or ways that it is used for structural pest management.",
+  "items": [
+   "Bait guns",
+   "Bulb or bellow duster",
+   "Canned insecticides",
+   "Cold fogger",
+   "Compressed air sprayer",
+   "Foam applicator"
+  ],
+  "options": [
+   "Cracks and crevices",
+   "Broadcast applications",
+   "Indoors for flying insects",
+   "Perimeter treatments",
+   "Spot applications",
+   "Voids"
+  ],
+  "page": 111,
+  "note": "an item can have more than one option"
+ },
+ {
+  "n": 4,
+  "type": "mc",
+  "q": "Insecticide gel bait formulations are applied with a:",
+  "choices": [
+   "Bulb duster",
+   "Compressed air sprayer",
+   "Syringe-style applicator"
+  ],
+  "page": 111
+ },
+ {
+  "n": 5,
+  "type": "mc",
+  "q": "What process must be frequently done when applying dusts into voids?",
+  "choices": [
+   "Apply a lot of pressure to the duster.",
+   "Drill a hole into the wall covering.",
+   "Use a metal tip to provide an electrostatic charge."
+  ],
+  "page": 111
+ }
+]

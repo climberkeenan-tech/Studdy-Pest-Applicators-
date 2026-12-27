@@ -1,0 +1,56 @@
+[
+ {
+  "n": 1,
+  "type": "match",
+  "q": "Match the appropriate cockroach to its picture.",
+  "options": [
+   "American",
+   "German",
+   "Oriental"
+  ],
+  "items": [
+   "Picture 1 (dark, short-winged)",
+   "Picture 2 (reddish-brown, on rock)",
+   "Picture 3 (tan with stripes)"
+  ],
+  "page": 61
+ },
+ {
+  "n": 2,
+  "type": "mc",
+  "q": "Cockroaches are thigmophilic, which means they:",
+  "choices": [
+   "Feed in dark areas or at night",
+   "Hide in areas that are warm and damp",
+   "Rely on touch to navigate"
+  ],
+  "page": 61
+ },
+ {
+  "n": 3,
+  "type": "match",
+  "q": "Match the cockroach with its preferred habitat.",
+  "options": [
+   "American",
+   "German",
+   "Oriental"
+  ],
+  "items": [
+   "Prefer cooler, humid, or damp areas and are commonly found in sewers and most often in lower levels of buildings, compactor rooms, basements, and crawl spaces.",
+   "Prefer warm, damp, dark areas that include sewers and storm drains, floor drains, grease traps, steam tunnels, pipe chases, and basements (especially near boilers or standing water).",
+   "Prefer cracks and crevices close to food and water sources, usually near warm areas associated with food handling areas and appliances."
+  ],
+  "page": 61
+ },
+ {
+  "n": 4,
+  "type": "mc",
+  "q": "Which insecticide is particularly effective against insects, like cockroaches, that have a hard exoskeleton?",
+  "choices": [
+   "Baits",
+   "Inert dusts",
+   "Residual sprays"
+  ],
+  "page": 61
+ }
+]

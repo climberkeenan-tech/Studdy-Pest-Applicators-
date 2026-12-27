@@ -1,0 +1,172 @@
+[
+ {
+  "name": "p102-syringe",
+  "photo": "33fe327f-image.jpg",
+  "box": [
+   0.08,
+   0.37,
+   0.618,
+   0.479
+  ]
+ },
+ {
+  "name": "p102-baitgun",
+  "photo": "33fe327f-image.jpg",
+  "box": [
+   0.036,
+   0.52,
+   0.606,
+   0.706
+  ]
+ },
+ {
+  "name": "p103-stations",
+  "photo": "a9a53383-image.jpg",
+  "box": [
+   0.073,
+   0.189,
+   0.94,
+   0.366
+  ]
+ },
+ {
+  "name": "p103-outdoor",
+  "photo": "a9a53383-image.jpg",
+  "box": [
+   0.373,
+   0.402,
+   0.987,
+   0.612
+  ]
+ },
+ {
+  "name": "p104-sprayer",
+  "photo": "e3b393a3-image.jpg",
+  "box": [
+   0.05,
+   0.425,
+   0.353,
+   0.753
+  ]
+ },
+ {
+  "name": "p104-parts",
+  "photo": "e3b393a3-image.jpg",
+  "box": [
+   0.303,
+   0.418,
+   0.991,
+   0.804
+  ]
+ },
+ {
+  "name": "p105-nozzle",
+  "photo": "5dfecbc8-image.jpg",
+  "box": [
+   0.63,
+   0.256,
+   0.934,
+   0.456
+  ]
+ },
+ {
+  "name": "p105-straw",
+  "photo": "5dfecbc8-image.jpg",
+  "box": [
+   0.35,
+   0.51,
+   0.984,
+   0.756
+  ]
+ },
+ {
+  "name": "p106-pump",
+  "photo": "1c5f162a-image.jpg",
+  "box": [
+   0.117,
+   0.529,
+   0.67,
+   0.732
+  ]
+ },
+ {
+  "name": "p107-bulb",
+  "photo": "102c0248-image.jpg",
+  "box": [
+   0.633,
+   0.188,
+   0.871,
+   0.381
+  ]
+ },
+ {
+  "name": "p107-bellow",
+  "photo": "102c0248-image.jpg",
+  "box": [
+   0.367,
+   0.43,
+   0.88,
+   0.565
+  ]
+ },
+ {
+  "name": "p107-plunger",
+  "photo": "102c0248-image.jpg",
+  "box": [
+   0.366,
+   0.608,
+   0.887,
+   0.69
+  ]
+ },
+ {
+  "name": "p108-can",
+  "photo": "5fa72bb9-image.jpg",
+  "box": [
+   0.047,
+   0.374,
+   0.355,
+   0.697
+  ]
+ },
+ {
+  "name": "p109-fogger",
+  "photo": "e58d81f4-image.jpg",
+  "box": [
+   0.349,
+   0.254,
+   0.876,
+   0.468
+  ]
+ },
+ {
+  "name": "p109-backpack",
+  "photo": "e58d81f4-image.jpg",
+  "box": [
+   0.657,
+   0.568,
+   0.928,
+   0.778
+  ]
+ },
+ {
+  "name": "p110-mist",
+  "photo": "baca539d-image.jpg",
+  "box": [
+   0.129,
+   0.226,
+   0.411,
+   0.43
+  ]
+ },
+ {
+  "name": "p110-truck",
+  "photo": "baca539d-image.jpg",
+  "box": [
+   0.074,
+   0.538,
+   0.7,
+   0.762
+  ]
+ }
+]

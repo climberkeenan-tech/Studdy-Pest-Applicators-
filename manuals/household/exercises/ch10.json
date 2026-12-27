@@ -1,0 +1,31 @@
+[
+ {
+  "n": 1,
+  "type": "mc",
+  "q": "Which of the following is a solitary insect?",
+  "choices": [
+   "Carpenter bees",
+   "Paper wasps",
+   "Yellowjackets"
+  ],
+  "page": 99
+ },
+ {
+  "n": 2,
+  "type": "list",
+  "q": "Describe how you tell the difference between a carpenter and bumble bee.",
+  "blanks": 1,
+  "page": 99
+ },
+ {
+  "n": 3,
+  "type": "mc",
+  "q": "When treating yellowjacket nests located inside structural wall voids, the nest entrance should:",
+  "choices": [
+   "Be sealed",
+   "Be sealed depending on the conditions",
+   "Never be sealed"
+  ],
+  "page": 99
+ }
+]

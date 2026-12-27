@@ -1,0 +1,122 @@
+[
+ {
+  "name": "p34-nodes",
+  "photo": "d252133a-image.jpg",
+  "box": [
+   0.055,
+   0.45,
+   0.615,
+   0.695
+  ]
+ },
+ {
+  "name": "p34-alate",
+  "photo": "d252133a-image.jpg",
+  "box": [
+   0.648,
+   0.454,
+   0.899,
+   0.659
+  ]
+ },
+ {
+  "name": "p35-table",
+  "photo": "4194d483-image.jpg",
+  "box": [
+   0.118,
+   0.138,
+   0.873,
+   0.362
+  ]
+ },
+ {
+  "name": "p36-trail",
+  "photo": "81ba4f77-image.jpg",
+  "box": [
+   0.071,
+   0.478,
+   0.385,
+   0.602
+  ]
+ },
+ {
+  "name": "p37-baitstation",
+  "photo": "56ef5924-image.jpg",
+  "box": [
+   0.585,
+   0.177,
+   0.836,
+   0.346
+  ]
+ },
+ {
+  "name": "p38-carpenter",
+  "photo": "f9a9a6e1-image.jpg",
+  "box": [
+   0.092,
+   0.331,
+   0.664,
+   0.517
+  ]
+ },
+ {
+  "name": "p38-frass",
+  "photo": "f9a9a6e1-image.jpg",
+  "box": [
+   0.034,
+   0.556,
+   0.655,
+   0.747
+  ]
+ },
+ {
+  "name": "p39-galleries",
+  "photo": "ecb07f9d-image.jpg",
+  "box": [
+   0.38,
+   0.123,
+   0.864,
+   0.207
+  ]
+ },
+ {
+  "name": "p39-termite",
+  "photo": "ecb07f9d-image.jpg",
+  "box": [
+   0.658,
+   0.243,
+   0.88,
+   0.474
+  ]
+ },
+ {
+  "name": "p40-odorous",
+  "photo": "1ba97f01-image.jpg",
+  "box": [
+   0.099,
+   0.406,
+   0.69,
+   0.582
+  ]
+ },
+ {
+  "name": "p41-pavement",
+  "photo": "943c644b-image.jpg",
+  "box": [
+   0.404,
+   0.144,
+   0.872,
+   0.27
+  ]
+ },
+ {
+  "name": "p41-pavementnest",
+  "photo": "943c644b-image.jpg",
+  "box": [
+   0.421,
+   0.308,
+   0.889,
+   0.67
+  ]
+ }
+]

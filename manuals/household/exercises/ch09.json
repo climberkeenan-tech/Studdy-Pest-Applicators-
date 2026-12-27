@@ -1,0 +1,35 @@
+[
+ {
+  "n": 1,
+  "type": "mc",
+  "q": "The most effective way to control a stored product pest problem is to:",
+  "choices": [
+   "Apply residual insecticides",
+   "Discard infested goods and clean the area",
+   "Treat eggs before hatching"
+  ],
+  "page": 90
+ },
+ {
+  "n": 2,
+  "type": "mc",
+  "q": "The larvae of which insects feed on dried animal and plant material such as wool, silk, leather, fur, pet hair, and feathers?",
+  "choices": [
+   "Carpet beetle",
+   "Indian meal moth",
+   "Sawtoothed grain beetle"
+  ],
+  "page": 90
+ },
+ {
+  "n": 3,
+  "type": "mc",
+  "q": "What stored product pest (pictured) is reddish brown, about 1/8 inch long, with clubbed antennae that primarily infests milled grains in the northern states of the U.S.?",
+  "choices": [
+   "Carpet beetle",
+   "Confused flour beetle",
+   "Drugstore beetle"
+  ],
+  "page": 90
+ }
+]

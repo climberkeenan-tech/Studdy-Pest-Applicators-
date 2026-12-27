@@ -1,0 +1,49 @@
+[
+ {
+  "n": 1,
+  "type": "mc",
+  "q": "What type of life cycle do bed bugs have?",
+  "choices": [
+   "Ametamorphosis",
+   "Complete",
+   "Incomplete"
+  ],
+  "page": 52
+ },
+ {
+  "n": 2,
+  "type": "mc",
+  "q": "Male bed bugs can be identified by their:",
+  "choices": [
+   "Pointed abdomen",
+   "Rounded abdomen",
+   "Spade-shaped abdomen"
+  ],
+  "page": 52
+ },
+ {
+  "n": 3,
+  "type": "list",
+  "q": "List three signs associated with the presence of bed bugs.",
+  "blanks": 3,
+  "page": 52
+ },
+ {
+  "n": 4,
+  "type": "mc",
+  "q": "What is the most common species of domestic flea?",
+  "choices": [
+   "Cat flea",
+   "Dog flea",
+   "Rat flea"
+  ],
+  "page": 52
+ },
+ {
+  "n": 5,
+  "type": "list",
+  "q": "List the steps that must be taken for an effective flea management program.",
+  "blanks": 4,
+  "page": 52
+ }
+]

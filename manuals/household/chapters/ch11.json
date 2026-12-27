@@ -1,0 +1,373 @@
+{
+ "chapter": 11,
+ "pages": [101, 110],
+ "sections": [
+  {
+   "id": "c11-s01", "chapter": "Chapter 11 · Application Equipment", "title": "Chapter goals and introduction", "pages": [101, 102],
+   "body": [
+    {"box": "Key Terms", "p": ["You should be able to discuss each term after studying this chapter."],
+     "list": ["Bait gun", "Bait station", "Bellow duster", "Bulb duster", "Canned insecticide", "Cold fogger", "Flushing agent", "Foam applicator", "Handheld compressed air sprayer", "Plunger duster", "Power duster", "Total release insecticide"]},
+    {"box": "Learning Objectives", "p": ["After studying this chapter, you should be able to:"],
+     "ol": ["Explain how the following application equipment is used in structural pest management: bait applicators, handheld compressed air sprayers, dusters, canned insecticides, foggers, foam applicators, backpack sprayers, and truck-mounted sprayers.", "Identify the parts of a handheld compressed air sprayer and discuss their functions.", "Explain how a handheld compressed air sprayer should be maintained."]},
+    {"h": "Introduction"},
+    {"p": ["Once you have identified the structural pest, the pesticide product and the appropriate equipment must be selected to control it.",
+           "A basic understanding of the various types of application equipment will help you maintain, use, and store the equipment appropriately.",
+           "Determining if the equipment is **functioning properly** is essential to prevent the **misapplication** of pesticides.",
+           "This chapter reviews some of the application equipment commonly used for structural pest control, which can be grouped into these general categories:"]},
+    {"list": ["Bait applicators.", "Handheld compressed sprayers.", "Dusters.", "Canned insecticides.", "Foggers.", "Foam applicators.", "Backpack sprayers and mist blowers.", "Truck-mounted sprayers."]}
+   ],
+   "questions": [
+    {"id": "c11-s01-t1", "src": "test", "kind": "mc", "q": "Why is it essential to determine if application equipment is functioning properly?", "choices": ["To prevent the misapplication of pesticides", "To make the equipment lighter to carry", "To avoid having to identify the pest"], "answer": 0, "ref": "p. 102, 'Introduction'", "why": "Determining if the equipment is functioning properly is essential to prevent the misapplication of pesticides."},
+    {"id": "c11-s01-t2", "src": "test", "kind": "mc", "style": "scenario", "q": "You are about to choose a pesticide product and equipment for a job in a home. What must already be done?", "choices": ["The structural pest must be identified", "The client must buy the equipment", "The whole house must be sprayed once"], "answer": 0, "ref": "p. 102, 'Introduction'", "why": "Once you have identified the structural pest, the product and the appropriate equipment are selected to control it."},
+    {"id": "c11-s01-t3", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT one of the general equipment categories in this chapter?", "choices": ["Foam applicators", "Dusters", "Foggers", "Soil injectors"], "answer": 3, "ref": "p. 102, 'Introduction'", "why": "The chapter covers bait applicators, handheld sprayers, dusters, canned insecticides, foggers, foam applicators, backpack sprayers and mist blowers, and truck-mounted sprayers."}
+   ]
+  },
+  {
+   "id": "c11-s02", "chapter": "Chapter 11 · Application Equipment", "title": "Bait applicators and bait stations", "pages": [102, 103],
+   "body": [
+    {"h": "Part 1: Bait Applicators"},
+    {"p": ["Bait applicators are designed to apply insecticide **gel bait** formulations as a spot or bead (line) of material into cracks and crevices.",
+           "Some gel bait formulations are prepackaged as a cartridge that uses a plunger to force the product out of an application tip, like a syringe.",
+           "These cartridges can also be used in specially designed **bait guns** to apply a specific amount of insecticide bait into cracks and crevices for each placement.",
+           "Bait guns are not needed but make applications faster and more precise.",
+           "Like a caulking gun, the bait is dispersed by applying pressure to a trigger that forces the bait out of a tip on the end of the cartridge or gun.",
+           "The tip is designed to precisely place the bait into cracks and crevices.",
+           "Some bait guns are designed to use a specific manufacturer's bait cartridge, while others are universal and can use any cartridge.",
+           "Cartridges that can be refilled from a bulk container of gel bait are also available."]},
+    {"gallery": ["p102-syringe", "p102-baitgun"]},
+    {"h": "Bait Stations"},
+    {"p": ["Insect baits are also applied in plastic **bait stations** designed to control cockroaches, ants, and other crawling insects indoors.",
+           "They are available as either a single-use disposable station that contains a bait product or a reusable station that can be refilled with a gel, liquid, or granular bait.",
+           "Bait stations help to **protect the bait** from environmental conditions and prevent it from being absorbed by porous surfaces.",
+           "Refillable bait stations are transparent, so insect activity and the need to replenish bait can be determined.",
+           "They typically have two separate compartments so different products can be used at the same time."]},
+    {"fig": "p103-stations"},
+    {"p": ["Like sticky traps, you need to know where to properly place bait stations so they are effective and prevent product contamination.",
+           "Place bait stations in areas frequented by pests, such as along walls, inside cabinets, in corners, and other areas where other baits would typically be applied.",
+           "The single-use containerized bait stations usually have an adhesive backing so they can be mounted on vertical surfaces such as sidewalls of cabinets and similar sites.",
+           "Bait stations should **never be left with clients** or customers to put out if they see pest activity or damage."]},
+    {"p": ["Bait stations are also available for outdoor use.",
+           "These refillable plastic stations are designed to be used with liquid, gel, and/or granular baits to provide a perimeter treatment for ants.",
+           "A plastic spike attached to the bottom of the station anchors it into the ground.",
+           "These stations have openings that give ants access to the bait while protecting it from moisture."]},
+    {"fig": "p103-outdoor"}
+   ],
+   "figures": [
+    {"id": "p102-syringe", "title": "Figure 11.1: Some insecticide baits are available in cartridges that are applied using a syringe-style applicator.", "page": "p. 102", "imgFile": "p102-syringe.jpg"},
+    {"id": "p102-baitgun", "title": "Figure 11.2: Bait guns are designed to apply a specific metered amount of insecticide into cracks and crevices and are sold in prefilled cartridges.", "page": "p. 102", "imgFile": "p102-baitgun.jpg"},
+    {"id": "p103-stations", "title": "Figure 11.3: Insecticide baits are also applied in bait stations that are designed as either a single-use bait station that contains the bait (left) or a reusable bait station that can be refilled with a gel, liquid, and/or granular bait (right).", "page": "p. 103", "imgFile": "p103-stations.jpg"},
+    {"id": "p103-outdoor", "title": "Figure 11.4: Refillable bait stations designed for outdoor ant control are available with plastic spikes for anchoring them to the ground.", "page": "p. 103", "imgFile": "p103-outdoor.jpg"}
+   ],
+   "questions": [
+    {"id": "c11-s02-t1", "src": "test", "kind": "mc", "q": "What is the advantage of a bait gun?", "choices": ["It makes applications faster and more precise", "It is the only way to apply gel bait", "It keeps bait warm", "It turns gel into dust"], "answer": 0, "ref": "p. 102, 'Part 1: Bait Applicators'", "why": "Bait guns are not needed but make applications faster and more precise."},
+    {"id": "c11-s02-t2", "src": "test", "kind": "mc", "style": "scenario", "q": "A customer asks you to leave a few bait stations so they can put them out if they see ants. What do you do?", "choices": ["Refuse: bait stations should never be left with clients to put out", "Leave them with written directions", "Leave only the single-use stations"], "answer": 0, "ref": "p. 103, 'Bait Stations'", "why": "Bait stations should never be left with clients or customers to put out if they see pest activity or damage."},
+    {"id": "c11-s02-t3", "src": "test", "kind": "mc", "q": "Why are refillable bait stations transparent?", "choices": ["So insect activity and the need to replenish bait can be determined", "So light attracts the insects", "So clients do not notice them"], "answer": 0, "ref": "p. 103, 'Bait Stations'", "why": "Because they are transparent, you can see insect activity and whether the bait needs to be replenished."},
+    {"id": "c11-s02-t4", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT a purpose or feature of bait stations in the manual?", "choices": ["Protecting the bait from environmental conditions", "Keeping the bait from being absorbed by porous surfaces", "Giving outdoor ants access to the bait while keeping out moisture", "Spraying the bait into the air"], "answer": 3, "ref": "pp. 102 to 103, 'Bait Stations'", "why": "Bait stations protect the bait, keep it from being absorbed by porous surfaces, and keep outdoor bait dry."}
+   ]
+  },
+  {
+   "id": "c11-s03", "chapter": "Chapter 11 · Application Equipment", "title": "Handheld compressed air sprayers: the parts", "pages": [103, 105],
+   "body": [
+    {"h": "Part 2: Handheld Compressed Air Sprayers"},
+    {"p": ["The **handheld compressed air sprayer** is used to control a variety of insect pests, both indoors and out, by applying a liquid pesticide solution as a crack and crevice, spot, broadcast, or exterior perimeter application.",
+           "Although once considered the workhorse of the structural industry, the handheld compressed air sprayer is no longer used to the extent that it once was due to the increased use of insecticide bait formulations; however, it still plays an important role."]},
+    {"fig": "p104-sprayer"},
+    {"h": "Basic Components"},
+    {"p": ["Handheld compressed air sprayers have three basic components: a **tank**, **pump unit**, and **wand**.",
+           "The tank holds the pesticide solution, while the pump unit creates the pressure needed to apply the solution, and the wand assembly releases the pesticide when a trigger is pulled."]},
+    {"fig": "p104-parts"},
+    {"h": "Tank"},
+    {"p": ["Typically, tanks are made of **stainless steel** to resist corrosion, which some pesticide formulations can cause.",
+           "A tank's standard capacity ranges from **1/2 to 2 gallons**.",
+           "In addition to holding the pesticide solution, the tank also serves as a pressure chamber.",
+           "The air pressure needed to disperse the liquid solution is maintained in the space above the solution.",
+           "A discharge tube inside the tank, called a **dip tube**, is used to apply the solution.",
+           "As the tank is pressurized with the hand pump, the pesticide solution is forced through the dip tube into a hose attached to the tank and wand assembly."]},
+    {"h": "Pump Unit"},
+    {"p": ["The next component is the pump unit that has a handle used to pressurize the tank.",
+           "It is mounted on the tank opening with a screw cap that has a rubber gasket for sealing the pump to the tank.",
+           "The pump unit consists of the pump cylinder, which contains a plunger rod, and another gasket attached to the end of the plunger rod.",
+           "This internal **cup gasket** is made of soft rubber or leather that requires regular maintenance.",
+           "An external handle attached to the other end of the plunger rod is used to pressurize the sprayer.",
+           "Finally, a **check valve** is attached to the bottom end of the pump unit to prevent the air and the spray solution from being forced back into the cylinder.",
+           "The amount of pressure is determined by the amount of air that is pumped into the tank."]},
+    {"h": "Wand Assembly"},
+    {"p": ["The final component is the wand assembly, which releases the pesticide when a trigger is pulled.",
+           "This trigger is mounted on the assembly, which is attached to the other end of the hose attached to the tank.",
+           "An internal **strainer** removes particles that can clog the nozzle or prevent the sprayer from properly shutting off.",
+           "The strainer housing is attached to the top of the wand assembly.",
+           "The valve trigger controls the pesticide's flow when depressed and is typically attached to an extension wand (rod) on which a nozzle is mounted.",
+           "The **nozzle** converts the liquid solution into a spray."]}
+   ],
+   "figures": [
+    {"id": "p104-sprayer", "title": "Figure 11.5: The handheld compressed air sprayer is used to control a variety of pests with crack and crevice, spot, or broadcast applications.", "page": "p. 104", "imgFile": "p104-sprayer.jpg"},
+    {"id": "p104-parts", "title": "Figure 11.6: Components of a handheld pressurized sprayer are labeled.", "page": "p. 104", "imgFile": "p104-parts.jpg",
+     "explain": ["Number 1 is the tank, with A, the dip tube.", "Number 2 is the pump unit, with B, the handle, C, the screw cap, D, the plunger rod, E, the pump cylinder, F, the cup gasket, and G, the check valve.", "Number 3 is the hose.", "Number 4 is the wand assembly, with H, the valve strainer housing, I, the valve trigger, J, the wand (rod), and K, the nozzle."]}
+   ],
+   "questions": [
+    {"id": "c11-s03-t1", "src": "test", "kind": "mc", "q": "Which part of a handheld compressed air sprayer creates the pressure needed to apply the solution?", "choices": ["The pump unit", "The tank", "The wand assembly", "The nozzle"], "answer": 0, "ref": "p. 104, 'Basic Components'", "why": "The pump unit creates the pressure, the tank holds the solution, and the wand assembly releases it when the trigger is pulled."},
+    {"id": "c11-s03-t2", "src": "test", "kind": "mc", "q": "What does the check valve do?", "choices": ["Prevents air and spray solution from being forced back into the cylinder", "Removes particles that can clog the nozzle", "Converts the liquid into a spray", "Seals the screw cap to the tank"], "answer": 0, "ref": "p. 105, 'Pump Unit'", "why": "The check valve at the bottom of the pump unit keeps air and spray solution from being forced back into the cylinder."},
+    {"id": "c11-s03-t3", "src": "test", "kind": "mc", "q": "Why are sprayer tanks typically made of stainless steel?", "choices": ["To resist corrosion, which some pesticide formulations can cause", "To make them lighter than plastic", "To keep the solution cold"], "answer": 0, "ref": "p. 104, 'Tank'", "why": "Stainless steel resists corrosion, which some pesticide formulations can cause."},
+    {"id": "c11-s03-t4", "src": "test", "kind": "mc", "style": "scenario", "q": "Your sprayer's nozzle keeps clogging and the sprayer does not shut off properly. Which part is there to prevent this?", "choices": ["The internal strainer", "The dip tube", "The pump handle", "The screw cap"], "answer": 0, "ref": "p. 105, 'Wand Assembly'", "why": "An internal strainer removes particles that can clog the nozzle or prevent the sprayer from properly shutting off."},
+    {"id": "c11-s03-t5", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT one of the three basic components of a handheld compressed air sprayer?", "choices": ["Tank", "Pump unit", "Wand", "Bellows"], "answer": 3, "ref": "p. 104, 'Basic Components'", "why": "The three basic components are a tank, pump unit, and wand. Bellows belong to a type of duster."}
+   ]
+  },
+  {
+   "id": "c11-s04", "chapter": "Chapter 11 · Application Equipment", "title": "Nozzles, spray pattern, and spray pressure", "pages": [105, 106],
+   "body": [
+    {"h": "Nozzles"},
+    {"p": ["Nozzles are typically made of brass.",
+           "For this type of handheld sprayer, the nozzles traditionally have a **four-way multiple orifice tip**.",
+           "This allows applicators to select from four different spray patterns.",
+           "Orifice tips determine the spray pattern and the amount of spray applied.",
+           "These four-way nozzles usually have the following tips:"]},
+    {"list": ["50° coarse fan pattern.", "80° fine fan pattern.", "Large pin stream.", "Small pin stream."]},
+    {"fig": "p105-nozzle"},
+    {"h": "Spray Pattern"},
+    {"p": ["The **fan pattern** is used to make applications to **flat surfaces**, and the width of the spray pattern is dependent on the angle of the orifice.",
+           "The two **pin-stream** orifices produce a solid stream of spray and are used to make **crack and crevice** applications.",
+           "Other four-way nozzles replace one of the pin-stream patterns with an opening designed to attach a plastic straw-like applicator tip that is used for making precise pesticide applications directly into cracks and crevices.",
+           "Because nozzles are designed to provide a specific spray pattern at an established pressure, they play an important role in applying a pesticide and its effectiveness when using a sprayer."]},
+    {"fig": "p105-straw"},
+    {"h": "Spray Pressure"},
+    {"p": ["When applying liquid pesticides with a handheld compressed air sprayer, the pressure has a significant role.",
+           "It determines the **droplet size, coverage, and application rate**.",
+           "The proper air pressure delivers the correct spray pattern and distribution on the target site.",
+           "Most handheld compressed air sprayers are designed to handle pressures up to **50 pounds per square inch (PSI)**.",
+           "However, high pressures are rarely necessary for indoor applications since they cause the spray to splash back when hitting surfaces.",
+           "Low pressures, typically **less than 20 PSI**, are used when making crack and crevice applications or other indoor applications to prevent splash back.",
+           "Pressures **around 10 PSI** are effective for crack and crevice applications, which require **two to four pumps** of the handle with a full 1-gallon sprayer.",
+           "Pressures of **20 to 25 PSI** are typically used when making spot or broadcast applications to flat surfaces with a fan spray.",
+           "It normally takes between **nine and eleven pumps** to reach this pressure.",
+           "A pressure regulator or gauge can be added to the sprayer's valve assembly to help ensure a constant pressure is used when making applications."]}
+   ],
+   "figures": [
+    {"id": "p105-nozzle", "title": "Figure 11.7: Nozzles are normally made of brass with some sprayers having a four-way multiple orifice tip that allows the applicator to select different spray patterns.", "page": "p. 105", "imgFile": "p105-nozzle.jpg"},
+    {"id": "p105-straw", "title": "Figure 11.8: Replacement nozzles allow a specially designed crack and crevice applicator tip to be attached (left). This plastic straw-like tip allows the precise application of pesticides into cracks and crevices (right).", "page": "p. 105", "imgFile": "p105-straw.jpg"}
+   ],
+   "questions": [
+    {"id": "c11-s04-t1", "src": "test", "kind": "mc", "q": "Which spray pattern is used for crack and crevice applications?", "choices": ["Pin stream", "Coarse fan", "Fine fan", "Circular mist"], "answer": 0, "ref": "p. 105, 'Spray Pattern'", "why": "The pin-stream orifices produce a solid stream for crack and crevice applications. The fan pattern is for flat surfaces."},
+    {"id": "c11-s04-t2", "src": "test", "kind": "mc", "q": "Around what pressure is effective for crack and crevice applications?", "choices": ["10 PSI", "50 PSI", "25 PSI", "100 PSI"], "answer": 0, "ref": "p. 106, 'Spray Pressure'", "why": "Pressures around 10 PSI are effective, which take two to four pumps with a full 1-gallon sprayer."},
+    {"id": "c11-s04-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "While spraying a baseboard indoors, the spray keeps splashing back at you. What is the most likely cause?", "choices": ["The pressure is too high", "The tank is too full", "The nozzle is made of brass"], "answer": 0, "ref": "pp. 105 to 106, 'Spray Pressure'", "why": "High pressures cause the spray to splash back when hitting surfaces, so indoor work uses low pressure, typically less than 20 PSI."},
+    {"id": "c11-s04-t4", "src": "test", "kind": "mc", "q": "What pressure is typically used for spot or broadcast applications to flat surfaces with a fan spray?", "choices": ["20 to 25 PSI", "5 to 10 PSI", "45 to 50 PSI"], "answer": 0, "ref": "p. 106, 'Spray Pressure'", "why": "Pressures of 20 to 25 PSI are typical, and it normally takes between nine and eleven pumps to reach them."},
+    {"id": "c11-s04-t5", "src": "test", "kind": "mc", "style": "not", "q": "Which of these does spray pressure NOT determine, according to the manual?", "choices": ["Droplet size", "Coverage", "Application rate", "The active ingredient"], "answer": 3, "ref": "p. 105, 'Spray Pressure'", "why": "Pressure determines the droplet size, coverage, and application rate."}
+   ]
+  },
+  {
+   "id": "c11-s05", "chapter": "Chapter 11 · Application Equipment", "title": "Care and maintenance of the sprayer", "pages": [106, 106],
+   "body": [
+    {"h": "Care and Maintenance"},
+    {"p": ["Sprayers must be properly maintained and cleaned so they perform and function as intended.",
+           "If the pressurized sprayer is not used for **over an hour**, always **release the pressure**.",
+           "Otherwise, insecticides left in the tank under pressure will begin to deteriorate the gaskets and hose.",
+           "The tank and hose also need to be routinely cleaned by flushing them with water, both inside and out, to remove residues.",
+           "In addition to the tank, inspecting the **pump assembly** periodically is crucial since **many sprayer malfunctions result from pump-related issues**.",
+           "Regularly inspecting the condition of the pump assembly gaskets ensures they are in good shape and do not have cracks that would prevent a proper seal.",
+           "Also inspect the **cup gasket** since it is a critical part of the pump assembly.",
+           "If this gasket is not in good shape, the sprayer cannot be adequately pressurized.",
+           "Check this gasket every couple of weeks, and if it is made of leather, make sure it is properly lubricated."]},
+    {"fig": "p106-pump"},
+    {"p": ["Occasionally oil the valve trigger.",
+           "The **strainer** is another critical part of the sprayer that requires cleaning but is often overlooked.",
+           "If the strainer is not cleaned routinely, materials caught in the strainer will hinder the flow of the spray solution.",
+           "Strainers can normally be cleaned with running water and a soft bristle brush, like a toothbrush dedicated to this purpose."]},
+    {"p": ["The **nozzle tip** is the final component of the sprayer to check.",
+           "Nozzle tips can become clogged or partially clogged, which will cause a distorted spray pattern.",
+           "They can usually be cleaned with compressed air and/or a toothbrush.",
+           "After cleaning and inspecting the sprayer, fill it with **water** and pressurize it to **check for leaks**.",
+           "To prevent damage to the sprayer's tank, hose, and wand from freezing during the winter, never leave it in a vehicle or an unheated interior space for an extended time."]}
+   ],
+   "figures": [
+    {"id": "p106-pump", "title": "Figure 11.9: Check the condition of the pump assembly gaskets, paying particular attention to the cup gasket, to ensure they are in good shape.", "page": "p. 106", "imgFile": "p106-pump.jpg"}
+   ],
+   "questions": [
+    {"id": "c11-s05-t1", "src": "test", "kind": "mc", "style": "scenario", "q": "You finish one job and will not use the pressurized sprayer again for two hours. What should you do?", "choices": ["Release the pressure", "Add more pressure so it is ready", "Leave it as it is"], "answer": 0, "ref": "p. 106, 'Care and Maintenance'", "why": "If the sprayer is not used for over an hour, always release the pressure, or the insecticide will begin to deteriorate the gaskets and hose."},
+    {"id": "c11-s05-t2", "src": "test", "kind": "mc", "style": "scenario", "q": "Your sprayer will not build up enough pressure. Which part should you check first, according to the manual?", "choices": ["The cup gasket", "The nozzle tip", "The strainer", "The wand"], "answer": 0, "ref": "p. 106, 'Care and Maintenance'", "why": "If the cup gasket is not in good shape, the sprayer cannot be adequately pressurized."},
+    {"id": "c11-s05-t3", "src": "test", "kind": "mc", "q": "How do you check a cleaned sprayer for leaks?", "choices": ["Fill it with water and pressurize it", "Fill it with pesticide and shake it", "Leave it outside overnight"], "answer": 0, "ref": "p. 106, 'Care and Maintenance'", "why": "After cleaning and inspecting the sprayer, fill it with water and pressurize it to check for leaks."},
+    {"id": "c11-s05-t4", "src": "test", "kind": "mc", "q": "What causes a distorted spray pattern?", "choices": ["A clogged or partially clogged nozzle tip", "A well-oiled valve trigger", "A lubricated cup gasket"], "answer": 0, "ref": "p. 106, 'Care and Maintenance'", "why": "Clogged nozzle tips distort the spray pattern. They can usually be cleaned with compressed air or a toothbrush."},
+    {"id": "c11-s05-t5", "src": "test", "kind": "tf", "q": "It is fine to leave a sprayer in an unheated vehicle all winter.", "answer": false, "ref": "p. 106, 'Care and Maintenance'", "why": "Freezing can damage the tank, hose, and wand, so never leave it in a vehicle or an unheated space for an extended time."}
+   ]
+  },
+  {
+   "id": "c11-s06", "chapter": "Chapter 11 · Application Equipment", "title": "Dusters", "pages": [106, 108],
+   "body": [
+    {"h": "Part 3: Dusters"},
+    {"p": ["Dusters are designed to apply a fine layer of dust or granular insecticide baits into cracks and crevices and wall voids.",
+           "Often, a **small access hole needs to be drilled** into wall coverings to apply these materials into wall voids.",
+           "Care must be taken when applying dusts to ensure they remain within the intended application site and do not contaminate nontarget areas."]},
+    {"h": "Hand Dusters"},
+    {"p": ["Handheld dusters are available in two primary styles: the bulb duster and bellow duster.",
+           "**Bulb dusters** have a rubber bulb with a removable plastic spout and a tapered application tip.",
+           "The dust or granular bait is placed in the bulb and dispersed through the spout as pressure is applied by squeezing the bulb.",
+           "As more pressure is applied to the bulb, more dust or granular bait will be applied.",
+           "**Bellow dusters** are like bulb dusters, but they have a rubber cylinder with an internal spring to hold the dust or granular bait.",
+           "The cylinder (bellows) has a capped refill hole on one end and a tapered plastic spout on the other.",
+           "The dust is forced out of the spout as a slight pressure is applied to the top and bottom of the bellows.",
+           "An advantage of bellow dusters over bulb dusters is that the **application rate** of a bellow duster can be **adjusted by changing how the duster is held**.",
+           "A heavier application can be made if the spout side is held **down**, while a lighter application can be made if the spout side is held **up**."]},
+    {"gallery": ["p107-bulb", "p107-bellow"]},
+    {"p": ["As the dust is forced through the plastic tip of these dusters, it receives an **electrostatic charge**.",
+           "This charge increases the dust particle's effectiveness by improving its ability to adhere to surfaces.",
+           "Dusters are typically used near or in electrical outlets and components, which can be favored harborages for ants and cockroaches.",
+           "When working around outlets, conduits, and electronic components, make sure the duster has a **plastic tip instead of a metal one** to avoid the potential for an electric shock.",
+           "Dusts can become clumped inside hand dusters, which prevents their application.",
+           "This can be avoided by placing ball bearings or marbles inside the duster to keep the dust loose.",
+           "Periodically shaking the duster will also help break up clumps.",
+           "Another type of hand duster is the **plunger duster**.",
+           "These dusters are plastic and the dust is applied by pumping a plunger like a handheld compressed air sprayer.",
+           "Plunger dusters are used where the dust or granular bait needs to penetrate deep into cracks and crevices and voids.",
+           "They are also used to apply dusts to small, broad areas."]},
+    {"fig": "p107-plunger"},
+    {"h": "Power Dusters"},
+    {"p": ["**Power dusters** are designed to apply dusts to large, unoccupied horizontal and vertical surface areas like attics, crawl spaces, or wall voids.",
+           "These dusters vary in size and capacity, with most using compressed air to deliver the dust.",
+           "One type of power duster is similar in design to a fire extinguisher.",
+           "This style must be pressurized with air before use.",
+           "The dust is discharged from the tank when the valve handle is pressed.",
+           "Other power dusters are small units that are equipped with an electric motor.",
+           "They are designed with tanks that can deliver a fine layer of dust over wide areas without having to refill.",
+           "Care must be taken when using power dusters, and dusts in general, to ensure that the dust does not drift or move into off-target sites."]}
+   ],
+   "figures": [
+    {"id": "p107-bulb", "title": "Figure 11.10: Dusters are used to apply dust or granular bait formulations into wall voids and cracks and crevices. This style shows the bulb duster.", "page": "p. 107", "imgFile": "p107-bulb.jpg"},
+    {"id": "p107-bellow", "title": "Figure 11.11: This shows the bellow style of duster. An advantage of the bellow duster is that the application rate can be adjusted depending on how it is held.", "page": "p. 107", "imgFile": "p107-bellow.jpg"},
+    {"id": "p107-plunger", "title": "Figure 11.12: Plunger dusters are pumped up with a plunger similar to a compressed air sprayer to get dusts deep into voids.", "page": "p. 107", "imgFile": "p107-plunger.jpg"}
+   ],
+   "questions": [
+    {"id": "c11-s06-t1", "src": "test", "kind": "mc", "q": "What advantage does a bellow duster have over a bulb duster?", "choices": ["Its application rate can be adjusted by how it is held", "It has a metal tip for outlets", "It never needs to be refilled", "It works without any pressure"], "answer": 0, "ref": "p. 107, 'Hand Dusters'", "why": "A bellow duster applies more with the spout side held down and less with the spout side held up."},
+    {"id": "c11-s06-t2", "src": "test", "kind": "mc", "style": "scenario", "q": "You need to dust around electrical outlets for ants. What kind of tip must the duster have?", "choices": ["A plastic tip, to avoid the potential for an electric shock", "A metal tip, to give the dust a charge", "No tip at all"], "answer": 0, "ref": "p. 107, 'Hand Dusters'", "why": "Around outlets, conduits, and electronic components, use a plastic tip instead of a metal one to avoid an electric shock."},
+    {"id": "c11-s06-t3", "src": "test", "kind": "mc", "q": "How can you keep dust from clumping inside a hand duster?", "choices": ["Place ball bearings or marbles inside", "Add a few drops of water", "Fill the duster to the very top"], "answer": 0, "ref": "p. 107, 'Hand Dusters'", "why": "Ball bearings or marbles keep the dust loose, and periodically shaking the duster also helps."},
+    {"id": "c11-s06-t4", "src": "test", "kind": "mc", "style": "scenario", "q": "A large, unoccupied attic needs a layer of dust. Which duster is designed for this?", "choices": ["A power duster", "A bulb duster", "A bellow duster"], "answer": 0, "ref": "p. 107, 'Power Dusters'", "why": "Power dusters are designed for large, unoccupied areas like attics, crawl spaces, or wall voids."},
+    {"id": "c11-s06-t5", "src": "test", "kind": "mc", "q": "What does the electrostatic charge do for dust particles?", "choices": ["Improves their ability to adhere to surfaces", "Makes them repel insects", "Keeps them floating in the air for hours"], "answer": 0, "ref": "p. 107, 'Hand Dusters'", "why": "The charge from the plastic tip makes the dust more effective by improving its ability to adhere to surfaces."}
+   ]
+  },
+  {
+   "id": "c11-s07", "chapter": "Chapter 11 · Application Equipment", "title": "Canned insecticides", "pages": [108, 108],
+   "body": [
+    {"h": "Part 4: Canned Insecticides"},
+    {"p": ["**Canned insecticides** contain a liquid pesticide that is placed in a can with compressed gas or a pressurized liquid that serves as the propellent.",
+           "Canned insecticides are versatile and can be applied in various areas and ways depending on the product label.",
+           "This includes applications to cracks and crevices and voids; space sprays for flying insects; spot treatments; and broadcast applications.",
+           "Several types of canned insecticides are available, including aerosols, total release insecticides, and pressurized liquid sprays.",
+           "**Aerosols** work when a nozzle on the can is depressed; the pressurized gas forces the pesticide through an exit port and into the nozzle."]},
+    {"fig": "p108-can"},
+    {"p": ["**Total release insecticides** (also known as total release foggers or **bug bombs**) contain a solvent that is dissolved or suspended with the insecticide and a pressurized gas.",
+           "When activated, the contents of the entire can are discharged into the air as fine spray particles that settle out over time.",
+           "Total release insecticides **seldom control pest problems and often make the situation worse**.",
+           "The insecticides released by these products do not penetrate pest harborages and leave residues on surfaces where they are not wanted."]},
+    {"p": ["Another type of canned insecticide is **pressurized liquid sprays** that are used in confined areas, such as cracks and crevices.",
+           "A coarse wet spray is produced as the gas forces the insecticide from the can through an exit port and nozzle.",
+           "When applied, the insecticide is propelled in all directions, with very little of the spray becoming airborne since these products do not contain a solvent like the aerosol products.",
+           "The gas quickly evaporates, leaving the insecticide on contacted surfaces.",
+           "Pressurized liquid sprays typically contain a residual contact insecticide and/or an insect growth regulator and may contain an insecticide used as a flushing agent.",
+           "**Flushing agents** are irritating or repellent to insect pests, such as cockroaches and bed bugs, forcing them from harborages.",
+           "These products are sold with a straw-like application nozzle for crack and crevice applications.",
+           "Other common pressurized liquid sprays include fly baits and products designed to quickly knock down wasps, yellowjackets, and hornets."]}
+   ],
+   "figures": [
+    {"id": "p108-can", "title": "Figure 11.13: Canned insecticides are available as aerosols and pressurized liquid sprays.", "page": "p. 108", "imgFile": "p108-can.jpg"}
+   ],
+   "questions": [
+    {"id": "c11-s07-t1", "src": "test", "kind": "mc", "style": "scenario", "q": "A client with cockroaches wants to set off a bug bomb. What does the manual say about total release insecticides?", "choices": ["They seldom control pest problems and often make the situation worse", "They are the best way to reach hidden cockroaches", "They leave no residues on surfaces"], "answer": 0, "ref": "p. 108, 'Part 4: Canned Insecticides'", "why": "Total release insecticides do not penetrate pest harborages and leave residues where they are not wanted."},
+    {"id": "c11-s07-t2", "src": "test", "kind": "mc", "q": "What do flushing agents do?", "choices": ["Irritate or repel pests, forcing them from harborages", "Wash residues off surfaces", "Attract pests to a bait", "Dry out the insect's body"], "answer": 0, "ref": "p. 108, 'Part 4: Canned Insecticides'", "why": "Flushing agents are irritating or repellent to pests such as cockroaches and bed bugs, forcing them from harborages."},
+    {"id": "c11-s07-t3", "src": "test", "kind": "mc", "q": "Why does very little of a pressurized liquid spray become airborne?", "choices": ["It does not contain a solvent like the aerosol products", "It is a dust", "It is applied only outdoors"], "answer": 0, "ref": "p. 108, 'Part 4: Canned Insecticides'", "why": "Pressurized liquid sprays do not contain a solvent like aerosols, so they produce a coarse wet spray with little in the air."},
+    {"id": "c11-s07-t4", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT a type of canned insecticide named in the manual?", "choices": ["Aerosols", "Total release insecticides", "Pressurized liquid sprays", "Gel baits"], "answer": 3, "ref": "p. 108, 'Part 4: Canned Insecticides'", "why": "The types named are aerosols, total release insecticides, and pressurized liquid sprays."}
+   ]
+  },
+  {
+   "id": "c11-s08", "chapter": "Chapter 11 · Application Equipment", "title": "Foggers and foam applicators", "pages": [108, 109],
+   "body": [
+    {"h": "Part 5: Foggers"},
+    {"p": ["Foggers are devices designed to break a liquid insecticide solution into a fog that fills an area with **ultrafine spray droplets**.",
+           "The droplets remain suspended in the air longer than other insecticide sprays.",
+           "This equipment is primarily used for controlling **indoor flying insects** that are killed on contact.",
+           "Two types of foggers are available: handheld cold foggers and thermal foggers.",
+           "Handheld **cold foggers** mechanically produce ultrafine spray droplets and are typically used indoors.",
+           "An electric motor pressurizes a tank on the bottom of the fogger that contains the insecticide.",
+           "The insecticide is pumped from the tank through a special nozzle on the front of the unit.",
+           "The nozzle then creates a circular airstream as it breaks the insecticide into ultrafine droplets that remain suspended in the air longer than other insecticide sprays.",
+           "Cold foggers can have either a fixed nozzle or a flexible hose.",
+           "The fixed nozzle is attached to the fogger and points upward at a 45-degree angle to improve product distribution.",
+           "Other foggers have a flexible hose with a nozzle that allows the fog to be directed in a specific location.",
+           "The other type of fogger is the **thermal fogger**, which is traditionally used for **outdoor mosquito control**."]},
+    {"fig": "p109-fogger"},
+    {"h": "Part 6: Foam Applicators"},
+    {"p": ["Foams can move laterally and vertically in order to contact hard-to-reach areas within enclosed spaces.",
+           "They require **foam applicators**, which are specialized pieces of equipment designed to apply pesticides as a foam into structural areas that are normally hard to reach, such as **wall voids**.",
+           "This equipment can range from a handheld unit, a portable electric unit, or ones that can be attached to existing spray equipment to provide the capability of applying either a foam or liquid.",
+           "Other options for foam applicator equipment include units equipped with dual hoses to apply a pesticide as either a foam or liquid.",
+           "Also, ready-to-use pressurized canned foaming products are available to make small void applications.",
+           "The foam is created by mixing a finished dilution of liquid insecticide with a **surfactant** that is pushed through a valve with a specialized tip.",
+           "The shutoff can be either at the valve or nozzle tip.",
+           "Shutoffs on the tip allow for a more precise application at the injection site but cause more foam bubbles to break up within the tip.",
+           "Adjustable needle valves are available to help prevent this from happening.",
+           "The best foaming units allow the **air-to-liquid ratio** to be adjusted.",
+           "This allows a stiffer or wetter foam to be created to meet the site's application needs."]},
+    {"p": ["Handheld foamers are used to make small spot treatments.",
+           "These units typically have a small tank (1 quart to 1 gallon) that uses compressed air created by a hand pump to apply the foam.",
+           "Larger foam units are designed to make spot treatments for larger commercial accounts.",
+           "These units are generally mounted on a wheeled cart and have tanks with a capacity of 1 to 5 gallons.",
+           "An electric- or battery-powered compressor creates the air pressure for applying the foam.",
+           "A hose is connected to the tank with a specialized gun-style valve attached to the other end."]}
+   ],
+   "figures": [
+    {"id": "p109-fogger", "title": "Figure 11.14: Handheld cold foggers control flying insects by producing ultrafine droplets of an insecticide that is pumped through a special nozzle by an electric motor.", "page": "p. 109", "imgFile": "p109-fogger.jpg"}
+   ],
+   "questions": [
+    {"id": "c11-s08-t1", "src": "test", "kind": "mc", "q": "What are foggers primarily used for?", "choices": ["Controlling indoor flying insects that are killed on contact", "Applying bait to cracks and crevices", "Treating the soil around a foundation"], "answer": 0, "ref": "p. 108, 'Part 5: Foggers'", "why": "Foggers fill an area with ultrafine droplets and are primarily used for indoor flying insects that are killed on contact."},
+    {"id": "c11-s08-t2", "src": "test", "kind": "mc", "q": "What is the thermal fogger traditionally used for?", "choices": ["Outdoor mosquito control", "Indoor cockroach control", "Wall void treatments"], "answer": 0, "ref": "p. 109, first column", "why": "The thermal fogger is traditionally used for outdoor mosquito control. Cold foggers are typically used indoors."},
+    {"id": "c11-s08-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "You need a pesticide to spread sideways and upward inside a wall void that is hard to reach. Which equipment fits best?", "choices": ["A foam applicator", "A cold fogger", "A bait gun", "A truck-mounted sprayer"], "answer": 0, "ref": "p. 109, 'Part 6: Foam Applicators'", "why": "Foams move laterally and vertically to contact hard-to-reach areas within enclosed spaces such as wall voids."},
+    {"id": "c11-s08-t4", "src": "test", "kind": "mc", "q": "What is mixed with a finished dilution of liquid insecticide to create the foam?", "choices": ["A surfactant", "A dust", "A synergist", "A bait attractant"], "answer": 0, "ref": "p. 109, 'Part 6: Foam Applicators'", "why": "The foam is created by mixing a finished dilution of liquid insecticide with a surfactant that is pushed through a valve with a specialized tip."},
+    {"id": "c11-s08-t5", "src": "test", "kind": "mc", "q": "What do the best foaming units allow you to adjust?", "choices": ["The air-to-liquid ratio, for a stiffer or wetter foam", "The color of the foam", "The active ingredient"], "answer": 0, "ref": "p. 109, 'Part 6: Foam Applicators'", "why": "Adjusting the air-to-liquid ratio creates a stiffer or wetter foam to meet the site's needs."}
+   ]
+  },
+  {
+   "id": "c11-s09", "chapter": "Chapter 11 · Application Equipment", "title": "Backpack sprayers, mist blowers, and truck-mounted sprayers", "pages": [109, 110],
+   "body": [
+    {"h": "Part 7: Backpack Sprayers and Mist Blowers"},
+    {"p": ["Backpack sprayers, as the name suggests, have shoulder straps so they can be worn on the applicator's back.",
+           "They are used for controlling nuisance/occasional pests and other structure-invading pests.",
+           "Because backpack sprayers have **larger tank capacities** and can produce **higher pressures**, they are better suited for **exterior perimeter and spot treatment** applications than a handheld compressed air sprayer.",
+           "Backpack sprayers are available in various styles and tank capacities ranging from **2 1/2 to 5 gallons**, with 4-gallon tanks being the most common.",
+           "The performance of these sprayers can easily be increased by modifying them with aftermarket spray guns, nozzles, and pressure regulators.",
+           "Manual backpack sprayers have either a positive displacement piston or a diaphragm pump.",
+           "They are pressurized by a hand lever.",
+           "Backpack sprayers are also available equipped with electric pumps that run off rechargeable batteries."]},
+    {"fig": "p109-backpack"},
+    {"p": ["Backpack **mist blowers** are typically used to make **barrier applications for mosquito-control programs**.",
+           "These sprayers can get the insecticide into daytime harborages and resting areas of mosquitoes, which may often have dense foliage.",
+           "Mist blowers can cover larger areas in a shorter time, use less insecticide, and penetrate foliage better than backpack sprayers.",
+           "However, they deliver the pesticide **less precisely** and are louder and heavier.",
+           "A two-cycle gas-powered motor delivers the insecticide through a high volume of air produced by a blower.",
+           "The air column containing the insecticide is blown through a corrugated hose that exits as a mist through a nozzle attached to the hose.",
+           "The tank capacities of backpack mist blowers are the same as conventional hand-pressurized backpack sprayers."]},
+    {"fig": "p110-mist"},
+    {"h": "Part 8: Truck-Mounted Sprayers"},
+    {"p": ["Truck-mounted sprayers are typically used for spraying around **building perimeters and lawns**.",
+           "Like many other sprayers, truck-mounted sprayers share the same basic components: a tank, pump, strainers, valves, and nozzles.",
+           "These sprayers are available with a wide variety of options and accessories.",
+           "Tanks are typically plastic (polyethylene) and range from **50 to 300 gallons**.",
+           "The spray solution is delivered from the tank under pressure that is created by a pump.",
+           "Four types of pumps are commonly used: **piston, diaphragm, roller, and centrifugal**.",
+           "An electric or gas-powered engine is used to power the pump, which draws the spray solution from the tank and pressurizes it in a smaller internal chamber before discharging it.",
+           "The insecticide is then pumped through a hose and spray gun mounted on the vehicle."]},
+    {"fig": "p110-truck"},
+    {"p": ["When making applications with truck-mounted sprayers, the proper nozzle and pressure must be used to prevent **overapplication** of the pesticide.",
+           "The nozzle size is based on the recommended application rate specified by the label.",
+           "The pesticide is usually applied to the **point of runoff**, using the **lowest pressure** that delivers a uniform spray pattern while being applied at a comfortable walking speed."]}
+   ],
+   "figures": [
+    {"id": "p109-backpack", "title": "Figure 11.15: Backpack sprayers are worn on the applicator's back with shoulder straps and are used to make exterior perimeter and spot treatments.", "page": "p. 109", "imgFile": "p109-backpack.jpg"},
+    {"id": "p110-mist", "title": "Figure 11.16: Mist blowers use either an electric or a two-cycle gas-powered motor to deliver the insecticide through a high volume and capacity of air that is produced by a blower.", "page": "p. 110", "imgFile": "p110-mist.jpg"},
+    {"id": "p110-truck", "title": "Figure 11.17: Truck-mounted spray tanks are typically plastic and range from 50 to 300 gallons.", "page": "p. 110", "imgFile": "p110-truck.jpg"}
+   ],
+   "questions": [
+    {"id": "c11-s09-t1", "src": "test", "kind": "mc", "q": "Why are backpack sprayers better suited for exterior perimeter treatments than a handheld compressed air sprayer?", "choices": ["They have larger tanks and can produce higher pressures", "They are quieter", "They do not need a nozzle"], "answer": 0, "ref": "p. 109, 'Part 7: Backpack Sprayers and Mist Blowers'", "why": "Backpack sprayers have larger tank capacities and can produce higher pressures than a handheld compressed air sprayer."},
+    {"id": "c11-s09-t2", "src": "test", "kind": "mc", "style": "scenario", "q": "You must get insecticide into dense foliage where mosquitoes rest during the day. Which equipment is typically used?", "choices": ["A backpack mist blower", "A bulb duster", "A handheld foamer", "A bait gun"], "answer": 0, "ref": "p. 110, 'Part 7: Backpack Sprayers and Mist Blowers'", "why": "Mist blowers are typically used for mosquito barrier applications because they penetrate foliage better than backpack sprayers."},
+    {"id": "c11-s09-t3", "src": "test", "kind": "mc", "q": "What is a drawback of mist blowers compared with backpack sprayers?", "choices": ["They deliver the pesticide less precisely", "They cover less area", "They use more insecticide"], "answer": 0, "ref": "p. 110, 'Part 7: Backpack Sprayers and Mist Blowers'", "why": "Mist blowers deliver the pesticide less precisely and are louder and heavier."},
+    {"id": "c11-s09-t4", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT one of the four types of pumps commonly used on truck-mounted sprayers?", "choices": ["Piston", "Diaphragm", "Roller", "Bellows"], "answer": 3, "ref": "p. 110, 'Part 8: Truck-Mounted Sprayers'", "why": "The four types are piston, diaphragm, roller, and centrifugal."},
+    {"id": "c11-s09-t5", "src": "test", "kind": "mc", "q": "What range of tank sizes do truck-mounted sprayers have?", "choices": ["50 to 300 gallons", "2 1/2 to 5 gallons", "1/2 to 2 gallons", "1,000 to 5,000 gallons"], "answer": 0, "ref": "p. 110, 'Part 8: Truck-Mounted Sprayers'", "why": "Truck-mounted tanks are typically plastic (polyethylene) and range from 50 to 300 gallons."}
+   ]
+  }
+ ]
+}

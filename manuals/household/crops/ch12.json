@@ -1,0 +1,92 @@
+[
+ {
+  "name": "p114-contact",
+  "photo": "1dbd268d-image.jpg",
+  "box": [
+   0.031,
+   0.51,
+   0.662,
+   0.748
+  ]
+ },
+ {
+  "name": "p116-igr",
+  "photo": "cc25a72d-image.jpg",
+  "box": [
+   0.074,
+   0.193,
+   0.377,
+   0.407
+  ]
+ },
+ {
+  "name": "p118-aprehend",
+  "photo": "1c557aff-image.jpg",
+  "box": [
+   0.038,
+   0.387,
+   0.641,
+   0.651
+  ]
+ },
+ {
+  "name": "p120-antbait",
+  "photo": "8f9093ea-image.jpg",
+  "box": [
+   0.147,
+   0.153,
+   0.944,
+   0.357
+  ]
+ },
+ {
+  "name": "p120-crack",
+  "photo": "8f9093ea-image.jpg",
+  "box": [
+   0.09,
+   0.389,
+   0.392,
+   0.63
+  ]
+ },
+ {
+  "name": "p121-perimeter",
+  "photo": "10d68e76-image.jpg",
+  "box": [
+   0.41,
+   0.176,
+   0.97,
+   0.429
+  ]
+ },
+ {
+  "name": "p122-spot",
+  "photo": "32733b56-image.jpg",
+  "box": [
+   0.021,
+   0.479,
+   0.465,
+   0.679
+  ]
+ },
+ {
+  "name": "p123-resistance",
+  "photo": "49e3f8d7-image.jpg",
+  "box": [
+   0.072,
+   0.143,
+   0.924,
+   0.361
+  ]
+ },
+ {
+  "name": "p123-label",
+  "photo": "49e3f8d7-image.jpg",
+  "box": [
+   0.705,
+   0.492,
+   0.972,
+   0.707
+  ]
+ }
+]

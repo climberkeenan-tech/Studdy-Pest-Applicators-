@@ -1,0 +1,969 @@
+{
+ "chapter": 3,
+ "pages": [
+  25,
+  31
+ ],
+ "sections": [
+  {
+   "id": "c03-s01",
+   "chapter": "Chapter 3 · Insects and Their Relatives",
+   "title": "Key terms, objectives, and what arthropods are",
+   "pages": [
+    25,
+    26
+   ],
+   "body": [
+    {
+     "box": "Key Terms",
+     "p": [
+      "You should be able to discuss each term after studying this chapter."
+     ],
+     "list": [
+      "Arachnid",
+      "Arthropod",
+      "Chewing mouthparts",
+      "Complete metamorphosis",
+      "Exoskeleton",
+      "Incomplete or simple metamorphosis",
+      "Insect",
+      "Instar",
+      "Larva",
+      "Molt",
+      "Nymph",
+      "Piercing-sucking mouthparts",
+      "Pupa",
+      "Sponging mouthparts"
+     ]
+    },
+    {
+     "box": "Learning Objectives",
+     "p": [
+      "After studying this chapter, you should be able to:"
+     ],
+     "ol": [
+      "Discuss how to tell the difference between insects and arachnids.",
+      "Identify and explain the functions of the following types of insect mouthparts: chewing, piercing-sucking, and sponging.",
+      "Compare complete and incomplete (or simple) metamorphosis.",
+      "Recognize the developmental stages that are most susceptible to control."
+     ]
+    },
+    {
+     "h": "Part 1: Arthropods"
+    },
+    {
+     "p": [
+      "**Arthropods** are invertebrates, meaning they have no backbone.",
+      "They can be characterized as having:"
+     ]
+    },
+    {
+     "list": [
+      "An **exoskeleton** (a rigid external covering that provides protection and support).",
+      "Paired jointed appendages, such as legs and antennae.",
+      "A segmented body that is symmetrical on both sides."
+     ]
+    },
+    {
+     "p": [
+      "Scientists divide arthropods into four main groups:"
+     ]
+    },
+    {
+     "list": [
+      "Insects.",
+      "Arachnids (mites, ticks, spiders, and scorpions).",
+      "Myriapods (including millipedes and centipedes).",
+      "Crustaceans (including pill bugs, sow bugs, lobsters, and crabs)."
+     ]
+    },
+    {
+     "p": [
+      "All of these groups contain structural pests."
+     ]
+    },
+    {
+     "p": [
+      "Insects and arachnids are some of the most diverse groups of organisms on Earth.",
+      "The vast majority of insects and arachnids do not cause problems in agriculture, human health, urban structures, forests, or ornamental landscapes.",
+      "However, for the few that do, correctly identifying the pest species is of utmost importance so appropriate and effective control measures can be implemented to reduce pest damage."
+     ]
+    },
+    {
+     "p": [
+      "Many insects are natural enemies of pests and are considered **beneficial organisms** (or beneficials) because they prey on pests or help to decompose organic matter where some pest species develop.",
+      "However, only a small fraction of the 1.5 million known species of insects, along with some mites and ticks, compete with humans for food, fiber, and space and make up one of the most important groups of harmful pests."
+     ]
+    },
+    {
+     "p": [
+      "Many insects can produce large numbers of offspring that rapidly mature, so their populations can increase quickly.",
+      "Other insects can adapt to changes in environmental conditions within relatively short periods.",
+      "These characteristics are why some insect pest species can cause significant damage."
+     ]
+    },
+    {
+     "p": [
+      "An arthropod's head usually contains some sensory organs, such as the eyes, antennae, and mouthparts.",
+      "The antennae allow the arthropod to detect odors, wind, moisture, and vibrations and may be used as touch organs.",
+      "Different types of arthropods have different numbers of antennae:"
+     ]
+    },
+    {
+     "list": [
+      "Arachnids have none.",
+      "Insects, millipedes, and centipedes have one pair.",
+      "Crustaceans have two pairs."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c03-s01-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is an exoskeleton?",
+     "choices": [
+      "A backbone that runs inside the body",
+      "A rigid external covering that provides protection and support",
+      "A pair of jointed appendages, such as legs",
+      "A segmented body that is symmetrical on both sides"
+     ],
+     "answer": 1,
+     "ref": "p. 26, 'Part 1: Arthropods'",
+     "why": "The manual defines an exoskeleton as a rigid external covering that provides protection and support. Arthropods are invertebrates, so they have no backbone."
+    },
+    {
+     "id": "c03-s01-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these does NOT have one pair of antennae?",
+     "choices": [
+      "Insects",
+      "Millipedes",
+      "Centipedes",
+      "Arachnids"
+     ],
+     "answer": 3,
+     "ref": "p. 26, 'Part 1: Arthropods'",
+     "why": "Arachnids have no antennae. Insects, millipedes, and centipedes have one pair, and crustaceans have two pairs."
+    },
+    {
+     "id": "c03-s01-t3",
+     "src": "test",
+     "kind": "tf",
+     "q": "Only a small fraction of the 1.5 million known species of insects compete with humans for food, fiber, and space.",
+     "answer": true,
+     "ref": "p. 26, 'Part 1: Arthropods'",
+     "why": "Only a small fraction of the 1.5 million known species of insects, along with some mites and ticks, compete with humans for food, fiber, and space. Many insects are beneficial organisms."
+    },
+    {
+     "id": "c03-s01-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You find an arthropod that is causing damage in a customer's building. According to the manual, what is of utmost importance so that appropriate and effective control measures can be implemented?",
+     "choices": [
+      "Correctly identifying the pest species",
+      "Treating right away, before the pest is identified",
+      "Using the same control measures for every arthropod"
+     ],
+     "answer": 0,
+     "ref": "p. 26, 'Part 1: Arthropods'",
+     "why": "For the few insects and arachnids that cause problems, correctly identifying the pest species is of utmost importance. Then appropriate and effective control measures can be implemented to reduce pest damage."
+    }
+   ]
+  },
+  {
+   "id": "c03-s02",
+   "chapter": "Chapter 3 · Insects and Their Relatives",
+   "title": "Classification, and what makes an insect",
+   "pages": [
+    26,
+    27
+   ],
+   "body": [
+    {
+     "h": "Classification"
+    },
+    {
+     "p": [
+      "A standardized classification system has been developed because the common names used to identify organisms vary from region to region and country to country.",
+      "This system gives all living organisms a scientific name to ensure that a universal name, recognized globally, is associated with each organism."
+     ]
+    },
+    {
+     "p": [
+      "This system separates organisms into groups based on information about their structure, function, life history, and genetics compared to other organisms.",
+      "Large groups of related organisms are broken down into smaller subgroups and then into even smaller subgroups.",
+      "Ultimately, each organism is classified by its genus and unique species name (see Breakout Box 3.1)."
+     ]
+    },
+    {
+     "box": "Breakout Box 3.1: Classification Example",
+     "p": [
+      "Standard naming of living organisms is broken down using a classification system.",
+      "For example, the classification of the American cockroach (scientific name Periplaneta americana) is:"
+     ],
+     "list": [
+      "**Phylum**: Arthropoda (animal with an external skeleton, jointed legs, and a ventral nerve cord (its central nervous system)).",
+      "**Class**: Insecta (insects: organisms with three body segments, three pairs of legs, and one pair of antennae).",
+      "**Order**: Blattodea (cockroaches: insects with similar features, such as physical appearance and behavior).",
+      "**Family**: Blattidae (a group of similar cockroaches).",
+      "**Genus**: Periplaneta (a smaller, more specific group of cockroaches).",
+      "**Species**: Periplaneta americana (a single type of cockroach; note that the species name includes the genus name)."
+     ]
+    },
+    {
+     "h": "Insects"
+    },
+    {
+     "p": [
+      "Insects and arachnids are different from each other in a variety of ways, from their biology to the structure of their bodies.",
+      "Insects can be distinguished from arachnids by comparing a few important characteristics of the adult forms.",
+      "Adult **insects** are arthropods with zero, one, or two pairs of wings, one pair of antennae, three body segments, and three pairs of legs that may take on various shapes and forms adapted for specific life traits (see Figure 3.1).",
+      "In some cases, the body segments may not be identifiable."
+     ]
+    },
+    {
+     "fig": "p27-insect"
+    }
+   ],
+   "figures": [
+    {
+     "id": "p27-insect",
+     "title": "Figure 3.1: Insect anatomy characteristics include three body segments: the head, thorax, and abdomen. Insects have three pairs of legs, one pair of antennae and may or may not have wings.",
+     "page": "p. 27",
+     "imgFile": "p27-insect.jpg",
+     "explain": [
+      "The drawing shows an insect from the side, with three labels: Abdomen, Thorax, and Head.",
+      "Dashed arrows mark the three body segments: the abdomen is the rear segment, the thorax is the middle segment, and the head is the front segment."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c03-s02-t1",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Two technicians from different regions use two different common names for the same cockroach. What does the classification system give every living organism so that one name is used everywhere?",
+     "choices": [
+      "A common name for each region",
+      "A scientific name, a universal name recognized globally",
+      "A new common name for each country"
+     ],
+     "answer": 1,
+     "ref": "p. 26, 'Classification'",
+     "why": "Common names vary from region to region and country to country. The classification system gives all living organisms a scientific name, a universal name that is recognized globally."
+    },
+    {
+     "id": "c03-s02-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Ultimately, each organism is classified by which names?",
+     "choices": [
+      "Its phylum and class",
+      "Its order and family",
+      "Its genus and unique species name"
+     ],
+     "answer": 2,
+     "ref": "p. 26, 'Classification'",
+     "why": "Large groups of related organisms are broken down into smaller and smaller subgroups. Ultimately, each organism is classified by its genus and unique species name."
+    },
+    {
+     "id": "c03-s02-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which set of features describes an adult insect?",
+     "choices": [
+      "Two body segments, four pairs of legs, and no antennae",
+      "Three body segments, four pairs of legs, and two pairs of antennae",
+      "Two body segments, three pairs of legs, and one pair of antennae",
+      "Three body segments, three pairs of legs, and one pair of antennae"
+     ],
+     "answer": 3,
+     "ref": "p. 27, 'Insects'",
+     "why": "Adult insects have three body segments, three pairs of legs, and one pair of antennae. They have zero, one, or two pairs of wings."
+    },
+    {
+     "id": "c03-s02-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of adult insects?",
+     "choices": [
+      "They always have two pairs of wings.",
+      "They have one pair of antennae.",
+      "They have three pairs of legs.",
+      "They have three body segments."
+     ],
+     "answer": 0,
+     "ref": "p. 27, 'Insects'",
+     "why": "Adult insects are arthropods with zero, one, or two pairs of wings. They do have one pair of antennae, three body segments, and three pairs of legs."
+    }
+   ]
+  },
+  {
+   "id": "c03-s03",
+   "chapter": "Chapter 3 · Insects and Their Relatives",
+   "title": "Insect wings and mouthparts",
+   "pages": [
+    27,
+    28
+   ],
+   "body": [
+    {
+     "h": "Insects (continued)"
+    },
+    {
+     "p": [
+      "Most adult insects will have two pairs of wings attached to the thorax.",
+      "Some insects have one pair of wings or lack wings altogether.",
+      "The wings may be highly modified in some groups of insects.",
+      "For example, the first pair of wings on a beetle is used as a cover that acts as a shield, while the rear pair of wings on a fly improves balance and maneuverability in flight.",
+      "Some groups of insects important in public health have lost their wings entirely (lice, fleas), preferring a lifestyle of hiding on and around the bodies of their hosts.",
+      "Immature insects do not have fully developed, functional wings."
+     ]
+    },
+    {
+     "h": "Insect Mouthparts"
+    },
+    {
+     "p": [
+      "Different insects have different types of mouthparts, such as chewing, piercing-sucking, sponging, and siphoning, which have developed to match the food source on which they feed (see Figure 3.2).",
+      "Since the type of mouthparts largely determines the kind of damage they can cause, recognizing damage can give you an idea about which pest is causing the problem."
+     ]
+    },
+    {
+     "gallery": [
+      "p27-mouth-chewing",
+      "p27-mouth-piercing",
+      "p27-mouth-sponging",
+      "p27-mouth-siphoning"
+     ]
+    },
+    {
+     "p": [
+      "Insects with **chewing mouthparts**, like many beetles and cockroaches, have toothed jaws (mandibles) that let them feed on solid materials by biting, tearing, grinding, or crushing the food.",
+      "Insects with **piercing-sucking mouthparts**, such as bed bugs, mosquitoes, and aphids, have a needlelike structure that can pierce or penetrate animals or plants to suck up the fluids within them.",
+      "**Sponging mouthparts** are used by flies to feed on exposed liquid foods, such as the juices that seep from carcasses, dung, or sewage.",
+      "They may also use saliva to liquefy organic matter, which is then sucked up with their mouthparts.",
+      "Finally, **siphoning mouthparts** allow insects like adult butterflies and moths to sip plant nectar, acting like a straw."
+     ]
+    },
+    {
+     "p": [
+      "Mouthparts are sometimes different in the juvenile (or immature) and adult forms of the same species of insect.",
+      "For example, caterpillars have chewing mouthparts, while adult butterflies and moths have siphoning mouthparts."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p27-mouth-chewing",
+     "title": "Figure 3.2: Insect mouthparts: (A) Chewing.",
+     "page": "p. 27",
+     "imgFile": "p27-mouth-chewing.jpg",
+     "explain": [
+      "The drawing, labeled A, shows an insect head with two curved jaws at the bottom."
+     ]
+    },
+    {
+     "id": "p27-mouth-piercing",
+     "title": "Figure 3.2: Insect mouthparts: (B) Piercing-sucking.",
+     "page": "p. 27",
+     "imgFile": "p27-mouth-piercing.jpg",
+     "explain": [
+      "The drawing, labeled B, shows an insect head with one long, straight, needlelike part pointing down."
+     ]
+    },
+    {
+     "id": "p27-mouth-sponging",
+     "title": "Figure 3.2: Insect mouthparts: (C) Sponging.",
+     "page": "p. 27",
+     "imgFile": "p27-mouth-sponging.jpg",
+     "explain": [
+      "The drawing, labeled C, shows an insect head with a mouthpart that widens at the tip."
+     ]
+    },
+    {
+     "id": "p27-mouth-siphoning",
+     "title": "Figure 3.2: Insect mouthparts: (D) Siphoning.",
+     "page": "p. 27",
+     "imgFile": "p27-mouth-siphoning.jpg",
+     "explain": [
+      "The drawing, labeled D, shows an insect head with a long, thin tube that is coiled at the end."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c03-s03-t1",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You see flies feeding on the juices that seep from a carcass. Which type of mouthparts do flies use to feed on exposed liquid foods?",
+     "choices": [
+      "Chewing mouthparts",
+      "Piercing-sucking mouthparts",
+      "Sponging mouthparts",
+      "Siphoning mouthparts"
+     ],
+     "answer": 2,
+     "ref": "p. 28, 'Insect Mouthparts'",
+     "why": "Sponging mouthparts are used by flies to feed on exposed liquid foods, such as the juices that seep from carcasses, dung, or sewage."
+    },
+    {
+     "id": "c03-s03-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which insects does the manual name as having piercing-sucking mouthparts?",
+     "choices": [
+      "Bed bugs, mosquitoes, and aphids",
+      "Many beetles and cockroaches",
+      "Adult butterflies and moths",
+      "Caterpillars"
+     ],
+     "answer": 0,
+     "ref": "pp. 27–28, 'Insect Mouthparts'",
+     "why": "Bed bugs, mosquitoes, and aphids have a needlelike structure that can pierce or penetrate animals or plants to suck up the fluids within them."
+    },
+    {
+     "id": "c03-s03-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Insects with chewing mouthparts have toothed jaws (mandibles). Which of these is NOT a way the manual says they feed on solid materials?",
+     "choices": [
+      "Biting",
+      "Tearing",
+      "Grinding",
+      "Sipping plant nectar, acting like a straw"
+     ],
+     "answer": 3,
+     "ref": "p. 27, 'Insect Mouthparts'",
+     "why": "Chewing mouthparts feed on solid materials by biting, tearing, grinding, or crushing the food. Sipping plant nectar like a straw is what siphoning mouthparts do."
+    },
+    {
+     "id": "c03-s03-t4",
+     "src": "test",
+     "kind": "tf",
+     "q": "Immature insects have fully developed, functional wings.",
+     "answer": false,
+     "ref": "p. 27, 'Insects'",
+     "why": "The manual says immature insects do not have fully developed, functional wings."
+    }
+   ]
+  },
+  {
+   "id": "c03-s04",
+   "chapter": "Chapter 3 · Insects and Their Relatives",
+   "title": "Arachnids and miscellaneous arthropods",
+   "pages": [
+    28,
+    29
+   ],
+   "body": [
+    {
+     "h": "Arachnids"
+    },
+    {
+     "p": [
+      "Most arachnids are predators, decomposers, or parasites and can also cause pest problems."
+     ]
+    },
+    {
+     "p": [
+      "Arachnids have structures that set them apart from other arthropods.",
+      "Adult **arachnids** (spiders, mites, and ticks) have no wings or antennae, four pairs of legs, and two body segments (see Figure 3.3).",
+      "Their two major body segments consist of a combined head and main part of the body, called the **cephalothorax**, and abdomen.",
+      "This is most evident in spiders.",
+      "These body segments may be modified to appear as if only one segment exists, such as in ticks and mites."
+     ]
+    },
+    {
+     "fig": "p28-arachnid"
+    },
+    {
+     "p": [
+      "In addition, all arachnids have two pairs of structures near their mouth, which may look like legs or claws.",
+      "The pair closer to the legs are **pedipalps**, which have various functions depending on the arachnid.",
+      "Pedipalps may be highly modified in groups like scorpions, where they are pincer-like, which makes them distinct."
+     ]
+    },
+    {
+     "h": "Miscellaneous Arthropods"
+    },
+    {
+     "p": [
+      "Insects and arachnids are the two most obvious arthropod groups that will be encountered indoors, but occasionally, other types of arthropods may be seen.",
+      "However, these other arthropods are not a significant pest concern.",
+      "Centipedes are arthropods with very long bodies, with each body segment having a pair of legs.",
+      "Millipedes also have very long bodies, but each body segment has two pairs of legs."
+     ]
+    },
+    {
+     "p": [
+      "Centipedes are predators and are venomous, while millipedes break down organic material.",
+      "Centipedes and millipedes require a damp environment.",
+      "When they do come indoors, they die of dehydration quickly unless they get into a damp area such as a humid basement.",
+      "Isopods, also known as woodlice, pill bugs, or roly-polies, are land-dwelling crustaceans with seven pairs of legs.",
+      "They behave similarly to millipedes and may be mistaken for short, fat millipedes or centipedes (see Figure 3.4)."
+     ]
+    },
+    {
+     "gallery": [
+      "p28-centipede",
+      "p28-millipede",
+      "p28-isopods"
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p28-arachnid",
+     "title": "Figure 3.3: Arachnids have two body segments and four pairs of legs.",
+     "page": "p. 28",
+     "imgFile": "p28-arachnid.jpg",
+     "explain": [
+      "The drawing shows the black outline of an arachnid, with two labels: Abdomen and Cephalothorax.",
+      "Dashed arrows mark the two body segments: the abdomen is the large rear segment and the cephalothorax is the front segment.",
+      "Four legs are drawn on each side of the body."
+     ]
+    },
+    {
+     "id": "p28-centipede",
+     "title": "Figure 3.4: Other types of arthropods that may be encountered in or around structures include centipedes (left).",
+     "page": "p. 28",
+     "imgFile": "p28-centipede.jpg"
+    },
+    {
+     "id": "p28-millipede",
+     "title": "Figure 3.4: millipedes (middle).",
+     "page": "p. 28",
+     "imgFile": "p28-millipede.jpg"
+    },
+    {
+     "id": "p28-isopods",
+     "title": "Figure 3.4: isopods (pill bugs) (right).",
+     "page": "p. 28",
+     "imgFile": "p28-isopods.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c03-s04-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which set of features describes an adult arachnid?",
+     "choices": [
+      "Three pairs of legs, three body segments, and one pair of antennae",
+      "Four pairs of legs, three body segments, and one pair of antennae",
+      "Four pairs of legs, two body segments, and no wings or antennae",
+      "Three pairs of legs, two body segments, and no wings or antennae"
+     ],
+     "answer": 2,
+     "ref": "p. 28, 'Arachnids'",
+     "why": "Adult arachnids have no wings or antennae, four pairs of legs, and two body segments."
+    },
+    {
+     "id": "c03-s04-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A customer finds millipedes in a dry room of the house. According to the manual, what happens to centipedes and millipedes when they come indoors?",
+     "choices": [
+      "They die of dehydration quickly unless they get into a damp area such as a humid basement.",
+      "They do well, because they require a dry environment.",
+      "They become a significant pest concern."
+     ],
+     "answer": 0,
+     "ref": "p. 29, 'Miscellaneous Arthropods'",
+     "why": "Centipedes and millipedes require a damp environment. Indoors they die of dehydration quickly unless they get into a damp area such as a humid basement."
+    },
+    {
+     "id": "c03-s04-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of centipedes?",
+     "choices": [
+      "They are predators.",
+      "They are venomous.",
+      "They have very long bodies.",
+      "Each body segment has two pairs of legs."
+     ],
+     "answer": 3,
+     "ref": "p. 29, 'Miscellaneous Arthropods'",
+     "why": "Each body segment of a centipede has a pair of legs. Millipedes are the ones with two pairs of legs on each body segment."
+    },
+    {
+     "id": "c03-s04-t4",
+     "src": "test",
+     "kind": "tf",
+     "q": "Isopods, also known as woodlice, pill bugs, or roly-polies, are insects with three pairs of legs.",
+     "answer": false,
+     "ref": "p. 29, 'Miscellaneous Arthropods'",
+     "why": "Isopods are land-dwelling crustaceans with seven pairs of legs. They behave similarly to millipedes."
+    }
+   ]
+  },
+  {
+   "id": "c03-s05",
+   "chapter": "Chapter 3 · Insects and Their Relatives",
+   "title": "Insect life cycles: eggs, molts, and instars",
+   "pages": [
+    29,
+    30
+   ],
+   "body": [
+    {
+     "h": "Part 2: Life Cycles of Insects and Arachnids"
+    },
+    {
+     "h": "Insects"
+    },
+    {
+     "p": [
+      "Insects undergo complex and diverse life cycles.",
+      "In some, the young (or nymphs) gradually change into adults, which involves little more than an increase in size.",
+      "Others have a more dramatic change where the young look and behave drastically different from the adults in their form and biology."
+     ]
+    },
+    {
+     "p": [
+      "The principal functions of the adult insect are to disperse and reproduce while those of the young are to feed and grow.",
+      "Understanding these life cycles where an immature insect changes into an adult, called **metamorphosis**, is important because every pest has a vulnerable point in its life cycle when control measures are most effective."
+     ]
+    },
+    {
+     "p": [
+      "Almost all insects start as eggs.",
+      "Control during this developmental stage is difficult because the insecticide must penetrate the egg's protective covering.",
+      "Additionally, adults will typically lay eggs and egg masses in places that are sheltered and hard to find.",
+      "However, as the insect hatches and begins to grow, it may become susceptible to control.",
+      "In many cases, the intent is to control the insect before it develops into an adult.",
+      "In other instances, the goal is to control adults before they mate and lay eggs."
+     ]
+    },
+    {
+     "p": [
+      "Throughout their life cycles, immature insects (nymphs or larvae) undergo a series of developmental changes called **molts**, where they shed their exoskeleton, allowing them to grow as they feed.",
+      "Each of these developmental stages between molts is called an **instar**.",
+      "The number of instars an immature insect undergoes will vary by species and environmental conditions, which can even affect the number of generations per year."
+     ]
+    },
+    {
+     "p": [
+      "From this point, insect development is different depending on what kind of metamorphosis it has.",
+      "The two most common types of insect metamorphosis are incomplete (or simple) metamorphosis and complete metamorphosis."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c03-s05-t1",
+     "src": "test",
+     "kind": "tf",
+     "q": "The principal functions of the adult insect are to feed and grow.",
+     "answer": false,
+     "ref": "p. 29, 'Part 2: Life Cycles of Insects and Arachnids', 'Insects'",
+     "why": "The principal functions of the adult insect are to disperse and reproduce. To feed and grow are the functions of the young."
+    },
+    {
+     "id": "c03-s05-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is an instar?",
+     "choices": [
+      "The shedding of the exoskeleton",
+      "The egg's protective covering",
+      "Each developmental stage between molts",
+      "The change of an immature insect into an adult"
+     ],
+     "answer": 2,
+     "ref": "p. 29, 'Part 2: Life Cycles of Insects and Arachnids', 'Insects'",
+     "why": "Immature insects shed their exoskeleton in developmental changes called molts. Each developmental stage between molts is called an instar."
+    },
+    {
+     "id": "c03-s05-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT a reason the manual gives for why control during the egg stage is difficult?",
+     "choices": [
+      "Eggs move from place to place to feed.",
+      "The insecticide must penetrate the egg's protective covering.",
+      "Adults typically lay eggs and egg masses in places that are sheltered and hard to find."
+     ],
+     "answer": 0,
+     "ref": "p. 29, 'Part 2: Life Cycles of Insects and Arachnids', 'Insects'",
+     "why": "The manual gives two reasons. The insecticide must penetrate the egg's protective covering, and adults typically lay eggs in places that are sheltered and hard to find."
+    },
+    {
+     "id": "c03-s05-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You are planning the control of an insect pest. According to the manual, why is it important to understand its life cycle?",
+     "choices": [
+      "Because the egg is the stage that is easiest to control",
+      "Because every pest has a vulnerable point in its life cycle when control measures are most effective",
+      "Because the number of instars is the same for every species"
+     ],
+     "answer": 1,
+     "ref": "p. 29, 'Part 2: Life Cycles of Insects and Arachnids', 'Insects'",
+     "why": "Every pest has a vulnerable point in its life cycle when control measures are most effective. Control during the egg stage, for example, is difficult."
+    }
+   ]
+  },
+  {
+   "id": "c03-s06",
+   "chapter": "Chapter 3 · Insects and Their Relatives",
+   "title": "Incomplete or simple metamorphosis",
+   "pages": [
+    30,
+    30
+   ],
+   "body": [
+    {
+     "h": "Incomplete or Simple Metamorphosis"
+    },
+    {
+     "p": [
+      "**Incomplete or simple metamorphosis** features the immature developmental stages of the insect looking similar to the adult (see Figure 3.5).",
+      "Insects with incomplete metamorphosis include cockroaches, grasshoppers, crickets, bed bugs, and assassin bugs.",
+      "The three developmental stages associated with incomplete metamorphosis are egg, nymph, and adult."
+     ]
+    },
+    {
+     "fig": "p30-lifecycle"
+    },
+    {
+     "p": [
+      "The immature insect, called a **nymph**, progresses through several instars by molting throughout its development, each time growing a little bigger.",
+      "Nymphs look like miniature adults without wings, or partially formed wings, and usually have the same mouthparts (see Figure 3.6).",
+      "When they are close to becoming adults, the wing buds (structures that turn into wings) become noticeable.",
+      "Finally, as an adult, the insect has fully developed wings and can mate.",
+      "Adult insects look different from their nymphal stages mainly because they are larger and have wings."
+     ]
+    },
+    {
+     "fig": "p30-cockroaches"
+    },
+    {
+     "p": [
+      "Often the nymphal stages share the same food source, habitat, and general behavior as the adult.",
+      "Controlling these insects during the nymphal stages is important to keep population levels low and prevent them from maturing into adults and reproducing."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p30-lifecycle",
+     "title": "Figure 3.5: In some insects, like the cockroach depicted here, the juvenile stage (called a nymph) looks similar to the adult except it does not have wings (later instars often show developing wings, but they are not fully developed and functional until the insects are adults). This is known as incomplete (or simple) metamorphosis. The number of stages, called instars, that a nymph goes through varies by insect species. Because nymphs and adults usually have the same kind of mouthparts, they often eat the same things.",
+     "page": "p. 30",
+     "imgFile": "p30-lifecycle.jpg",
+     "explain": [
+      "The diagram is a ring of arrows with three labels: Adults, Ootheca (Egg case), and Nymphs.",
+      "Two adults are drawn, labeled Male and Female.",
+      "The arrows lead from the adults to the ootheca, which is the egg case.",
+      "From the egg case, the arrows lead past four nymphs, each drawn larger than the one before, and back to the adults."
+     ]
+    },
+    {
+     "id": "p30-cockroaches",
+     "title": "Figure 3.6: Cockroaches go through incomplete, or simple metamorphosis. This photo shows various development stages of the German cockroach (Blattella germanica), including different nymphal stages and adults. Note the adult female with an egg case in the circled area.",
+     "page": "p. 30",
+     "imgFile": "p30-cockroaches.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c03-s06-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What are the three developmental stages associated with incomplete metamorphosis?",
+     "choices": [
+      "Egg, larva, and adult",
+      "Egg, pupa, and adult",
+      "Egg, nymph, and adult"
+     ],
+     "answer": 2,
+     "ref": "p. 30, 'Incomplete or Simple Metamorphosis'",
+     "why": "The three developmental stages associated with incomplete metamorphosis are egg, nymph, and adult."
+    },
+    {
+     "id": "c03-s06-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT in the manual's list of insects with incomplete metamorphosis?",
+     "choices": [
+      "Flies",
+      "Cockroaches",
+      "Grasshoppers",
+      "Bed bugs"
+     ],
+     "answer": 0,
+     "ref": "p. 30, 'Incomplete or Simple Metamorphosis'",
+     "why": "The insects listed with incomplete metamorphosis are cockroaches, grasshoppers, crickets, bed bugs, and assassin bugs. Flies are not on that list."
+    },
+    {
+     "id": "c03-s06-t3",
+     "src": "test",
+     "kind": "tf",
+     "q": "Nymphs look like miniature adults without wings, or partially formed wings, and usually have the same mouthparts.",
+     "answer": true,
+     "ref": "p. 30, 'Incomplete or Simple Metamorphosis'",
+     "why": "Nymphs look like miniature adults without wings, or partially formed wings. They usually have the same mouthparts, so they often eat the same things."
+    },
+    {
+     "id": "c03-s06-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You are treating an account for German cockroaches. According to the manual, why is controlling these insects during the nymphal stages important?",
+     "choices": [
+      "Because nymphs do not share the food source or habitat of the adult",
+      "To keep population levels low and prevent them from maturing into adults and reproducing",
+      "Because nymphs already have fully developed wings and can mate"
+     ],
+     "answer": 1,
+     "ref": "p. 30, 'Incomplete or Simple Metamorphosis'",
+     "why": "Controlling these insects during the nymphal stages keeps population levels low. It prevents them from maturing into adults and reproducing."
+    }
+   ]
+  },
+  {
+   "id": "c03-s07",
+   "chapter": "Chapter 3 · Insects and Their Relatives",
+   "title": "Complete metamorphosis, and the life cycle of arachnids",
+   "pages": [
+    30,
+    31
+   ],
+   "body": [
+    {
+     "h": "Complete Metamorphosis"
+    },
+    {
+     "p": [
+      "Complete metamorphosis involves more complex and easily identifiable changes by the insect (see Figure 3.7).",
+      "Insects with **complete metamorphosis** go through four distinct developmental stages: egg, larva, pupa, and adult."
+     ]
+    },
+    {
+     "fig": "p31-lifecycle"
+    },
+    {
+     "p": [
+      "The immature stage is called a **larva** (plural: larvae) and looks grub-like when compared to the adult.",
+      "They are typically soft-bodied and may have different mouthparts than adults.",
+      "Therefore, they can feed on different things and live in different environments than adults.",
+      "But they primarily stay in one place to feed, which makes them very susceptible to control.",
+      "As the larva grows, it will molt three or more times depending on the species and environmental conditions like temperature, humidity, and food.",
+      "The last larval stage changes into a pupa (plural: pupae)."
+     ]
+    },
+    {
+     "p": [
+      "During this stage, several major developmental changes occur to the **pupa** and when completed, the adult insect emerges from the pupal shell.",
+      "The pupa does not move from its location or feed.",
+      "The pupa may be exposed, or it may be contained in a capsule (the final larval exoskeleton), or a silken cocoon.",
+      "Because of this protective covering and the fact that many insects pupate in hidden areas, the pupal stage is hard to control."
+     ]
+    },
+    {
+     "p": [
+      "Adults do not stay in one place for long, so this stage is sometimes difficult to control.",
+      "Examples of some insects that undergo complete metamorphosis include flies, ants, bees, and wasps."
+     ]
+    },
+    {
+     "h": "Arachnids"
+    },
+    {
+     "p": [
+      "Arachnids undergo **ametamorphosis**, which is essentially a more primitive version of incomplete metamorphosis.",
+      "Individual arachnids start as an egg, hatch into the immature stage, and develop into an adult after several molts.",
+      "Mites and ticks are the strange exceptions to this rule: they hatch into a six-legged larva, molt into an eight-legged nymph, and then become adults."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p31-lifecycle",
+     "title": "Figure 3.7: Some insects, like the Indian meal moth, go through complete metamorphosis where the immature stages (called larvae) look much different than the adult and usually eat entirely different foods. The Indian meal moth undergoes five to seven larval stages (instars).",
+     "page": "p. 31",
+     "imgFile": "p31-lifecycle.jpg",
+     "explain": [
+      "The diagram is a ring of arrows with four labels: Egg, Larvae (instars), Pupa, and Adults.",
+      "The arrows lead from the egg past three larvae, each drawn larger than the one before.",
+      "From the largest larva, the arrows lead to the pupa, then to the adults, and back to the egg.",
+      "Two adult moths are drawn, one with its wings folded and one with its wings spread."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c03-s07-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What are the four distinct developmental stages of complete metamorphosis?",
+     "choices": [
+      "Egg, instar, pupa, and adult",
+      "Egg, nymph, pupa, and adult",
+      "Egg, larva, nymph, and adult",
+      "Egg, larva, pupa, and adult"
+     ],
+     "answer": 3,
+     "ref": "p. 30, 'Complete Metamorphosis'",
+     "why": "Insects with complete metamorphosis go through four distinct developmental stages: egg, larva, pupa, and adult."
+    },
+    {
+     "id": "c03-s07-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You must decide which stage to target for an insect with complete metamorphosis. Which stage does the manual say is very susceptible to control, and why?",
+     "choices": [
+      "The pupa, because it does not move from its location or feed",
+      "The larva, because it primarily stays in one place to feed",
+      "The adult, because it stays in one place for a long time"
+     ],
+     "answer": 1,
+     "ref": "pp. 30–31, 'Complete Metamorphosis'",
+     "why": "Larvae primarily stay in one place to feed, which makes them very susceptible to control. The pupal stage is hard to control, and adults do not stay in one place for long."
+    },
+    {
+     "id": "c03-s07-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of the pupa?",
+     "choices": [
+      "It does not move from its location.",
+      "It does not feed.",
+      "It is the stage that is easiest to control.",
+      "It may be exposed, or contained in a capsule or a silken cocoon."
+     ],
+     "answer": 2,
+     "ref": "p. 31, 'Complete Metamorphosis'",
+     "why": "The pupal stage is hard to control, because of its protective covering and because many insects pupate in hidden areas. The pupa does not move from its location or feed."
+    },
+    {
+     "id": "c03-s07-t4",
+     "src": "test",
+     "kind": "tf",
+     "q": "Mites and ticks hatch into a six-legged larva, molt into an eight-legged nymph, and then become adults.",
+     "answer": true,
+     "ref": "p. 31, 'Arachnids'",
+     "why": "Arachnids undergo ametamorphosis. Mites and ticks are the exceptions: a six-legged larva, then an eight-legged nymph, then the adult."
+    }
+   ]
+  }
+ ]
+}

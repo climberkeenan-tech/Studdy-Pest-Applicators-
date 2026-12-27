@@ -1,0 +1,112 @@
+[
+ {
+  "name": "p73-stinkbug",
+  "photo": "8d043af4-image.jpg",
+  "box": [
+   0.384,
+   0.173,
+   0.893,
+   0.377
+  ]
+ },
+ {
+  "name": "p74-housecricket",
+  "photo": "e85a4196-image.jpg",
+  "box": [
+   0.098,
+   0.253,
+   0.378,
+   0.357
+  ]
+ },
+ {
+  "name": "p74-fieldcricket",
+  "photo": "e85a4196-image.jpg",
+  "box": [
+   0.062,
+   0.403,
+   0.355,
+   0.52
+  ]
+ },
+ {
+  "name": "p74-camelcricket",
+  "photo": "e85a4196-image.jpg",
+  "box": [
+   0.012,
+   0.583,
+   0.324,
+   0.703
+  ]
+ },
+ {
+  "name": "p75-centipede",
+  "photo": "2c1dfceb-image.jpg",
+  "box": [
+   0.353,
+   0.223,
+   0.912,
+   0.438
+  ]
+ },
+ {
+  "name": "p75-millipede",
+  "photo": "2c1dfceb-image.jpg",
+  "box": [
+   0.381,
+   0.475,
+   0.959,
+   0.668
+  ]
+ },
+ {
+  "name": "p76-widow-recluse",
+  "photo": "e18b8a01-image.jpg",
+  "box": [
+   0.069,
+   0.586,
+   0.61,
+   0.735
+  ]
+ },
+ {
+  "name": "p77-carapace",
+  "photo": "8d7e7d98-image.jpg",
+  "box": [
+   0.371,
+   0.118,
+   0.948,
+   0.343
+  ]
+ },
+ {
+  "name": "p77-cellar",
+  "photo": "8d7e7d98-image.jpg",
+  "box": [
+   0.687,
+   0.393,
+   0.969,
+   0.563
+  ]
+ },
+ {
+  "name": "p78-sac",
+  "photo": "e2a1b9f2-image.jpg",
+  "box": [
+   0.067,
+   0.503,
+   0.919,
+   0.686
+  ]
+ },
+ {
+  "name": "p79-wolf",
+  "photo": "b9d32744-image.jpg",
+  "box": [
+   0.401,
+   0.103,
+   0.998,
+   0.323
+  ]
+ }
+]

@@ -1,0 +1,89 @@
+[
+ {
+  "n": 1,
+  "type": "fill",
+  "q": "Describe how each of the following insecticides enters and controls an insect.",
+  "items": [
+   "Contact",
+   "Systemic",
+   "Stomach poison"
+  ],
+  "page": 128
+ },
+ {
+  "n": 2,
+  "type": "mc",
+  "q": "What type of insecticide kills the insect by scratching its exoskeleton, causing it to lose water and dehydrate?",
+  "choices": [
+   "Desiccant",
+   "Insect growth regulator",
+   "Nerve agent"
+  ],
+  "page": 128
+ },
+ {
+  "n": 3,
+  "type": "mc",
+  "q": "Which of the following is a general characteristic of a biorational pesticide?",
+  "choices": [
+   "Broad-spectrum",
+   "Long residual activity",
+   "Minimal environmental effects"
+  ],
+  "page": 128
+ },
+ {
+  "n": 4,
+  "type": "mc",
+  "q": "What group of biorational insecticides use bacteria or fungi as an active ingredient?",
+  "choices": [
+   "Botanical",
+   "Inorganic",
+   "Microbial"
+  ],
+  "page": 128
+ },
+ {
+  "n": 5,
+  "type": "mc",
+  "q": "Which of the following is a type of non-repellent insecticide?",
+  "choices": [
+   "Bait",
+   "Flushing agent",
+   "Foam"
+  ],
+  "page": 128
+ },
+ {
+  "n": 6,
+  "type": "match",
+  "q": "For each application method, select the area or way it is used for structural pest management.",
+  "items": [
+   "Broadcast",
+   "Crack and crevice",
+   "Perimeter",
+   "Space",
+   "Void"
+  ],
+  "options": [
+   "An application made around the exterior of foundations.",
+   "An application that is made into an empty space of construction elements.",
+   "An application made to broad surface areas.",
+   "An application of a non-residual insecticide into the air as an aerosol or an ultrafine spray.",
+   "An application that applies small amounts of pesticide directly into areas where pests may live or hide."
+  ],
+  "page": 128
+ },
+ {
+  "n": 7,
+  "type": "fill",
+  "q": "Calculate the following for the pictured structure (not drawn to scale):",
+  "items": [
+   "Inside Perimeter",
+   "Area",
+   "Volume"
+  ],
+  "page": 128,
+  "note": "L-shaped structure: W = 20 ft., W = 20 ft., H = 10 ft., L = 50 ft., L = 30 ft."
+ }
+]

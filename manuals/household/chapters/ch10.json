@@ -1,0 +1,303 @@
+{
+ "chapter": 10,
+ "pages": [91, 98],
+ "sections": [
+  {
+   "id": "c10-s01", "chapter": "Chapter 10 · Stinging Insect Management", "title": "Chapter goals, and social versus solitary insects", "pages": [91, 92],
+   "body": [
+    {"box": "Key Terms", "p": ["You should be able to discuss each term after studying this chapter."], "list": ["Solitary insect"]},
+    {"box": "Learning Objectives", "p": ["After studying this chapter, you should be able to:"],
+     "ol": ["Explain the differences between solitary and social insects.", "Describe the appearance, behavior, biology, and damage of the following common species of stinging insect pests: eastern carpenter bees, paper wasps, and yellowjackets.", "Discuss how common species of stinging insect pests are managed."]},
+    {"h": "Part 1: Stinging Insects"},
+    {"p": ["Bees and wasps are among the most successful insects in the world.",
+           "Bees are essential for a healthy ecosystem and pollinate **30 percent** of the food consumed by humans.",
+           "Bees feed exclusively on nectar and pollen from plants and never scavenge for food like wasps.",
+           "Wasps are predators and feed on pest insects in yards, gardens, and farms, but they also visit flowering plants for nectar.",
+           "Wasps, such as paper wasps and yellowjackets, depend on protein sources, mostly other insects.",
+           "However, some will scavenge for meats (carcasses of animals) or even near trash for protein and sugar-rich foods.",
+           "The scavenging wasps are the species of most concern since they tend to nest and forage close to human activity."]},
+    {"p": ["Some species of bees and wasps, like honey bees and yellowjackets, are **social insects**, with members living together in a colony with a division of labor.",
+           "Social bee and wasp colonies tend to be large and provide a significant, rich food source for other animals.",
+           "Because of this, social bees and wasps vigorously defend the colony against intruders and pose significant risks to human health with their stings."]},
+    {"fig": "p92-colony"},
+    {"p": ["Most species of bees and wasps, such as carpenter bees, are **solitary insects**: each female mates and produces a brood of young, where she alone provides for their needs.",
+           "Many solitary bees and wasps can be found in large numbers, nesting in common areas, giving the impression that they are social.",
+           "These species tolerate members of their own species.",
+           "They are also far less risky to human health, as they tend to be much less aggressive or totally passive when encountered."]}
+   ],
+   "figures": [
+    {"id": "p92-colony", "title": "Figure 10.1: Social bee and wasp colonies are good food sources for other animals because of their larvae. They will vigorously defend their colonies when attacked.", "page": "p. 92", "imgFile": "p92-colony.jpg"}
+   ],
+   "questions": [
+    {"id": "c10-s01-t1", "src": "test", "kind": "mc", "q": "What is a solitary insect?", "choices": ["One where each female mates and alone provides for her brood of young", "One that lives in a colony with a division of labor", "One that never comes near others of its species"], "answer": 0, "ref": "p. 92, 'Part 1: Stinging Insects'", "why": "In solitary insects each female mates and produces a brood of young, and she alone provides for their needs."},
+    {"id": "c10-s01-t2", "src": "test", "kind": "mc", "q": "Which stinging insects does the manual give as examples of social insects?", "choices": ["Honey bees and yellowjackets", "Carpenter bees and honey bees", "Carpenter bees and yellowjackets"], "answer": 0, "ref": "p. 92, 'Part 1: Stinging Insects'", "why": "Honey bees and yellowjackets are social. Carpenter bees are solitary."},
+    {"id": "c10-s01-t3", "src": "test", "kind": "mc", "q": "Why do social bees and wasps vigorously defend their colony?", "choices": ["The large colony is a rich food source for other animals", "They cannot build a second nest", "They have no stinger to protect themselves alone"], "answer": 0, "ref": "p. 92, 'Part 1: Stinging Insects'", "why": "Social colonies tend to be large and provide a significant, rich food source for other animals."},
+    {"id": "c10-s01-t4", "src": "test", "kind": "mc", "style": "scenario", "q": "A client sees many bees nesting near each other in one area and assumes they are a dangerous colony. What does the manual say about solitary bees?", "choices": ["They can nest in large numbers in common areas, but tend to be much less aggressive or totally passive", "They are more aggressive than social bees", "They never nest near one another"], "answer": 0, "ref": "p. 92, 'Part 1: Stinging Insects'", "why": "Solitary bees and wasps can nest in common areas in large numbers, giving the impression they are social, yet they are far less risky."},
+    {"id": "c10-s01-t5", "src": "test", "kind": "tf", "q": "Bees sometimes scavenge for meat near trash, as some wasps do.", "answer": false, "ref": "p. 92, 'Part 1: Stinging Insects'", "why": "Bees feed exclusively on nectar and pollen from plants and never scavenge for food like wasps."}
+   ]
+  },
+  {
+   "id": "c10-s02", "chapter": "Chapter 10 · Stinging Insect Management", "title": "When to act, and working near nests", "pages": [92, 93],
+   "body": [
+    {"p": ["The decision about whether to control a bee or wasp problem can be difficult because the public has a fairly low tolerance for insects that are dangerous or perceived to be dangerous.",
+           "Foraging bees in a garden or landscape should **not be eliminated**.",
+           "Even foraging wasps in a garden should be ignored.",
+           "Only when bees and wasps present an **imminent threat** to humans should action be taken.",
+           "Imminent threats exist when bees or wasps have built a colony in or near a human-occupied structure or in an area of human activity or if they are foraging aggressively enough (such as yellowjackets at a dumpster) to present a risk to people.",
+           "Always evaluate a pest situation involving bees or wasps by first correctly **identifying the species** and then **locating the colony** or nesting site.",
+           "Control is only warranted if the colony is within an area of human activity or if foraging bees or wasps present an actual risk.",
+           "Random or occasional bee and wasp visits to any place should be disregarded."]},
+    {"box": "A Note About Working with the Nests of Stinging Insects",
+     "p": ["Often the nests of social stinging insects are built in high locations, on eaves of a structure, under roof flashing, or in HVAC units and other equipment on the roof.",
+           "Ladders are commonly used to access such locations, and when dealing with stinging insects, ladders present an additional risk.",
+           "Stinging insects can surprise you with an aggressive response of swarming and stinging.",
+           "This may cause a fall from a ladder or rooftop.",
+           "When working in such situations, it is highly recommended that you have experience with stinging insects, ladders, and ladder safety and that you wear a **beekeeper's veil and other protective equipment**.",
+           "Additionally, anyone who is or may be **allergic** to bee or wasp stings should **not perform stinging insect control** even if they carry an epinephrine shot (EpiPen) at all times to prevent anaphylactic shock."]}
+   ],
+   "questions": [
+    {"id": "c10-s02-t1", "src": "test", "kind": "mc", "style": "scenario", "q": "A homeowner wants you to kill the bees visiting the flowers in a garden. No nest is near the house. What does the manual say?", "choices": ["Foraging bees in a garden should not be eliminated", "Spray the flowers in the evening", "Trap them with sugar water"], "answer": 0, "ref": "p. 92, 'Part 1: Stinging Insects'", "why": "Foraging bees in a garden or landscape should not be eliminated. Action is taken only for an imminent threat to humans."},
+    {"id": "c10-s02-t2", "src": "test", "kind": "mc", "style": "scenario", "q": "A technician is allergic to wasp stings but always carries an EpiPen. Should this technician treat a yellowjacket nest?", "choices": ["No, not even while carrying an EpiPen", "Yes, as long as the EpiPen is with them", "Yes, if the nest is close to the ground"], "answer": 0, "ref": "p. 92, 'A Note About Working with the Nests of Stinging Insects'", "why": "Anyone who is or may be allergic should not perform stinging insect control even if they carry an epinephrine shot."},
+    {"id": "c10-s02-t3", "src": "test", "kind": "mc", "q": "What is the first step when evaluating a pest situation involving bees or wasps?", "choices": ["Correctly identify the species", "Treat the nest at night", "Seal the nest entrance", "Set baited traps"], "answer": 0, "ref": "p. 93, first column", "why": "First correctly identify the species, then locate the colony or nesting site."},
+    {"id": "c10-s02-t4", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT an imminent threat, according to the manual?", "choices": ["A colony in or near a human-occupied structure", "A colony in an area of human activity", "Yellowjackets foraging aggressively at a dumpster", "An occasional wasp visiting a garden"], "answer": 3, "ref": "pp. 92 to 93, 'Part 1: Stinging Insects'", "why": "Random or occasional bee and wasp visits should be disregarded, and foraging wasps in a garden should be ignored."}
+   ]
+  },
+  {
+   "id": "c10-s03", "chapter": "Chapter 10 · Stinging Insect Management", "title": "Eastern carpenter bees: identification and biology", "pages": [93, 93],
+   "body": [
+    {"h": "Part 2: Eastern Carpenter Bees (Xylocopa virginica)"},
+    {"h": "Identification"},
+    {"p": ["Adults are about **1 inch** long; larvae are rarely seen.",
+           "Adults resemble large bumble bees but have a characteristic **bald, shiny, black abdomen** and a black bald spot on the thorax.",
+           "In contrast, **bumble bees** will have a **hairy thorax and abdomen** that can have yellow or orange markings.",
+           "Male carpenter bees have a **yellow patch on the face** above the mandibles (jaws).",
+           "Carpenter bees also have a distinct flight pattern where they dart, dive, and chase each other."]},
+    {"gallery": ["p93-carpenterbee", "p93-bumblebee"]},
+    {"h": "Biology"},
+    {"p": ["Carpenter bees are solitary but may appear in numbers where nesting sites are available, such as exposed structural wood.",
+           "Females carve a nearly perfect round hole about **1/2 inch** in diameter into sound or damaged wood.",
+           "They tunnel beneath the wood surface, creating galleries, which enter the wood against the grain for a short distance and then turn **90 degrees** to follow along the grain.",
+           "New galleries average **5 to 6 inches** long."]},
+    {"gallery": ["p93-hole", "p93-gallery"]},
+    {"p": ["Galleries are made up of five or six brood chambers for individual bee larvae.",
+           "Female eggs are laid, provided with a mixture of pollen and nectar, and sealed sequentially.",
+           "Male eggs are laid in the galleries closest to the entrance.",
+           "Unlike most insects, carpenter bees emerge in reverse order, with **males emerging first**, followed by females.",
+           "Carpenter bees, like all other bees, are pollinators."]}
+   ],
+   "figures": [
+    {"id": "p93-carpenterbee", "title": "Figure 10.2: Adult carpenter bees have a bald, shiny, black abdomen and a black bald spot on the thorax.", "page": "p. 93", "imgFile": "p93-carpenterbee.jpg"},
+    {"id": "p93-bumblebee", "title": "Figure 10.3: Bumble bees have a hairy thorax and abdomen with yellow or orange markings.", "page": "p. 93", "imgFile": "p93-bumblebee.jpg"},
+    {"id": "p93-hole", "title": "Figure 10.4: Entrances to carpenter bee nests are nearly perfect round holes about 1/2 inch in diameter.", "page": "p. 93", "imgFile": "p93-hole.jpg"},
+    {"id": "p93-gallery", "title": "Figure 10.5: Carpenter bee galleries enter the wood against the grain for a short distance and make a 90-degree turn to follow along the grain, where five or six brood chambers for individual bee larvae are made.", "page": "p. 93", "imgFile": "p93-gallery.jpg"}
+   ],
+   "questions": [
+    {"id": "c10-s03-t1", "src": "test", "kind": "mc", "style": "scenario", "q": "A large bee hovers near a wooden deck. Its abdomen is bald, shiny, and black. What is it?", "choices": ["A carpenter bee", "A bumble bee", "A honey bee", "A paper wasp"], "answer": 0, "ref": "p. 93, 'Identification'", "why": "Carpenter bees have a bald, shiny, black abdomen. Bumble bees have a hairy thorax and abdomen."},
+    {"id": "c10-s03-t2", "src": "test", "kind": "mc", "q": "How can you recognize a male carpenter bee?", "choices": ["By a yellow patch on the face above the jaws", "By orange markings on a hairy abdomen", "By its long dangling legs"], "answer": 0, "ref": "p. 93, 'Identification'", "why": "Male carpenter bees have a yellow patch on the face above the mandibles, which are the jaws."},
+    {"id": "c10-s03-t3", "src": "test", "kind": "mc", "q": "What does the entrance to a carpenter bee nest look like?", "choices": ["A nearly perfect round hole about 1/2 inch in diameter", "A pile of paper in a wall crack", "A long slit along the wood grain", "A mud tube"], "answer": 0, "ref": "p. 93, 'Biology'", "why": "Females carve a nearly perfect round hole about 1/2 inch in diameter into sound or damaged wood."},
+    {"id": "c10-s03-t4", "src": "test", "kind": "mc", "q": "Which carpenter bees emerge from the gallery first?", "choices": ["The males", "The females", "The queen"], "answer": 0, "ref": "p. 93, 'Biology'", "why": "Unlike most insects, carpenter bees emerge in reverse order, with males first, followed by females."},
+    {"id": "c10-s03-t5", "src": "test", "kind": "mc", "q": "What path does a carpenter bee gallery take?", "choices": ["Against the grain for a short distance, then a 90-degree turn to follow the grain", "Straight through the wood and out the other side", "Along the surface of the wood"], "answer": 0, "ref": "p. 93, 'Biology'", "why": "Galleries enter against the grain for a short distance and then turn 90 degrees to follow along the grain."}
+   ]
+  },
+  {
+   "id": "c10-s04", "chapter": "Chapter 10 · Stinging Insect Management", "title": "Eastern carpenter bees: damage and management", "pages": [93, 94],
+   "body": [
+    {"h": "Damage"},
+    {"p": ["Carpenter bees do not cause health risks to humans, but females can sting if handled roughly.",
+           "Male bees are visible as they guard the nesting females from intruders and other males.",
+           "Males will commonly chase each other and investigate humans that enter their territory; however, **males are harmless to humans**.",
+           "The galleries that female bees carve in structural wood become problematic over time as tunnels may extend as much as **10 feet** and be multileveled.",
+           "Structural wood will decay through continuous damage or intrusion of wood-rotting fungi or other wood-destroying insects."]},
+    {"h": "Management Strategies"},
+    {"p": ["Galleries can be treated with a residual insecticide liquid, dust, or aerosol applied to the tunnel and **left open** to expose foraging females to the pesticide.",
+           "However, completely getting rid of (or exterminating) nesting bees will be only a short-term solution.",
+           "New bees will quickly find and occupy the habitat.",
+           "To avoid this, **seal the existing holes with wood filler** once adult bees and larvae are killed.",
+           "To discourage further damage, thickly paint exposed wood surfaces or cover them with metal screening, vinyl or aluminum siding, or otherwise block access to exposed structural wood components.",
+           "However, damaged wood may need to be replaced to prevent further damage from carpenter bees and other wood-destroying insects that will use old tunnels, such as giant resin bees."]}
+   ],
+   "questions": [
+    {"id": "c10-s04-t1", "src": "test", "kind": "mc", "style": "scenario", "q": "A client is afraid of male carpenter bees that fly up to people on a porch. What do you say?", "choices": ["Male carpenter bees are harmless to humans", "Male carpenter bees have the most painful sting", "Male carpenter bees carry disease"], "answer": 0, "ref": "p. 93, 'Damage'", "why": "Males investigate humans that enter their territory, but they are harmless. Females can sting if handled roughly."},
+    {"id": "c10-s04-t2", "src": "test", "kind": "mc", "q": "After treating a carpenter bee gallery, why is the tunnel left open at first?", "choices": ["To expose foraging females to the pesticide", "To let the wood dry out", "To let the larvae escape"], "answer": 0, "ref": "p. 94, 'Management Strategies'", "why": "The insecticide is applied to the tunnel, which is left open to expose foraging females to the pesticide."},
+    {"id": "c10-s04-t3", "src": "test", "kind": "mc", "q": "What should be done with the holes once adult bees and larvae are killed?", "choices": ["Seal them with wood filler", "Leave them open for good", "Fill them with sugar bait"], "answer": 0, "ref": "p. 94, 'Management Strategies'", "why": "Seal the existing holes with wood filler, because new bees will quickly find and occupy the habitat."},
+    {"id": "c10-s04-t4", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT a way the manual gives to discourage further carpenter bee damage?", "choices": ["Thickly paint exposed wood surfaces", "Cover wood with metal screening", "Cover wood with vinyl or aluminum siding", "Install bright lights near the wood"], "answer": 3, "ref": "p. 94, 'Management Strategies'", "why": "The manual names thick paint, metal screening, vinyl or aluminum siding, and otherwise blocking access to the wood."},
+    {"id": "c10-s04-t5", "src": "test", "kind": "mc", "q": "How far may carpenter bee tunnels extend over time?", "choices": ["As much as 10 feet", "No more than 6 inches", "As much as 100 feet"], "answer": 0, "ref": "p. 94, first column", "why": "New galleries average 5 to 6 inches, but over time tunnels may extend as much as 10 feet and be multileveled."}
+   ]
+  },
+  {
+   "id": "c10-s05", "chapter": "Chapter 10 · Stinging Insect Management", "title": "Paper wasps: identification and biology", "pages": [94, 95],
+   "body": [
+    {"h": "Part 3: Paper Wasps (Polistes spp.)"},
+    {"h": "Identification"},
+    {"p": ["Queens and workers are **5/8 to 3/4 inch** long.",
+           "Paper wasps may be yellow and black, resembling yellowjackets, or have a combination of reddish-brown, light or dark brown, and tan markings and stripes.",
+           "Their **long legs** are noticeable in flight as they **dangle below the body**.",
+           "The abdomen has a **rounded anterior**, unlike that of the yellowjacket, which is blunt.",
+           "Paper wasps hold their wings folded and straight along the body but flare them up and out when alarmed."]},
+    {"fig": "p94-paperwasp"},
+    {"h": "Biology"},
+    {"p": ["Paper wasps are **semisocial insects** that live in colonies of a few dozen to 100 individuals but do not have distinct queen and worker castes (groups).",
+           "One founding queen begins a nest and is usually joined by other fertilized females that give up their egg-laying duties to the founder.",
+           "The secondary queens act as workers but occasionally lay eggs in the colony.",
+           "If the founding queen dies, a secondary queen will take her place to ensure colony survival.",
+           "The paper wasp's comb (nest) is often referred to as **umbrella-shaped** because it consists of a single layer that usually opens downward or occasionally sideways.",
+           "The comb is **not wrapped in an envelope** but is usually built in a well-sheltered area, such as a birdhouse, beneath flashings and wooden decks, or inside eaves or structures with access to the outside."]},
+    {"fig": "p94-comb"}
+   ],
+   "figures": [
+    {"id": "p94-paperwasp", "title": "Figure 10.6: Paper wasps may be yellow and black or have a combination of reddish-brown, light or dark brown, and tan markings and stripes.", "page": "p. 94", "imgFile": "p94-paperwasp.jpg"},
+    {"id": "p94-comb", "title": "Figure 10.7: The comb of paper wasps is open and often referred to as umbrella-shaped because it has a single layer that usually opens downward.", "page": "p. 94", "imgFile": "p94-comb.jpg"}
+   ],
+   "questions": [
+    {"id": "c10-s05-t1", "src": "test", "kind": "mc", "style": "scenario", "q": "A yellow and black wasp flies past with long legs dangling below its body. What is it?", "choices": ["A paper wasp", "A yellowjacket", "A carpenter bee"], "answer": 0, "ref": "p. 94, 'Identification'", "why": "The paper wasp's long legs are noticeable in flight as they dangle below the body. The yellowjacket's legs are short."},
+    {"id": "c10-s05-t2", "src": "test", "kind": "mc", "q": "What does a paper wasp nest look like?", "choices": ["An open, single-layer comb shaped like an umbrella", "Several tiers of comb wrapped in a gray paper envelope", "A round hole in wood", "A mud tube on a wall"], "answer": 0, "ref": "p. 95, first column", "why": "The comb is a single layer that usually opens downward and is not wrapped in an envelope."},
+    {"id": "c10-s05-t3", "src": "test", "kind": "mc", "q": "What happens if the founding queen of a paper wasp nest dies?", "choices": ["A secondary queen takes her place", "The colony dies at once", "The workers join a yellowjacket nest"], "answer": 0, "ref": "p. 94, 'Biology'", "why": "A secondary queen will take the founding queen's place to ensure colony survival."},
+    {"id": "c10-s05-t4", "src": "test", "kind": "mc", "q": "How many individuals live in a paper wasp colony?", "choices": ["A few dozen to 100", "1,000 to 5,000", "Only one female"], "answer": 0, "ref": "p. 94, 'Biology'", "why": "Paper wasps are semisocial and live in colonies of a few dozen to 100 individuals."}
+   ]
+  },
+  {
+   "id": "c10-s06", "chapter": "Chapter 10 · Stinging Insect Management", "title": "Paper wasps: damage and management", "pages": [95, 95],
+   "body": [
+    {"h": "Damage"},
+    {"p": ["While certainly considered beneficial insects, paper wasps are aggressive defenders of their nest and will **repeatedly sting** when threatened.",
+           "They are commonly seen foraging in gardens and flower beds for prey and may also hunt along the ground.",
+           "The biggest risk is their sting.",
+           "Paper wasps should be managed when nests are found close to human activity."]},
+    {"h": "Management Strategies"},
+    {"p": ["When paper wasps start building their nests in the **spring**, routine inspections of areas of human activity are recommended to locate these nests while they are small.",
+           "This includes decks, exterior flashings on buildings, eaves, sheds, playground equipment, and metal fence pipes with openings at the ends, which is a favorite nesting location.",
+           "Aerosols, dusts, and liquids can be used to control paper wasps.",
+           "An **aerosol spray** can knock down the wasps; however, it will stain surfaces and leave residues, especially on siding.",
+           "**Dusts** are cheaper than aerosols, and a few puffs of dust are just as effective, especially in tight, inaccessible areas, such as behind shutters.",
+           "Safety must be considered when treating nests located higher up on a structure.",
+           "Aerosols become more difficult to use in these situations, so pole extensions can be used with dusters to reach those areas.",
+           "Compressed air sprayers are also an option since they can be pressurized enough that a nest can be treated without a ladder."]},
+    {"p": ["Paper wasps **do not reuse their nests** but often will renest in favorable locations by constructing new nests over old ones.",
+           "Old nests should be scraped off and disposed of every year.",
+           "This will help to determine if there is new activity when conducting inspections.",
+           "Nests should be treated or destroyed early in the season to prevent larger colonies from developing later.",
+           "Always be cautious when dealing with paper wasps: they will fly **15 to 20 feet** from the nest to attack an intruder.",
+           "The long-term control strategy is to **eliminate access** to certain nesting locations.",
+           "Fence pipe ends should be sealed with caps, flashing securely attached to the structure, and entry points in eaves should be permanently sealed."]}
+   ],
+   "questions": [
+    {"id": "c10-s06-t1", "src": "test", "kind": "mc", "q": "How far from the nest will paper wasps fly to attack an intruder?", "choices": ["15 to 20 feet", "2 to 3 feet", "150 to 200 feet"], "answer": 0, "ref": "p. 95, 'Management Strategies'", "why": "Paper wasps will fly 15 to 20 feet from the nest to attack an intruder."},
+    {"id": "c10-s06-t2", "src": "test", "kind": "mc", "q": "What is the long-term control strategy for paper wasps?", "choices": ["Eliminate access to certain nesting locations", "Spray gardens every spring", "Leave old nests in place as decoys"], "answer": 0, "ref": "p. 95, 'Management Strategies'", "why": "Long-term control means eliminating access: cap fence pipe ends, secure flashing, and permanently seal entry points in eaves."},
+    {"id": "c10-s06-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "A paper wasp nest is in a tight space behind a shutter on light-colored siding. Which product does the manual favor for such a spot?", "choices": ["A dust: a few puffs are just as effective and it is cheaper than an aerosol", "An aerosol: it leaves no stains on siding", "A gel bait: wasps carry it to the nest"], "answer": 0, "ref": "p. 95, 'Management Strategies'", "why": "Dusts are cheaper and just as effective in tight, inaccessible areas. Aerosols stain surfaces and leave residues, especially on siding."},
+    {"id": "c10-s06-t4", "src": "test", "kind": "tf", "q": "Paper wasps move back into their old nests every year.", "answer": false, "ref": "p. 95, 'Management Strategies'", "why": "Paper wasps do not reuse their nests, but they often build new nests over old ones in favorable locations."},
+    {"id": "c10-s06-t5", "src": "test", "kind": "mc", "q": "Why should old paper wasp nests be scraped off every year?", "choices": ["It helps determine whether there is new activity during inspections", "Old nests attract yellowjackets", "Old nests damage the paint"], "answer": 0, "ref": "p. 95, 'Management Strategies'", "why": "Removing old nests helps to determine if there is new activity when conducting inspections."}
+   ]
+  },
+  {
+   "id": "c10-s07", "chapter": "Chapter 10 · Stinging Insect Management", "title": "Yellowjackets: identification, biology, and damage", "pages": [95, 96],
+   "body": [
+    {"h": "Part 4: Yellowjackets (Vespula spp.)"},
+    {"h": "Identification"},
+    {"p": ["Workers are **3/8 to 5/8 inch** long, and queens are up to 7/8 to 1 inch long.",
+           "Black and yellow stripes are the most common colors of various yellowjacket pest species.",
+           "Yellowjacket bodies are hairless or have only a few hairs, and the front of the abdomen is **blunt, not rounded**.",
+           "The yellowjacket's legs are short compared to the European paper wasp.",
+           "Yellowjacket flight behavior is distinct; they tend to **fly sideways**, left to right, as they zone in on something."]},
+    {"fig": "p95-yellowjacket"},
+    {"h": "Biology"},
+    {"p": ["Yellowjackets are **social wasps** that live in annual colonies of one queen and **1,000 to 5,000 workers**.",
+           "In the southeastern United States, colonies can persist from year to year and grow much larger than in the Northeast.",
+           "Fertilized queens overwinter and start colonies in spring by choosing a suitable cavity or location and constructing the first comb of cellulose (chewed wood and paper particles).",
+           "The queen lays and cares for the first eggs.",
+           "When these adult females emerge, they take over colony maintenance, enlargement, defense, foraging, and brood care, while the queen devotes herself to laying more eggs.",
+           "German, common, and eastern yellowjackets regularly nest in structural voids and use mouse burrows and natural cavities.",
+           "**Aerial yellowjackets** (Dolichovespula spp.) will build nests in shrubs, trees, and on the sides of buildings.",
+           "The nest consists of several tiers of comb wrapped in a delicate gray **paper envelope**; it is usually round but may take on the shape of the space chosen for nesting.",
+           "Yellowjackets are predators of other insects and are considered beneficial.",
+           "However, several species, including the German, eastern, and common yellowjackets, are scavengers that will forage around carcasses, trash, and human activities involving food."]},
+    {"fig": "p96-aerialnest"},
+    {"h": "Damage"},
+    {"p": ["Yellowjackets are commonly found in and around structures in both urban and rural areas.",
+           "When yellowjackets colonize or forage around areas of human activity, they become a nuisance and a significant threat to certain people.",
+           "Their stings are painful and can result in serious illness or death for some allergic individuals.",
+           "When yellowjacket nests are built inside wall voids of structures, they often find their way into occupied indoor spaces, which can be extremely disruptive or dangerous.",
+           "Colonies in structures can attract carpet or hide beetles after the colony has died off in late autumn.",
+           "If entry points are not sealed, the space may be used repeatedly year after year."]}
+   ],
+   "figures": [
+    {"id": "p95-yellowjacket", "title": "Figure 10.8: The color pattern for most of the yellowjacket species is a series of black and yellow stripes.", "page": "p. 95", "imgFile": "p95-yellowjacket.jpg"},
+    {"id": "p96-aerialnest", "title": "Figure 10.9: The nests of aerial yellowjackets consist of several tiers of comb wrapped in a delicate gray paper envelope that is usually round.", "page": "p. 96", "imgFile": "p96-aerialnest.jpg"}
+   ],
+   "questions": [
+    {"id": "c10-s07-t1", "src": "test", "kind": "mc", "q": "How does the front of a yellowjacket's abdomen differ from a paper wasp's?", "choices": ["The yellowjacket's is blunt, the paper wasp's is rounded", "The yellowjacket's is rounded, the paper wasp's is blunt", "There is no difference between them"], "answer": 0, "ref": "p. 95, 'Identification'", "why": "The front of the yellowjacket's abdomen is blunt, not rounded. The paper wasp's abdomen has a rounded front."},
+    {"id": "c10-s07-t2", "src": "test", "kind": "mc", "q": "How many workers does an annual yellowjacket colony have?", "choices": ["1,000 to 5,000", "A few dozen to 100", "50,000 to 100,000"], "answer": 0, "ref": "p. 96, 'Biology'", "why": "Yellowjackets live in annual colonies of one queen and 1,000 to 5,000 workers."},
+    {"id": "c10-s07-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "In a shrub you see a round gray paper nest with several tiers of comb inside an envelope. What built it?", "choices": ["Aerial yellowjackets", "Paper wasps", "Carpenter bees", "Honey bees"], "answer": 0, "ref": "p. 96, 'Biology'", "why": "Aerial yellowjackets build several tiers of comb wrapped in a delicate gray paper envelope. A paper wasp comb has no envelope."},
+    {"id": "c10-s07-t4", "src": "test", "kind": "mc", "q": "How do yellowjackets tend to fly as they zone in on something?", "choices": ["Sideways, left to right", "Straight down", "With long legs dangling", "In slow circles"], "answer": 0, "ref": "p. 96, first column", "why": "Yellowjacket flight behavior is distinct: they fly sideways, left to right, as they zone in on something."},
+    {"id": "c10-s07-t5", "src": "test", "kind": "mc", "q": "Which pests can a dead yellowjacket colony inside a structure attract?", "choices": ["Carpet or hide beetles", "Bed bugs", "Fleas"], "answer": 0, "ref": "p. 96, 'Damage'", "why": "Colonies in structures can attract carpet or hide beetles after the colony has died off in late autumn."}
+   ]
+  },
+  {
+   "id": "c10-s08", "chapter": "Chapter 10 · Stinging Insect Management", "title": "Yellowjackets: treating the nest", "pages": [96, 97],
+   "body": [
+    {"h": "Management Strategies"},
+    {"p": ["Yellowjackets are beneficial insects.",
+           "Control is only warranted when their activities interfere with human activities, increasing the risk of stings.",
+           "Beginning in early spring, inspect the perimeter of the building as well as the ground for old nests, openings into wall voids, and small burrows.",
+           "Nests made early in the season by founding queens are easier to eliminate before workers are produced.",
+           "During this period, knocking down exposed nests and killing the queen is easy.",
+           "Nests with several workers can be treated with a dust or liquid application using a handheld compressed air sprayer or an aerosol wasp and hornet spray.",
+           "These sprays produce a stream of insecticide that can shoot up to **20 feet** from the nozzle.",
+           "Treatments should be made **at night** when all the workers and the queen are on/in the nest.",
+           "When using these products on yellowjacket nests, apply the pesticide directly around and into the nest's entrance hole to ensure maximum effect.",
+           "As always, follow label directions and instructions for use; the amount of material and time needed to apply aerosols into the nest will vary depending on the product."]},
+    {"p": ["Nest entrances should **never be sealed** because the yellowjackets can find their way out through the interior of the building.",
+           "Nests inside voids or in the ground will have more than one entrance, and locating these before treatment begins is important.",
+           "Approach the nest entrance with caution after noting how the yellowjackets enter the nest to avoid standing in their flight pattern.",
+           "Again, treat yellowjacket colonies at night, wearing a **beekeeper's suit** and using only **mild background lighting**, as workers will be alarmed by a flashlight and follow the light to pursue the predator.",
+           "Before applying a residual dust or spray, initially treat nest entrances with a wasp and hornet aerosol spray to provide a quick knockdown of workers around the nest opening.",
+           "Remember that insecticides containing the active ingredient pyrethrin and the pyrethroids are irritating to yellowjackets and must be used with caution.",
+           "Applying an aerosol or dust with a pole applicator can lower the risks to the technician."]}
+   ],
+   "questions": [
+    {"id": "c10-s08-t1", "src": "test", "kind": "mc", "q": "Why should the entrance of a yellowjacket nest never be sealed?", "choices": ["The yellowjackets can find their way out through the interior of the building", "Sealing makes the nest too hot", "Sealing attracts more queens"], "answer": 0, "ref": "p. 97, first column", "why": "Sealed-in yellowjackets can find their way out through the interior of the building."},
+    {"id": "c10-s08-t2", "src": "test", "kind": "mc", "q": "When should yellowjacket nests be treated?", "choices": ["At night, when all the workers and the queen are on or in the nest", "At noon, when the workers are away", "In the morning, right after sunrise"], "answer": 0, "ref": "p. 97, first column", "why": "Treatments should be made at night when all the workers and the queen are on or in the nest."},
+    {"id": "c10-s08-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "You are about to treat a yellowjacket nest at night. What lighting should you use?", "choices": ["Only mild background lighting, because workers follow a flashlight to pursue the predator", "A strong flashlight aimed at the entrance", "Car headlights aimed at the nest"], "answer": 0, "ref": "p. 97, first column", "why": "Workers will be alarmed by a flashlight and follow the light to pursue the predator."},
+    {"id": "c10-s08-t4", "src": "test", "kind": "mc", "q": "How far can a wasp and hornet aerosol spray shoot from the nozzle?", "choices": ["Up to 20 feet", "Up to 3 feet", "Up to 100 feet"], "answer": 0, "ref": "p. 97, first column", "why": "These sprays produce a stream of insecticide that can shoot up to 20 feet from the nozzle."},
+    {"id": "c10-s08-t5", "src": "test", "kind": "mc", "q": "When are yellowjacket nests easiest to eliminate?", "choices": ["Early in the season, before workers are produced", "In late summer, when the colony is largest", "In the middle of the day"], "answer": 0, "ref": "p. 96, 'Management Strategies'", "why": "Nests made early in the season by founding queens are easier to eliminate before workers are produced."}
+   ]
+  },
+  {
+   "id": "c10-s09", "chapter": "Chapter 10 · Stinging Insect Management", "title": "Yellowjackets: follow-up, vacuuming, traps, and prevention", "pages": [97, 98],
+   "body": [
+    {"p": ["The nest area should be **roped off** from people until the yellowjacket activity ceases; follow-up visits are necessary to ensure the colony is dead.",
+           "Entry to structural nesting sites should be permanently blocked once all live yellowjackets are gone (either by extermination or arrival of winter) to prevent recurring nests the following year.",
+           "Aerial yellowjacket nests can be treated with an aerosol spray that targets the nest entrance.",
+           "This type of application should be done in the **evening**, and the applicator should wear a beekeeper's suit.",
+           "If an application must be made during the day, a **dust** is more effective for treating worker bees."]},
+    {"p": ["An alternative method that can be used along with an insecticide application is **vacuuming**.",
+           "A shop or canister vacuum can be set so that the hose end collects workers as they come and go.",
+           "This can drastically reduce the number of workers within the hive, decreasing the risk to occupants of the structure and even providing some additional time in cases where pesticides cannot be used without prior notification.",
+           "Using a vacuum also reduces odors and secondary pest issues from larder, warehouse, or carpet beetles feeding on dead larvae and pupae.",
+           "However, when vacuuming a nest, be aware that aerial yellowjackets are quite aggressive, so protective clothing must be worn."]},
+    {"p": ["**Baited traps** can be useful in some places:"]},
+    {"list": ["Where yellowjackets are foraging, but the colony cannot be found.", "Where the yellowjacket colonies are located on a different property.", "Where the yellowjacket traffic needs to be drawn away from an area of high human activity and events."]},
+    {"p": ["Yellowjacket traps can be purchased or made, but the bait is important.",
+           "In the **spring**, traps should be baited with **raw meats or tuna-flavored cat food**; in **late summer and fall**, **sugar-rich baits** such as fruit juices and sodas; grenadine; or a mixture of yeast, brown sugar, and water can be effective baits.",
+           "Place traps **4 to 8 feet** above the ground.",
+           "If possible, keep them away from human activity but within the flight path of foraging yellowjackets (they prefer trees and bushes over open areas).",
+           "The traps will need to be cleaned and rebaited at least once a week.",
+           "A large number of baited traps can be used to drastically reduce yellowjacket activity before an outdoor event.",
+           "Place traps about **200 feet** from the area being protected and **150 feet** from other traps.",
+           "Yellowjackets can forage up to a **1/4 mile** from their nest.",
+           "These distances can be altered based on the site and needs.",
+           "Another preventive measure is to identify and remove the food source of workers foraging in the area of concern.",
+           "Often, dumpsters or trash bins are the target, so the applicator should recommend cleaning these or replacing lids.",
+           "Tree fruits also attract yellowjackets and must be cleaned up to reduce activity.",
+           "If a fruit tree, including a crabapple, is located on school grounds, removing and replacing it with a non-fruit-bearing tree should be recommended."]}
+   ],
+   "questions": [
+    {"id": "c10-s09-t1", "src": "test", "kind": "mc", "q": "What should yellowjacket traps be baited with in the spring?", "choices": ["Raw meats or tuna-flavored cat food", "Fruit juices and sodas", "Yeast, brown sugar, and water", "Grenadine"], "answer": 0, "ref": "p. 97, second column", "why": "Spring baits are raw meats or tuna-flavored cat food. Sugar-rich baits work in late summer and fall."},
+    {"id": "c10-s09-t2", "src": "test", "kind": "mc", "style": "scenario", "q": "You are placing baited traps to protect an outdoor event. How far should they be from the protected area and from each other?", "choices": ["About 200 feet from the area and 150 feet from other traps", "About 20 feet from the area and 15 feet from other traps", "About 1,000 feet from the area and 500 feet from other traps"], "answer": 0, "ref": "p. 98, first column", "why": "Place traps about 200 feet from the area being protected and 150 feet from other traps."},
+    {"id": "c10-s09-t3", "src": "test", "kind": "mc", "q": "How high above the ground should yellowjacket traps be placed?", "choices": ["4 to 8 feet", "1 to 2 feet", "15 to 20 feet"], "answer": 0, "ref": "p. 97, second column", "why": "Place traps 4 to 8 feet above the ground."},
+    {"id": "c10-s09-t4", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT a situation where the manual says baited traps can be useful?", "choices": ["The colony cannot be found", "The colony is on a different property", "Traffic must be drawn away from an area of high human activity", "The nest entrance has just been found in a wall and can be treated"], "answer": 3, "ref": "p. 97, second column", "why": "Traps help where the colony cannot be found, is on another property, or traffic must be drawn away from people."},
+    {"id": "c10-s09-t5", "src": "test", "kind": "mc", "q": "What should be recommended for a crabapple tree on school grounds that attracts yellowjackets?", "choices": ["Remove it and replace it with a non-fruit-bearing tree", "Spray it with an aerosol every week", "Hang traps in its branches all year"], "answer": 0, "ref": "p. 98, second column", "why": "Removing the fruit tree and replacing it with a non-fruit-bearing tree should be recommended on school grounds."},
+    {"id": "c10-s09-t6", "src": "test", "kind": "mc", "q": "How far can yellowjackets forage from their nest?", "choices": ["Up to a 1/4 mile", "Up to 30 feet", "Up to 20 miles"], "answer": 0, "ref": "p. 98, first column", "why": "Yellowjackets can forage up to a 1/4 mile from their nest."}
+   ]
+  }
+ ]
+}

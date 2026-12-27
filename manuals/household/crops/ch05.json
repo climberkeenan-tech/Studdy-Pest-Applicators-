@@ -1,0 +1,92 @@
+[
+ {
+  "name": "p44-adults",
+  "photo": "f3c163c9-image.jpg",
+  "box": [
+   0.071,
+   0.36,
+   0.633,
+   0.551
+  ]
+ },
+ {
+  "name": "p44-stages",
+  "photo": "f3c163c9-image.jpg",
+  "box": [
+   0.046,
+   0.602,
+   0.914,
+   0.733
+  ]
+ },
+ {
+  "name": "p45-batbug",
+  "photo": "9ad22dda-image.jpg",
+  "box": [
+   0.64,
+   0.16,
+   0.916,
+   0.361
+  ]
+ },
+ {
+  "name": "p45-stains",
+  "photo": "9ad22dda-image.jpg",
+  "box": [
+   0.664,
+   0.419,
+   0.958,
+   0.654
+  ]
+ },
+ {
+  "name": "p46-bedroom",
+  "photo": "48fb2507-image.jpg",
+  "box": [
+   0.063,
+   0.503,
+   0.652,
+   0.706
+  ]
+ },
+ {
+  "name": "p47-monitors",
+  "photo": "f76aed4a-image.jpg",
+  "box": [
+   0.356,
+   0.207,
+   0.895,
+   0.327
+  ]
+ },
+ {
+  "name": "p48-steam",
+  "photo": "66d3e13c-image.jpg",
+  "box": [
+   0.053,
+   0.5,
+   0.655,
+   0.697
+  ]
+ },
+ {
+  "name": "p49-flea",
+  "photo": "4d78110d-image.jpg",
+  "box": [
+   0.683,
+   0.455,
+   0.99,
+   0.666
+  ]
+ },
+ {
+  "name": "p50-cycle",
+  "photo": "366fcca3-image.jpg",
+  "box": [
+   0.105,
+   0.118,
+   0.667,
+   0.322
+  ]
+ }
+]

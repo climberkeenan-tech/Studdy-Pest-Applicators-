@@ -1,0 +1,42 @@
+[
+ {
+  "n": 1,
+  "type": "mc",
+  "q": "Which of the following is one of the largest spiders encountered in Pennsylvania?",
+  "choices": [
+   "Long-bodied cellar spider",
+   "Sac spider",
+   "Wolf spider"
+  ],
+  "page": 80
+ },
+ {
+  "n": 2,
+  "type": "list",
+  "q": "What is the definition of a nuisance or occasional pest?",
+  "blanks": 1,
+  "page": 80
+ },
+ {
+  "n": 3,
+  "type": "mc",
+  "q": "What species of cricket (pictured) is medium brown and about 1 1/4 inches long?",
+  "choices": [
+   "Camel cricket",
+   "Field cricket",
+   "House cricket"
+  ],
+  "page": 80
+ },
+ {
+  "n": 4,
+  "type": "mc",
+  "q": "An effective long-term measure for controlling nuisance or occasional pests is to:",
+  "choices": [
+   "Apply residual insecticide sprays",
+   "Reduce moisture around foundations",
+   "Replace exterior lighting with LED lights"
+  ],
+  "page": 80
+ }
+]

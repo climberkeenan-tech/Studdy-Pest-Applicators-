@@ -1,0 +1,78 @@
+[
+ {
+  "n": 1,
+  "type": "list",
+  "q": "What three main issues typically factor into a facility being classified as sensitive?",
+  "blanks": 3,
+  "page": 143
+ },
+ {
+  "n": 2,
+  "type": "mc",
+  "q": "Since sensitive accounts each have unique pests and problem areas specific to the facility, a pest control program:",
+  "choices": [
+   "Must have a preapproved list of pesticides that may be applied",
+   "Needs to be customized to accommodate special conditions at each facility",
+   "Should be based on a successful pest control program in a similar facility"
+  ],
+  "page": 143
+ },
+ {
+  "n": 3,
+  "type": "list",
+  "q": "What are the steps for implementing an integrated pest management (IPM) program in a sensitive account?",
+  "blanks": 7,
+  "page": 143
+ },
+ {
+  "n": 4,
+  "type": "mc",
+  "q": "What classification of food and feed handling establishment is a grocery store?",
+  "choices": [
+   "Food service establishment",
+   "Manufacturing establishment",
+   "Processing establishment"
+  ],
+  "page": 143
+ },
+ {
+  "n": 5,
+  "type": "mc",
+  "q": "Which of the following food laws fall under the authority of the Food and Drug Administration?",
+  "choices": [
+   "Federal Meat Inspection Act",
+   "Food Quality Protection Act",
+   "Food Safety Modernization Act"
+  ],
+  "page": 143
+ },
+ {
+  "n": 6,
+  "type": "mc",
+  "q": "What type of pesticide formulation should be used in schools?",
+  "choices": [
+   "Bait formulations",
+   "Volatile formulations",
+   "Wettable powder formulations"
+  ],
+  "page": 143
+ },
+ {
+  "n": 7,
+  "type": "list",
+  "q": "What are the three most important ways a pest infestation can impact a health care facility?",
+  "blanks": 3,
+  "page": 144
+ },
+ {
+  "n": 8,
+  "type": "mc",
+  "q": "The Animal Welfare Act requires:",
+  "choices": [
+   "An active pest infestation must be documented before control measures can be taken",
+   "An approved list of pesticides be maintained",
+   "An effective pest control program must be established"
+  ],
+  "page": 144
+ }
+]

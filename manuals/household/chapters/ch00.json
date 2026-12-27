@@ -1,0 +1,130 @@
+{
+ "chapter": 0,
+ "pages": "i",
+ "sections": [
+  {
+   "id": "c00-s01",
+   "chapter": "Before Chapter 1 · About this manual",
+   "title": "What this manual and Category 11 cover",
+   "pages": null,
+   "body": [
+    {
+     "h": "About this study manual"
+    },
+    {
+     "p": [
+      "This manual is **A Study Manual for Household and Health-Related Pests**.",
+      "The information in it was adapted and updated from the original Household, Institutional, and Industrial Pest Management manual for the Penn State Pesticide Education Program.",
+      "This study manual is designed to assist potential **commercial and public pesticide applicators** in preparing for the state certification exam in the Household and Health-Related Pests category.",
+      "Information in this manual covers the basic principles of an **integrated pest management** program as well as making pesticide applications specific to structural-related pests."
+     ]
+    },
+    {
+     "h": "What the category covers"
+    },
+    {
+     "p": [
+      "The Household and Health-Related Pests category is designed for pesticide applicators using or supervising someone using a pesticide in, on, or around these places:"
+     ]
+    },
+    {
+     "list": [
+      "A food handling establishment.",
+      "A human or nonagricultural animal dwelling.",
+      "An institution such as a school or hospital.",
+      "An industrial establishment.",
+      "A warehouse.",
+      "A grain elevator.",
+      "Other types of structures, whether public or private."
+     ]
+    },
+    {
+     "p": [
+      "The use of a **rodenticide or avicide** is permitted in this category.",
+      "The use of a pesticide in **outdoor perimeter treatments** to control pests, which may infest the structure, is included.",
+      "Applying a pesticide to protect a stored, processed, or manufactured product is also included, except for fumigants that require certification in the **Commodity and Space Fumigation category (Category 20)**.",
+      "As a professional applicator, you may have training and experience that goes beyond the basic materials presented in this manual."
+     ]
+    },
+    {
+     "box": "How to Use This Study Manual",
+     "p": [
+      "To help you prepare to take the examination, follow the steps listed below:"
+     ],
+     "ol": [
+      "Read the key terms and learning objectives listed at the beginning of each chapter.",
+      "Read each chapter and underline key concepts related to the learning objectives.",
+      "Use the Glossary at the back of the manual to verify your understanding of key terms.",
+      "Take notes on key ideas and list questions you may have.",
+      "Answer the questions at the end of each chapter.",
+      "Check for correct answers in the Putting It Together: Answers section at the back of the manual.",
+      "Note that you will **not be tested** on additional information contained in the Appendix."
+     ]
+    },
+    {
+     "p": [
+      "After studying the Pesticide Applicator Certification Core Manual and this manual, you should be prepared to take the Core exam and the category exam to become a certified public or commercial pesticide applicator for Household and Health-Related Pests (**Category 11**).",
+      "This manual was produced by the Pesticide Education Program of The Pennsylvania State University with financial support from the Pennsylvania Department of Agriculture."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c00-s01-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which category number is Household and Health-Related Pests?",
+     "choices": [
+      "Category 11",
+      "Category 20",
+      "Category 7",
+      "Category 1"
+     ],
+     "answer": 0,
+     "ref": "p. i, 'How to Use This Study Manual'",
+     "why": "The manual prepares you for the Household and Health-Related Pests exam, which is Category 11. Category 20 is Commodity and Space Fumigation."
+    },
+    {
+     "id": "c00-s01-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT included in the Household and Health-Related Pests category?",
+     "choices": [
+      "Using a rodenticide in a warehouse",
+      "An outdoor perimeter treatment for pests that may infest the structure",
+      "Using a fumigant that requires Commodity and Space Fumigation certification",
+      "Using a pesticide in a school"
+     ],
+     "answer": 2,
+     "ref": "p. i, third paragraph",
+     "why": "Fumigants that require Category 20 certification are the one exception. Rodenticides, perimeter treatments, and institutions such as schools are all included."
+    },
+    {
+     "id": "c00-s01-t3",
+     "src": "test",
+     "kind": "tf",
+     "q": "You will be tested on the additional information contained in the Appendix.",
+     "answer": false,
+     "ref": "p. i, 'How to Use This Study Manual', step 7",
+     "why": "Step 7 says you will not be tested on additional information contained in the Appendix."
+    },
+    {
+     "id": "c00-s01-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You hold this category. A hospital asks you to apply an avicide at its building. Does the category permit that?",
+     "choices": [
+      "Yes. The use of a rodenticide or avicide is permitted in this category.",
+      "No. An avicide needs the Commodity and Space Fumigation category.",
+      "No. The category covers insects only."
+     ],
+     "answer": 0,
+     "ref": "p. i, third paragraph",
+     "why": "The manual says the use of a rodenticide or avicide is permitted in this category. A hospital is an institution the category covers."
+    }
+   ]
+  }
+ ]
+}

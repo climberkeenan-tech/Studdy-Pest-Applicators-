@@ -1,0 +1,344 @@
+{
+ "chapter": 9,
+ "pages": [81, 89],
+ "sections": [
+  {
+   "id": "c09-s01", "chapter": "Chapter 9 · Stored Product (Pantry) and Fabric Pest Management", "title": "Chapter goals, and what stored product pests are", "pages": [81, 82],
+   "body": [
+    {"box": "Key Terms", "p": ["You should be able to discuss each term after studying this chapter."],
+     "list": ["Dermestid beetles", "External feeders", "Insect growth regulator (IGR)", "Internal feeders", "Scavenger feeders"]},
+    {"box": "Learning Objectives", "p": ["After studying this chapter, you should be able to:"],
+     "ol": ["Identify the four main groups of stored product (pantry) pests based on their feeding habits.", "Describe the appearance, behavior, biology, and damage of the following common species of stored product (pantry) pests: drugstore and cigarette beetles, Indian meal moths, confused flour and red flour beetles, and sawtooth and merchant grain beetles.", "Discuss how common species of stored product (pantry) pests are managed.", "Describe the appearance, behavior, biology, and damage of the following common species of fabric pests: carpet beetles, and webbing and casemaking clothes moths.", "Discuss how common species of fabric pests are managed."]},
+    {"h": "Part 1: Stored Product (Pantry) Pests"},
+    {"p": ["Many insect pests invade, feed, and reproduce on stored products like grains and cereals.",
+           "Stored products travel a long way from farm to processor, then from warehouse to retailer, and finally to the end user.",
+           "Infestation can happen at any point, although it mostly happens when large amounts of grains or grain-based products are stored for long periods, such as in warehouses and at retailers.",
+           "Pests that arrive in store-bought grain products can infest other household foods, hence the name **pantry pests**.",
+           "At this point, it can be difficult to figure out where the problem started.",
+           "**Beetles** are the most common type of stored product pest, but moths also infest grains.",
+           "Moths may generate more complaints from building occupants because they fly when disturbed and are more visible than beetles.",
+           "Stored products that become infested vary greatly, from pet foods and birdseed to dried meats, cheeses, nuts, dried fruits, and all grain-based foods (whole grains, pasta, flour, and processed foods).",
+           "All developmental stages of stored product pests can be found in the infested grain or product, but the eggs are so small they are seldom noticed.",
+           "The **larval stage** is the most destructive and tends to be very small for most of these pest species.",
+           "As a result, infestations often go undetected, damaging large quantities of commodities before the adults are noticed."]}
+   ],
+   "questions": [
+    {"id": "c09-s01-t1", "src": "test", "kind": "mc", "q": "Which developmental stage of stored product pests is the most destructive?", "choices": ["The larval stage", "The adult stage", "The egg stage", "The pupal stage"], "answer": 0, "ref": "p. 82, 'Part 1: Stored Product (Pantry) Pests'", "why": "The larval stage is the most destructive and tends to be very small, so infestations often go undetected."},
+    {"id": "c09-s01-t2", "src": "test", "kind": "mc", "q": "What is the most common type of stored product pest?", "choices": ["Beetles", "Moths", "Ants", "Mites"], "answer": 0, "ref": "p. 82, 'Part 1: Stored Product (Pantry) Pests'", "why": "Beetles are the most common type of stored product pest, but moths also infest grains."},
+    {"id": "c09-s01-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "Occupants of a building complain more about pantry moths than about beetles. What reason does the manual give?", "choices": ["Moths fly when disturbed and are more visible than beetles", "Moths are the most common stored product pest", "Moths bite people and pets"], "answer": 0, "ref": "p. 82, 'Part 1: Stored Product (Pantry) Pests'", "why": "Moths may generate more complaints because they fly when disturbed and are more visible than beetles."},
+    {"id": "c09-s01-t4", "src": "test", "kind": "mc", "q": "When does infestation of stored products mostly happen?", "choices": ["When large amounts of grain or grain-based products are stored for long periods", "While the grain is growing in the field", "Only after the food has been opened at home"], "answer": 0, "ref": "p. 82, 'Part 1: Stored Product (Pantry) Pests'", "why": "It can happen at any point, but mostly when large amounts are stored for long periods, such as in warehouses and at retailers."}
+   ]
+  },
+  {
+   "id": "c09-s02", "chapter": "Chapter 9 · Stored Product (Pantry) and Fabric Pest Management", "title": "The four feeding groups", "pages": [82, 83],
+   "body": [
+    {"p": ["The stored products or grain that are infested and their condition will provide information to determine the pest species.",
+           "These pests can be separated into the following **four main groups**."]},
+    {"h": "Internal feeders"},
+    {"p": ["This insect group, called **internal feeders**, damages whole grains as the larva and pupa spend their entire life feeding or developing inside a single undamaged grain kernel.",
+           "The female lays her eggs directly into the seed kernel or loosely among the kernels where the larvae, upon hatching, burrow into the kernel.",
+           "Adults emerge through a hole in the kernel's seed coat.",
+           "Most of the adult beetles in this group are also external feeders.",
+           "This group of pests primarily infests bulk quantities of cereal grains stored in grain bins.",
+           "Examples of internal feeders include Angoumois grain moths and granary and rice weevils."]},
+    {"h": "External feeders"},
+    {"p": ["The insect group that damages grain as the larvae develop and feed on the outside of multiple cracked or broken grain kernels are called **external feeders**.",
+           "They can also chew through the seed coat and feed on damaged, milled, processed, or whole grains.",
+           "Examples of external feeders include cigarette beetles, drugstore beetles, and Indian meal moths."]},
+    {"h": "Scavenger feeders"},
+    {"p": ["The larvae of this insect group feed on multiple grains, grain dust, flour, or processed grain as they develop and are called **scavenger feeders**.",
+           "They **cannot chew through the seed coat**, so the grain must be damaged, milled, or processed first.",
+           "Examples of scavengers include confused and red flour beetles, sawtoothed grain beetles, Mediterranean flour moths, and spider beetles."]},
+    {"h": "Mold and fungus feeders"},
+    {"p": ["This group of feeders is similar to scavengers but requires environments with **higher moisture levels**, so they are typically found alongside moldy products.",
+           "This group includes miscellaneous insects and mites that infest spoiled or moldy whole grains, milled or ground cereals, and cereal-based products.",
+           "Most of these pests do not feed on the grain itself but on starches, proteins, and other chemicals produced by mold and fungus as the commodity decays.",
+           "This group of pests is best controlled through prevention and sanitation.",
+           "Examples of mold and fungus feeders include yellow and dark mealworms and fungus beetles."]}
+   ],
+   "questions": [
+    {"id": "c09-s02-t1", "src": "test", "kind": "mc", "q": "Which group's larva and pupa spend their entire life inside a single undamaged grain kernel?", "choices": ["Internal feeders", "External feeders", "Scavenger feeders", "Mold and fungus feeders"], "answer": 0, "ref": "p. 82, 'Internal feeders'", "why": "Internal feeders damage whole grains as the larva and pupa feed or develop inside a single undamaged kernel."},
+    {"id": "c09-s02-t2", "src": "test", "kind": "mc", "q": "Which group cannot chew through the seed coat, so the grain must be damaged, milled, or processed first?", "choices": ["Scavenger feeders", "External feeders", "Internal feeders"], "answer": 0, "ref": "p. 82, 'Scavenger feeders'", "why": "Scavenger feeders cannot chew through the seed coat. External feeders can."},
+    {"id": "c09-s02-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "A bin of undamaged whole grain is infested with rice weevils. Which feeding group are they in?", "choices": ["Internal feeders", "Scavenger feeders", "Mold and fungus feeders"], "answer": 0, "ref": "p. 82, 'Internal feeders'", "why": "Internal feeders include Angoumois grain moths and granary and rice weevils."},
+    {"id": "c09-s02-t4", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT an external feeder?", "choices": ["Cigarette beetle", "Drugstore beetle", "Indian meal moth", "Confused flour beetle"], "answer": 3, "ref": "p. 82, 'External feeders' and 'Scavenger feeders'", "why": "Confused and red flour beetles are scavenger feeders. Cigarette beetles, drugstore beetles, and Indian meal moths are external feeders."},
+    {"id": "c09-s02-t5", "src": "test", "kind": "mc", "q": "What do mold and fungus feeders need that other groups do not?", "choices": ["Environments with higher moisture levels", "Whole undamaged kernels", "Temperatures below freezing"], "answer": 0, "ref": "p. 82, 'Mold and fungus feeders'", "why": "They are similar to scavengers but require higher moisture levels, so they are typically found alongside moldy products."}
+   ]
+  },
+  {
+   "id": "c09-s03", "chapter": "Chapter 9 · Stored Product (Pantry) and Fabric Pest Management", "title": "Managing pantry pests: overview and inspection", "pages": [83, 83],
+   "body": [
+    {"p": ["The best methods for managing stored product pests include regular inspections, monitoring, and sanitation.",
+           "Also, suggest rotating stock in commercial accounts such as the **first in, first out (FIFO)** inventory system, which means the oldest products (first in) leave first (first out)."]},
+    {"h": "Stored Product (Pantry) Pest Management"},
+    {"p": ["Although many species of stored product pests are serious threats around the world, controlling them in homes, retail establishments, and even warehouses is fairly straightforward: inspect, discard infested goods, clean, and make recommendations for prevention.",
+           "**Heat and fumigation** are control methods usually reserved for manufacturers that distribute large quantities of grain commodities.",
+           "However, fumigating would require a pesticide certification in **Category 20: Commodity and Space Fumigation**."]},
+    {"h": "Inspection"},
+    {"p": ["The first step in controlling stored product pests is conducting a **thorough inspection** to locate the infested products.",
+           "Remember that these pests are very small and may not be easily seen in grains, flour, and other products.",
+           "Look for adults moving around, especially in light fixtures and around windows.",
+           "Also, look for tiny holes in packaging, insects or their debris under packaging flaps and folds, and webbing.",
+           "This helps with identification and may pinpoint the source.",
+           "In living spaces, empty all products from cabinets and inspect the gaps around shelves.",
+           "Be sure to inspect pet food and birdseed products and the area where they are stored.",
+           "Other sources of stored product pests include spices, chocolate, catnip, decorative corn, flowers, and potpourri.",
+           "In addition, rodenticides and dead rodents will attract and sustain large numbers of scavenging (dermestid) beetles."]}
+   ],
+   "questions": [
+    {"id": "c09-s03-t1", "src": "test", "kind": "mc", "q": "What does the FIFO inventory system mean?", "choices": ["The oldest products leave first", "The newest products leave first", "Infested products are frozen first"], "answer": 0, "ref": "p. 83, first column", "why": "First in, first out means the oldest products leave first, so food does not remain in storage for too long."},
+    {"id": "c09-s03-t2", "src": "test", "kind": "mc", "q": "What is the first step in controlling stored product pests?", "choices": ["A thorough inspection to locate the infested products", "A residual insecticide on the shelves", "Fumigation of the pantry", "Placing baits in the cabinets"], "answer": 0, "ref": "p. 83, 'Inspection'", "why": "The first step is conducting a thorough inspection to locate the infested products."},
+    {"id": "c09-s03-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "A grain manufacturer asks you to fumigate a commodity. Which certification category would this require?", "choices": ["Category 20: Commodity and Space Fumigation", "Category 11: Household and Health-Related Pests", "The Core certification only"], "answer": 0, "ref": "p. 83, 'Stored Product (Pantry) Pest Management'", "why": "Fumigating would require a pesticide certification in Category 20: Commodity and Space Fumigation."},
+    {"id": "c09-s03-t4", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT listed as something to look for during a pantry pest inspection?", "choices": ["Adults in light fixtures and around windows", "Tiny holes in packaging", "Webbing", "A rotten coconut odor"], "answer": 3, "ref": "p. 83, 'Inspection'", "why": "Look for moving adults, tiny holes in packaging, insects or debris under flaps and folds, and webbing."}
+   ]
+  },
+  {
+   "id": "c09-s04", "chapter": "Chapter 9 · Stored Product (Pantry) and Fabric Pest Management", "title": "Sanitation", "pages": [83, 83],
+   "body": [
+    {"h": "Sanitation"},
+    {"p": ["The basis for controlling an infestation of stored product pests is to **discard all infested products**, even lightly infested products.",
+           "Keep in mind that infested food products will have an unpleasant taste.",
+           "Some nonhuman food items, such as birdseed, can be **frozen for 3 days** or heated in the oven in shallow pans at a low temperature (**130°F** is adequate) for **30 minutes**.",
+           "Once the infested items have been discarded and the other products taken out of the pantry area, it must be thoroughly cleaned of all residues and dust.",
+           "Pantry pests can thrive on very small amounts of food.",
+           "Vacuum hard-to-reach or dusty areas.",
+           "Remove shelves if possible and clean the sides and brackets.",
+           "Until the problem is resolved, tell clients to store pantry goods in **airtight glass, metal, or hard plastic containers**.",
+           "In commercial accounts, packaged food should be stacked and stored on pallets or shelves away from walls to allow for inspections and cleaning.",
+           "The FIFO inventory system should be used to ensure food does not remain in storage for too long."]},
+    {"p": ["Ask clients if rodents have been found inside the structure.",
+           "Rodents, especially mice, will hoard grains and foods that attract stored product pests.",
+           "If rodenticides have been used to kill rodents, dead rodents and leftover rodenticide baits will become potential feeding sources for stored product pests.",
+           "**Caches** are hiding places for preserving a collection of items, such as grain, rodenticides, and dead animal carcasses.",
+           "Because these areas may be inaccessible, cutting through a wall may be required to open it up so cached items can be removed.",
+           "Additionally, cluster flies, Asian lady beetles, brown marmorated stink bugs, and yellowjackets or honey bees can all be trapped in walls and attics, where they die and attract stored product pests."]}
+   ],
+   "questions": [
+    {"id": "c09-s04-t1", "src": "test", "kind": "mc", "style": "scenario", "q": "A client has a bag of flour with only a few beetles in it and wants to keep it. What should you say?", "choices": ["Discard it: all infested products go, even lightly infested ones", "Sift the beetles out and keep it", "Spray the bag with a residual insecticide"], "answer": 0, "ref": "p. 83, 'Sanitation'", "why": "The basis for control is to discard all infested products, even lightly infested products."},
+    {"id": "c09-s04-t2", "src": "test", "kind": "mc", "q": "How can some nonhuman food items, such as birdseed, be saved?", "choices": ["Freeze for 3 days, or heat at 130°F for 30 minutes", "Freeze for 3 hours, or heat at 100°F for 10 minutes", "Leave in the sun for a week"], "answer": 0, "ref": "p. 83, 'Sanitation'", "why": "Birdseed can be frozen for 3 days or heated in shallow pans at a low temperature (130°F is adequate) for 30 minutes."},
+    {"id": "c09-s04-t3", "src": "test", "kind": "mc", "q": "Why should you ask clients with pantry pests whether rodents have been found inside?", "choices": ["Rodents hoard grains, and dead rodents and leftover baits can feed stored product pests", "Rodents eat all the pantry pests", "Pantry pests only live on rodents"], "answer": 0, "ref": "p. 83, 'Sanitation'", "why": "Mice hoard grains and foods that attract stored product pests, and dead rodents and leftover rodenticide baits are potential feeding sources."},
+    {"id": "c09-s04-t4", "src": "test", "kind": "mc", "style": "not", "q": "Until a pantry pest problem is resolved, food should go in airtight containers. Which material is NOT one the manual lists?", "choices": ["Glass", "Metal", "Hard plastic", "Paper or cardboard"], "answer": 3, "ref": "p. 83, 'Sanitation'", "why": "The manual lists airtight glass, metal, or hard plastic containers."}
+   ]
+  },
+  {
+   "id": "c09-s05", "chapter": "Chapter 9 · Stored Product (Pantry) and Fabric Pest Management", "title": "Monitoring and chemical control", "pages": [84, 84],
+   "body": [
+    {"h": "Monitoring"},
+    {"p": ["Early pest detection is key to an effective control program for stored product pests.",
+           "This is done with **pheromone traps** that play a significant role in monitoring for the presence of stored product pests.",
+           "They primarily use **sex pheromones** specifically designed to mimic those odors produced by females to disrupt mating.",
+           "**Aggregation pheromones** are also used and often mixed with a food attractant.",
+           "These pheromones signal that food or harborage is present.",
+           "Pheromones are available for most stored product pests.",
+           "Using pheromone traps can help locate infestations by systematically placing traps throughout the suspected areas to identify hotspots.",
+           "If infestations are not located and eliminated, especially in the case of a large infestation, the pests can easily infest nearby items or spread to other areas."]},
+    {"h": "Chemical Control: Residual Insecticides"},
+    {"p": ["Targeted applications of liquid residual insecticides can be effective in controlling stored product pests.",
+           "Short-term residual insecticides, such as those with the active ingredient **pyrethrum**, can provide a quick knockdown of some stored product pests.",
+           "These insecticides are applied as a spot or crack and crevice application to surfaces that stored products may contact.",
+           "They can be applied to cabinets and shelves where food is stored.",
+           "However, these products typically require frequent reapplications, especially when large infestations exist.",
+           "Residual insecticides can also be used in inaccessible areas, but are typically applied to empty containers or storage areas to prevent an infestation from occurring.",
+           "Residual insecticides must contact the pest for them to be effective.",
+           "The length of time that a residual insecticide remains active depends on the formulation, the type of surface on which it was applied, and the condition of the surface."]},
+    {"h": "Insect Growth Regulators"},
+    {"p": ["**Insect growth regulators (IGR)** prevent an insect from changing from one developmental stage to the next or keep the insect from developing normally.",
+           "IGRs have a relatively low toxicity compared to most insecticides.",
+           "When combined with an insecticide, they provide long-term, highly effective control.",
+           "Like residual insecticides, IGRs must contact the insect to be effective.",
+           "In addition, the IGR must be applied at the proper development stage of the insect, so reading the product label is important."]},
+    {"h": "Dusts"},
+    {"p": ["Dusts can also be used to provide effective control for stored product pests.",
+           "They are applied to cracks and crevices near the infestation.",
+           "Before applying a product, make sure it is labeled for use in and around food and food-handling establishments."]}
+   ],
+   "questions": [
+    {"id": "c09-s05-t1", "src": "test", "kind": "mc", "q": "What does an insect growth regulator (IGR) do?", "choices": ["Prevents an insect from changing from one developmental stage to the next or from developing normally", "Kills adult insects within minutes", "Attracts insects to a sticky trap", "Dries out the insect's body"], "answer": 0, "ref": "p. 84, 'Insect Growth Regulators'", "why": "IGRs prevent an insect from changing from one developmental stage to the next or keep it from developing normally."},
+    {"id": "c09-s05-t2", "src": "test", "kind": "mc", "q": "What do aggregation pheromones signal to insects?", "choices": ["That food or harborage is present", "That a female is ready to mate", "That a predator is nearby"], "answer": 0, "ref": "p. 84, 'Monitoring'", "why": "Aggregation pheromones signal that food or harborage is present. Sex pheromones mimic the odors produced by females."},
+    {"id": "c09-s05-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "You suspect pantry pests somewhere in a large store but cannot tell where. How can pheromone traps help?", "choices": ["Place them systematically throughout the suspected areas to identify hotspots", "Place one trap by the front door and wait", "Put all of them in one spot to catch every insect"], "answer": 0, "ref": "p. 84, 'Monitoring'", "why": "Systematically placing traps throughout the suspected areas helps identify hotspots."},
+    {"id": "c09-s05-t4", "src": "test", "kind": "mc", "style": "not", "q": "The time a residual insecticide remains active depends on several things. Which of these is NOT one the manual lists?", "choices": ["The formulation", "The type of surface", "The condition of the surface", "The number of insects present"], "answer": 3, "ref": "p. 84, 'Residual Insecticides'", "why": "The manual lists the formulation, the type of surface, and the condition of the surface."},
+    {"id": "c09-s05-t5", "src": "test", "kind": "mc", "q": "What must you make sure of before applying a dust for stored product pests?", "choices": ["That it is labeled for use in and around food and food-handling establishments", "That the food stays on the shelves", "That it contains a food attractant"], "answer": 0, "ref": "p. 84, 'Dusts'", "why": "Make sure the product is labeled for use in and around food and food-handling establishments."}
+   ]
+  },
+  {
+   "id": "c09-s06", "chapter": "Chapter 9 · Stored Product (Pantry) and Fabric Pest Management", "title": "Drugstore and cigarette beetles, Indian meal moths", "pages": [84, 85],
+   "body": [
+    {"h": "Drugstore and Cigarette Beetles (Stegobium paniceum and Lasioderma serricorne)"},
+    {"p": ["As adults, both beetles are small, **5/64 to 1/8 inch** long, oval, and reddish brown.",
+           "The drugstore beetle has three-segmented, elongated, **clubbed antennae**.",
+           "The cigarette beetle has **serrated or saw-like antennae**.",
+           "Mature larvae are 5/64 to 1/8 inch long, white, C-shaped grubs with many short hairs."]},
+    {"gallery": ["p84-drugstore", "p85-cigarette"]},
+    {"p": ["Biology: Both species lay tiny white eggs in and near items to be used as food.",
+           "Eggs hatch within a few days and grow through four to six larval stages.",
+           "Pupae spin a silken cocoon that is covered with debris.",
+           "The life cycle takes 3 to 7 months, with overlapping generations.",
+           "Adults are attracted to light and can fly.",
+           "Damage: Both beetles will invade many foods, including spices, dry dog food, drugs, items made of leather or hair, flour, meal, dried fruits and vegetables, yeast, rice, dried beans, and sometimes book bindings."]},
+    {"h": "Indian Meal Moths (Plodia interpunctella)"},
+    {"p": ["These are small moths with a wingspan of **5/8 to 3/4 inch** and **bicolored forewings**: half pale gray, half coppery brown.",
+           "Mature larvae are about 1/2 inch long, off-white, and frequently have a pinkish or greenish hue.",
+           "Adults fly slowly, and when at rest, the wings are held parallel along the body."]},
+    {"fig": "p85-mealmoth"},
+    {"p": ["Biology: The Indian meal moth life cycle can last from a month to 10 months, depending on temperature and food availability.",
+           "Each female moth can lay **100 to 400 eggs** singly or in groups on the stored product, which then becomes food for the larvae.",
+           "Adults do not feed or cause direct damage.",
+           "Larvae create a tunnel from silk and debris on their food source, where they remain, growing as they feed.",
+           "When ready to pupate, the larvae move away from the food source in search of a pupation site.",
+           "In the fall, seeing many Indian meal moth larvae moving as a group across kitchen or pantry ceilings is common.",
+           "Damage: Large amounts of webbing and debris will build up in a package damaged by Indian meal moths.",
+           "Larvae will feed on various foods, including candy, dried fruits, nuts, powdered milk, grain, processed grain products, dog food, and birdseed.",
+           "Indian meal moths are one of the most commonly seen pantry pests in homes and grocery stores."]}
+   ],
+   "figures": [
+    {"id": "p84-drugstore", "title": "Figure 9.1: The adult drugstore beetle is small, reddish brown, and oval with elongated, three-segmented, clubbed antennae.", "page": "p. 84", "imgFile": "p84-drugstore.jpg"},
+    {"id": "p85-cigarette", "title": "Figure 9.2: The adult cigarette beetle is also small, reddish brown, and oval (left) with serrated or saw-like antennae (right).", "page": "p. 85", "imgFile": "p85-cigarette.jpg"},
+    {"id": "p85-mealmoth", "title": "Figure 9.3: The adult Indian meal moth is small with pale gray and coppery brown bicolored forewings.", "page": "p. 85", "imgFile": "p85-mealmoth.jpg"}
+   ],
+   "questions": [
+    {"id": "c09-s06-t1", "src": "test", "kind": "mc", "q": "How can you tell a cigarette beetle from a drugstore beetle?", "choices": ["The cigarette beetle has serrated or saw-like antennae", "The cigarette beetle has clubbed antennae", "The cigarette beetle is bright green", "The cigarette beetle is over an inch long"], "answer": 0, "ref": "p. 85, 'Drugstore and Cigarette Beetles'", "why": "The cigarette beetle's antennae are serrated or saw-like. The drugstore beetle's are three-segmented, elongated, and clubbed."},
+    {"id": "c09-s06-t2", "src": "test", "kind": "mc", "style": "scenario", "q": "A homeowner sees many small larvae moving as a group across the pantry ceiling in the fall. Which pest is this common for?", "choices": ["Indian meal moth", "Drugstore beetle", "Sawtoothed grain beetle", "Clothes moth"], "answer": 0, "ref": "p. 85, 'Indian Meal Moths'", "why": "Indian meal moth larvae leave the food source to find a pupation site, and groups crossing ceilings in the fall are common."},
+    {"id": "c09-s06-t3", "src": "test", "kind": "mc", "q": "What do the forewings of an adult Indian meal moth look like?", "choices": ["Half pale gray, half coppery brown", "Solid tan with a fringe of hairs", "Mottled brown, black, and white"], "answer": 0, "ref": "p. 85, 'Indian Meal Moths'", "why": "The Indian meal moth has bicolored forewings: half pale gray, half coppery brown."},
+    {"id": "c09-s06-t4", "src": "test", "kind": "tf", "q": "Adult Indian meal moths feed on stored grain and cause most of the damage.", "answer": false, "ref": "p. 85, 'Indian Meal Moths'", "why": "Adults do not feed or cause direct damage. The larvae do the feeding."},
+    {"id": "c09-s06-t5", "src": "test", "kind": "mc", "q": "How many eggs can each female Indian meal moth lay?", "choices": ["100 to 400", "10 to 20", "2,000 to 5,000"], "answer": 0, "ref": "p. 85, 'Indian Meal Moths'", "why": "Each female can lay 100 to 400 eggs, singly or in groups, on the stored product."}
+   ]
+  },
+  {
+   "id": "c09-s07", "chapter": "Chapter 9 · Stored Product (Pantry) and Fabric Pest Management", "title": "Flour beetles and grain beetles", "pages": [86, 87],
+   "body": [
+    {"h": "Confused Flour and Red Flour Beetles (Tribolium confusum and Tribolium castaneum)"},
+    {"p": ["Both species are about **1/8 inch** long, cylindrical, and reddish brown.",
+           "They have clubbed antennae.",
+           "Differences between the two are very minor, but the **confused flour beetle** is primarily found in **northern** U.S. states, while the **red flour beetle** is usually found in **southern** states.",
+           "The larvae are wiry and 1/8 to 1/4 inch long.",
+           "They are light in color but darker around the edges."]},
+    {"fig": "p86-flour"},
+    {"p": ["Biology: These are the most important beetle pests of flour and other stored products in homes and retail stores.",
+           "Females deposit hundreds of eggs in crevices or openings in sacks of food or flour.",
+           "Larvae go through many (up to 17) instars, and increased temperatures in heated buildings speeds up (but shortens) their life cycle.",
+           "Damage: Both confused flour and red flour beetles primarily infest **milled grains**, as their name suggests.",
+           "They will also infest ground and dried products, such as nuts, legumes, spices, herbs, and rodenticide baits.",
+           "Both species contaminate large amounts of flour and milled grains with their dead bodies, cast skins, and fecal pellets, producing pungent odors and a bad taste in the products they infest."]},
+    {"h": "Sawtoothed and Merchant Grain Beetles (Oryzaephilus spp.)"},
+    {"p": ["Adult beetles are about **1/8 inch** long with skinny, flat bodies.",
+           "They have **saw-like projections on the prothorax** (first part of the thorax), an easily identifiable characteristic.",
+           "Mature larvae are 1/8 inch long and yellowish-white.",
+           "The larvae are long and straight (not C-shaped like other beetle larvae), with functional legs."]},
+    {"fig": "p86-grain"},
+    {"p": ["Biology: Adult females lay hundreds of eggs in the food source where the larvae will feed, with eggs hatching in 1 to 3 weeks, depending on temperature.",
+           "Their overall development is the fastest at temperatures between 86° and 95°F and their life cycle can be as short as one month.",
+           "Adults may live up to three years.",
+           "Damage: Sawtoothed and merchant grain beetles feed on cracked grains and the dust from whole grains, cereals, pasta, dried fruit, sugar, chocolate, drugs, tobacco, and many other items.",
+           "Neither adults nor larvae can penetrate the protective seed coatings of whole seeds or kernels.",
+           "Despite that, these beetles are widely destructive worldwide and can easily get into packaging that is not airtight."]}
+   ],
+   "figures": [
+    {"id": "p86-flour", "title": "Figure 9.4: The adult confused flour beetle (left) and the red flour beetle (right) are about 1/8 inch long and cylindrical. The inset shows the clubbed antennae of the confused flour beetle.", "page": "p. 86", "imgFile": "p86-flour.jpg"},
+    {"id": "p86-grain", "title": "Figure 9.5: The adult sawtoothed grain beetle (left) and merchant grain beetle (right) are about 1/8 inch long with skinny, flat bodies and saw-like projections on the first part of the thorax.", "page": "p. 86", "imgFile": "p86-grain.jpg"}
+   ],
+   "questions": [
+    {"id": "c09-s07-t1", "src": "test", "kind": "mc", "style": "scenario", "q": "You find small reddish-brown, cylindrical beetles in flour at a Pennsylvania bakery. Based on location, which flour beetle is more likely?", "choices": ["The confused flour beetle, primarily found in northern states", "The red flour beetle, primarily found in northern states", "Neither: flour beetles live only in the south"], "answer": 0, "ref": "p. 86, 'Confused Flour and Red Flour Beetles'", "why": "The confused flour beetle is primarily found in northern U.S. states. The red flour beetle is usually found in southern states."},
+    {"id": "c09-s07-t2", "src": "test", "kind": "mc", "q": "What easily identifies sawtoothed and merchant grain beetles?", "choices": ["Saw-like projections on the prothorax", "Serrated antennae", "A yellow patch on the face", "A tuft of hair on the last abdominal segment"], "answer": 0, "ref": "p. 86, 'Sawtoothed and Merchant Grain Beetles'", "why": "They have saw-like projections on the prothorax, which is the first part of the thorax."},
+    {"id": "c09-s07-t3", "src": "test", "kind": "tf", "q": "Sawtoothed grain beetle larvae can bore through the seed coating of whole kernels.", "answer": false, "ref": "p. 87, 'Damage'", "why": "Neither adults nor larvae can penetrate the protective seed coatings of whole seeds or kernels."},
+    {"id": "c09-s07-t4", "src": "test", "kind": "mc", "q": "What do confused flour and red flour beetles primarily infest?", "choices": ["Milled grains", "Whole undamaged grain in fields", "Wool and silk", "Moldy, spoiled grain"], "answer": 0, "ref": "p. 86, 'Damage'", "why": "Both species primarily infest milled grains, as their name suggests."},
+    {"id": "c09-s07-t5", "src": "test", "kind": "mc", "q": "How do sawtoothed and merchant grain beetle larvae differ from other beetle larvae?", "choices": ["They are long and straight, not C-shaped", "They are C-shaped with many short hairs", "They have no legs"], "answer": 0, "ref": "pp. 86 to 87, 'Sawtoothed and Merchant Grain Beetles'", "why": "The larvae are long and straight, not C-shaped like other beetle larvae, with functional legs."}
+   ]
+  },
+  {
+   "id": "c09-s08", "chapter": "Chapter 9 · Stored Product (Pantry) and Fabric Pest Management", "title": "Fabric pests and how they are managed", "pages": [87, 87],
+   "body": [
+    {"h": "Part 2: Fabric Pests"},
+    {"p": ["Two main groups of insects feed on fabrics and other organic-based materials: **dermestid beetles** (scavenging beetles, including carpet beetles) and **clothes moths**.",
+           "These pest insects feed on dried animal and plant material such as wool, silk, leather, fur, pet hair, and feathers but will **not attack synthetic materials**.",
+           "The damage caused by both groups of these pests is from **larval feeding**.",
+           "Adult dermestid beetles feed outdoors on pollen, while adult clothes moths do not feed at all.",
+           "Both larvae produce an enzyme to digest these materials."]},
+    {"h": "Fabric Pest Management"},
+    {"p": ["Successful management of pests that infest cloth and fiber products relies on thorough inspections; the following factors must be considered: accurately identifying the pest species and locating their food source.",
+           "In addition to fabrics stored in closets and cabinets and used throughout the structure, fabric pests may also be found in wall voids, attics, basements, or air ducts.",
+           "If the source cannot be identified or a heavy infestation has occurred, a pesticide product labeled for the specific pest can be used.",
+           "The active ingredient **diatomaceous earth** and dust products containing **silica aerogel** are useful as **desiccants** (drying agents) to kill fabric pests.",
+           "**Pheromone traps** can be used to target specific species.",
+           "Sex pheromones and food-based chemicals are used to lure adults to the sticky adhesive trap, where they become stuck.",
+           "These traps are also useful for monitoring during and after control has been achieved.",
+           "**Heating and freezing** can be used to help save important and delicate items."]}
+   ],
+   "questions": [
+    {"id": "c09-s08-t1", "src": "test", "kind": "mc", "q": "Which two main groups of insects feed on fabrics?", "choices": ["Dermestid beetles and clothes moths", "Flour beetles and Indian meal moths", "Weevils and mites", "Silverfish and cockroaches"], "answer": 0, "ref": "p. 87, 'Part 2: Fabric Pests'", "why": "The two main groups are dermestid beetles (including carpet beetles) and clothes moths."},
+    {"id": "c09-s08-t2", "src": "test", "kind": "mc", "style": "scenario", "q": "A client has fabric pests. Which of these rugs is safe from them, according to the manual?", "choices": ["A rug made of synthetic fiber", "A wool rug", "A rug made of fur", "A silk rug"], "answer": 0, "ref": "p. 87, 'Part 2: Fabric Pests'", "why": "Fabric pests feed on dried animal and plant material such as wool, silk, and fur but will not attack synthetic materials."},
+    {"id": "c09-s08-t3", "src": "test", "kind": "mc", "q": "Which life stage of fabric pests causes the damage?", "choices": ["The larvae", "The adults", "The pupae"], "answer": 0, "ref": "p. 87, 'Part 2: Fabric Pests'", "why": "The damage from both groups comes from larval feeding. Adult clothes moths do not feed at all."},
+    {"id": "c09-s08-t4", "src": "test", "kind": "mc", "q": "How do diatomaceous earth and silica aerogel kill fabric pests?", "choices": ["They act as desiccants (drying agents)", "They attract adults to a sticky trap", "They stop eggs from being laid", "They work as stomach poisons"], "answer": 0, "ref": "p. 87, 'Fabric Pest Management'", "why": "Both are useful as desiccants, which are drying agents."},
+    {"id": "c09-s08-t5", "src": "test", "kind": "mc", "q": "What can be used to help save important and delicate items?", "choices": ["Heating and freezing", "Fumigation only", "Washing in bleach"], "answer": 0, "ref": "p. 87, 'Fabric Pest Management'", "why": "Heating and freezing can be used to help save important and delicate items."}
+   ]
+  },
+  {
+   "id": "c09-s09", "chapter": "Chapter 9 · Stored Product (Pantry) and Fabric Pest Management", "title": "Carpet beetles", "pages": [87, 88],
+   "body": [
+    {"h": "Carpet Beetles: Identification"},
+    {"p": ["A common species is the **varied carpet beetle** (Anthrenus verbasci).",
+           "These tiny beetles, 5/64 to 9/64 of an inch, are **mottled brown, black, and white**.",
+           "The larvae, 5/32 inch, are densely covered with large hairs and have alternating light and dark brown stripes that go across their bodies.",
+           "They have a body shape with a **broader rear and a narrower front** that sets them apart from other carpet beetle larvae."]},
+    {"gallery": ["p87-varied", "p87-variedlarva"]},
+    {"p": ["Another commonly seen species is the **black carpet beetle** (Attagenus unicolor).",
+           "This dark brown beetle is 1/8 to 3/16 inch in length.",
+           "The larvae are unusually long, 1/2 inch, orange or dark brown, and have a **long tuft of hair on the last abdominal segment**.",
+           "The shed larval skins are often mistaken for the larvae themselves.",
+           "Many types of beetles resemble both the varied carpet beetle and black carpet beetle and have the same habits."]},
+    {"gallery": ["p87-black", "p88-blacklarva"]},
+    {"h": "Biology"},
+    {"p": ["Female carpet beetles lay eggs in dark crevices close to larval food sources.",
+           "Depending on conditions, development can last over a year from egg to adult.",
+           "Adults are commonly found outdoors feeding on flower pollen during warm weather."]},
+    {"h": "Damage"},
+    {"p": ["Larvae of carpet beetles damage food and fiber, such as wool.",
+           "They are generalist feeders, choosing animal-based fibers, dried skins, furs, dead and dry carcasses, and even dead insects.",
+           "They will also feed on dried plant materials.",
+           "The spines and hairs from the larval exoskeleton can cause a **rash (contact dermatitis)** in sensitive individuals."]}
+   ],
+   "figures": [
+    {"id": "p87-varied", "title": "Figure 9.6: The adult varied carpet beetle is tiny and mottled brown, black, and white.", "page": "p. 87", "imgFile": "p87-varied.jpg"},
+    {"id": "p87-variedlarva", "title": "Figure 9.7: Varied carpet beetle larvae are covered with large hairs and have light and dark brown stripes. They have a broader rear and a narrower front that sets them apart.", "page": "p. 87", "imgFile": "p87-variedlarva.jpg"},
+    {"id": "p87-black", "title": "Figure 9.8: The adult black carpet beetle is slightly larger than the varied carpet beetle and dark brown.", "page": "p. 87", "imgFile": "p87-black.jpg"},
+    {"id": "p88-blacklarva", "title": "Figure 9.9: The larvae of the black carpet beetle are unusually long, orange or dark brown, and have a tuft of hair on their last abdominal segment.", "page": "p. 88", "imgFile": "p88-blacklarva.jpg"}
+   ],
+   "questions": [
+    {"id": "c09-s09-t1", "src": "test", "kind": "mc", "style": "scenario", "q": "On a wool blanket you find a long, dark brown larva about 1/2 inch long with a tuft of hair on its last abdominal segment. What is it?", "choices": ["A black carpet beetle larva", "A varied carpet beetle larva", "A clothes moth larva", "A drugstore beetle larva"], "answer": 0, "ref": "p. 88, 'Carpet Beetles'", "why": "Black carpet beetle larvae are unusually long and have a long tuft of hair on the last abdominal segment."},
+    {"id": "c09-s09-t2", "src": "test", "kind": "mc", "q": "What sets varied carpet beetle larvae apart from other carpet beetle larvae?", "choices": ["A broader rear and a narrower front", "A narrower rear and a broader front", "A smooth body without hairs", "A dark head and a white body"], "answer": 0, "ref": "p. 87, 'Carpet Beetles'", "why": "Their body shape, with a broader rear and a narrower front, sets them apart."},
+    {"id": "c09-s09-t3", "src": "test", "kind": "mc", "q": "Where are adult carpet beetles commonly found during warm weather?", "choices": ["Outdoors, feeding on flower pollen", "Indoors, feeding on wool", "In grain bins", "In floor drains"], "answer": 0, "ref": "p. 88, 'Biology'", "why": "Adults are commonly found outdoors feeding on flower pollen during warm weather."},
+    {"id": "c09-s09-t4", "src": "test", "kind": "mc", "q": "What can the spines and hairs of carpet beetle larvae cause in sensitive people?", "choices": ["A rash (contact dermatitis)", "Food poisoning", "Anemia"], "answer": 0, "ref": "p. 88, 'Damage'", "why": "The spines and hairs from the larval exoskeleton can cause a rash, called contact dermatitis, in sensitive individuals."}
+   ]
+  },
+  {
+   "id": "c09-s10", "chapter": "Chapter 9 · Stored Product (Pantry) and Fabric Pest Management", "title": "Clothes moths", "pages": [88, 89],
+   "body": [
+    {"h": "Webbing and Casemaking Clothes Moths: Identification"},
+    {"p": ["**Webbing clothes moths** (Tinea bisselliella) are the most common clothes moths in the United States.",
+           "The **casemaking clothes moths** (Tinea pellionella) are less common but more prevalent in the southern U.S.",
+           "The adults of these moths are small (up to **1/2 inch** long), tan to buff-colored, with small tufts of reddish hairs on top of their heads, and narrow wings fringed with small hairs.",
+           "Larvae are 1/2 inch long, thin, and white with a dark head.",
+           "The larvae create and inhabit **silken tubes** in the fabric on which they feed."]},
+    {"gallery": ["p88-clothesmoth", "p88-tubes"]},
+    {"h": "Biology"},
+    {"p": ["Female moths lay eggs on the larval food source.",
+           "Development, which depends on environmental conditions, can last as long as **29 months**, with up to **45 larval molts**.",
+           "Larvae do well in high humidity.",
+           "They prefer to hide beneath folds of fabric, such as collars, and feed on **keratin-based fibers** (hair, fur, and feathers).",
+           "In the wild, they can be found in the nests of birds."]},
+    {"h": "Damage"},
+    {"p": ["Heavy infestations can cause significant damage to household and museum fabrics and specimens.",
+           "Larvae feed on fur, animal hair, feathers, and any items containing or made of these materials.",
+           "Carpets, upholstery, pillows, and clothing may be damaged by feeding."]}
+   ],
+   "figures": [
+    {"id": "p88-clothesmoth", "title": "Figure 9.10: The adults of the webbing and casemaking clothes moth are small, tan to buff-colored, and narrow-winged.", "page": "p. 88", "imgFile": "p88-clothesmoth.jpg"},
+    {"id": "p88-tubes", "title": "Figure 9.11: Clothes moth larvae create and inhabit silken tubes in the fabric on which they feed.", "page": "p. 88", "imgFile": "p88-tubes.jpg"}
+   ],
+   "questions": [
+    {"id": "c09-s10-t1", "src": "test", "kind": "mc", "q": "Which clothes moth is the most common in the United States?", "choices": ["The webbing clothes moth", "The casemaking clothes moth", "The Indian meal moth"], "answer": 0, "ref": "p. 88, 'Webbing and Casemaking Clothes Moths'", "why": "Webbing clothes moths are the most common. Casemaking clothes moths are less common but more prevalent in the southern U.S."},
+    {"id": "c09-s10-t2", "src": "test", "kind": "mc", "style": "scenario", "q": "Under the collar of a fur coat you find thin white larvae with dark heads living in silken tubes. What are they?", "choices": ["Clothes moth larvae", "Black carpet beetle larvae", "Flour beetle larvae", "Flea larvae"], "answer": 0, "ref": "pp. 88 to 89, 'Webbing and Casemaking Clothes Moths'", "why": "Clothes moth larvae are thin and white with a dark head, live in silken tubes, and hide beneath folds such as collars."},
+    {"id": "c09-s10-t3", "src": "test", "kind": "mc", "q": "What do clothes moth larvae feed on?", "choices": ["Keratin-based fibers such as hair, fur, and feathers", "Synthetic carpet", "Flower pollen", "Milled grain"], "answer": 0, "ref": "p. 89, 'Biology'", "why": "The larvae feed on keratin-based fibers: hair, fur, and feathers."},
+    {"id": "c09-s10-t4", "src": "test", "kind": "mc", "q": "How long can the development of clothes moths last?", "choices": ["As long as 29 months", "No more than 29 days", "Exactly one year"], "answer": 0, "ref": "p. 89, 'Biology'", "why": "Development depends on environmental conditions and can last as long as 29 months, with up to 45 larval molts."}
+   ]
+  }
+ ]
+}

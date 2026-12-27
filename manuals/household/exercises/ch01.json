@@ -1,0 +1,65 @@
+[
+ {
+  "n": 1,
+  "type": "list",
+  "q": "List three types of information used in an integrated pest management program (IPM) to determine the type of action needed to control pests.",
+  "blanks": 3,
+  "page": 16
+ },
+ {
+  "n": 2,
+  "type": "list",
+  "q": "What are the four steps of an IPM program for structural pests?",
+  "blanks": 4,
+  "page": 16
+ },
+ {
+  "n": 3,
+  "type": "list",
+  "q": "The three basic components of a typical inspection are:",
+  "blanks": 3,
+  "page": 16
+ },
+ {
+  "n": 4,
+  "type": "mc",
+  "q": "What type of monitoring trap uses a chemical attractant to draw other members of the same species to the trap?",
+  "choices": [
+   "Jar",
+   "Pheromone",
+   "Sticky"
+  ],
+  "page": 16
+ },
+ {
+  "n": 5,
+  "type": "mc",
+  "q": "What type of control strategy provides long-term pest management by reducing a pest's habitat along with eliminating and correcting conditions that attract and support pests?",
+  "choices": [
+   "Chemical",
+   "Cultural",
+   "Physical"
+  ],
+  "page": 16
+ },
+ {
+  "n": 6,
+  "type": "match",
+  "q": "For each control method, identify if it is a cultural, physical, or chemical IPM strategy.",
+  "options": [
+   "Cultural",
+   "Physical",
+   "Chemical"
+  ],
+  "items": [
+   "Food storage",
+   "Gel bait",
+   "Insect growth regulator",
+   "Light traps",
+   "Pest proofing",
+   "Sanitation",
+   "Vacuuming"
+  ],
+  "page": 16
+ }
+]

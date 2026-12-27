@@ -120,7 +120,7 @@ def render_hash(lines):
 
 PHONEMES = {
     # said as words
-    'FIFRA': 'fˈɪfɹə', 'NIOSH': 'nˈIɑʃ', 'CHEMTREC': 'kˈɛmtɹɛk', 'MSHA': 'ˈɛmʃə',
+    'HEPA': 'hˈɛpə', 'FIFRA': 'fˈɪfɹə', 'NIOSH': 'nˈIɑʃ', 'CHEMTREC': 'kˈɛmtɹɛk', 'MSHA': 'ˈɛmʃə',
     'PELIGRO': 'pɛlˈiɡɹO', 'AVISO': 'ɑvˈisO', 'Cyfluthrin': 'sIflˈuθɹɪn',
     # spelled out, where the engine would say a word ("dot", "he", "lo", "ox", "me", "sigh") or wavers
     'DOT': 'dˌiˌOtˈi', 'HE': 'ˌAʧˈi', 'LO': 'ˌɛlˈO', 'OX': 'ˌOˈɛks', 'ME': 'ˌɛmˈi', 'NPIC': 'ˌɛnpˌiˌIsˈi',
@@ -140,6 +140,18 @@ TERMS = {
     'replanting': 'ɹiplˈæntɪŋ', 'safener': 'sˈAfənəɹ', 'acquavella': 'ˌækwəvˈɛlə',
     'peligro': 'pɛlˈiɡɹO', 'aviso': 'ɑvˈisO', 'phosphorothiate': 'fˌɑsfəɹəθˈIAt',
     'breathed': 'bɹˈiðd', 'postapplication': 'pˌOstæpləkˈAʃən',
+    # household manual: body parts, pests and their Latin names
+    'pronotum': 'pɹOnˈOTəm', 'ootheca': 'ˌOəθˈikə', 'oothecae': 'ˌOəθˈisi', 'thigmophilic': 'θˌɪɡməfˈɪlɪk',
+    'petiole': 'pˈɛTiˌOl', 'alate': 'ˈAlˌAt', 'alates': 'ˈAlˌAts', 'acidopore': 'əsˈɪdəpˌɔɹ',
+    'setae': 'sˈiTi', 'chelicerae': 'kəlˈɪsəɹi', 'cephalothorax': 'sˌɛfəlOθˈɔɹˌæks', 'myiasis': 'mˈIəsəs',
+    'periplaneta': 'pˌɛɹəplənˈɛTə', 'blattella': 'blətˈɛlə', 'parcoblatta': 'pˌɑɹkOblˈæTə',
+    'cimex': 'sˈImˌɛks', 'lectularius': 'lˌɛkʧəlˈɛɹiəs', 'camponotus': 'kˌæmpənˈOTəs', 'tapinoma': 'tˌæpənˈOmə',
+    'tetramorium': 'tˌɛtɹəmˈɔɹiəm', 'ctenocephalides': 'tˌɛnOsəfˈælədiz', 'hydramethylnon': 'hˌIdɹəmˈɛθəlnˌɑn',
+    'fipronil': 'fˈɪpɹənˌɪl', 'indoxacarb': 'ɪndˈɑksəkˌɑɹb', 'dinotefuran': 'dˌInətˈɛfjəɹˌæn',
+    'imidacloprid': 'ˌɪmədəklˈOpɹəd', 'deltamethrin': 'dˌɛltəmˈɛθɹən', 'permethrin': 'pəɹmˈɛθɹən',
+    'methoprene': 'mˈɛθəpɹˌin', 'beauveria': 'bOvˈɛɹiə', 'bassiana': 'bˌæsiˈænə', 'halyomorpha': 'hˌæliəmˈɔɹfə',
+    'calliphoridae': 'kˌæləfˈɔɹədi', 'formicidae': 'fɔɹmˈɪsədi', 'latrodectus': 'lˌætɹədˈɛktəs',
+    'loxosceles': 'lɑksˈɑsəlˌiz', 'cheiracanthium': 'kˌIɹəkˈænθiəm', 'pholcidae': 'fˈɑlsədi',
     # words with two pronunciations that mean one thing in this manual: a tear is a rip, wind is moving air,
     # discard and decreases are verbs, records are papers
     'tear': 'tˈɛɹ', 'wind': 'wˈɪnd', 'discard': 'dəskˈɑɹd', 'arsenic': 'ˈɑɹsᵊnɪk', 'records': 'ɹˈɛkəɹdz',
@@ -182,6 +194,18 @@ CONTEXT = [
 SPANISH = {'si': 'sˈi', 'usted': 'ustˈɛd', 'no': 'nˈO', 'entiende': 'ɛntjˈɛndA', 'la': 'lɑ', 'etiqueta': 'ˌɛtikˈɛtɑ',
            'busque': 'bˈuskA', 'a': 'ɑ', 'alguien': 'ˈɑlɡjɛn', 'para': 'pˈɑɹɑ', 'que': 'kA', 'se': 'sA',
            'explique': 'ɛksplˈikA', 'en': 'ɛn', 'detalle': 'dɛtˈɑjA'}
+
+
+ONES = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve',
+        'thirteen', 'fourteen', 'fifteen']
+PARTS = {'6': 'sixth', '8': 'eighth', '16': 'sixteenth', '23': 'twenty-third', '32': 'thirty-second', '64': 'sixty-fourth'}
+
+
+def _fraction(m):
+    n = int(m.group(1))
+    if not 0 < n < len(ONES):
+        return m.group(0)
+    return ONES[n] + ' ' + PARTS[m.group(2)] + ('' if n == 1 else 's')
 
 
 def plural(ph):
@@ -247,8 +271,12 @@ def say(text):
     t = re.sub(r'\b\d{3,5}(?= identifies\b)', lambda m: ' '.join(m.group(0)), t)    # the parts of a registration number
     t = re.sub(r'(?<![\w.])\.(\d+)', lambda m: 'point ' + ' '.join(m.group(1)), t)          # .04 -> point 0 4
     t = re.sub(r'(?<![\w.,-])(\d+)\.(0+)(?![\d%])', lambda m: m.group(1) + ' point ' + ' '.join(m.group(2)), t)   # 2.0 keeps its zero
+    t = re.sub(r'(?<![\w/.,-])(\d+) (?=\d{1,2}/\d{1,2}(?![\w/-]))', r'\1 and ', t)      # 1 1/2 -> 1 and one half
     for k, v in FRACTIONS.items():
         t = re.sub(r'(?<![\w/.-])' + re.escape(k) + r'(?![\w/-])', v, t)
+    t = re.sub(r'(?<![\w/.-])(\d{1,2})/(16|23|32|64|8|6)(?![\w/-])', _fraction, t)          # 11/16 -> eleven sixteenths
+    t = re.sub(r'\bspp\.(?=\s+[a-z])', 'species', t).replace('spp.', 'species')             # Camponotus spp.
+    t = re.sub(r'\bCO2\b', 'C O 2', t)
     t = re.sub(r'(?<![\w.-])(\d+(?:\.\d+)?)\s?[–-]\s?(\d+(?:\.\d+)?)(?=\s?(?:%|percent|°|[a-z]))',
                lambda m: f'{m.group(1)} to {m.group(2)}' if float(m.group(1)) < float(m.group(2)) else m.group(0), t)
     t = re.sub(r'(?<![\w-])[A-Z0-9]+(?:-[A-Z0-9]+)+(?![\w-])', lambda m: WORDS.get(m.group(0)) or _code(m), t)
@@ -579,6 +607,8 @@ def setup():
     pip = [str(venv / 'bin' / 'pip'), 'install', '-q']
     subprocess.check_call(pip + ['kokoro-onnx==0.6.1', 'soundfile', 'misaki[en]==0.9.4'])
     subprocess.check_call(pip + [SPACY_MODEL])
+    # The newest torch (2.16 in December 2026) has no torch.jit.script, which the word-list model's code still calls.
+    subprocess.check_call(pip + ['torch==2.5.1', '--index-url', 'https://download.pytorch.org/whl/cpu'])
     # kokoro-onnx and misaki each bring their own copy of the "phonemizer" package; keep misaki's
     subprocess.call([str(venv / 'bin' / 'pip'), 'uninstall', '-y', '-q', 'phonemizer', 'phonemizer-fork'])
     subprocess.check_call(pip + ['phonemizer-fork==3.3.2'])

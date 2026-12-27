@@ -1,0 +1,92 @@
+[
+ {
+  "name": "p92-colony",
+  "photo": "a83615c6-image.jpg",
+  "box": [
+   0.09,
+   0.269,
+   0.661,
+   0.466
+  ]
+ },
+ {
+  "name": "p93-carpenterbee",
+  "photo": "c97f146c-image.jpg",
+  "box": [
+   0.106,
+   0.208,
+   0.361,
+   0.338
+  ]
+ },
+ {
+  "name": "p93-bumblebee",
+  "photo": "c97f146c-image.jpg",
+  "box": [
+   0.386,
+   0.207,
+   0.636,
+   0.337
+  ]
+ },
+ {
+  "name": "p93-hole",
+  "photo": "c97f146c-image.jpg",
+  "box": [
+   0.653,
+   0.21,
+   0.899,
+   0.4
+  ]
+ },
+ {
+  "name": "p93-gallery",
+  "photo": "c97f146c-image.jpg",
+  "box": [
+   0.67,
+   0.451,
+   0.942,
+   0.712
+  ]
+ },
+ {
+  "name": "p94-paperwasp",
+  "photo": "68677063-image.jpg",
+  "box": [
+   0.11,
+   0.249,
+   0.658,
+   0.443
+  ]
+ },
+ {
+  "name": "p94-comb",
+  "photo": "68677063-image.jpg",
+  "box": [
+   0.046,
+   0.487,
+   0.645,
+   0.698
+  ]
+ },
+ {
+  "name": "p95-yellowjacket",
+  "photo": "74428c48-image.jpg",
+  "box": [
+   0.35,
+   0.592,
+   0.922,
+   0.774
+  ]
+ },
+ {
+  "name": "p96-aerialnest",
+  "photo": "e775a341-image.jpg",
+  "box": [
+   0.034,
+   0.459,
+   0.619,
+   0.725
+  ]
+ }
+]

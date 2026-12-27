@@ -1,15 +1,15 @@
 {
  "manual": {
-  "title": "Household and Health Related (category manual; exact title to be read from the cover photo)",
+  "title": "A Study Manual for Household and Health-Related Pests",
   "state": "Pennsylvania",
-  "category": "Household and Health Related",
+  "category": "Household and Health-Related Pests (Category 11)",
   "brand": "Household Pests",
-  "totalPages": null,
+  "totalPages": 172,
   "deadline": "2027-01-03",
   "edition": null,
-  "publisher": null,
+  "publisher": "Pesticide Education Program, The Pennsylvania State University",
   "complete": false,
-  "chapters": null
+  "chapters": 14
  },
  "sections": [
   {

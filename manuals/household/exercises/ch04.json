@@ -1,0 +1,39 @@
+[
+ {
+  "n": 1,
+  "type": "mc",
+  "q": "What body structure unique to ants can help identify its species?",
+  "choices": [
+   "Gaster",
+   "Node",
+   "Prothorax"
+  ],
+  "page": 42
+ },
+ {
+  "n": 2,
+  "type": "list",
+  "q": "Describe how you tell the three main differences between a reproductive termite and ant.",
+  "blanks": 3,
+  "page": 42
+ },
+ {
+  "n": 3,
+  "type": "list",
+  "q": "After correctly identifying the pest, list four other important steps in ant management.",
+  "blanks": 4,
+  "page": 42
+ },
+ {
+  "n": 4,
+  "type": "mc",
+  "q": "What small ant (pictured) has a shiny brown to black body two nodes, and a deeply grooved pattern of lines on the head and thorax?",
+  "choices": [
+   "Carpenter ant",
+   "Odorous house ant",
+   "Pavement ant"
+  ],
+  "page": 42,
+  "note": "printed without a comma after 'body'"
+ }
+]

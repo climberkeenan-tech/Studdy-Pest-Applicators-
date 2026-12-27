@@ -1,0 +1,52 @@
+[
+ {
+  "name": "p64-bottle",
+  "photo": "f125ff3f-image.jpg",
+  "box": [
+   0.047,
+   0.526,
+   0.939,
+   0.758
+  ]
+ },
+ {
+  "name": "p65-lighttrap",
+  "photo": "400edc4c-image.jpg",
+  "box": [
+   0.675,
+   0.54,
+   0.95,
+   0.738
+  ]
+ },
+ {
+  "name": "p66-redeyed",
+  "photo": "f4b0d2c4-image.jpg",
+  "box": [
+   0.143,
+   0.296,
+   0.398,
+   0.474
+  ]
+ },
+ {
+  "name": "p66-darkeyed",
+  "photo": "f4b0d2c4-image.jpg",
+  "box": [
+   0.105,
+   0.518,
+   0.361,
+   0.707
+  ]
+ },
+ {
+  "name": "p67-housefly",
+  "photo": "b1dbb930-image.jpg",
+  "box": [
+   0.696,
+   0.222,
+   0.982,
+   0.421
+  ]
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "name": "p19-cockroaches",
+  "photo": "442e532e-image.jpg",
+  "box": [
+   0.6327,
+   0.2395,
+   0.9005,
+   0.3133
+  ]
+ },
+ {
+  "name": "p19-tick-cycle",
+  "photo": "442e532e-image.jpg",
+  "box": [
+   0.0535,
+   0.3708,
+   0.9727,
+   0.7109
+  ]
+ },
+ {
+  "name": "p21-cat-flea",
+  "photo": "73ed2596-image.jpg",
+  "box": [
+   0.6245,
+   0.2453,
+   0.881,
+   0.4154
+  ]
+ },
+ {
+  "name": "p21-dog-bed",
+  "photo": "73ed2596-image.jpg",
+  "box": [
+   0.3814,
+   0.4821,
+   0.915,
+   0.6817
+  ]
+ }
+]

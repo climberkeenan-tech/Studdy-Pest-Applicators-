@@ -1,0 +1,53 @@
+[
+ {
+  "n": 1,
+  "type": "list",
+  "q": "List the three ways household and health-related pests impact human health.",
+  "blanks": 3,
+  "page": 23
+ },
+ {
+  "n": 2,
+  "type": "mc",
+  "q": "What term is used to describe an organism that carries a disease-causing organism from one host to another?",
+  "choices": [
+   "Ectoparasite",
+   "Parasite",
+   "Vector"
+  ],
+  "page": 23
+ },
+ {
+  "n": 3,
+  "type": "mc",
+  "q": "Which of the following is an ectoparasite?",
+  "choices": [
+   "Cockroach",
+   "Flea",
+   "Rat"
+  ],
+  "page": 23
+ },
+ {
+  "n": 4,
+  "type": "match",
+  "q": "Match the pest with the disease or health issue associated with it.",
+  "items": [
+   "Carpet beetles",
+   "Cockroaches",
+   "Ticks",
+   "Wasps and bees",
+   "White-footed mice",
+   "Bird or bat droppings"
+  ],
+  "options": [
+   "Dermal allergies",
+   "Hantavirus",
+   "Histoplasmosis",
+   "Lyme disease",
+   "Salmonella",
+   "Stings"
+  ],
+  "page": 23
+ }
+]

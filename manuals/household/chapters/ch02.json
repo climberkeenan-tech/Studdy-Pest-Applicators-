@@ -1,0 +1,731 @@
+{
+ "chapter": 2,
+ "pages": [
+  17,
+  22
+ ],
+ "sections": [
+  {
+   "id": "c02-s01",
+   "chapter": "Chapter 2 · Health Risks Associated with Structural and Vertebrate Pests",
+   "title": "Key terms, objectives, and asthma and allergies",
+   "pages": [
+    17,
+    18
+   ],
+   "body": [
+    {
+     "box": "Key Terms",
+     "p": [
+      "You should be able to discuss each term after studying this chapter."
+     ],
+     "list": [
+      "Delusional parasitosis",
+      "Ectoparasite",
+      "Hantavirus",
+      "Reservoir host",
+      "Vector"
+     ]
+    },
+    {
+     "box": "Learning Objectives",
+     "p": [
+      "After studying this chapter, you should be able to:"
+     ],
+     "ol": [
+      "Discuss the ways household and health-related pests impact human health.",
+      "Explain how household and health-related pests cause asthma and allergies in humans.",
+      "Describe how household and health-related pests transmit diseases to humans.",
+      "Explain how hantavirus is transmitted.",
+      "Describe the role ectoparasites have in disease transmission.",
+      "Explain how to handle a service call involving delusional parasitosis."
+     ]
+    },
+    {
+     "h": "Part 1: Asthma and Allergies"
+    },
+    {
+     "p": [
+      "Insects, mites, and rodents can cause respiratory irritation, such as asthma, when sensitive individuals inhale or ingest small insect body parts, dander, urine, or feces.",
+      "**Dermal (skin) allergies** also occur in some people exposed to insect particles, especially from large, chronic pest infestations which can be common in rental housing.",
+      "For example, the hairs of carpet beetle larvae can cause allergic reactions similar to bed bug bites in some people."
+     ]
+    },
+    {
+     "p": [
+      "The most common and potentially severe type of allergy is from **respiratory exposure** in sensitive individuals.",
+      "This can lead to both chronic risks and acute asthma, a condition that can be life-threatening, especially in children.",
+      "Cockroaches, dust mites, and rodents are common **asthma triggers**, so sanitation is an important part of the control process."
+     ]
+    },
+    {
+     "p": [
+      "When responding to service calls, you can limit your exposure to these allergens by always wearing shoes or boots, long pants, long sleeves, and gloves even when performing routine inspections.",
+      "You may also want to add respiratory protection for areas that are poorly ventilated, have heavy infestations, or have been occupied by pests for a long time."
+     ]
+    },
+    {
+     "p": [
+      "Allergic reactions to insect stings are another common risk associated with structural pests.",
+      "Many wasps, bees, and ants have stingers for defense and subduing prey.",
+      "The stingers inject venom that can cause pain, swelling, or other symptoms.",
+      "Some individuals may exhibit a mild or moderate reaction to a sting, such as localized swelling, while others can have a life-threatening allergic reaction to the venom."
+     ]
+    },
+    {
+     "p": [
+      "People can also have allergic reactions to the hair, dander, saliva, urine, or airborne dust from nesting areas of rodents, particularly mice."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c02-s01-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which pests does the manual name as common asthma triggers?",
+     "choices": [
+      "Wasps, bees, and ants",
+      "Cockroaches, dust mites, and rodents",
+      "Carpet beetles, spiders, and ticks",
+      "Mosquitoes, lice, and bed bugs"
+     ],
+     "answer": 1,
+     "ref": "p. 18, 'Part 1: Asthma and Allergies'",
+     "why": "The manual says cockroaches, dust mites, and rodents are common asthma triggers. That is why sanitation is an important part of the control process."
+    },
+    {
+     "id": "c02-s01-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT named as something that can cause respiratory irritation when sensitive individuals inhale or ingest it?",
+     "choices": [
+      "Dander",
+      "Small insect body parts",
+      "Urine or feces",
+      "Venom from a stinger"
+     ],
+     "answer": 3,
+     "ref": "p. 18, 'Part 1: Asthma and Allergies'",
+     "why": "The manual lists small insect body parts, dander, urine, or feces. Venom is injected by the stingers of many wasps, bees, and ants."
+    },
+    {
+     "id": "c02-s01-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A service call takes you into a poorly ventilated room with a heavy infestation. You already wear shoes or boots, long pants, long sleeves, and gloves. What does the manual say you may also want to add?",
+     "choices": [
+      "Respiratory protection",
+      "Nothing more. Those four items are enough in every area.",
+      "A second pair of gloves"
+     ],
+     "answer": 0,
+     "ref": "p. 18, 'Part 1: Asthma and Allergies'",
+     "why": "The manual says you may also want to add respiratory protection for areas that are poorly ventilated, have heavy infestations, or have been occupied by pests for a long time."
+    },
+    {
+     "id": "c02-s01-t4",
+     "src": "test",
+     "kind": "tf",
+     "q": "According to the manual, the most common and potentially severe type of allergy is from dermal (skin) exposure.",
+     "answer": false,
+     "ref": "p. 18, 'Part 1: Asthma and Allergies'",
+     "why": "The manual says the most common and potentially severe type of allergy is from respiratory exposure in sensitive individuals. It can lead to both chronic risks and acute asthma."
+    }
+   ]
+  },
+  {
+   "id": "c02-s02",
+   "chapter": "Chapter 2 · Health Risks Associated with Structural and Vertebrate Pests",
+   "title": "Bites, vectors, and food poisoning spread by pests",
+   "pages": [
+    18,
+    19
+   ],
+   "body": [
+    {
+     "h": "Part 2: Bites"
+    },
+    {
+     "p": [
+      "Many types of pest organisms can and will bite humans.",
+      "For example, lice, mosquitoes, and bed bugs bite to feed on blood, while spiders bite as a defense mechanism."
+     ]
+    },
+    {
+     "p": [
+      "Reactions to these bites can vary from itchy welts to blisters or dying (**necrotic**) tissue.",
+      "In rare cases, severe bed bug infestations can cause **anemia** (a condition where blood does not have enough red blood cells).",
+      "Bites also provide an opportunity for secondary skin infections, which can be serious.",
+      "Rodents are also known to bite people, causing injury.",
+      "When homes are infested with rats, it is common for those rats to bite the exposed skin of children.",
+      "The transmission of diseases from rat bites is rare but possible."
+     ]
+    },
+    {
+     "h": "Part 3: Disease Transmission"
+    },
+    {
+     "p": [
+      "Many pests serve as vectors in the transmission of diseases and/or disease-causing organisms.",
+      "A **vector** is an organism that carries a disease-causing organism from one host to another.",
+      "Many well-known vectors occur in the structural environment, including cockroaches, flies, mosquitoes, ticks, and even body lice.",
+      "Diseases, including those causing food-borne illnesses, may be life-threatening.",
+      "Understanding the role that vector control has in structural pest control and public health and safety is important.",
+      "Many worldwide disease-causing organisms are uncommon in the United States due to vector control and the availability of medicine, but they can occasionally appear and spread."
+     ]
+    },
+    {
+     "h": "Gastrointestinal Related Diseases"
+    },
+    {
+     "p": [
+      "Many infections of the digestive tract that cause food poisoning can be spread by structural pests.",
+      "These infections include Salmonella, E. coli, Listeria, and cholera.",
+      "In general, pests spread these infections by traveling between bacteria-rich, unsanitary environments and more sensitive areas like food storage or handling areas.",
+      "The pests transfer the bacteria through physical contact or their urine, droppings, and/or saliva.",
+      "Cockroaches, which may carry many human disease-causing organisms, are thought to be a major source of contamination (see Figure 2.1).",
+      "Filth flies, such as house, blow, and drain flies also transmit disease organisms from trash, sewage, or other rotting material on which they feed and lay eggs."
+     ]
+    },
+    {
+     "fig": "p19-cockroaches"
+    }
+   ],
+   "figures": [
+    {
+     "id": "p19-cockroaches",
+     "title": "Figure 2.1: Cockroaches and other structural pests are sources of Salmonella contamination to food and food-preparation surfaces or equipment.",
+     "page": "p. 19",
+     "imgFile": "p19-cockroaches.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c02-s02-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is a vector?",
+     "choices": [
+      "A condition where blood does not have enough red blood cells",
+      "Dying tissue around a bite",
+      "An organism that carries a disease-causing organism from one host to another",
+      "An infection of the digestive tract that causes food poisoning"
+     ],
+     "answer": 2,
+     "ref": "p. 18, 'Part 3: Disease Transmission'",
+     "why": "The manual defines a vector as an organism that carries a disease-causing organism from one host to another. Cockroaches, flies, mosquitoes, ticks, and body lice are well-known vectors."
+    },
+    {
+     "id": "c02-s02-t2",
+     "src": "test",
+     "kind": "tf",
+     "q": "According to the manual, the transmission of diseases from rat bites is common.",
+     "answer": false,
+     "ref": "p. 18, 'Part 2: Bites'",
+     "why": "The manual says the transmission of diseases from rat bites is rare but possible. What is common in homes infested with rats is for the rats to bite the exposed skin of children."
+    },
+    {
+     "id": "c02-s02-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT one of the infections of the digestive tract that the manual says structural pests can spread?",
+     "choices": [
+      "Anemia",
+      "E. coli",
+      "Listeria",
+      "Cholera"
+     ],
+     "answer": 0,
+     "ref": "pp. 18–19, 'Gastrointestinal Related Diseases'",
+     "why": "The manual lists Salmonella, E. coli, Listeria, and cholera. Anemia is a condition where blood does not have enough red blood cells, and severe bed bug infestations can cause it in rare cases."
+    },
+    {
+     "id": "c02-s02-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Cockroaches in a restaurant travel between an unsanitary, bacteria-rich area and the food handling area. According to the manual, how do pests like these transfer the bacteria?",
+     "choices": [
+      "By injecting venom with a stinger",
+      "Through physical contact or their urine, droppings, and/or saliva",
+      "Only by biting the people who handle the food"
+     ],
+     "answer": 1,
+     "ref": "p. 19, 'Gastrointestinal Related Diseases'",
+     "why": "The manual says the pests transfer the bacteria through physical contact or their urine, droppings, and/or saliva. Cockroaches are thought to be a major source of contamination."
+    }
+   ]
+  },
+  {
+   "id": "c02-s03",
+   "chapter": "Chapter 2 · Health Risks Associated with Structural and Vertebrate Pests",
+   "title": "Pharaoh ants, rodent contamination, and tick-borne diseases",
+   "pages": [
+    19,
+    20
+   ],
+   "body": [
+    {
+     "h": "Gastrointestinal Related Diseases (continued)"
+    },
+    {
+     "p": [
+      "Pharaoh ants are another pest known to spread pathogens in hospitals because they are attracted to wounds and body fluids.",
+      "Rodents are also a source of contamination from a wide variety of bacteria, viruses, and parasites.",
+      "When mice and rats travel through or feed on stored food or come in contact with food-preparation surfaces or equipment, they leave behind deposits of feces, urine, hair, and saliva containing Salmonella bacteria and other pathogens that cause food poisoning."
+     ]
+    },
+    {
+     "h": "Tick-Borne Diseases"
+    },
+    {
+     "p": [
+      "Only a handful of tick species in Pennsylvania commonly bite people or their pets.",
+      "Two species account for the majority of disease transmission: the **blacklegged tick** (also known as the **deer tick**) and the **American dog tick**.",
+      "Their populations and risk of infection can vary within the state depending on location.",
+      "The vector-borne disease commonly associated with ticks, specifically the blacklegged tick, is **Lyme disease**.",
+      "White-footed mice, deer mice, and chipmunks also play a role in the transmission of Lyme disease."
+     ]
+    },
+    {
+     "p": [
+      "They serve as a **reservoir host** (a host that harbors, or carries, a pathogen but shows no effects) by carrying the bacteria that causes Lyme disease.",
+      "The bacteria are then transferred to larval ticks as they feed on infected rodents, and the infected ticks transmit the bacterium to humans when bitten (see Figure 2.2).",
+      "Other common tick-related diseases include anaplasmosis, babesiosis, ehrlichiosis, Rocky Mountain spotted fever, and tularemia."
+     ]
+    },
+    {
+     "fig": "p19-tick-cycle"
+    },
+    {
+     "p": [
+      "Tick control may not be a regular part of structural pest management, but ticks and white-footed mice can be found along property perimeters with dense vegetation and will appear indoors, especially in association with indoor-outdoor pets."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p19-tick-cycle",
+     "title": "Figure 2.2: White-footed and deer mice play a role in the transmission of Lyme disease (Borrelia burgdorferi) by serving as reservoir hosts for blacklegged ticks.",
+     "page": "p. 19",
+     "imgFile": "p19-tick-cycle.jpg",
+     "explain": [
+      "The drawing is a circle of arrows with seven boxes of text.",
+      "Adult females drop off the host to lay eggs.",
+      "Eggs hatch into six-legged larvae.",
+      "Larvae attach to and feed on the first host and may acquire the Lyme disease bacterium.",
+      "The first host is drawn as a mouse.",
+      "Larvae molt into eight-legged nymphs after leaving the first host.",
+      "Nymphs attach to and feed on the second host, including deer mice, deer, dogs, or humans, and may acquire or transmit the Lyme disease bacterium.",
+      "Nymphs molt into adults after leaving the second host.",
+      "The two adult ticks drawn here are labeled Male and Female.",
+      "Adults attach to the third host for feeding and mating, including humans, dogs, or deer, and may transmit the Lyme disease bacterium."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c02-s03-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which two tick species account for the majority of disease transmission in Pennsylvania?",
+     "choices": [
+      "The blacklegged tick and the American dog tick",
+      "The blacklegged tick and the deer tick",
+      "The deer tick and the larval tick"
+     ],
+     "answer": 0,
+     "ref": "p. 19, 'Tick-Borne Diseases'",
+     "why": "The manual names the blacklegged tick and the American dog tick. Deer tick is another name for the blacklegged tick, and a larval tick is a young tick, not a species."
+    },
+    {
+     "id": "c02-s03-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these animals is NOT named as serving as a reservoir host by carrying the bacteria that causes Lyme disease?",
+     "choices": [
+      "White-footed mice",
+      "Chipmunks",
+      "Rats",
+      "Deer mice"
+     ],
+     "answer": 2,
+     "ref": "p. 20, 'Tick-Borne Diseases'",
+     "why": "The manual names white-footed mice, deer mice, and chipmunks. A reservoir host harbors, or carries, a pathogen but shows no effects."
+    },
+    {
+     "id": "c02-s03-t3",
+     "src": "test",
+     "kind": "tf",
+     "q": "According to Figure 2.2, tick eggs hatch into eight-legged larvae.",
+     "answer": false,
+     "ref": "p. 19, Figure 2.2",
+     "why": "The figure says eggs hatch into six-legged larvae. Larvae molt into eight-legged nymphs after leaving the first host."
+    },
+    {
+     "id": "c02-s03-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A property has dense vegetation along its perimeter, and the family dog goes in and out of the house. What does the manual say about ticks and white-footed mice in a setting like this?",
+     "choices": [
+      "They stay in the vegetation and do not appear indoors",
+      "They are found only indoors, where the pets sleep",
+      "They can be found along the perimeter and will appear indoors, especially in association with indoor-outdoor pets"
+     ],
+     "answer": 2,
+     "ref": "p. 20, 'Tick-Borne Diseases'",
+     "why": "The manual says ticks and white-footed mice can be found along property perimeters with dense vegetation and will appear indoors, especially in association with indoor-outdoor pets."
+    }
+   ]
+  },
+  {
+   "id": "c02-s04",
+   "chapter": "Chapter 2 · Health Risks Associated with Structural and Vertebrate Pests",
+   "title": "Hantavirus, histoplasmosis, and cleaning up droppings",
+   "pages": [
+    20,
+    20
+   ],
+   "body": [
+    {
+     "h": "Diseases Spread by Rodent and Bird Feces"
+    },
+    {
+     "p": [
+      "Rodents have impacted human health throughout history and continue to do so today.",
+      "Rats and mice have been responsible for more human illnesses and deaths than any other group of mammals.",
+      "From the plague to typhus to hantavirus, rodents are linked to the transmission of about **60 different diseases** worldwide."
+     ]
+    },
+    {
+     "p": [
+      "White-footed and deer mice are woodland species that can invade structures and may carry the potentially deadly hantavirus disease.",
+      "**Hantavirus** is a respiratory disease that is typically acquired when someone inhales virus-laden dust in nesting areas that have been contaminated by the urine, feces, or saliva of infected rodents."
+     ]
+    },
+    {
+     "p": [
+      "Another disease connected with wildlife droppings is **histoplasmosis**, which is found in areas where dried bird or bat droppings have accumulated in large quantities.",
+      "This disease is caused by fungal spores that multiply in areas with large numbers of droppings, particularly in the soil.",
+      "Areas where starlings, grackles, and pigeons commonly roost have been associated with histoplasmosis.",
+      "This fungal disease is usually acquired after inhaling airborne spores when droppings or soil in roosting sites is disturbed, particularly when these areas are being cleaned."
+     ]
+    },
+    {
+     "p": [
+      "Even though these two diseases are rare, precautions should be taken when working in areas frequented by rodents and birds, especially nesting and roosting areas with significant accumulations of urine or droppings."
+     ]
+    },
+    {
+     "p": [
+      "Because these diseases are associated with airborne exposures be sure to wear a respirator capable of filtering out particles as small as **0.3 microns** (**HEPA filter**) along with protective rubber gloves, hat, coveralls, and boots.",
+      "Consider using disposable clothing to eliminate exposure to these diseases by individuals who launder work clothes.",
+      "Wash your hands often, using soap and warm water, especially after handling animal carcasses."
+     ]
+    },
+    {
+     "p": [
+      "To avoid contracting these diseases, any dead rodents, nesting materials, droppings, and feces should be sprayed with a household disinfectant or a bleach solution (mixed at a rate of **one part bleach with nine parts water**) until very wet to prevent dust and spores from becoming airborne.",
+      "Let this soak in for about **5 minutes** before cleaning the area with paper towels or by scraping the material into a plastic bag that is securely sealed and placed in a covered garbage can.",
+      "These areas must then be scrubbed with a disinfectant."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c02-s04-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How is hantavirus typically acquired?",
+     "choices": [
+      "By inhaling airborne fungal spores from disturbed bird or bat droppings",
+      "By eating food that cockroaches have walked on",
+      "Through the bite of an infected tick",
+      "By inhaling virus-laden dust in nesting areas contaminated by the urine, feces, or saliva of infected rodents"
+     ],
+     "answer": 3,
+     "ref": "p. 20, 'Diseases Spread by Rodent and Bird Feces'",
+     "why": "The manual says hantavirus is a respiratory disease typically acquired when someone inhales virus-laden dust in nesting areas contaminated by the urine, feces, or saliva of infected rodents. Fungal spores cause histoplasmosis."
+    },
+    {
+     "id": "c02-s04-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Where rodent or bird droppings have accumulated, the manual says to wear a respirator capable of filtering out particles as small as what size?",
+     "choices": [
+      "3 microns",
+      "0.3 microns",
+      "30 microns",
+      "0.03 microns"
+     ],
+     "answer": 1,
+     "ref": "p. 20, 'Diseases Spread by Rodent and Bird Feces'",
+     "why": "The manual says a respirator capable of filtering out particles as small as 0.3 microns, a HEPA filter. It is worn along with protective rubber gloves, hat, coveralls, and boots."
+    },
+    {
+     "id": "c02-s04-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You must clean up mouse droppings and nesting materials, and you have bleach but no household disinfectant. At what rate does the manual say to mix the bleach solution?",
+     "choices": [
+      "One part bleach with nine parts water",
+      "One part bleach with one part water",
+      "Nine parts bleach with one part water"
+     ],
+     "answer": 0,
+     "ref": "p. 20, 'Diseases Spread by Rodent and Bird Feces'",
+     "why": "The manual says a bleach solution mixed at a rate of one part bleach with nine parts water. The material is sprayed until very wet to prevent dust and spores from becoming airborne."
+    },
+    {
+     "id": "c02-s04-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT part of the cleanup the manual describes for dead rodents, nesting materials, and droppings?",
+     "choices": [
+      "Spray the material with a household disinfectant or a bleach solution until very wet",
+      "Let it soak in for about 5 minutes",
+      "Sweep up the dry material before any disinfectant is sprayed",
+      "Scrub the area with a disinfectant afterward"
+     ],
+     "answer": 2,
+     "ref": "p. 20, 'Diseases Spread by Rodent and Bird Feces'",
+     "why": "The material is sprayed until very wet first, to prevent dust and spores from becoming airborne. It soaks for about 5 minutes, is cleaned up with paper towels or scraped into a sealed plastic bag, and the area is then scrubbed with a disinfectant."
+    }
+   ]
+  },
+  {
+   "id": "c02-s05",
+   "chapter": "Chapter 2 · Health Risks Associated with Structural and Vertebrate Pests",
+   "title": "Washing up after the job, and ectoparasites",
+   "pages": [
+    20,
+    21
+   ],
+   "body": [
+    {
+     "h": "Diseases Spread by Rodent and Bird Feces (continued)"
+    },
+    {
+     "p": [
+      "At the end of the day, or upon completion of the job, gloved hands should be washed with soap and water or disinfectant before removing.",
+      "All equipment, including personal protective equipment, should be cleaned, and you should wash your hands with soap and water one more time after removing your gloves and then shower."
+     ]
+    },
+    {
+     "h": "Part 4: Ectoparasites"
+    },
+    {
+     "p": [
+      "Ectoparasites are parasitic organisms, such as fleas, ticks, mites, and lice which may be associated with diseases of humans and animals.",
+      "An **ectoparasite** lives and feeds on the external surface of a host organism and is dependent on the host for its food and survival at the host's expense (see Figure 2.3).",
+      "Rodents and other animals, such as dogs and cats, along with the areas they frequent, can serve as a source for ectoparasites (see Figure 2.4)."
+     ]
+    },
+    {
+     "gallery": [
+      "p21-cat-flea",
+      "p21-dog-bed"
+     ]
+    },
+    {
+     "p": [
+      "Many ectoparasites are host-specific and have adapted to living on a single type of organism, such as birds, while others are opportunists and feed on a more diverse group of animals.",
+      "For example, fleas are an **intermediary (in-between) host** to the dog tapeworm, which can infect dogs, cats, and humans.",
+      "Some fly species, such as bot flies, can develop in human and animal skin or injured tissue.",
+      "Bed bugs are human parasites that do not transmit disease, but infestations can have other types of negative health effects which will be discussed later in this manual."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p21-cat-flea",
+     "title": "Figure 2.3: Ectoparasites, like this cat flea, are parasitic organisms that live and feed on the external surface of their host organism. They are dependent on the host for food and survival at the host's expense.",
+     "page": "p. 21",
+     "imgFile": "p21-cat-flea.jpg"
+    },
+    {
+     "id": "p21-dog-bed",
+     "title": "Figure 2.4: Dogs and other animals, along with the areas where they live, can serve as a source of ectoparasites.",
+     "page": "p. 21",
+     "imgFile": "p21-dog-bed.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c02-s05-t1",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "It is the end of the day after a job around rodent droppings, and you are still wearing your gloves. What does the manual say to do first?",
+     "choices": [
+      "Remove the gloves, then wash your bare hands once",
+      "Wash your gloved hands with soap and water or disinfectant before removing the gloves",
+      "Put the gloves away with the rest of the equipment"
+     ],
+     "answer": 1,
+     "ref": "p. 20, 'Diseases Spread by Rodent and Bird Feces'",
+     "why": "Gloved hands should be washed with soap and water or disinfectant before removing. After the equipment is cleaned and the gloves are off, you wash your hands with soap and water one more time and then shower."
+    },
+    {
+     "id": "c02-s05-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "According to the manual, fleas are an intermediary (in-between) host to what?",
+     "choices": [
+      "The bot fly",
+      "The bed bug",
+      "The dog tapeworm"
+     ],
+     "answer": 2,
+     "ref": "p. 21, 'Part 4: Ectoparasites'",
+     "why": "The manual says fleas are an intermediary (in-between) host to the dog tapeworm, which can infect dogs, cats, and humans."
+    },
+    {
+     "id": "c02-s05-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT part of the manual's description of an ectoparasite?",
+     "choices": [
+      "It lives and feeds on the external surface of a host organism",
+      "It is dependent on the host for its food and survival",
+      "It lives at the host's expense",
+      "It never feeds on more than one type of animal"
+     ],
+     "answer": 3,
+     "ref": "p. 21, 'Part 4: Ectoparasites'",
+     "why": "Many ectoparasites are host-specific, but others are opportunists and feed on a more diverse group of animals. An ectoparasite lives and feeds on the external surface of a host and depends on it for food and survival at the host's expense."
+    },
+    {
+     "id": "c02-s05-t4",
+     "src": "test",
+     "kind": "tf",
+     "q": "According to the manual, bed bugs are human parasites that transmit disease.",
+     "answer": false,
+     "ref": "p. 21, 'Part 4: Ectoparasites'",
+     "why": "The manual says bed bugs are human parasites that do not transmit disease. Infestations can have other types of negative health effects."
+    }
+   ]
+  },
+  {
+   "id": "c02-s06",
+   "chapter": "Chapter 2 · Health Risks Associated with Structural and Vertebrate Pests",
+   "title": "Emotional and psychological issues, and delusional parasitosis",
+   "pages": [
+    21,
+    22
+   ],
+   "body": [
+    {
+     "h": "Part 5: Emotional and Psychological Issues"
+    },
+    {
+     "p": [
+      "In addition to physical effects, some individuals have, or develop, emotional and psychological issues relating to structural pests.",
+      "This can be in the form of **phobias** (fear) of some pests, such as insects in general, spiders, mice, and rats.",
+      "These individuals are often fearful at the thought of seeing or being touched by one of these pests.",
+      "These fears are heightened by the ability of structural pests to move within hidden locations of a structure and the potential for them to show up unexpectedly.",
+      "All of these conditions can cause individuals to develop issues like nightmares, anxiety, sleeplessness, and other symptoms.",
+      "The structural pests frequently associated with psychological issues are bed bugs, cockroaches, and rodents."
+     ]
+    },
+    {
+     "p": [
+      "People can also become very stressed over an active infestation to the point where they experience symptoms like those mentioned above.",
+      "This can be a result of their embarrassment at their perception that others may think their house is unsanitary and that they cannot keep it clean.",
+      "This issue can also apply to commercial businesses where individuals within the business can feel that clients will be driven away by the stigma associated with a perceived or actual pest infestation."
+     ]
+    },
+    {
+     "h": "Delusional Parasitosis"
+    },
+    {
+     "p": [
+      "All certified applicators at one time or another have worked for a client who insists that some sort of infestation exists when none can be found even with a thorough inspection.",
+      "A psychological condition known as **delusional parasitosis**, or **Ekbom syndrome**, describes a person who has an unshakeable and irrational belief that their body, clothes, hair, or home is infested with an organism such as fleas, mites, lice, worms, or other unidentified pest that is causing them harm, even though these organisms are not present.",
+      "This may be a purely psychological condition, may be caused or worsened by drug use, or may be a misinterpretation of some other health issue that causes an itching or skin-crawling sensation."
+     ]
+    },
+    {
+     "p": [
+      "Since this is a mental health condition, you should never attempt to diagnose this problem.",
+      "Rather, your job is to confirm and identify or deny the presence of a pest.",
+      "When no pest or pest evidence can be found, state your findings and leave because the client will rarely be convinced that the infestation is not real."
+     ]
+    },
+    {
+     "p": [
+      "Treating the homes of these individuals with pesticides can worsen the underlying medical conditions, and making an application under a false diagnosis to appease the client can lead to problematic legal actions.",
+      "While you should be confident and firm in your assessment of the pest situation, remain sensitive, and treat these individuals with respect."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c02-s06-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which structural pests does the manual say are frequently associated with psychological issues?",
+     "choices": [
+      "Pharaoh ants, flies, and ticks",
+      "Wasps, bees, and carpet beetles",
+      "Mosquitoes, body lice, and bot flies",
+      "Bed bugs, cockroaches, and rodents"
+     ],
+     "answer": 3,
+     "ref": "p. 21, 'Part 5: Emotional and Psychological Issues'",
+     "why": "The manual says the structural pests frequently associated with psychological issues are bed bugs, cockroaches, and rodents."
+    },
+    {
+     "id": "c02-s06-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A client insists that their home is infested. After a thorough inspection you find no pest and no pest evidence. What does the manual say to do?",
+     "choices": [
+      "Make a pesticide application to appease the client",
+      "State your findings and leave",
+      "Tell the client that they have delusional parasitosis",
+      "Stay until the client is convinced that the infestation is not real"
+     ],
+     "answer": 1,
+     "ref": "p. 22, 'Delusional Parasitosis'",
+     "why": "When no pest or pest evidence can be found, state your findings and leave, because the client will rarely be convinced that the infestation is not real. You should never attempt to diagnose the condition, and an application under a false diagnosis can lead to problematic legal actions."
+    },
+    {
+     "id": "c02-s06-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT something the manual says about delusional parasitosis?",
+     "choices": [
+      "It is also known as Ekbom syndrome",
+      "It may be caused or worsened by drug use",
+      "The applicator should diagnose it",
+      "It may be a misinterpretation of some other health issue that causes an itching or skin-crawling sensation"
+     ],
+     "answer": 2,
+     "ref": "pp. 21–22, 'Delusional Parasitosis'",
+     "why": "Since this is a mental health condition, you should never attempt to diagnose it. Your job is to confirm and identify or deny the presence of a pest."
+    },
+    {
+     "id": "c02-s06-t4",
+     "src": "test",
+     "kind": "tf",
+     "q": "According to the manual, treating the homes of individuals with delusional parasitosis with pesticides can worsen the underlying medical conditions.",
+     "answer": true,
+     "ref": "p. 22, 'Delusional Parasitosis'",
+     "why": "The manual says treating these homes with pesticides can worsen the underlying medical conditions. Making an application under a false diagnosis to appease the client can also lead to problematic legal actions."
+    }
+   ]
+  }
+ ]
+}

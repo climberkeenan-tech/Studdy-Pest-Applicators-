@@ -1,0 +1,102 @@
+[
+ {
+  "name": "p54-pronotum",
+  "photo": "081e626c-image.jpg",
+  "box": [
+   0.115,
+   0.313,
+   0.393,
+   0.459
+  ]
+ },
+ {
+  "name": "p54-ootheca",
+  "photo": "081e626c-image.jpg",
+  "box": [
+   0.067,
+   0.525,
+   0.655,
+   0.704
+  ]
+ },
+ {
+  "name": "p55-stickytrap",
+  "photo": "2146a9b7-image.jpg",
+  "box": [
+   0.367,
+   0.343,
+   0.909,
+   0.494
+  ]
+ },
+ {
+  "name": "p55-dishes",
+  "photo": "2146a9b7-image.jpg",
+  "box": [
+   0.372,
+   0.541,
+   0.65,
+   0.725
+  ]
+ },
+ {
+  "name": "p55-pipes",
+  "photo": "2146a9b7-image.jpg",
+  "box": [
+   0.667,
+   0.537,
+   0.914,
+   0.719
+  ]
+ },
+ {
+  "name": "p57-american",
+  "photo": "a4e2e71f-image.jpg",
+  "box": [
+   0.374,
+   0.337,
+   0.888,
+   0.509
+  ]
+ },
+ {
+  "name": "p57-wings",
+  "photo": "a4e2e71f-image.jpg",
+  "box": [
+   0.386,
+   0.55,
+   0.917,
+   0.753
+  ]
+ },
+ {
+  "name": "p58-german",
+  "photo": "f83b764e-image.jpg",
+  "box": [
+   0.102,
+   0.349,
+   0.361,
+   0.559
+  ]
+ },
+ {
+  "name": "p58-germanootheca",
+  "photo": "f83b764e-image.jpg",
+  "box": [
+   0.081,
+   0.627,
+   0.319,
+   0.725
+  ]
+ },
+ {
+  "name": "p59-oriental",
+  "photo": "30ea2cd4-image.jpg",
+  "box": [
+   0.372,
+   0.563,
+   0.974,
+   0.804
+  ]
+ }
+]

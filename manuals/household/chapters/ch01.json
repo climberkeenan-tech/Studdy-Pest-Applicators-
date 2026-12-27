@@ -1,0 +1,649 @@
+{
+ "chapter": 1,
+ "pages": [1, 15],
+ "sections": [
+  {
+   "id": "c01-s01", "chapter": "Chapter 1 · Integrated Pest Management", "title": "Chapter goals and your responsibilities", "pages": [1, 2],
+   "body": [
+    {"box": "Key Terms", "p": ["You should be able to discuss each term after studying this chapter."],
+     "list": ["Chemical control", "Conducive conditions", "Cultural control", "Harborage", "Jar trap", "Light trap", "Mechanical control", "Pest proofing", "Pheromone", "Pheromone trap", "Pitfall trap", "Sticky trap"]},
+    {"box": "Learning Objectives", "p": ["After studying this chapter, you should be able to:"],
+     "ol": ["Describe how an integrated pest management (IPM) program works.", "List the four steps in an IPM program.", "Explain the importance of the following tasks in a structural IPM program: pest identification, inspections, and monitoring.", "Explain how an insect can be identified.", "Discuss why cultural control is the foundation of an IPM program.", "Explain the importance of evaluation and documentation in an IPM program."]},
+    {"h": "Part 1: Introduction"},
+    {"p": ["As a professional pesticide applicator, you are responsible for your work, your safety, and the safety of your employer and clients.",
+           "Safety is an essential part of structural pest control because it protects the health of individuals and their properties from pests.",
+           "Safety also helps reduce the potential risks associated with legal or regulatory issues.",
+           "Communication is another vital part of any pest management program.",
+           "Be prepared to talk directly to clients or their representatives clearly and honestly about pest sightings and how to reduce pest populations.",
+           "Also discuss the need for their cooperation in addressing issues, such as housekeeping (sanitation) or making repairs, to control their pest problem effectively.",
+           "These communications should be documented.",
+           "A thorough understanding of pest biology, control methods including pesticide formulations and uses, and pesticide laws and regulations will give you the tools to be a competent professional pesticide applicator.",
+           "Remember, **correctly identifying the pest** is the first and most important step to effectively solving a pest problem.",
+           "However, finding a specimen to identify may not always be possible.",
+           "Instead, you may need to consider evidence of pest presence and determine how old that evidence might be.",
+           "An effective pest control program reduces the environmental and human health risks associated with these structural pests and the methods used to control them."]}
+   ],
+   "questions": [
+    {"id": "c01-s01-t1", "src": "test", "kind": "mc", "q": "According to the introduction, what is the first and most important step to effectively solving a pest problem?", "choices": ["Choosing the least toxic pesticide", "Correctly identifying the pest", "Documenting communications with the client", "Finding out how old the evidence is"], "answer": 1, "ref": "p. 2, 'Part 1: Introduction'", "why": "The manual says correctly identifying the pest is the first and most important step."},
+    {"id": "c01-s01-t2", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT named as something a competent professional pesticide applicator needs a thorough understanding of?", "choices": ["Pest biology", "Control methods, including pesticide formulations and uses", "Pesticide laws and regulations", "The client's budget"], "answer": 3, "ref": "p. 2, 'Part 1: Introduction'", "why": "The three things named are pest biology, control methods, and pesticide laws and regulations."},
+    {"id": "c01-s01-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "A client's poor housekeeping is feeding their pest problem. What does the manual say about raising it with them?", "choices": ["Discuss the need for their cooperation on issues such as sanitation or repairs, and document these communications", "Avoid the subject, because sanitation is not part of pest management", "Only discuss it if the client asks in writing"], "answer": 0, "ref": "p. 2, 'Part 1: Introduction'", "why": "You should discuss the need for the client's cooperation on housekeeping or repairs. These communications should be documented."},
+    {"id": "c01-s01-t4", "src": "test", "kind": "tf", "q": "If you cannot find a specimen to identify, you may need to consider evidence of pest presence and how old that evidence might be.", "answer": true, "ref": "p. 2, 'Part 1: Introduction'", "why": "Finding a specimen is not always possible. The manual says to consider the evidence and its age instead."}
+   ]
+  },
+  {
+   "id": "c01-s02", "chapter": "Chapter 1 · Integrated Pest Management", "title": "Pest categories, and how IPM came about", "pages": [2, 2],
+   "body": [
+    {"h": "Categories of structural pests"},
+    {"p": ["Pests associated with structural pest management can be placed into some general categories based on their biology and characteristics.",
+           "However, many of them can fit in more than one category."]},
+    {"list": ["**Wood-destroying pests** include carpenter ants and carpenter bees. Control of other wood-destroying pests requires certification in Category 12: Wood-destroying Pests.",
+              "**Filth-spreading pests** include cockroaches, flies, and rodents.",
+              "**Stinging and biting insects** include bees, wasps, bed bugs, fleas, and ants.",
+              "**Stored product and fabric pests** include beetles, moths, and weevils.",
+              "**Perimeter pests** are those that overwinter or are considered occasional or nuisance pests when they enter a structure from the outside. They include a variety of accidental invaders, such as crickets, stink bugs, cluster and other flies, centipedes, millipedes, and spiders, as well as those pests intentionally seeking access to the structure, such as ants and rodents.",
+              "**Rodents** mainly include house mice, Norway rats, and deer mice."]},
+    {"h": "Part 2: The Integrated Pest Management Process"},
+    {"p": ["The methods used to control structural pests have changed drastically over the years.",
+           "Pesticide applications, once regarded as the primary acceptable method for controlling pests, are no longer considered the standard by many people.",
+           "A typical method of pest control, **integrated pest management (IPM)**, has evolved, using a more holistic approach to pest control.",
+           "IPM offers a better strategy to control pests that reduces the risks associated with pesticide use while improving the quality and effectiveness of pest control programs.",
+           "The public now commonly requests IPM instead of traditional pest control services, particularly in sensitive sites such as schools, hospitals, and nursing homes."]}
+   ],
+   "questions": [
+    {"id": "c01-s02-t1", "src": "test", "kind": "mc", "q": "Which pests does the manual list as filth-spreading pests?", "choices": ["Cockroaches, flies, and rodents", "Beetles, moths, and weevils", "Carpenter ants and carpenter bees", "Bees, wasps, bed bugs, fleas, and ants"], "answer": 0, "ref": "p. 2, 'Part 1: Introduction'", "why": "Filth-spreading pests include cockroaches, flies, and rodents."},
+    {"id": "c01-s02-t2", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT listed among the stinging and biting insects?", "choices": ["Bed bugs", "Fleas", "Weevils", "Wasps"], "answer": 2, "ref": "p. 2, 'Part 1: Introduction'", "why": "Weevils are listed with stored product and fabric pests. Stinging and biting insects include bees, wasps, bed bugs, fleas, and ants."},
+    {"id": "c01-s02-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "A customer wants you to control a wood-destroying pest that is not a carpenter ant or a carpenter bee. What does the manual say?", "choices": ["Control of other wood-destroying pests requires certification in Category 12: Wood-destroying Pests", "It is covered, because every wood-destroying pest is in this category", "It requires the Commodity and Space Fumigation category"], "answer": 0, "ref": "p. 2, 'Part 1: Introduction'", "why": "This category's wood-destroying pests include carpenter ants and carpenter bees. Other wood-destroying pests require Category 12."},
+    {"id": "c01-s02-t4", "src": "test", "kind": "mc", "q": "Which animals does the manual say the rodent group mainly includes?", "choices": ["House mice, Norway rats, and deer mice", "Roof rats, voles, and chipmunks", "Squirrels, house mice, and moles"], "answer": 0, "ref": "p. 2, 'Part 1: Introduction'", "why": "Rodents mainly include house mice, Norway rats, and deer mice."}
+   ]
+  },
+  {
+   "id": "c01-s03", "chapter": "Chapter 1 · Integrated Pest Management", "title": "How IPM works", "pages": [3, 3],
+   "body": [
+    {"p": ["IPM does not depend on the automatic application of pesticides.",
+           "Instead, it relies heavily on information about a pest's biology and interaction with its surroundings.",
+           "This knowledge is combined with additional data obtained through visual inspections, monitoring, and documentation from past treatment records.",
+           "With monitoring and regular careful inspections, pests can be identified along with the conditions that allow them to thrive.",
+           "At this point, a decision can be made on what action is necessary to manage the pests.",
+           "IPM employs a combination of tactics to achieve long-term control, including sanitation, structural modifications, traps, biological controls, and the judicious use of pesticides when necessary, which is considered **chemical control**.",
+           "However, priority is given to nonchemical pest management techniques, particularly those that can prevent a recurrence of the problem.",
+           "Pesticides are used when other options are unreasonable or ineffective.",
+           "The basis of IPM is learning why pests are becoming a problem and then correcting or eliminating that issue.",
+           "When pest problems are prevented from developing, the need for pesticides and the risks that may be associated with their use is reduced.",
+           "IPM is simply a common-sense approach to pest control.",
+           "Commercial accounts and institutions that have adopted IPM programs report a reduction in their use of pesticides as well as a significant improvement in their level of pest control.",
+           "An IPM program looks at the big picture and analyzes the factors that caused pest populations to grow in the first place.",
+           "Most IPM programs follow the same basic overall concepts, but the tools and methods used in each step may be very different.",
+           "They should be developed for the specific needs of the client, based in part on the pest and the site of the problem, but not all IPM programs are the same.",
+           "An IPM program for cockroaches in a commercial kitchen will be very different from one for crickets in the basement of a residential account."]}
+   ],
+   "questions": [
+    {"id": "c01-s03-t1", "src": "test", "kind": "mc", "q": "What is the basis of IPM?", "choices": ["Learning why pests are becoming a problem and then correcting or eliminating that issue", "Applying pesticides on a regular schedule", "Using only biological controls", "Treating every account the same way"], "answer": 0, "ref": "p. 3, 'Part 2: The Integrated Pest Management Process'", "why": "The manual says the basis of IPM is learning why pests are becoming a problem and then correcting or eliminating that issue."},
+    {"id": "c01-s03-t2", "src": "test", "kind": "tf", "q": "IPM depends on the automatic application of pesticides.", "answer": false, "ref": "p. 3, 'Part 2: The Integrated Pest Management Process'", "why": "IPM does not depend on the automatic application of pesticides. It relies on information about the pest's biology and its surroundings."},
+    {"id": "c01-s03-t3", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT in the manual's list of tactics that IPM combines to achieve long-term control?", "choices": ["Sanitation", "Structural modifications", "Traps", "Monthly spraying of every room as a precaution"], "answer": 3, "ref": "p. 3, 'Part 2: The Integrated Pest Management Process'", "why": "The list is sanitation, structural modifications, traps, biological controls, and the judicious use of pesticides when necessary."},
+    {"id": "c01-s03-t4", "src": "test", "kind": "mc", "style": "scenario", "q": "You run one IPM program for cockroaches in a commercial kitchen and another for crickets in a home's basement. What does the manual say about the two programs?", "choices": ["They will be very different, because a program is developed for the specific needs of the client, the pest, and the site", "They should be identical, because all IPM programs are the same", "Only the commercial kitchen needs an IPM program"], "answer": 0, "ref": "p. 3, 'Part 2: The Integrated Pest Management Process'", "why": "Programs follow the same basic concepts, but not all IPM programs are the same. Each is developed for the client, the pest, and the site."}
+   ]
+  },
+  {
+   "id": "c01-s04", "chapter": "Chapter 1 · Integrated Pest Management", "title": "The IPM pyramid, and when to skip ahead", "pages": [3, 3],
+   "body": [
+    {"fig": "p3-pyramid"},
+    {"p": ["Low-hazard preventive actions (sanitation and structural upkeep) should always be performed, even if they are insufficient to eliminate or significantly help control the pests.",
+           "Other tactics are then added to sanitation as necessary, traditionally progressing from the least hazardous to the most hazardous treatments.",
+           "However, some situations may warrant deviating from following the traditional IPM treatment hierarchy, especially when pests reproduce rapidly or pose a significant risk.",
+           "For example, chemical control is often used at the first sign of **German cockroaches** because nonchemical methods rarely eliminate them, and delaying treatment would allow the population to grow.",
+           "Similarly, problem **yellowjacket** colonies are usually eliminated quickly with chemical control to minimize stinging risks.",
+           "In these examples, trying nonchemical methods may be more hazardous than quickly eliminating the pests with chemical control."]}
+   ],
+   "figures": [
+    {"id": "p3-pyramid", "title": "Figure 1.1: In theory, IPM is a pyramid, with cultural practices at the bottom and chemical options at the top.", "page": "p. 3", "imgFile": "p3-pyramid.jpg",
+     "explain": ["When choosing a control practice, start at the base with cultural control or preventive actions.",
+                 "As needed, move up the pyramid to more complicated control measures, such as mechanical or biological control.",
+                 "The most hazardous option, chemical control, is at the top.",
+                 "Chemicals should only be used when necessary; try to start with the least-toxic chemical that can be effective before using more toxic ones.",
+                 "The drawing is titled The IPM Pyramid. It has four levels. From the top down they read as follows.",
+                 "Chemical: When necessary, use the most effective pesticide at the lowest rate at the optimum time to control pests. Start with the least toxic chemical that can be effective.",
+                 "Biological: Use natural enemies to control pests.",
+                 "Mechanical: Use traps and physical barriers to discourage pests from entering controlled areas.",
+                 "Cultural: Use habitat modification and sanitation to make living conditions unsuitable for pests."]}
+   ],
+   "questions": [
+    {"id": "c01-s04-t1", "src": "test", "kind": "mc", "q": "In the IPM pyramid, which kind of control is at the base?", "choices": ["Cultural", "Mechanical", "Biological", "Chemical"], "answer": 0, "ref": "p. 3, Figure 1.1", "why": "Cultural practices are at the bottom of the pyramid and chemical options are at the top."},
+    {"id": "c01-s04-t2", "src": "test", "kind": "mc", "style": "scenario", "q": "You find the first signs of German cockroaches in an account. Why does the manual say chemical control is often used right away?", "choices": ["Nonchemical methods rarely eliminate them, and delaying treatment would allow the population to grow", "German cockroaches are not affected by sanitation at all", "IPM does not apply to cockroaches"], "answer": 0, "ref": "p. 3, 'Part 2: The Integrated Pest Management Process'", "why": "Nonchemical methods rarely eliminate German cockroaches, and waiting lets the population grow."},
+    {"id": "c01-s04-t3", "src": "test", "kind": "tf", "q": "Low-hazard preventive actions, such as sanitation and structural upkeep, should always be performed, even if they are insufficient to eliminate the pests.", "answer": true, "ref": "p. 3, 'Part 2: The Integrated Pest Management Process'", "why": "The manual says these low-hazard preventive actions should always be performed."},
+    {"id": "c01-s04-t4", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT what the chemical level of the IPM pyramid says?", "choices": ["Use the most effective pesticide at the lowest rate", "Use it at the optimum time to control pests", "Start with the least toxic chemical that can be effective", "Start with the most toxic chemical so one treatment is enough"], "answer": 3, "ref": "p. 3, Figure 1.1", "why": "The pyramid says to start with the least toxic chemical that can be effective, at the lowest rate and the optimum time."}
+   ]
+  },
+  {
+   "id": "c01-s05", "chapter": "Chapter 1 · Integrated Pest Management", "title": "The order of control methods", "pages": [4, 4],
+   "body": [
+    {"p": ["When a pest problem requires action, nonchemical methods are typically considered first.",
+           "Methods that work over the long term or that prevent pests are a type of **cultural control**.",
+           "These methods, which should be used first whenever possible, include practices that make operational changes to improve sanitation.",
+           "Pest control measures such as trapping, caulking, cleaning, and vacuuming can be used with a high degree of safety; they are known as **physical or mechanical control** methods.",
+           "The next level uses **biological control** methods, which include the pest's natural enemies, such as predators, parasitoids, parasites, and pathogens, to reduce their populations.",
+           "However, very few biological control options are currently available for structural pests, so they are not discussed in this manual.",
+           "Finally, if the pest population continues to grow because these control options are failing, then **chemical control** is used.",
+           "When using the IPM approach, start with pesticides that pose the least hazard but are still effective and are applied using low-exposure techniques.",
+           "If these least-toxic pesticides are not effective, then a more toxic one is used.",
+           "In a true IPM program, the nonchemical measures are often combined with limited pesticide use to obtain effective results.",
+           "However, if a pesticide must be used, do not apply it automatically or on a regular schedule, but only when justified against identified pests."]}
+   ],
+   "questions": [
+    {"id": "c01-s05-t1", "src": "test", "kind": "mc", "q": "Trapping, caulking, cleaning, and vacuuming are known as what kind of control methods?", "choices": ["Physical or mechanical", "Cultural", "Biological", "Chemical"], "answer": 0, "ref": "p. 4, first paragraph", "why": "The manual calls trapping, caulking, cleaning, and vacuuming physical or mechanical control methods."},
+    {"id": "c01-s05-t2", "src": "test", "kind": "mc", "q": "Why are biological control methods not discussed in this manual?", "choices": ["Very few biological control options are currently available for structural pests", "They are illegal inside structures", "They are more hazardous than pesticides"], "answer": 0, "ref": "p. 4, first paragraph", "why": "Very few biological control options are currently available for structural pests."},
+    {"id": "c01-s05-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "Under an IPM program you applied a least-toxic pesticide, and it was not effective. What does the manual say comes next?", "choices": ["A more toxic one is used", "All control stops until the next season", "The same product is applied automatically on a regular schedule"], "answer": 0, "ref": "p. 4, second paragraph", "why": "If the least-toxic pesticides are not effective, then a more toxic one is used."},
+    {"id": "c01-s05-t4", "src": "test", "kind": "tf", "q": "In an IPM program, a pesticide should be applied automatically on a regular schedule.", "answer": false, "ref": "p. 4, second paragraph", "why": "A pesticide is applied only when justified against identified pests, not automatically or on a regular schedule."}
+   ]
+  },
+  {
+   "id": "c01-s06", "chapter": "Chapter 1 · Integrated Pest Management", "title": "Pest identification: look-alike cockroaches", "pages": [4, 5],
+   "body": [
+    {"h": "Pest Identification"},
+    {"p": ["The importance of proper pest identification cannot be stressed enough.",
+           "To effectively control pest problems, the pest must be correctly identified.",
+           "Although some pest species may look very similar, they may not behave the same and may require completely different control tactics.",
+           "Furthermore, some similar-looking species may not even be a pest.",
+           "For example, the **Pennsylvania wood cockroach** (Parcoblatta pennsylvanica), often referred to as the wood roach, looks similar to the **American cockroach** (Periplaneta americana).",
+           "However, wood roaches do not normally require control when found indoors since they are occasional nuisance invaders of structures and typically live outdoors under bark and leaves."]},
+    {"fig": "p4-wood-american"},
+    {"p": ["Another example is the **brown-banded cockroach** (Supella longipalpa), which is often misidentified as a **German cockroach** (Blattella germanica) based on its body shape and small size.",
+           "The brown-banded cockroach can easily be identified by the dark brown, Liberty bell-shaped marking on the area behind its head, called the **pronotum**, while the German cockroach has two distinct lengthwise stripes.",
+           "Improper identification of these two cockroaches can significantly affect how successful control of these pests will be.",
+           "This is due to the tendency of brown-banded cockroaches to congregate inside dressers and the upper walls of cabinets and closets instead of areas closer to the floor, which are commonly occupied by German cockroaches."]},
+    {"fig": "p4-brownbanded-german"},
+    {"p": ["When conducting inspections, any pests new to the area should be collected if possible.",
+           "Otherwise, try to take a close-up photo of the suspected pest and its surroundings.",
+           "Again, making the correct identification is critical in determining if the new pest is really a pest, and if it is, how to properly control it and keep its population from growing."]}
+   ],
+   "figures": [
+    {"id": "p4-wood-american", "title": "Figure 1.2: Proper identification is essential since some species may not even be pests, like the Pennsylvania wood cockroach (left). This occasional structural invader from outdoors is often mistaken for the American cockroach (right).", "page": "p. 4", "imgFile": "p4-wood-american.jpg"},
+    {"id": "p4-brownbanded-german", "title": "Figure 1.3: The brown-banded cockroach (left) is often mistaken for the German cockroach (right) and each requires different control tactics.", "page": "p. 4", "imgFile": "p4-brownbanded-german.jpg"}
+   ],
+   "questions": [
+    {"id": "c01-s06-t1", "src": "test", "kind": "mc", "q": "How can the brown-banded cockroach easily be identified?", "choices": ["By the dark brown, Liberty bell-shaped marking on its pronotum", "By two distinct lengthwise stripes on its pronotum", "By being much larger than the American cockroach"], "answer": 0, "ref": "p. 5, 'Pest Identification'", "why": "The brown-banded cockroach has a dark brown, Liberty bell-shaped marking on the pronotum. The German cockroach has two distinct lengthwise stripes."},
+    {"id": "c01-s06-t2", "src": "test", "kind": "mc", "q": "What is the pronotum?", "choices": ["The area behind the head", "The tip of the abdomen", "The first pair of wings", "The mouthparts"], "answer": 0, "ref": "p. 5, 'Pest Identification'", "why": "The manual calls the area behind the cockroach's head the pronotum."},
+    {"id": "c01-s06-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "You find Pennsylvania wood cockroaches inside a home. What does the manual say about control?", "choices": ["They do not normally require control when found indoors, since they are occasional nuisance invaders that typically live outdoors under bark and leaves", "Treat at once, because they behave like American cockroaches", "Use chemical control at the first sign, as with German cockroaches"], "answer": 0, "ref": "p. 4, 'Pest Identification'", "why": "Wood roaches are occasional nuisance invaders that typically live outdoors. They do not normally require control when found indoors."},
+    {"id": "c01-s06-t4", "src": "test", "kind": "mc", "q": "Where do brown-banded cockroaches tend to congregate?", "choices": ["Inside dressers and the upper walls of cabinets and closets", "In areas closer to the floor", "Outdoors under bark and leaves"], "answer": 0, "ref": "p. 5, 'Pest Identification'", "why": "Brown-banded cockroaches congregate inside dressers and the upper walls of cabinets and closets. Areas closer to the floor are commonly occupied by German cockroaches."}
+   ]
+  },
+  {
+   "id": "c01-s07", "chapter": "Chapter 1 · Integrated Pest Management", "title": "What to look for, and the triangle of life", "pages": [5, 5],
+   "body": [
+    {"p": ["Pest species can usually be identified by noting several key factors about the pest and its surroundings.",
+           "Here are some common things to look for when identifying a new insect pest.",
+           "They can be distinguished by:"]},
+    {"list": ["Physical characteristics: color, shape, size.",
+              "Body parts: abdomen, antennae, head, legs, wings.",
+              "Mouthparts: chewing, piercing or sucking, siphoning, sponging.",
+              "Where they are found: inside or outside; kitchen, bedroom, or living room; attic, main level, or basement.",
+              "Food sources: dead or decaying items, food waste, garbage, paper, plants, blood.",
+              "How they develop: complete metamorphosis, which is egg, larvae, pupae, adult; or incomplete or simple metamorphosis, which is egg, nymph, adult."]},
+    {"p": ["Once the pest is identified, a good understanding of its biology and/or life cycle is essential to develop an effective management plan."]},
+    {"h": "Inspection and Monitoring"},
+    {"p": ["Frequent and thorough inspections are an essential part of any pest control program.",
+           "They provide a way to identify new pest problems before they become serious infestations.",
+           "Routine inspections are necessary in places where pest tolerance is extremely low, such as areas where food is handled.",
+           "A simple method that can be used to identify areas for focusing inspections is to locate areas that have food, water, and **harborage**.",
+           "Harborage is a hiding place or protected area used by a pest as a shelter or refuge.",
+           "All structural pests require these three things to survive when invading a structure.",
+           "These required factors are often called the **triangle of life**."]},
+    {"fig": "p5-triangle"},
+    {"p": ["By reducing or eliminating at least one of these factors, the effectiveness of control strategies will be increased since additional stress is placed on the pest, which also results in making the structure less attractive to the pest.",
+           "The three basic components of a typical inspection include:"]},
+    {"ol": ["Performing a walk-through visual assessment of all areas of the building or structure, including the exterior.",
+            "Using various types of monitoring traps.",
+            "Reviewing pest logbooks, previous site visits, and information from customers and/or client employees."]}
+   ],
+   "figures": [
+    {"id": "p5-triangle", "title": "Figure 1.4: All structural pests require food, water, and shelter to survive.", "page": "p. 5", "imgFile": "p5-triangle.jpg",
+     "explain": ["By reducing or eliminating at least one of these factors, the structure becomes less attractive to the pests and additional stress is placed on them.",
+                 "The drawing is a triangle labeled Triangle of Life. Its three sides are labeled Food, Water, and Shelter."]}
+   ],
+   "questions": [
+    {"id": "c01-s07-t1", "src": "test", "kind": "mc", "q": "Which three things make up the triangle of life?", "choices": ["Food, water, and harborage (shelter)", "Light, heat, and moisture", "Eggs, nymphs, and adults"], "answer": 0, "ref": "p. 5, 'Inspection and Monitoring'", "why": "All structural pests require food, water, and harborage, or shelter, to survive in a structure. These are called the triangle of life."},
+    {"id": "c01-s07-t2", "src": "test", "kind": "mc", "q": "What is harborage?", "choices": ["A hiding place or protected area used by a pest as a shelter or refuge", "A food source for pests", "A type of monitoring trap", "A pest's mouthparts"], "answer": 0, "ref": "p. 5, 'Inspection and Monitoring'", "why": "The manual defines harborage as a hiding place or protected area used by a pest as a shelter or refuge."},
+    {"id": "c01-s07-t3", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT one of the three basic components of a typical inspection?", "choices": ["A walk-through visual assessment of all areas, including the exterior", "Using various types of monitoring traps", "Reviewing pest logbooks, previous site visits, and information from customers or client employees", "Applying a perimeter pesticide treatment"], "answer": 3, "ref": "p. 5, 'Inspection and Monitoring'", "why": "The three components are the walk-through visual assessment, monitoring traps, and a review of logbooks, previous visits, and information from customers or client employees."},
+    {"id": "c01-s07-t4", "src": "test", "kind": "mc", "q": "Which stages make up incomplete, or simple, metamorphosis as listed in this chapter?", "choices": ["Egg, nymph, adult", "Egg, larvae, pupae, adult", "Egg, pupae, adult"], "answer": 0, "ref": "p. 5, 'Pest Identification'", "why": "Incomplete or simple metamorphosis is egg, nymph, adult. Complete metamorphosis is egg, larvae, pupae, adult."}
+   ]
+  },
+  {
+   "id": "c01-s08", "chapter": "Chapter 1 · Integrated Pest Management", "title": "Inspection tools and visual inspections", "pages": [5, 6],
+   "body": [
+    {"p": ["When conducting inspections, you should carry:"]},
+    {"list": ["A flashlight to look in dark, secluded, and inaccessible areas for hidden pests, points of entry, maintenance needs (such as dripping water sources), and sanitation issues.",
+              "An extendable mirror to see behind or beneath appliances, furniture, and equipment.",
+              "A jeweler's loupe with two lenses (20X and 40X) and a built-in light source. This small, portable device works well to help identify pests and find insect body parts, excrement, and other evidence of pests or damage.",
+              "The appropriate personal protective equipment for the space being inspected."]},
+    {"p": ["Electronic devices, like your cell phone, are another important piece of equipment.",
+           "Handheld digital devices can record inspection notes and other documentation relating to the service call, which can be included in the service report.",
+           "Your phone can also take photos of existing conditions encountered during the inspection.",
+           "In addition, the phone can be equipped with a 40X macro clip-on lens to help with pest identification."]},
+    {"h": "Visual Inspections"},
+    {"p": ["When doing a visual inspection, regularly examine areas frequented by pests.",
+           "Do not just look for the pests; also look for other evidence of pests both inside and outside.",
+           "Visual inspections will uncover this evidence, along with favorable conditions that encourage pests.",
+           "Pay attention to cobwebs and other areas that may collect evidence of pest activity, such as debris piles, damp areas, and windowsills, because many pests fly or crawl toward light.",
+           "Also check inside ceiling light fixtures, under furniture, in doorways, chimneys, pet areas, vents, and utility entry points.",
+           "For commercial accounts, check delivery areas.",
+           "Many pests behave differently at different times of day, in different weather conditions, or different seasons, so consider these factors while inspecting.",
+           "In addition, look for conditions that might lead to pest problems, including moisture, standing water, rotted wood, spilled food or food debris, or other unsanitary conditions.",
+           "Also, look for evidence of pest activity, such as droppings, feeding damage, or rodent rub marks."]},
+    {"fig": "p6-evidence"}
+   ],
+   "figures": [
+    {"id": "p6-evidence", "title": "Figure 1.5: When doing visual inspections, look for evidence of pest activity, such as cockroach feces on paper towels in a bathroom closet (left) or evidence of bed bugs on this box spring (right).", "page": "p. 6", "imgFile": "p6-evidence.jpg"}
+   ],
+   "questions": [
+    {"id": "c01-s08-t1", "src": "test", "kind": "mc", "q": "Which two lenses does the jeweler's loupe described in the manual have?", "choices": ["20X and 40X", "5X and 10X", "10X and 20X", "40X and 100X"], "answer": 0, "ref": "p. 6, list of what to carry", "why": "The manual describes a jeweler's loupe with two lenses, 20X and 40X, and a built-in light source."},
+    {"id": "c01-s08-t2", "src": "test", "kind": "mc", "q": "Why should you pay attention to windowsills during a visual inspection?", "choices": ["Many pests fly or crawl toward light", "Windowsills are where pesticides collect", "Pests avoid light, so a clean windowsill proves there is no infestation"], "answer": 0, "ref": "p. 6, 'Visual Inspections'", "why": "Windowsills may collect evidence of pest activity because many pests fly or crawl toward light."},
+    {"id": "c01-s08-t3", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT on the list of what to carry when conducting inspections?", "choices": ["A flashlight", "An extendable mirror", "A jeweler's loupe", "A compressed-air sprayer"], "answer": 3, "ref": "pp. 5-6, list of what to carry", "why": "The list is a flashlight, an extendable mirror, a jeweler's loupe, and the appropriate personal protective equipment."},
+    {"id": "c01-s08-t4", "src": "test", "kind": "mc", "style": "scenario", "q": "During a visual inspection you see droppings, feeding damage, and rodent rub marks, but no live pests. How does the manual treat this?", "choices": ["As evidence of pest activity: do not just look for the pests themselves", "As proof that there is no pest problem, since no pests were seen", "As something to ignore unless the client complains"], "answer": 0, "ref": "p. 6, 'Visual Inspections'", "why": "The manual says not to just look for the pests. Droppings, feeding damage, and rodent rub marks are evidence of pest activity."}
+   ]
+  },
+  {
+   "id": "c01-s09", "chapter": "Chapter 1 · Integrated Pest Management", "title": "Commercial accounts and outdoor inspections", "pages": [7, 7],
+   "body": [
+    {"p": ["In commercial accounts, use blueprints or create a floor plan showing all rooms, entry points, and so on, and become familiar with the entire structure.",
+           "Maintain a map showing all monitoring devices, such as sticky traps, rodent traps, and insect light traps, to ensure that you check each device at every inspection.",
+           "Certain areas are more prone to pests, such as cafeterias, food handling and storage areas, break rooms, locker rooms, recycling collection points, and loading docks.",
+           "These areas will require more intensive inspections.",
+           "When inspecting outdoors, look for dense landscaping near the foundation and plants such as ivy growing on walls; these increase the risk of outdoor pests finding a way inside.",
+           "Moisture issues around the foundation, gutters, or air conditioning units can favor moisture-related pests.",
+           "Bright external lights may also attract insects to the building exterior, which increases the likelihood of them finding their way inside.",
+           "Despite your best efforts, if these environmental conditions are not corrected, they will continue to attract and support pest activity."]}
+   ],
+   "questions": [
+    {"id": "c01-s09-t1", "src": "test", "kind": "mc", "q": "Why should you maintain a map showing all monitoring devices in a commercial account?", "choices": ["To ensure that you check each device at every inspection", "To show the client where pesticides were applied", "Because the pesticide label requires it"], "answer": 0, "ref": "p. 7, first paragraph", "why": "The map ensures that you check each monitoring device at every inspection."},
+    {"id": "c01-s09-t2", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT listed as an area more prone to pests?", "choices": ["Cafeterias", "Loading docks", "Locker rooms", "Rooftop solar panels"], "answer": 3, "ref": "p. 7, first paragraph", "why": "The areas listed are cafeterias, food handling and storage areas, break rooms, locker rooms, recycling collection points, and loading docks."},
+    {"id": "c01-s09-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "Outside a building you find ivy growing on the walls and dense landscaping near the foundation. What does the manual say these do?", "choices": ["They increase the risk of outdoor pests finding a way inside", "They repel insects from the building", "They have no effect on pests"], "answer": 0, "ref": "p. 7, second paragraph", "why": "Dense landscaping near the foundation and plants such as ivy on walls increase the risk of outdoor pests finding a way inside."},
+    {"id": "c01-s09-t4", "src": "test", "kind": "tf", "q": "Bright external lights may attract insects to the building exterior, which increases the likelihood of them finding their way inside.", "answer": true, "ref": "p. 7, second paragraph", "why": "The manual says bright external lights may attract insects to the exterior, which makes it more likely they get inside."}
+   ]
+  },
+  {
+   "id": "c01-s10", "chapter": "Chapter 1 · Integrated Pest Management", "title": "What monitoring stations and traps tell you", "pages": [7, 8],
+   "body": [
+    {"h": "Monitoring Stations and Traps"},
+    {"p": ["While the best inspection tools are our eyes, pests are often hidden.",
+           "Monitoring stations and traps help locate these hidden pests, estimate their numbers, and provide information on several things, including:"]},
+    {"list": ["**Which pests are present.** Monitoring stations and traps will show which pests are present. However, the lack of trapped insects may not indicate the lack of insects. This could result from the trap not being placed in the area of an infestation.",
+              "**Where the pests are found.** Monitoring stations and traps can locate entry points and identify where to focus control efforts based on activity in various locations. They can also provide information about pest distribution and life stages present based on which pests are found and how they are found in the trap.",
+              "**The trend of the pest problems.** The number of insects caught can be used to determine the success of a control program. Decreasing insect numbers reflect successful control measures, while steady or increasing numbers can indicate that current control measures are not working and changes need to be made. Be consistent: use the same brand each time, place them at the same locations, and check them over the same timeframe. Otherwise, those factors will affect the results more than actual changes in the pest population.",
+              "**When to take corrective actions.** The insect species and numbers caught will help determine when corrective actions must be taken and often what type of action to take."]},
+    {"p": ["Monitoring stations and traps rarely completely control the pest, though they can contribute to population reductions.",
+           "However, in certain situations, they can be used for control, such as in sensitive areas where pesticide use is limited or prohibited."]},
+    {"fig": "p7-stickytrap"},
+    {"box": "Monitoring Station/Trap Information",
+     "p": ["Monitoring stations or traps provide information about pest distribution and life stages present based on which pests are found and how they are found in the trap.",
+           "In the case of cockroaches, for example:"],
+     "list": ["If several cockroaches are on one side of the trap, it indicates that the pests are coming from that direction.",
+              "Capturing all life stages of the cockroach is a good indication of a large, long-standing population.",
+              "If only adults or large nymphs are captured, a new infestation has probably moved in from a nearby area.",
+              "If mostly small nymphs have been captured, a localized infestation is probably within a few feet of the trap."]}
+   ],
+   "figures": [
+    {"id": "p7-stickytrap", "title": "Figure 1.6: Monitoring stations such as this sticky trap can provide valuable information regarding pest infestations, including the population size, along with determining if it is a new or established population.", "page": "p. 7", "imgFile": "p7-stickytrap.jpg"}
+   ],
+   "questions": [
+    {"id": "c01-s10-t1", "src": "test", "kind": "mc", "style": "scenario", "q": "A sticky trap in a kitchen has caught nothing. What does the manual say about that?", "choices": ["The lack of trapped insects may not indicate the lack of insects: the trap may not be in the area of an infestation", "The kitchen is free of insects", "The trap's adhesive must be defective"], "answer": 0, "ref": "p. 7, 'Monitoring Stations and Traps'", "why": "An empty trap may only mean the trap was not placed in the area of an infestation."},
+    {"id": "c01-s10-t2", "src": "test", "kind": "mc", "q": "A trap has captured all life stages of the cockroach. What is that a good indication of?", "choices": ["A large, long-standing population", "A new infestation that moved in from a nearby area", "A localized infestation within a few feet of the trap"], "answer": 0, "ref": "p. 8, box 'Monitoring Station/Trap Information'", "why": "Capturing all life stages is a good indication of a large, long-standing population."},
+    {"id": "c01-s10-t3", "src": "test", "kind": "mc", "q": "A trap has captured mostly small nymphs. What does that suggest?", "choices": ["A localized infestation is probably within a few feet of the trap", "A new infestation has probably moved in from a nearby area", "The pests are coming from one direction"], "answer": 0, "ref": "p. 8, box 'Monitoring Station/Trap Information'", "why": "Mostly small nymphs suggest a localized infestation within a few feet of the trap. Only adults or large nymphs suggest a new infestation from nearby."},
+    {"id": "c01-s10-t4", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT part of being consistent with monitoring stations and traps?", "choices": ["Use the same brand each time", "Place them at the same locations", "Check them over the same timeframe", "Move them to a new spot at every visit"], "answer": 3, "ref": "p. 7, 'Monitoring Stations and Traps'", "why": "Consistency means the same brand, the same locations, and the same timeframe. Otherwise those factors affect the results more than real changes in the pest population."},
+    {"id": "c01-s10-t5", "src": "test", "kind": "tf", "q": "Monitoring stations and traps rarely completely control the pest.", "answer": true, "ref": "p. 8, first column", "why": "They rarely completely control the pest, though they can contribute to population reductions."}
+   ]
+  },
+  {
+   "id": "c01-s11", "chapter": "Chapter 1 · Integrated Pest Management", "title": "Types of traps, and sticky traps", "pages": [8, 9],
+   "body": [
+    {"p": ["Several types of monitoring stations and traps are used to check for the presence of structural pests:"]},
+    {"list": ["**Sticky traps**: traps with a sticky or glue-like adhesive that captures insects.",
+              "**Pheromone traps**: traps containing a pheromone to draw certain pest species into the trap. A **pheromone** is a chemical substance used to communicate with other members of the same species about aggregating or clustering, signaling alarm, identifying food sources, and mating.",
+              "**Pitfall traps**: a type of trap that captures insects when they fall into a recessed area, or pit, after crawling up the outer sides of the trap or walking over the edge of the trap.",
+              "**Light traps**: traps that use ultraviolet light to attract flying insects, which are either captured on a sticky trap inside the insect light trap or electrocuted with an electric grid and collected in a catch tray."]},
+    {"h": "Sticky Traps"},
+    {"p": ["The most common tool for monitoring structural insect activity is the sticky trap, also called a glue trap.",
+           "These traps are made of cardboard or another material, with one or more interior surfaces covered with an adhesive.",
+           "They can be flat, triangular, boxlike, or hanging tapes, which are used for flying insects.",
+           "Typically, they trap cockroaches, but they are useful in monitoring any crawling insects, particularly those that are active at night."]},
+    {"fig": "p8-stickystyles"},
+    {"p": ["When using sticky traps:"]},
+    {"list": ["Avoid placing the traps in the open since most pests avoid open areas. Place them in areas pests frequent, such as along walls, inside cabinets, in back corners, in drawers, under sinks and stoves, under furniture, near (but not directly on) water or heat sources, on window ledges (for pests attracted to light), and on food storage shelves.",
+              "Avoid placing traps in areas that are likely to get wet (such as floors), and areas with high amounts of dust or fine food particles and debris like flour.",
+              "Map their locations on a floor plan, and initial and date the traps when they are placed and each time they are inspected. Traps should be checked as part of each inspection, and trapped insects should be identified and recorded.",
+              "Replace the traps whenever they have captured pests, if they become contaminated with dust or debris, or if the adhesive loses its stickiness.",
+              "Try to use the same brand and style of trap each time. Different trap designs catch different numbers of insects, so results will not be comparable.",
+              "Check the traps after the same number of days each time so that you can accurately compare catch numbers from visit to visit.",
+              "Choose a trap that is easily opened for counting.",
+              "Avoid placing traps right after a pesticide application because most pesticides require a few days to provide control and may also cause insects to move into new areas.",
+              "Be consistent in how the traps are used to accurately assess any changes in pest levels."]},
+    {"fig": "p8-stickyplaced"}
+   ],
+   "figures": [
+    {"id": "p8-stickystyles", "title": "Figure 1.7: Sticky traps can be used as insect monitoring stations. They are available in different styles and typically made of cardboard with an adhesive on the interior surface.", "page": "p. 8", "imgFile": "p8-stickystyles.jpg"},
+    {"id": "p8-stickyplaced", "title": "Figure 1.8: Place sticky traps in areas frequented by pests. Also, initial and date them when placed and each time they are inspected.", "page": "p. 8", "imgFile": "p8-stickyplaced.jpg"}
+   ],
+   "questions": [
+    {"id": "c01-s11-t1", "src": "test", "kind": "mc", "q": "What is a pheromone?", "choices": ["A chemical substance used to communicate with other members of the same species", "A chemical substance released by a food item to lure insects", "A sticky adhesive used in traps", "An ultraviolet light source"], "answer": 0, "ref": "p. 8, list of trap types", "why": "A pheromone is a chemical substance used to communicate with other members of the same species about aggregating, alarm, food sources, and mating."},
+    {"id": "c01-s11-t2", "src": "test", "kind": "mc", "q": "What is the most common tool for monitoring structural insect activity?", "choices": ["The sticky trap, also called a glue trap", "The light trap", "The pitfall trap", "The jar trap"], "answer": 0, "ref": "p. 8, 'Sticky Traps'", "why": "The manual says the most common tool for monitoring structural insect activity is the sticky trap, also called a glue trap."},
+    {"id": "c01-s11-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "You have just made a pesticide application and want to set out sticky traps. What does the manual advise?", "choices": ["Avoid placing traps right after the application, because most pesticides need a few days to provide control and may cause insects to move into new areas", "Place them at once and in the open, to measure the kill", "Place them directly on water or heat sources"], "answer": 0, "ref": "p. 9, list 'When using sticky traps'", "why": "Most pesticides require a few days to provide control and may also cause insects to move into new areas, so avoid placing traps right after an application."},
+    {"id": "c01-s11-t4", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT advice for using sticky traps?", "choices": ["Initial and date the traps when they are placed and each time they are inspected", "Try to use the same brand and style of trap each time", "Place the traps in the open so pests can find them", "Replace traps when the adhesive loses its stickiness"], "answer": 2, "ref": "pp. 8-9, list 'When using sticky traps'", "why": "Traps should not be placed in the open, since most pests avoid open areas. Place them in areas pests frequent."},
+    {"id": "c01-s11-t5", "src": "test", "kind": "mc", "q": "How do light traps catch flying insects?", "choices": ["They attract them with ultraviolet light, then capture them on a sticky trap or electrocute them with an electric grid", "They draw them in with a pheromone", "They drown them in liquid bait"], "answer": 0, "ref": "p. 8, list of trap types", "why": "Light traps use ultraviolet light to attract flying insects, which are captured on a sticky trap or electrocuted and collected in a catch tray."}
+   ]
+  },
+  {
+   "id": "c01-s12", "chapter": "Chapter 1 · Integrated Pest Management", "title": "Pheromone traps", "pages": [9, 9],
+   "body": [
+    {"h": "Pheromone Traps"},
+    {"p": ["Pheromone traps are valuable tools for monitoring certain insect pests.",
+           "Many insects communicate with other members of the same species by producing natural chemical odors called pheromones.",
+           "These pheromones tell them where to find food and mate, find other members of their own species, or signal alarm.",
+           "Synthetic pheromones have been developed that mimic some of the natural ones.",
+           "The synthetic pheromones are used in monitoring traps to attract specific pests, particularly those that infest stored products, like cigarette beetles, drugstore beetles, sawtoothed grain beetles, Indian meal moths, and warehouse beetles.",
+           "Pheromone traps come in various styles, but hanging traps are the most common and are available in two designs: tent or diamond traps, and wing-style traps.",
+           "These traps are used primarily to monitor stored product pest populations in areas where food products are stored.",
+           "Hanging traps are designed to catch stored product pests that fly, such as the Indian meal moth and cigarette beetle.",
+           "Like other monitoring stations, they are made of cardboard with a sticky glue to capture pests.",
+           "They contain at least one type of pheromone; several different pheromones are typically included to catch multiple species of stored product pests.",
+           "These traps should be hung at a height of **at least 3 feet**."]},
+    {"gallery": ["p9-tent", "p9-wing"]},
+    {"p": ["Pheromone traps are useful for detecting insect pests before they become a problem.",
+           "They help pinpoint problem areas, and the number of trapped insects can help determine the severity of an infestation.",
+           "These traps also provide information that will help evaluate the effectiveness of control measures.",
+           "Here are some suggestions when using pheromone traps:"]},
+    {"list": ["Use the right pheromone to attract the pests you are monitoring since most pheromones only attract a specific insect species.",
+              "Do not place traps near windows, doors, vents, exhaust fans, or other air exchange systems where insects from outside will be lured into the structure.",
+              "In large storage rooms, place traps in a grid pattern about **every 50 feet**. However, to pinpoint an infestation, move traps more closely around any trap containing insects.",
+              "Traps should be inspected weekly or twice a week if an infestation is found.",
+              "Replace pheromone lures as recommended since they become less attractive over time."]}
+   ],
+   "figures": [
+    {"id": "p9-tent", "title": "Figure 1.9: The tent-style or diamond trap is one style of hanging pheromone trap used to monitor flying stored product pests.", "page": "p. 9", "imgFile": "p9-tent.jpg"},
+    {"id": "p9-wing", "title": "Figure 1.10: The wing-style trap is another type of hanging pheromone trap.", "page": "p. 9", "imgFile": "p9-wing.jpg"}
+   ],
+   "questions": [
+    {"id": "c01-s12-t1", "src": "test", "kind": "mc", "q": "At what height should hanging pheromone traps be hung?", "choices": ["At least 3 feet", "At least 1 foot", "Exactly 10 feet", "At floor level"], "answer": 0, "ref": "p. 9, 'Pheromone Traps'", "why": "The manual says these traps should be hung at a height of at least 3 feet."},
+    {"id": "c01-s12-t2", "src": "test", "kind": "mc", "q": "In large storage rooms, how should pheromone traps be placed?", "choices": ["In a grid pattern about every 50 feet", "One trap per room", "Every 5 feet along the walls", "Only next to doors and windows"], "answer": 0, "ref": "p. 9, suggestions for pheromone traps", "why": "In large storage rooms, traps go in a grid pattern about every 50 feet. To pinpoint an infestation, move traps closer around any trap containing insects."},
+    {"id": "c01-s12-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "You plan to hang a pheromone trap next to a loading door that is often open. Why does the manual advise against it?", "choices": ["Insects from outside will be lured into the structure", "The pheromone stops working in fresh air", "Light from the door repels stored product pests"], "answer": 0, "ref": "p. 9, suggestions for pheromone traps", "why": "Traps near windows, doors, vents, exhaust fans, or other air exchange systems lure insects from outside into the structure."},
+    {"id": "c01-s12-t4", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT listed as a pest that synthetic pheromone traps are used to attract?", "choices": ["Cigarette beetles", "Indian meal moths", "Warehouse beetles", "German cockroaches"], "answer": 3, "ref": "p. 9, 'Pheromone Traps'", "why": "The pests listed are stored product pests: cigarette beetles, drugstore beetles, sawtoothed grain beetles, Indian meal moths, and warehouse beetles."},
+    {"id": "c01-s12-t5", "src": "test", "kind": "mc", "q": "How often should pheromone traps be inspected?", "choices": ["Weekly, or twice a week if an infestation is found", "Monthly", "Once a year", "Only when a client complains"], "answer": 0, "ref": "p. 9, suggestions for pheromone traps", "why": "Traps should be inspected weekly, or twice a week if an infestation is found."}
+   ]
+  },
+  {
+   "id": "c01-s13", "chapter": "Chapter 1 · Integrated Pest Management", "title": "Pitfall traps", "pages": [10, 10],
+   "body": [
+    {"h": "Pitfall Traps"},
+    {"p": ["The pitfall trap is another type of trap designed to capture crawling pests.",
+           "Some pitfall traps contain one or more pheromones or food attractants (kairomones) to lure crawling stored product pests.",
+           "In this case, a **kairomone** is a chemical substance released by a food item to lure insects.",
+           "An example is an odor released by a cereal grain (wheat or rice) that attracts a grain-feeding insect.",
+           "A food-based kairomone is frequently added to enhance the trap's effectiveness with stored product pests, such as beetles, for which a synthetic pheromone has not been developed.",
+           "These traps are placed on floors or ledges around equipment, pallets, and similar sites to catch crawling pests.",
+           "The insects are captured when they crawl up the outer side of the trap and fall into a recessed area, or pit, which can have a sticky surface.",
+           "These traps are small, made of plastic, and are typically rectangular or dome-shaped."]},
+    {"fig": "p10-pitfall"},
+    {"p": ["Other pitfall traps can detect **bed bugs**.",
+           "One style is placed under the legs of bed frames and upholstered furniture or next to walls to capture bed bugs as they move toward or away from the bed, other furniture, or harborage.",
+           "The outside of the trap has a rough surface that allows bed bugs to easily climb up the sides, where they fall into a smooth, slippery-sided pit.",
+           "Another style of monitor is more dome-shaped and is designed to be placed next to walls, bedframes or furniture, and similar sites where bed bugs are commonly found; it can contain a lure to attract them."]},
+    {"gallery": ["p10-bedleg", "p10-dome"]}
+   ],
+   "figures": [
+    {"id": "p10-pitfall", "title": "Figure 1.11: Pitfall traps with pheromones capture pests, such as stored product pests, when they crawl up the outer side of the trap and fall into a recessed area or pit.", "page": "p. 10", "imgFile": "p10-pitfall.jpg"},
+    {"id": "p10-bedleg", "title": "Figure 1.12: Pitfall traps for bed bugs are placed under the legs of bed frames, a typical area to monitor for bed bug activity.", "page": "p. 10", "imgFile": "p10-bedleg.jpg"},
+    {"id": "p10-dome", "title": "Figure 1.13: This dome-shaped pitfall trap can also be used for bed bugs by placing it next to areas where they are commonly found.", "page": "p. 10", "imgFile": "p10-dome.jpg"}
+   ],
+   "questions": [
+    {"id": "c01-s13-t1", "src": "test", "kind": "mc", "q": "What is a kairomone, as the manual uses the word here?", "choices": ["A chemical substance released by a food item to lure insects", "A chemical used to communicate with other members of the same species", "A sticky surface inside a trap", "A style of bed bug monitor"], "answer": 0, "ref": "p. 10, 'Pitfall Traps'", "why": "Here a kairomone is a chemical substance released by a food item to lure insects, such as the odor of a cereal grain."},
+    {"id": "c01-s13-t2", "src": "test", "kind": "mc", "q": "How does a pitfall trap capture insects?", "choices": ["They crawl up the outer side of the trap and fall into a recessed area, or pit", "They fly to an ultraviolet light", "They drown in liquid bait"], "answer": 0, "ref": "p. 10, 'Pitfall Traps'", "why": "Insects crawl up the outer side of the trap and fall into a recessed area, or pit, which can have a sticky surface."},
+    {"id": "c01-s13-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "You need to monitor a bedroom for bed bugs with pitfall traps. Where does the manual say one style is placed?", "choices": ["Under the legs of bed frames and upholstered furniture, or next to walls", "Hanging at a height of at least 3 feet", "On window ledges"], "answer": 0, "ref": "p. 10, 'Pitfall Traps'", "why": "One style of bed bug pitfall trap goes under the legs of bed frames and upholstered furniture or next to walls."},
+    {"id": "c01-s13-t4", "src": "test", "kind": "tf", "q": "A food-based kairomone is frequently added to pitfall traps for stored product pests, such as beetles, for which a synthetic pheromone has not been developed.", "answer": true, "ref": "p. 10, 'Pitfall Traps'", "why": "The manual says a food-based kairomone is frequently added to enhance the trap's effectiveness for such pests."}
+   ]
+  },
+  {
+   "id": "c01-s14", "chapter": "Chapter 1 · Integrated Pest Management", "title": "Inspection and monitoring records", "pages": [10, 11],
+   "body": [
+    {"h": "Inspection and Monitoring Records"},
+    {"p": ["When performing inspections, keep detailed records of what you find.",
+           "Thorough records help solve pest problems, meet legal requirements, give a historical perspective of pests, and anticipate seasonal pest problems.",
+           "Records should include the date, location, pest species, sightings, population numbers, severity, damages, how pests are gaining access, favorable conditions, and recommended actions for your client.",
+           "In addition, your records should include a map of the floor plan.",
+           "Records can be maintained as written hard copies or in electronic format.",
+           "Finally, photos taken during the inspection or service call should be included in the records to help document current conditions and findings.",
+           "Keeping records of the pest activity in an account and recording the control measures used will provide a history of pest-related issues.",
+           "Records are valuable and should be reviewed because they highlight successes, patterns, common insects, and/or areas needing more attention.",
+           "This information should be shared with the owner or manager of the property because it can strengthen your working relationship with them.",
+           "Records can also help justify the actions taken and associated costs; in the long run, good documentation should help you retain the account."]}
+   ],
+   "questions": [
+    {"id": "c01-s14-t1", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT a benefit of thorough records named in the manual?", "choices": ["They help solve pest problems", "They help meet legal requirements", "They help anticipate seasonal pest problems", "They replace the need for inspections"], "answer": 3, "ref": "p. 10, 'Inspection and Monitoring Records'", "why": "Thorough records help solve pest problems, meet legal requirements, give a historical perspective of pests, and anticipate seasonal pest problems."},
+    {"id": "c01-s14-t2", "src": "test", "kind": "mc", "q": "In what form can records be maintained?", "choices": ["As written hard copies or in electronic format", "Only on paper", "Only in electronic format"], "answer": 0, "ref": "p. 10, 'Inspection and Monitoring Records'", "why": "Records can be maintained as written hard copies or in electronic format."},
+    {"id": "c01-s14-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "A property manager questions the cost of your service. How can your records help, according to the manual?", "choices": ["They can help justify the actions taken and associated costs", "They cannot be shared with the owner or manager", "They only matter for legal requirements"], "answer": 0, "ref": "p. 11, first column", "why": "Records can help justify the actions taken and associated costs. Sharing them can strengthen your working relationship with the owner or manager."},
+    {"id": "c01-s14-t4", "src": "test", "kind": "tf", "q": "Your inspection records should include a map of the floor plan.", "answer": true, "ref": "p. 10, 'Inspection and Monitoring Records'", "why": "The manual says your records should include a map of the floor plan."}
+   ]
+  },
+  {
+   "id": "c01-s15", "chapter": "Chapter 1 · Integrated Pest Management", "title": "Control strategies: cultural control", "pages": [11, 11],
+   "body": [
+    {"h": "Control Strategies: Cultural Control"},
+    {"p": ["Nothing provides longer-term pest management than **cultural control** because it involves decreasing a pest's habitat along with eliminating and correcting conditions that attract and support pests.",
+           "Cultural control is the foundation of a structural IPM program because it reduces the pest's establishment, reproduction, dispersal, and survival.",
+           "In simple terms, it modifies the environment or habitat so that the living conditions are unsuitable for the pest.",
+           "Cultural control for structural pests involves the use of good sanitation practices.",
+           "Unsanitary conditions provide pests with everything they need to survive.",
+           "The most critical role of sanitation is to reduce and prevent pest problems by removing a pest's available food, water sources, and harborage from both inside and out, including clutter, debris, and vegetation.",
+           "In general, habitat modification includes preventive maintenance techniques, such as keeping areas free of food crumbs, garbage, and water or removing firewood and clearing leaves and tall grass away from buildings.",
+           "Food preparation surfaces should be cleaned promptly after use in kitchens and cafeterias.",
+           "Grease should be cleaned regularly from ovens, exhaust filters, and grease traps.",
+           "Garbage cans should have plastic liners, be cleaned regularly, and be emptied daily.",
+           "In commercial accounts with packaged food, food items should be stored on pallets or shelves set away from walls to allow easy access for inspections and cleaning.",
+           "The policy of **first in, first out** should be followed to ensure that food does not remain in storage for too long.",
+           "Empty boxes, cans, and damaged packages should be disposed of promptly."]},
+    {"fig": "p11-pallets"}
+   ],
+   "figures": [
+    {"id": "p11-pallets", "title": "Figure 1.14: Food products should be stored on pallets away from walls to allow for inspections.", "page": "p. 11", "imgFile": "p11-pallets.jpg"}
+   ],
+   "questions": [
+    {"id": "c01-s15-t1", "src": "test", "kind": "mc", "q": "Why is cultural control the foundation of a structural IPM program?", "choices": ["It reduces the pest's establishment, reproduction, dispersal, and survival", "It kills pests faster than any pesticide", "It needs no cooperation from the client"], "answer": 0, "ref": "p. 11, 'Cultural Control'", "why": "Cultural control is the foundation because it reduces the pest's establishment, reproduction, dispersal, and survival."},
+    {"id": "c01-s15-t2", "src": "test", "kind": "mc", "q": "What is the most critical role of sanitation?", "choices": ["To reduce and prevent pest problems by removing a pest's available food, water sources, and harborage", "To make pesticides work faster", "To satisfy health inspectors"], "answer": 0, "ref": "p. 11, 'Cultural Control'", "why": "Sanitation's most critical role is removing a pest's available food, water sources, and harborage, inside and out."},
+    {"id": "c01-s15-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "A warehouse stacks packaged food tight against the walls. What does the manual say to do?", "choices": ["Store food items on pallets or shelves set away from walls, to allow easy access for inspections and cleaning", "Leave it, since packaged food cannot support pests", "Treat the wall with a pesticide instead of moving the food"], "answer": 0, "ref": "p. 11, 'Cultural Control'", "why": "In commercial accounts with packaged food, items should be on pallets or shelves set away from walls for inspections and cleaning."},
+    {"id": "c01-s15-t4", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT a sanitation or habitat modification practice in this section?", "choices": ["Emptying garbage cans daily", "Following first in, first out for stored food", "Cleaning grease regularly from ovens, exhaust filters, and grease traps", "Keeping firewood stacked against the building"], "answer": 3, "ref": "p. 11, 'Cultural Control'", "why": "Habitat modification includes removing firewood and clearing leaves and tall grass away from buildings."}
+   ]
+  },
+  {
+   "id": "c01-s16", "chapter": "Chapter 1 · Integrated Pest Management", "title": "Mechanical and physical control, vacuuming, and cleaning", "pages": [11, 12],
+   "body": [
+    {"h": "Mechanical and Physical Control"},
+    {"p": ["**Mechanical control** is a method of pest control that kills the pest directly using mechanical equipment or discourages the pest from easily entering controlled areas with physical barriers.",
+           "Using mechanical pest control methods, also called physical pest control methods, makes the site less attractive and accessible to the pest by denying the pest access to the structure and eliminating harborage.",
+           "This is also referred to as **pest proofing** or exclusion.",
+           "It can be as simple as repairing screens, caulking or sealing cracks, and installing door sweeps."]},
+    {"gallery": ["p11-utility", "p11-doorsweep"]},
+    {"p": ["Some physical alterations can be expensive and time-consuming but usually provide long-term pest control.",
+           "Other mechanical or physical control methods include vacuums, cleaning (such as power washing), harborage removal, and even light management around structures to remove viable pest harborages.",
+           "However, these modifications may not fall under the contract's scope of work.",
+           "Therefore, communicating the need for habitat modifications with your customer or client, both verbally and in writing, is important to solve or improve a pest problem quickly."]},
+    {"h": "Vacuuming"},
+    {"p": ["Vacuuming is essential to a pest control program since thorough and frequent vacuuming removes food scraps and other debris that pests eat.",
+           "In some situations, it also can be used to control pests directly.",
+           "Industrial-type vacuums have become a common method of handling insect pest problems.",
+           "Specialty backpack vacuums equipped with HEPA (high-efficiency particulate air) filters and special attachments should be used.",
+           "HEPA filters remove at least **99.97 percent** of dust, pollen, mold, bacteria, and other airborne particles.",
+           "These vacuums can remove tiny allergenic particles and get under appliances and around sensitive equipment like computers.",
+           "For many pest problems, a vacuum may be all that is needed, while in other situations, a vacuum may be the only acceptable pest control method available.",
+           "After vacuuming, the vacuum bag should be placed into a sealable plastic bag and discarded."]},
+    {"fig": "p12-vacuum"},
+    {"h": "Cleaning"},
+    {"p": ["Power washing is a particularly effective method of cleaning used in commercial accounts.",
+           "The equipment produces a stream of water under high pressure to remove accumulated debris, grease, and other potential food sources and harborage for pests.",
+           "Power washing can be used in drains, trash rooms, trash cans, dumpsters, and compactors."]}
+   ],
+   "figures": [
+    {"id": "p11-utility", "title": "Figure 1.15: Seal openings around areas where utility lines enter the structure.", "page": "p. 11", "imgFile": "p11-utility.jpg"},
+    {"id": "p11-doorsweep", "title": "Figure 1.16: Install door sweeps to prevent pest access into a structure.", "page": "p. 11", "imgFile": "p11-doorsweep.jpg"},
+    {"id": "p12-vacuum", "title": "Figure 1.17: Specialty backpack vacuums can manage pest problems by removing food scraps and other waste that attract pests.", "page": "p. 12", "imgFile": "p12-vacuum.jpg"}
+   ],
+   "questions": [
+    {"id": "c01-s16-t1", "src": "test", "kind": "mc", "q": "What is another name for pest proofing?", "choices": ["Exclusion", "Sanitation", "Monitoring", "Evaluation"], "answer": 0, "ref": "p. 11, 'Mechanical and Physical Control'", "why": "Denying the pest access to the structure and eliminating harborage is referred to as pest proofing or exclusion."},
+    {"id": "c01-s16-t2", "src": "test", "kind": "mc", "q": "What do HEPA filters remove?", "choices": ["At least 99.97 percent of dust, pollen, mold, bacteria, and other airborne particles", "At least 90 percent of airborne particles", "Only particles that can be seen with the naked eye"], "answer": 0, "ref": "p. 12, 'Vacuuming'", "why": "HEPA filters remove at least 99.97 percent of dust, pollen, mold, bacteria, and other airborne particles."},
+    {"id": "c01-s16-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "You have finished vacuuming up cockroaches and debris in an account. What should be done with the vacuum bag?", "choices": ["Place it into a sealable plastic bag and discard it", "Empty it into the client's kitchen trash and reuse it", "Leave it in the vacuum until it is full"], "answer": 0, "ref": "p. 12, 'Vacuuming'", "why": "After vacuuming, the vacuum bag should be placed into a sealable plastic bag and discarded."},
+    {"id": "c01-s16-t4", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT given as a simple example of pest proofing?", "choices": ["Repairing screens", "Caulking or sealing cracks", "Installing door sweeps", "Applying a gel bait"], "answer": 3, "ref": "p. 11, 'Mechanical and Physical Control'", "why": "The examples are repairing screens, caulking or sealing cracks, and installing door sweeps."},
+    {"id": "c01-s16-t5", "src": "test", "kind": "mc", "q": "Where can power washing be used, according to the manual?", "choices": ["In drains, trash rooms, trash cans, dumpsters, and compactors", "Only on building exteriors", "On computers and other sensitive equipment"], "answer": 0, "ref": "p. 12, 'Cleaning'", "why": "Power washing can be used in drains, trash rooms, trash cans, dumpsters, and compactors."}
+   ]
+  },
+  {
+   "id": "c01-s17", "chapter": "Chapter 1 · Integrated Pest Management", "title": "Light management and landscaping", "pages": [12, 13],
+   "body": [
+    {"h": "Light Management"},
+    {"p": ["Light management is a type of pest proofing.",
+           "Bright exterior lights that attract flying insects can cause them to congregate.",
+           "However, in other situations, lights can repel pests, such as bed bugs, cockroaches, and rodents.",
+           "Four factors determine whether insects will fly to a light:"]},
+    {"list": ["Its brightness or wattage.", "Its wavelength.", "Its heat output.", "Competition from other nearby lights."]},
+    {"p": ["Bright lighting is important for security and safety, but there are ways to reduce the attraction to flying insects without sacrificing outdoor lighting."]},
+    {"list": ["Replace high-wattage bulbs with lower-wattage (less bright) bulbs or use yellow insect bulbs when possible.",
+              "Use LED (light emitting diode) lights, sodium vapor lamps, or other types with a low UV (ultraviolet) output instead of mercury vapor lamps or fluorescent lamps with a high UV output, which attracts insects. Yellow, pink, or orange lights are less likely to attract insects.",
+              "Replace bulbs that produce significant heat, such as halogen lamps and incandescent floodlights, when possible.",
+              "Direct or shield outside lights so they shine only where they are needed. Install lights **15 to 20 feet** away from or facing entryways when possible rather than placing them directly above doorways."]},
+    {"h": "Landscaping"},
+    {"p": ["The way landscaping touches the structure also plays an important role in pest entry.",
+           "Shrubs and groundcovers against the foundation or outer walls provide easy access into the structure.",
+           "Even a tree limb resting on the roof will provide carpenter ants with a way into the structure and maintain moisture in that area of the roof.",
+           "Spreading mulch to the foundation will also encourage pests such as termites, ants, and many occasional invaders.",
+           "Shrubs and trees should be trimmed away from the structure.",
+           "An accumulation of leaves in basement stairwells or roof gutters will also provide a habitat for pests."]}
+   ],
+   "questions": [
+    {"id": "c01-s17-t1", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT one of the four factors that determine whether insects will fly to a light?", "choices": ["Its brightness or wattage", "Its wavelength", "Its heat output", "Its height above the ground"], "answer": 3, "ref": "p. 12, 'Light Management'", "why": "The four factors are brightness or wattage, wavelength, heat output, and competition from other nearby lights."},
+    {"id": "c01-s17-t2", "src": "test", "kind": "mc", "q": "Where should outside lights be installed when possible?", "choices": ["15 to 20 feet away from or facing entryways", "Directly above doorways", "At least 100 feet from the building", "2 to 3 feet from doorways"], "answer": 0, "ref": "p. 13, first column", "why": "Install lights 15 to 20 feet away from or facing entryways rather than directly above doorways."},
+    {"id": "c01-s17-t3", "src": "test", "kind": "mc", "q": "Which lights are less likely to attract insects?", "choices": ["Yellow, pink, or orange lights", "Mercury vapor lamps", "Fluorescent lamps with a high UV output"], "answer": 0, "ref": "p. 12, 'Light Management'", "why": "Yellow, pink, or orange lights are less likely to attract insects. A high UV output attracts insects."},
+    {"id": "c01-s17-t4", "src": "test", "kind": "mc", "style": "scenario", "q": "A tree limb rests on a client's roof. What problem does the manual name?", "choices": ["It gives carpenter ants a way into the structure and maintains moisture in that area of the roof", "It attracts bed bugs to the attic", "It blocks pheromone traps from working"], "answer": 0, "ref": "p. 13, 'Landscaping'", "why": "A tree limb resting on the roof provides carpenter ants with a way in and maintains moisture in that area of the roof."},
+    {"id": "c01-s17-t5", "src": "test", "kind": "tf", "q": "In some situations, lights can repel pests, such as bed bugs, cockroaches, and rodents.", "answer": true, "ref": "p. 12, 'Light Management'", "why": "The manual says bright lights attract flying insects, but lights can repel pests such as bed bugs, cockroaches, and rodents."}
+   ]
+  },
+  {
+   "id": "c01-s18", "chapter": "Chapter 1 · Integrated Pest Management", "title": "Trapping: active and passive traps", "pages": [13, 13],
+   "body": [
+    {"h": "Trapping"},
+    {"p": ["Another more recognizable form of mechanical control involves the use of traps.",
+           "Traps are available in many types and styles, some of which were discussed previously in the monitoring section.",
+           "Traps can be divided into two main categories: active and passive.",
+           "**Active traps** are attractive to pests, offering some type of lure to draw them in.",
+           "A **passive trap** does not attract pests but relies on the accidental capture of a pest.",
+           "Sticky traps are among the most common passive traps and can be used on various pests, crawling and flying insects, and rodents.",
+           "As was previously discussed, sticky traps vary in their design.",
+           "Some may add a pheromone or other type of attractant, like food, that makes them active traps.",
+           "Baited rodent snap traps are a good example of an active trap.",
+           "Other examples include jar traps that use bait to attract the pest, such as yellowjackets, and light traps that use UV lights to attract flying pests.",
+           "The use of sticky traps are often incorporated with light and pheromone traps to capture insects that have been electrocuted or attracted to the pheromone.",
+           "Other specialty traps are specifically designed for fleas and bed bugs.",
+           "In addition to pest removal, traps can provide information about **conducive conditions**, which are structural or environmental factors that improve the survival of pests by providing them with food, water, or shelter.",
+           "If several traps are placed in a regular and well-monitored pattern, this information can include where pests come from or how they get into a structure.",
+           "When used this way, traps that catch more pests indicate nearby conducive conditions."]}
+   ],
+   "questions": [
+    {"id": "c01-s18-t1", "src": "test", "kind": "mc", "q": "What is a passive trap?", "choices": ["A trap that does not attract pests but relies on the accidental capture of a pest", "A trap that offers some type of lure to draw pests in", "A trap that uses UV light to attract flying pests"], "answer": 0, "ref": "p. 13, 'Trapping'", "why": "A passive trap does not attract pests. It relies on the accidental capture of a pest."},
+    {"id": "c01-s18-t2", "src": "test", "kind": "mc", "q": "Which of these does the manual give as a good example of an active trap?", "choices": ["A baited rodent snap trap", "A plain sticky trap with no attractant", "A door sweep"], "answer": 0, "ref": "p. 13, 'Trapping'", "why": "Baited rodent snap traps are a good example of an active trap, because the bait draws the pest in."},
+    {"id": "c01-s18-t3", "src": "test", "kind": "mc", "q": "What are conducive conditions?", "choices": ["Structural or environmental factors that improve the survival of pests by providing them with food, water, or shelter", "Weather conditions that make pesticides work better", "Conditions under which traps cannot be used"], "answer": 0, "ref": "p. 13, 'Trapping'", "why": "Conducive conditions are structural or environmental factors that improve pest survival by providing food, water, or shelter."},
+    {"id": "c01-s18-t4", "src": "test", "kind": "mc", "style": "scenario", "q": "Traps are set in a regular, well-monitored pattern. A few of them catch far more pests than the rest. What does that indicate?", "choices": ["Nearby conducive conditions", "That those traps are defective", "That the pests are resistant to pesticides"], "answer": 0, "ref": "p. 13, 'Trapping'", "why": "When traps are used in a regular pattern, the ones that catch more pests indicate nearby conducive conditions."}
+   ]
+  },
+  {
+   "id": "c01-s19", "chapter": "Chapter 1 · Integrated Pest Management", "title": "Jar traps and yellowjackets", "pages": [13, 14],
+   "body": [
+    {"h": "Jar Traps"},
+    {"p": ["Jar traps capture certain insects, especially yellowjackets and flies.",
+           "These traps are particularly useful in the fall when yellowjackets are foraging around human food, drinks, and garbage.",
+           "Yellowjackets cannot be eliminated by trapping but can be managed by placing traps in areas that draw them away from sites you want to protect.",
+           "**Jar traps** come in a variety of styles and use a bait, which depends on the time of year, as an attractant.",
+           "Upon entering the trap, yellowjackets are trapped in the jar and drown if they contain liquid bait.",
+           "Other traps may use a sticky board to capture the insects.",
+           "A large number of traps are needed to effectively reduce population levels.",
+           "Traps should be hung **4 to 5 feet** off the ground.",
+           "Typically traps that are hung in trees or bushes will be more attractive to yellowjackets than those placed in the open.",
+           "In large areas like parks, place traps about **200 feet** away from the area to be protected and **150 feet** from other traps.",
+           "Yellowjackets will find them since they can forage up to a quarter of a mile from their nest."]},
+    {"fig": "p13-jartrap"},
+    {"p": ["Not all yellowjacket species respond equally well to all traps or all baits.",
+           "Different colonies of the same species will even have preferences.",
+           "The time of year also affects bait choice.",
+           "In the spring and early summer, yellowjackets concentrate on insects and other meat proteins to feed developing larvae in the nest.",
+           "At this time of year, traps can be baited with liverwurst, tuna-flavored cat food, cold cuts, or hamburger.",
+           "If meat baits are used, they should be changed daily so they do not spoil.",
+           "Later in the summer, yellowjackets start to feed on sugars and other carbohydrates, so a sugar-rich bait works better.",
+           "If the trap is not prebaited, try using fruit juice, soda, fruit jelly, melted ice cream, rotting or fermenting fruit, or grenadine liqueur as bait.",
+           "Traps need to be emptied and rebaited frequently.",
+           "Many commercially available yellowjacket traps are packaged with synthetic attractants that are effective in late summer."]}
+   ],
+   "figures": [
+    {"id": "p13-jartrap", "title": "Figure 1.18: Jar traps can be used to manage yellowjackets in areas where they are foraging around food, drinks, and garbage.", "page": "p. 13", "imgFile": "p13-jartrap.jpg"}
+   ],
+   "questions": [
+    {"id": "c01-s19-t1", "src": "test", "kind": "mc", "q": "How high off the ground should jar traps be hung?", "choices": ["4 to 5 feet", "1 to 2 feet", "10 to 12 feet", "At ground level"], "answer": 0, "ref": "p. 13, 'Jar Traps'", "why": "Traps should be hung 4 to 5 feet off the ground."},
+    {"id": "c01-s19-t2", "src": "test", "kind": "mc", "q": "In large areas like parks, where should jar traps be placed?", "choices": ["About 200 feet away from the area to be protected and 150 feet from other traps", "Inside the area to be protected", "About 20 feet from the area to be protected and 15 feet from other traps"], "answer": 0, "ref": "p. 13, 'Jar Traps'", "why": "Place traps about 200 feet from the area to be protected and 150 feet from other traps."},
+    {"id": "c01-s19-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "It is spring and you are baiting jar traps for yellowjackets. Which bait fits the manual's advice for this time of year?", "choices": ["Meat baits such as liverwurst, tuna-flavored cat food, cold cuts, or hamburger", "Fruit juice or soda", "Grenadine liqueur"], "answer": 0, "ref": "p. 14, first column", "why": "In spring and early summer yellowjackets concentrate on insects and other meat proteins. Sugar-rich baits work better later in the summer."},
+    {"id": "c01-s19-t4", "src": "test", "kind": "tf", "q": "Yellowjackets can be eliminated by trapping.", "answer": false, "ref": "p. 13, 'Jar Traps'", "why": "Yellowjackets cannot be eliminated by trapping. They can be managed by placing traps that draw them away from sites you want to protect."},
+    {"id": "c01-s19-t5", "src": "test", "kind": "mc", "q": "How far from their nest can yellowjackets forage?", "choices": ["Up to a quarter of a mile", "Up to 50 feet", "Up to 10 miles"], "answer": 0, "ref": "pp. 13-14, 'Jar Traps'", "why": "Yellowjackets can forage up to a quarter of a mile from their nest."}
+   ]
+  },
+  {
+   "id": "c01-s20", "chapter": "Chapter 1 · Integrated Pest Management", "title": "Chemical control", "pages": [14, 14],
+   "body": [
+    {"h": "Chemical Control"},
+    {"p": ["**Chemical control** involves the use of a pesticide to manage the pest.",
+           "A **pesticide** is any substance or mixture of substances intended to prevent, repel, destroy, or mitigate any pest organism.",
+           "Pesticides may be synthetic or naturally occurring chemicals or biological agents such as an insect-killing bacterium or fungus.",
+           "The term mitigating includes attracting or altering the life cycle of an organism, so insect pheromones and growth regulators are considered pesticides.",
+           "Despite public perceptions, pesticides play an important role in most pest management programs.",
+           "An IPM program can use pesticides considered to be lower risk as a first choice to satisfy clients with concerns about the use of pesticides or for commercial accounts requiring green building maintenance.",
+           "Many factors must be considered when choosing a pesticide, especially when it will be used in areas where children and the public can come in contact with treated areas or surfaces.",
+           "The pesticide needs to be effective but should pose the least hazard to humans and animals.",
+           "If the product is not effective, the exposure potential will increase: either the same product will have to be reapplied or another, possibly more toxic, pesticide will need to be used.",
+           "When selecting a pesticide for use in sensitive areas, consider its toxicity, formulation, and **volatility**.",
+           "Volatility is when a material changes from a liquid or solid state to a gas.",
+           "For example, when using an insecticide, start with a product with low toxicity and a low-exposure formulation, such as a gel bait.",
+           "In addition, the product should have low volatility and be nonirritating.",
+           "Finally, always make sure the chosen product is labeled for the site where it will be applied.",
+           "Insecticides will be discussed further in Chapter 12."]}
+   ],
+   "questions": [
+    {"id": "c01-s20-t1", "src": "test", "kind": "mc", "q": "How does the manual define a pesticide?", "choices": ["Any substance or mixture of substances intended to prevent, repel, destroy, or mitigate any pest organism", "Any synthetic chemical that kills insects", "Any product sold by a pest control company"], "answer": 0, "ref": "p. 14, 'Chemical Control'", "why": "A pesticide is any substance or mixture of substances intended to prevent, repel, destroy, or mitigate any pest organism."},
+    {"id": "c01-s20-t2", "src": "test", "kind": "tf", "q": "Insect pheromones and growth regulators are considered pesticides.", "answer": true, "ref": "p. 14, 'Chemical Control'", "why": "Mitigating includes attracting or altering the life cycle of an organism, so pheromones and growth regulators are considered pesticides."},
+    {"id": "c01-s20-t3", "src": "test", "kind": "mc", "q": "What is volatility?", "choices": ["When a material changes from a liquid or solid state to a gas", "How quickly a pesticide kills a pest", "How well a pesticide sticks to a treated surface"], "answer": 0, "ref": "p. 14, 'Chemical Control'", "why": "The manual defines volatility as when a material changes from a liquid or solid state to a gas."},
+    {"id": "c01-s20-t4", "src": "test", "kind": "mc", "style": "scenario", "q": "You must choose an insecticide for an area where children can come in contact with treated surfaces. What does the manual suggest starting with?", "choices": ["A product with low toxicity and a low-exposure formulation, such as a gel bait", "The most toxic product, so one application is enough", "A highly volatile product, so that it disperses quickly"], "answer": 0, "ref": "p. 14, 'Chemical Control'", "why": "Start with a product with low toxicity and a low-exposure formulation, such as a gel bait. It should also have low volatility and be nonirritating."},
+    {"id": "c01-s20-t5", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT something the manual says to consider when selecting a pesticide for sensitive areas?", "choices": ["Its toxicity", "Its formulation", "Its volatility", "Its color"], "answer": 3, "ref": "p. 14, 'Chemical Control'", "why": "For sensitive areas, consider the pesticide's toxicity, formulation, and volatility."}
+   ]
+  },
+  {
+   "id": "c01-s21", "chapter": "Chapter 1 · Integrated Pest Management", "title": "Application methods, evaluation, and communication", "pages": [14, 15],
+   "body": [
+    {"p": ["Some common chemical application methods are referenced in this manual.",
+           "They will be mentioned as we review specific pests, but they will be further defined and discussed in Chapter 12.",
+           "These application or treatment methods are:"]},
+    {"list": ["Broadcast or general.", "Crack and crevice.", "Perimeter or barrier.", "Space.", "Spot or targeted.", "Void."]},
+    {"p": ["These terms are also all defined in the glossary at the end of the manual."]},
+    {"h": "Evaluation"},
+    {"p": ["The last step of the IPM process is a periodic **evaluation** of the program to determine its effectiveness.",
+           "This can be done quarterly to annually depending on pest occurrences and client needs.",
+           "An evaluation involves reviewing inspection reports, sanitation reports, logbooks, pesticide application records, and other pertinent records to help you determine:"]},
+    {"list": ["How the pest control program is working.",
+              "If there are any trends in pests and pest populations.",
+              "If pest populations are within acceptable levels.",
+              "If problem areas need to be corrected.",
+              "If changes are needed, what type of changes to consider making."]},
+    {"p": ["Finally, a summary is given to the client that provides them with information on the current conditions, discusses progress against particular pests or conditions, identifies problems, and often provides recommendations on changes needed to correct identified problem areas."]},
+    {"h": "Communication"},
+    {"p": ["Communication is an important part of the evaluation process.",
+           "In addition, it builds a solid working relationship with the client and/or representative and staff throughout the pest control program.",
+           "Communication includes a two-way conversation about pest problems and involves educating clients about the relationship between sanitation, structural problems, and pests.",
+           "Written communication provides the client with documentation about the pest control program, including service reports, corrective actions that were taken, and sanitation, as well as any other pertinent information relating to their pest problems."]}
+   ],
+   "questions": [
+    {"id": "c01-s21-t1", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT in the manual's list of application or treatment methods?", "choices": ["Crack and crevice", "Perimeter or barrier", "Void", "Aerial"], "answer": 3, "ref": "p. 14, 'Chemical Control'", "why": "The methods listed are broadcast or general, crack and crevice, perimeter or barrier, space, spot or targeted, and void."},
+    {"id": "c01-s21-t2", "src": "test", "kind": "mc", "q": "What is the last step of the IPM process?", "choices": ["A periodic evaluation of the program to determine its effectiveness", "A final broadcast pesticide application", "Removing all monitoring traps"], "answer": 0, "ref": "p. 14, 'Evaluation'", "why": "The last step of the IPM process is a periodic evaluation of the program to determine its effectiveness."},
+    {"id": "c01-s21-t3", "src": "test", "kind": "mc", "q": "How often can the evaluation be done?", "choices": ["Quarterly to annually, depending on pest occurrences and client needs", "Every day", "Only once, when the contract ends"], "answer": 0, "ref": "p. 14, 'Evaluation'", "why": "The evaluation can be done quarterly to annually depending on pest occurrences and client needs."},
+    {"id": "c01-s21-t4", "src": "test", "kind": "mc", "style": "scenario", "q": "You have finished evaluating an account's program. What does the manual say is given to the client?", "choices": ["A summary of current conditions, progress, identified problems, and often recommendations on changes needed", "Nothing, unless the client asks", "Only the invoice"], "answer": 0, "ref": "p. 15, 'Evaluation'", "why": "A summary is given to the client with current conditions, progress, identified problems, and often recommendations."},
+    {"id": "c01-s21-t5", "src": "test", "kind": "tf", "q": "Written communication provides the client with documentation about the pest control program.", "answer": true, "ref": "p. 15, 'Communication'", "why": "Written communication documents the program, including service reports, corrective actions taken, and sanitation."}
+   ]
+  }
+ ]
+}

@@ -1,391 +1,1634 @@
 {
  "chapter": 4,
- "pages": [33, 41],
+ "pages": [
+  33,
+  41
+ ],
  "sections": [
   {
-   "id": "c04-s01", "chapter": "Chapter 4 · Ant Management", "title": "Chapter goals, and how ants are identified", "pages": [33, 34],
+   "id": "c04-s01",
+   "chapter": "Chapter 4 · Ant Management",
+   "title": "Chapter goals, and how ants are identified",
+   "pages": [
+    33,
+    34
+   ],
    "body": [
-    {"box": "Key Terms", "p": ["You should be able to discuss each term after studying this chapter."],
-     "list": ["Alate", "Budding", "Honeydew", "Node", "Parent colony", "Petiole", "Satellite nest", "Social insect", "Swarmer"]},
-    {"box": "Learning Objectives", "p": ["After studying this chapter, you should be able to:"],
-     "ol": ["Explain how petiole nodes can be used to identify ants.", "Describe the difference between winged reproductive ants and termites.", "Describe the appearance, behavior, biology, and damage of the following common species of pest ants: carpenter ants, odorous house ants, and pavement ants.", "Discuss how common species of pest ants are managed."]},
-    {"h": "Part 1: Ants"},
-    {"p": ["Nearly 700 species of ants live in the continental United States, with only about a dozen considered pests.",
-           "All ants are **social insects** that live in organized colonies with a division of labor (workers, males, and queens) and overlapping generations.",
-           "All ants are members of the Formicidae family.",
-           "Some species have colonies that are **monomorphic**, with all workers being the same size.",
-           "Others are **polymorphic** and have workers of varying sizes.",
-           "The biology and habits of different ant species are variable, so properly identifying the species is critical to developing a management strategy.",
-           "One major body structure that is useful in identifying an ant is the **petiole**, which is the part of the ant that connects the thorax to the abdomen, giving ants the pinched waist or hourglass figure.",
-           "The petiole contains one or two raised structures called **nodes**.",
-           "Each ant species consistently has the same number of nodes (one or two), which can help with their identification."]},
-    {"fig": "p34-nodes"},
-    {"p": ["Appendix A has a detailed chart listing common pest ant species and the key characteristics used for identifying them.",
-           "This additional information will not be included on the exam."]}
+    {
+     "box": "Key Terms",
+     "p": [
+      "You should be able to discuss each term after studying this chapter."
+     ],
+     "list": [
+      "Alate",
+      "Budding",
+      "Honeydew",
+      "Node",
+      "Parent colony",
+      "Petiole",
+      "Satellite nest",
+      "Social insect",
+      "Swarmer"
+     ]
+    },
+    {
+     "box": "Learning Objectives",
+     "p": [
+      "After studying this chapter, you should be able to:"
+     ],
+     "ol": [
+      "Explain how petiole nodes can be used to identify ants.",
+      "Describe the difference between winged reproductive ants and termites.",
+      "Describe the appearance, behavior, biology, and damage of the following common species of pest ants: carpenter ants, odorous house ants, and pavement ants.",
+      "Discuss how common species of pest ants are managed."
+     ]
+    },
+    {
+     "h": "Part 1: Ants"
+    },
+    {
+     "p": [
+      "Nearly 700 species of ants live in the continental United States, with only about a dozen considered pests.",
+      "All ants are **social insects** that live in organized colonies with a division of labor (workers, males, and queens) and overlapping generations.",
+      "All ants are members of the Formicidae family.",
+      "Some species have colonies that are **monomorphic**, with all workers being the same size.",
+      "Others are **polymorphic** and have workers of varying sizes.",
+      "The biology and habits of different ant species are variable, so properly identifying the species is critical to developing a management strategy.",
+      "One major body structure that is useful in identifying an ant is the **petiole**, which is the part of the ant that connects the thorax to the abdomen, giving ants the pinched waist or hourglass figure.",
+      "The petiole contains one or two raised structures called **nodes**.",
+      "Each ant species consistently has the same number of nodes (one or two), which can help with their identification."
+     ]
+    },
+    {
+     "fig": "p34-nodes"
+    },
+    {
+     "p": [
+      "Appendix A has a detailed chart listing common pest ant species and the key characteristics used for identifying them.",
+      "This additional information will not be included on the exam."
+     ]
+    }
    ],
    "figures": [
-    {"id": "p34-nodes", "title": "Figure 4.1: Ants can be identified by the number of nodes (raised structures) attached to the petiole, a body part that connects the thorax and abdomen.", "page": "p. 34", "imgFile": "p34-nodes.jpg",
-     "explain": ["The top ant has one petiole node. The bottom ant has two petiole nodes."]}
+    {
+     "id": "p34-nodes",
+     "title": "Figure 4.1: Ants can be identified by the number of nodes (raised structures) attached to the petiole, a body part that connects the thorax and abdomen.",
+     "page": "p. 34",
+     "imgFile": "p34-nodes.jpg",
+     "explain": [
+      "The top ant has one petiole node. The bottom ant has two petiole nodes."
+     ]
+    }
    ],
    "questions": [
-    {"id": "c04-s01-t1", "src": "test", "kind": "mc", "q": "What is the petiole of an ant?", "choices": ["The part that connects the thorax to the abdomen", "The part that connects the head to the thorax", "The tip of the antenna", "An opening on the last segment of the abdomen"], "answer": 0, "ref": "p. 34, 'Part 1: Ants'", "why": "The petiole connects the thorax to the abdomen and gives ants their pinched waist."},
-    {"id": "c04-s01-t2", "src": "test", "kind": "mc", "q": "How many nodes does an ant's petiole contain?", "choices": ["One or two", "None", "Three or four", "Twelve"], "answer": 0, "ref": "p. 34, 'Part 1: Ants'", "why": "The petiole contains one or two raised structures called nodes. Each species consistently has the same number."},
-    {"id": "c04-s01-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "All the workers in the ant colony you are inspecting are the same size. What is this kind of colony called?", "choices": ["Monomorphic", "Polymorphic", "Metamorphic"], "answer": 0, "ref": "p. 34, 'Part 1: Ants'", "why": "In a monomorphic colony all workers are the same size. Polymorphic colonies have workers of varying sizes."},
-    {"id": "c04-s01-t4", "src": "test", "kind": "mc", "q": "About how many ant species in the continental United States are considered pests?", "choices": ["About a dozen", "About 100", "Nearly 700"], "answer": 0, "ref": "p. 34, 'Part 1: Ants'", "why": "Nearly 700 species of ants live in the continental United States, but only about a dozen are considered pests."}
+    {
+     "id": "c04-s01-r1",
+     "src": "review",
+     "kind": "mc",
+     "q": "What body structure unique to ants can help identify its species?",
+     "choices": [
+      "Gaster",
+      "Node",
+      "Prothorax"
+     ],
+     "answer": 1,
+     "ref": "p. 42, Review question 1",
+     "why": "The petiole of an ant has one or two nodes, and each species always has the same number."
+    },
+    {
+     "id": "c04-s01-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is the petiole of an ant?",
+     "choices": [
+      "The part that connects the thorax to the abdomen",
+      "The part that connects the head to the thorax",
+      "The tip of the antenna",
+      "An opening on the last segment of the abdomen"
+     ],
+     "answer": 0,
+     "ref": "p. 34, 'Part 1: Ants'",
+     "why": "The petiole connects the thorax to the abdomen and gives ants their pinched waist."
+    },
+    {
+     "id": "c04-s01-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How many nodes does an ant's petiole contain?",
+     "choices": [
+      "One or two",
+      "None",
+      "Three or four",
+      "Twelve"
+     ],
+     "answer": 0,
+     "ref": "p. 34, 'Part 1: Ants'",
+     "why": "The petiole contains one or two raised structures called nodes. Each species consistently has the same number."
+    },
+    {
+     "id": "c04-s01-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "All the workers in the ant colony you are inspecting are the same size. What is this kind of colony called?",
+     "choices": [
+      "Monomorphic",
+      "Polymorphic",
+      "Metamorphic"
+     ],
+     "answer": 0,
+     "ref": "p. 34, 'Part 1: Ants'",
+     "why": "In a monomorphic colony all workers are the same size. Polymorphic colonies have workers of varying sizes."
+    },
+    {
+     "id": "c04-s01-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "About how many ant species in the continental United States are considered pests?",
+     "choices": [
+      "About a dozen",
+      "About 100",
+      "Nearly 700"
+     ],
+     "answer": 0,
+     "ref": "p. 34, 'Part 1: Ants'",
+     "why": "Nearly 700 species of ants live in the continental United States, but only about a dozen are considered pests."
+    },
+    {
+     "id": "c04-s01-t5",
+     "src": "test",
+     "kind": "mc",
+     "q": "How many nodes do ants have?",
+     "choices": [
+      "1 or 2",
+      "None or 1",
+      "2 or 3"
+     ],
+     "answer": 0,
+     "ref": "State exam guide, sample question 3, and p. 34",
+     "why": "The petiole contains one or two nodes."
+    }
    ]
   },
   {
-   "id": "c04-s02", "chapter": "Chapter 4 · Ant Management", "title": "Swarmers: ant or termite?", "pages": [34, 35],
+   "id": "c04-s02",
+   "chapter": "Chapter 4 · Ant Management",
+   "title": "Swarmers: ant or termite?",
+   "pages": [
+    34,
+    35
+   ],
    "body": [
-    {"p": ["Winged reproductive ants called **alates**, often called **swarmers**, frequently resemble workers in color and shape.",
-           "They only appear in the mating stage when queens and males are raised for reproduction."]},
-    {"fig": "p34-alate"},
-    {"p": ["Because they are social insects like termites, ant alates (swarmers), particularly carpenter ants, are often mistaken for termites, but the difference is clearly visible.",
-           "An ant's body is constricted between the thorax and the abdomen, the antennae are elbowed, and the forewing of a reproductive ant is longer than the hind wing.",
-           "On the other hand, termites have a uniform body shape that is not constricted at the waist, antennae resembling a string of beads, and two pairs of wings the same length."]},
-    {"fig": "p35-table"}
+    {
+     "p": [
+      "Winged reproductive ants called **alates**, often called **swarmers**, frequently resemble workers in color and shape.",
+      "They only appear in the mating stage when queens and males are raised for reproduction."
+     ]
+    },
+    {
+     "fig": "p34-alate"
+    },
+    {
+     "p": [
+      "Because they are social insects like termites, ant alates (swarmers), particularly carpenter ants, are often mistaken for termites, but the difference is clearly visible.",
+      "An ant's body is constricted between the thorax and the abdomen, the antennae are elbowed, and the forewing of a reproductive ant is longer than the hind wing.",
+      "On the other hand, termites have a uniform body shape that is not constricted at the waist, antennae resembling a string of beads, and two pairs of wings the same length."
+     ]
+    },
+    {
+     "fig": "p35-table"
+    }
    ],
    "figures": [
-    {"id": "p34-alate", "title": "Figure 4.2: When ant colonies reach a certain size, winged reproductive queens and male ants, known as alates, develop. Once the queen mates, she loses her wings and starts a new nest.", "page": "p. 34", "imgFile": "p34-alate.jpg"},
-    {"id": "p35-table", "title": "Table 4.1: Body Characteristics of Reproductive Termites and Ants", "page": "p. 35", "imgFile": "p35-table.jpg",
-     "explain": ["Antennae, termite: Resemble string of beads and are never elbowed.",
-                 "Antennae, ant: Usually elbowed and segments are not similar in shape.",
-                 "Body, termite: Uniform shape without constriction between body parts.",
-                 "Body, ant: Constricted between thorax and abdomen forming an hourglass waist.",
-                 "Wings, termite: Both pairs of wings are identical in size.",
-                 "Wings, ant: Hind wings are much smaller than forewings."]}
+    {
+     "id": "p34-alate",
+     "title": "Figure 4.2: When ant colonies reach a certain size, winged reproductive queens and male ants, known as alates, develop. Once the queen mates, she loses her wings and starts a new nest.",
+     "page": "p. 34",
+     "imgFile": "p34-alate.jpg"
+    },
+    {
+     "id": "p35-table",
+     "title": "Table 4.1: Body Characteristics of Reproductive Termites and Ants",
+     "page": "p. 35",
+     "imgFile": "p35-table.jpg",
+     "explain": [
+      "Antennae, termite: Resemble string of beads and are never elbowed.",
+      "Antennae, ant: Usually elbowed and segments are not similar in shape.",
+      "Body, termite: Uniform shape without constriction between body parts.",
+      "Body, ant: Constricted between thorax and abdomen forming an hourglass waist.",
+      "Wings, termite: Both pairs of wings are identical in size.",
+      "Wings, ant: Hind wings are much smaller than forewings."
+     ]
+    }
    ],
    "questions": [
-    {"id": "c04-s02-t1", "src": "test", "kind": "mc", "style": "scenario", "q": "A client hands you a winged insect. Its antennae look like a string of beads, its waist is not constricted, and both pairs of wings are the same size. What is it?", "choices": ["A reproductive termite", "A reproductive ant", "A carpenter ant worker"], "answer": 0, "ref": "p. 35, Table 4.1", "why": "Termites have beadlike antennae, a uniform body shape, and two pairs of wings identical in size."},
-    {"id": "c04-s02-t2", "src": "test", "kind": "mc", "q": "What is an alate?", "choices": ["A winged reproductive ant, often called a swarmer", "A worker ant that gathers food", "An immature ant", "A raised structure on the petiole"], "answer": 0, "ref": "p. 34, 'Part 1: Ants'", "why": "Alates are winged reproductive ants, often called swarmers."},
-    {"id": "c04-s02-t3", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT a feature of a reproductive ant?", "choices": ["Usually elbowed antennae", "An hourglass waist", "Hind wings much smaller than the forewings", "Two pairs of wings identical in size"], "answer": 3, "ref": "p. 35, Table 4.1", "why": "Two pairs of wings identical in size belong to the termite. An ant's hind wings are much smaller than its forewings."},
-    {"id": "c04-s02-t4", "src": "test", "kind": "mc", "q": "What happens once an ant queen mates?", "choices": ["She loses her wings and starts a new nest", "She grows a second pair of wings", "She returns to being a worker"], "answer": 0, "ref": "p. 34, Figure 4.2", "why": "Once the queen mates, she loses her wings and starts a new nest."}
+    {
+     "id": "c04-s02-t1",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A client hands you a winged insect. Its antennae look like a string of beads, its waist is not constricted, and both pairs of wings are the same size. What is it?",
+     "choices": [
+      "A reproductive termite",
+      "A reproductive ant",
+      "A carpenter ant worker"
+     ],
+     "answer": 0,
+     "ref": "p. 35, Table 4.1",
+     "why": "Termites have beadlike antennae, a uniform body shape, and two pairs of wings identical in size."
+    },
+    {
+     "id": "c04-s02-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is an alate?",
+     "choices": [
+      "A winged reproductive ant, often called a swarmer",
+      "A worker ant that gathers food",
+      "An immature ant",
+      "A raised structure on the petiole"
+     ],
+     "answer": 0,
+     "ref": "p. 34, 'Part 1: Ants'",
+     "why": "Alates are winged reproductive ants, often called swarmers."
+    },
+    {
+     "id": "c04-s02-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT a feature of a reproductive ant?",
+     "choices": [
+      "Usually elbowed antennae",
+      "An hourglass waist",
+      "Hind wings much smaller than the forewings",
+      "Two pairs of wings identical in size"
+     ],
+     "answer": 3,
+     "ref": "p. 35, Table 4.1",
+     "why": "Two pairs of wings identical in size belong to the termite. An ant's hind wings are much smaller than its forewings."
+    },
+    {
+     "id": "c04-s02-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "What happens once an ant queen mates?",
+     "choices": [
+      "She loses her wings and starts a new nest",
+      "She grows a second pair of wings",
+      "She returns to being a worker"
+     ],
+     "answer": 0,
+     "ref": "p. 34, Figure 4.2",
+     "why": "Once the queen mates, she loses her wings and starts a new nest."
+    },
+    {
+     "id": "c04-s02-t5",
+     "src": "test",
+     "kind": "mc",
+     "q": "A winged insect has elbowed antennae, an hourglass waist, and hind wings much smaller than its forewings. What is it?",
+     "choices": [
+      "A reproductive ant",
+      "A reproductive termite",
+      "A carpenter bee"
+     ],
+     "answer": 0,
+     "ref": "p. 42, Putting It Together question 2, and p. 35",
+     "why": "Termites have beadlike antennae, a uniform body, and four wings of the same size."
+    }
    ]
   },
   {
-   "id": "c04-s03", "chapter": "Chapter 4 · Ant Management", "title": "Parent colonies, satellite nests, and budding", "pages": [35, 36],
+   "id": "c04-s03",
+   "chapter": "Chapter 4 · Ant Management",
+   "title": "Parent colonies, satellite nests, and budding",
+   "pages": [
+    35,
+    36
+   ],
    "body": [
-    {"p": ["The main ant colony, called the **parent colony**, is made up of the queen, workers, and brood (young).",
-           "As the parent colony grows, it may be divided into additional nests, called **satellite nests**, which are made up of workers and a mature brood that are moved to these nests.",
-           "Once a queen mates, she loses her wings and attempts to start a new nest.",
-           "Some ant species have several or even thousands of queens, so the colony simply reproduces by dividing or budding.",
-           "**Budding** is when a mated queen and some workers leave the original colony to form a new nest.",
-           "The queen may or may not have wings in these cases.",
-           "A new nest can also be established by budding without a mated queen.",
-           "When this occurs, the workers will transfer immature developmental stages (eggs, larvae, and pupae) to the new site, where they will raise some of the immature ants to be reproductive males and females.",
-           "New colonies produced by budding may or may not completely separate from the parent colony."]},
-    {"box": "Ant Identification Clues",
-     "list": ["Antennae: Ant antennae are divided into segments; the number of segments and shape of the final few segments at the tip help with identification.",
-              "Head, thorax, and abdomen: A side view of the ant will provide information about the species.",
-              "Petiole nodes: One or two waist segments.",
-              "**Acidopore**: An orifice on the last segment (hind end) of the abdomen, present or absent; may have a circle of hairs surrounding it.",
-              "Monomorphic: All female worker members of a colony, except the queens, are the same size.",
-              "Polymorphic: Workers within a colony are different sizes at maturity, reflecting colony health and/or a division of labor.",
-              "Ecological characteristics: Where the colony is located; where the ants are foraging; what foods they are seeking; their behavior, especially when disturbed; and sometimes the odor they emit when crushed."]},
-    {"p": ["Ant colonies tend to be underground or in naturally occurring cavities in and around wood, rocks, and stone.",
-           "Some ant species forage inside structures, and some may take up residence inside cavities or damp, rotted, or termite-damaged wood within structures.",
-           "Ants feed on a variety of foods, including plants, animals, and fungi.",
-           "In their ecological role, ants are quite beneficial, so control should only be considered when they become structural pests."]}
+    {
+     "p": [
+      "The main ant colony, called the **parent colony**, is made up of the queen, workers, and brood (young).",
+      "As the parent colony grows, it may be divided into additional nests, called **satellite nests**, which are made up of workers and a mature brood that are moved to these nests.",
+      "Once a queen mates, she loses her wings and attempts to start a new nest.",
+      "Some ant species have several or even thousands of queens, so the colony simply reproduces by dividing or budding.",
+      "**Budding** is when a mated queen and some workers leave the original colony to form a new nest.",
+      "The queen may or may not have wings in these cases.",
+      "A new nest can also be established by budding without a mated queen.",
+      "When this occurs, the workers will transfer immature developmental stages (eggs, larvae, and pupae) to the new site, where they will raise some of the immature ants to be reproductive males and females.",
+      "New colonies produced by budding may or may not completely separate from the parent colony."
+     ]
+    },
+    {
+     "box": "Ant Identification Clues",
+     "list": [
+      "Antennae: Ant antennae are divided into segments; the number of segments and shape of the final few segments at the tip help with identification.",
+      "Head, thorax, and abdomen: A side view of the ant will provide information about the species.",
+      "Petiole nodes: One or two waist segments.",
+      "**Acidopore**: An orifice on the last segment (hind end) of the abdomen, present or absent; may have a circle of hairs surrounding it.",
+      "Monomorphic: All female worker members of a colony, except the queens, are the same size.",
+      "Polymorphic: Workers within a colony are different sizes at maturity, reflecting colony health and/or a division of labor.",
+      "Ecological characteristics: Where the colony is located; where the ants are foraging; what foods they are seeking; their behavior, especially when disturbed; and sometimes the odor they emit when crushed."
+     ]
+    },
+    {
+     "p": [
+      "Ant colonies tend to be underground or in naturally occurring cavities in and around wood, rocks, and stone.",
+      "Some ant species forage inside structures, and some may take up residence inside cavities or damp, rotted, or termite-damaged wood within structures.",
+      "Ants feed on a variety of foods, including plants, animals, and fungi.",
+      "In their ecological role, ants are quite beneficial, so control should only be considered when they become structural pests."
+     ]
+    }
    ],
    "questions": [
-    {"id": "c04-s03-t1", "src": "test", "kind": "mc", "q": "What is a satellite nest made up of?", "choices": ["Workers and a mature brood", "The queen, workers, and brood", "Only winged males", "Only eggs"], "answer": 0, "ref": "p. 35, first column", "why": "Satellite nests are made up of workers and a mature brood. The parent colony has the queen, workers, and brood."},
-    {"id": "c04-s03-t2", "src": "test", "kind": "mc", "q": "What is budding?", "choices": ["When a mated queen and some workers leave the original colony to form a new nest", "When a queen loses her wings after mating", "When workers of one colony grow to different sizes", "When winged ants swarm to find a mate"], "answer": 0, "ref": "p. 35, first column", "why": "Budding is when a mated queen and some workers leave the original colony to form a new nest."},
-    {"id": "c04-s03-t3", "src": "test", "kind": "tf", "q": "A new nest can be established by budding without a mated queen.", "answer": true, "ref": "p. 35, first column", "why": "Workers can transfer eggs, larvae, and pupae to the new site and raise some of them to be reproductive males and females."},
-    {"id": "c04-s03-t4", "src": "test", "kind": "mc", "style": "scenario", "q": "A homeowner wants you to eliminate every ant colony in the woods behind the house, although none come indoors. What does the manual say about control?", "choices": ["Ants are quite beneficial, so control should only be considered when they become structural pests", "All ant colonies near a home should be eliminated", "Outdoor colonies should be treated every spring"], "answer": 0, "ref": "p. 36, first paragraph", "why": "In their ecological role ants are quite beneficial. Control should only be considered when they become structural pests."}
+    {
+     "id": "c04-s03-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is a satellite nest made up of?",
+     "choices": [
+      "Workers and a mature brood",
+      "The queen, workers, and brood",
+      "Only winged males",
+      "Only eggs"
+     ],
+     "answer": 0,
+     "ref": "p. 35, first column",
+     "why": "Satellite nests are made up of workers and a mature brood. The parent colony has the queen, workers, and brood."
+    },
+    {
+     "id": "c04-s03-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is budding?",
+     "choices": [
+      "When a mated queen and some workers leave the original colony to form a new nest",
+      "When a queen loses her wings after mating",
+      "When workers of one colony grow to different sizes",
+      "When winged ants swarm to find a mate"
+     ],
+     "answer": 0,
+     "ref": "p. 35, first column",
+     "why": "Budding is when a mated queen and some workers leave the original colony to form a new nest."
+    },
+    {
+     "id": "c04-s03-t3",
+     "src": "test",
+     "kind": "tf",
+     "q": "A new nest can be established by budding without a mated queen.",
+     "answer": true,
+     "ref": "p. 35, first column",
+     "why": "Workers can transfer eggs, larvae, and pupae to the new site and raise some of them to be reproductive males and females."
+    },
+    {
+     "id": "c04-s03-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A homeowner wants you to eliminate every ant colony in the woods behind the house, although none come indoors. What does the manual say about control?",
+     "choices": [
+      "Ants are quite beneficial, so control should only be considered when they become structural pests",
+      "All ant colonies near a home should be eliminated",
+      "Outdoor colonies should be treated every spring"
+     ],
+     "answer": 0,
+     "ref": "p. 36, first paragraph",
+     "why": "In their ecological role ants are quite beneficial. Control should only be considered when they become structural pests."
+    }
    ]
   },
   {
-   "id": "c04-s04", "chapter": "Chapter 4 · Ant Management", "title": "General ant management: finding the colony", "pages": [36, 36],
+   "id": "c04-s04",
+   "chapter": "Chapter 4 · Ant Management",
+   "title": "General ant management: finding the colony",
+   "pages": [
+    36,
+    36
+   ],
    "body": [
-    {"h": "Part 2: General Ant Management"},
-    {"p": ["Aside from correct identification, the second most important step in ant management is **locating the parent colony**.",
-           "Often, there is only a satellite nest within the structure, which is produced as the parent colony grows and divides.",
-           "However, with most ants, the heart of the colony is nearby and may be outside along the foundation.",
-           "Locating and carefully observing trails used by ants is important to determine their entryway, food sources, and possible colony location.",
-           "Note any moisture issues within the structure and any conditions that may attract ants."]},
-    {"fig": "p36-trail"},
-    {"p": ["Locate the nest using paper or some other disposable material baited with an appropriate food source as an attractant so foraging ants can be followed back to the nest.",
-           "For sweet-feeding ants, like odorous house ants, use a sugar-rich food source, like honey or jelly, as an attractant.",
-           "Once the location of the colony has been determined, it should be treated with an appropriate insecticide."]},
-    {"box": "Steps in Ant Management",
-     "ol": ["Properly identify the pest ant.", "Locate the parent colony.", "Find entry points into the structure.", "Determine the food source of the pest ant.", "Remove food and water sources and clean areas where the pest ants are seen foraging."]}
+    {
+     "h": "Part 2: General Ant Management"
+    },
+    {
+     "p": [
+      "Aside from correct identification, the second most important step in ant management is **locating the parent colony**.",
+      "Often, there is only a satellite nest within the structure, which is produced as the parent colony grows and divides.",
+      "However, with most ants, the heart of the colony is nearby and may be outside along the foundation.",
+      "Locating and carefully observing trails used by ants is important to determine their entryway, food sources, and possible colony location.",
+      "Note any moisture issues within the structure and any conditions that may attract ants."
+     ]
+    },
+    {
+     "fig": "p36-trail"
+    },
+    {
+     "p": [
+      "Locate the nest using paper or some other disposable material baited with an appropriate food source as an attractant so foraging ants can be followed back to the nest.",
+      "For sweet-feeding ants, like odorous house ants, use a sugar-rich food source, like honey or jelly, as an attractant.",
+      "Once the location of the colony has been determined, it should be treated with an appropriate insecticide."
+     ]
+    },
+    {
+     "box": "Steps in Ant Management",
+     "ol": [
+      "Properly identify the pest ant.",
+      "Locate the parent colony.",
+      "Find entry points into the structure.",
+      "Determine the food source of the pest ant.",
+      "Remove food and water sources and clean areas where the pest ants are seen foraging."
+     ]
+    }
    ],
    "figures": [
-    {"id": "p36-trail", "title": "Figure 4.3: Locating ant trails is important. They help determine how and where the ants are entering, their food source, and the possible location of the colony.", "page": "p. 36", "imgFile": "p36-trail.jpg"}
+    {
+     "id": "p36-trail",
+     "title": "Figure 4.3: Locating ant trails is important. They help determine how and where the ants are entering, their food source, and the possible location of the colony.",
+     "page": "p. 36",
+     "imgFile": "p36-trail.jpg"
+    }
    ],
    "questions": [
-    {"id": "c04-s04-t1", "src": "test", "kind": "mc", "q": "Aside from correct identification, what is the second most important step in ant management?", "choices": ["Locating the parent colony", "Spraying the foundation", "Removing food sources", "Sealing cracks"], "answer": 0, "ref": "p. 36, 'Part 2: General Ant Management'", "why": "The manual names locating the parent colony as the second most important step after correct identification."},
-    {"id": "c04-s04-t2", "src": "test", "kind": "mc", "style": "scenario", "q": "You want to follow odorous house ants back to their nest. What should you put on a piece of paper as an attractant?", "choices": ["A sugar-rich food such as honey or jelly", "A repellent spray", "Boric acid dust", "Nothing: ants avoid paper"], "answer": 0, "ref": "p. 36, 'Part 2: General Ant Management'", "why": "Odorous house ants are sweet-feeding, so a sugar-rich food source like honey or jelly works as an attractant."},
-    {"id": "c04-s04-t3", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT something that ant trails help you determine?", "choices": ["How and where the ants are entering", "Their food source", "The possible location of the colony", "The age of the queen"], "answer": 3, "ref": "p. 36, Figure 4.3", "why": "Trails help determine how and where ants enter, their food source, and the possible location of the colony."},
-    {"id": "c04-s04-t4", "src": "test", "kind": "tf", "q": "Often, only a satellite nest is found within the structure, while the heart of the colony may be outside along the foundation.", "answer": true, "ref": "p. 36, 'Part 2: General Ant Management'", "why": "Often there is only a satellite nest inside. With most ants, the heart of the colony is nearby and may be outside along the foundation."}
+    {
+     "id": "c04-s04-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Aside from correct identification, what is the second most important step in ant management?",
+     "choices": [
+      "Locating the parent colony",
+      "Spraying the foundation",
+      "Removing food sources",
+      "Sealing cracks"
+     ],
+     "answer": 0,
+     "ref": "p. 36, 'Part 2: General Ant Management'",
+     "why": "The manual names locating the parent colony as the second most important step after correct identification."
+    },
+    {
+     "id": "c04-s04-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You want to follow odorous house ants back to their nest. What should you put on a piece of paper as an attractant?",
+     "choices": [
+      "A sugar-rich food such as honey or jelly",
+      "A repellent spray",
+      "Boric acid dust",
+      "Nothing: ants avoid paper"
+     ],
+     "answer": 0,
+     "ref": "p. 36, 'Part 2: General Ant Management'",
+     "why": "Odorous house ants are sweet-feeding, so a sugar-rich food source like honey or jelly works as an attractant."
+    },
+    {
+     "id": "c04-s04-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT something that ant trails help you determine?",
+     "choices": [
+      "How and where the ants are entering",
+      "Their food source",
+      "The possible location of the colony",
+      "The age of the queen"
+     ],
+     "answer": 3,
+     "ref": "p. 36, Figure 4.3",
+     "why": "Trails help determine how and where ants enter, their food source, and the possible location of the colony."
+    },
+    {
+     "id": "c04-s04-t4",
+     "src": "test",
+     "kind": "tf",
+     "q": "Often, only a satellite nest is found within the structure, while the heart of the colony may be outside along the foundation.",
+     "answer": true,
+     "ref": "p. 36, 'Part 2: General Ant Management'",
+     "why": "Often there is only a satellite nest inside. With most ants, the heart of the colony is nearby and may be outside along the foundation."
+    },
+    {
+     "id": "c04-s04-t5",
+     "src": "test",
+     "kind": "mc",
+     "q": "After identifying the ant, which of these is NOT one of the manual's other important steps?",
+     "choices": [
+      "Spray the visible ants with a repellent insecticide",
+      "Locate the parent colony",
+      "Find entry points into the structure",
+      "Determine the food source of the pest ant"
+     ],
+     "answer": 0,
+     "style": "not",
+     "ref": "p. 42, Putting It Together question 3, and p. 36",
+     "why": "Removing food and water sources and cleaning the areas where the ants forage is the remaining step."
+    }
    ]
   },
   {
-   "id": "c04-s05", "chapter": "Chapter 4 · Ant Management", "title": "IPM steps for ants", "pages": [36, 37],
+   "id": "c04-s05",
+   "chapter": "Chapter 4 · Ant Management",
+   "title": "IPM steps for ants",
+   "pages": [
+    36,
+    37
+   ],
    "body": [
-    {"h": "IPM Steps"},
-    {"list": ["Examine the outdoor perimeter and inside the structure where ants are likely to be found (kitchen, bathroom, storage area). Locate the parent colony or entry point and observe ant activity; record their location and movements on a site map for future reference.",
-              "Inspect inside the structure for nests in wall voids by looking for foraging ants moving into them, removing case molding from the baseboard, door, or window to inspect for ant activity, or using a listening device for movements inside walls.",
-              "Remove objects from the outer perimeter of the structure that may harbor ants, such as boards, rocks, slate, or railroad ties.",
-              "Place ant baits, which are effective for many of the major pest ant species, in protected containers or inaccessible locations along ant trails.",
-              "Seal up all cracks and openings on the exterior of the structure using caulk, concrete, or a permanent sealant compound.",
-              "Know the species of ant and its food preferences, as well as their potential natural food sources. Choose baits that represent natural food sources (for example, sugar-rich baits for honeydew-feeding ants).",
-              "Maintain a baiting program and explain to clients that baits can take time to eliminate a colony.",
-              "Beware of certain pesticide application methods, especially those using a group of insecticides known as **synthetic pyrethroids**. They can cause some ant colonies to divide and grow, particularly **pharaoh ants**.",
-              "Baiting is a good application method, but extensive baiting may be necessary. The use of nonrepellent insecticides can be a valuable addition to baiting programs.",
-              "Use outdoor bait stations to intercept foraging ants. Weatherproof stations protect dry baits and are critical for a successful outdoor perimeter baiting program.",
-              "Avoid using pesticide sprays (especially repellent insecticides) with baits. The pesticides may contaminate baits, making them undesirable, and disrupt trailing and foraging, making the baits less effective."]},
-    {"fig": "p37-baitstation"}
+    {
+     "h": "IPM Steps"
+    },
+    {
+     "list": [
+      "Examine the outdoor perimeter and inside the structure where ants are likely to be found (kitchen, bathroom, storage area). Locate the parent colony or entry point and observe ant activity; record their location and movements on a site map for future reference.",
+      "Inspect inside the structure for nests in wall voids by looking for foraging ants moving into them, removing case molding from the baseboard, door, or window to inspect for ant activity, or using a listening device for movements inside walls.",
+      "Remove objects from the outer perimeter of the structure that may harbor ants, such as boards, rocks, slate, or railroad ties.",
+      "Place ant baits, which are effective for many of the major pest ant species, in protected containers or inaccessible locations along ant trails.",
+      "Seal up all cracks and openings on the exterior of the structure using caulk, concrete, or a permanent sealant compound.",
+      "Know the species of ant and its food preferences, as well as their potential natural food sources. Choose baits that represent natural food sources (for example, sugar-rich baits for honeydew-feeding ants).",
+      "Maintain a baiting program and explain to clients that baits can take time to eliminate a colony.",
+      "Beware of certain pesticide application methods, especially those using a group of insecticides known as **synthetic pyrethroids**. They can cause some ant colonies to divide and grow, particularly **pharaoh ants**.",
+      "Baiting is a good application method, but extensive baiting may be necessary. The use of nonrepellent insecticides can be a valuable addition to baiting programs.",
+      "Use outdoor bait stations to intercept foraging ants. Weatherproof stations protect dry baits and are critical for a successful outdoor perimeter baiting program.",
+      "Avoid using pesticide sprays (especially repellent insecticides) with baits. The pesticides may contaminate baits, making them undesirable, and disrupt trailing and foraging, making the baits less effective."
+     ]
+    },
+    {
+     "fig": "p37-baitstation"
+    }
    ],
    "figures": [
-    {"id": "p37-baitstation", "title": "Figure 4.4: Baits can be used outdoors to prevent ants from entering structures. Baits can also be placed into weatherproof bait stations to protect them from outside environmental conditions.", "page": "p. 37", "imgFile": "p37-baitstation.jpg"}
+    {
+     "id": "p37-baitstation",
+     "title": "Figure 4.4: Baits can be used outdoors to prevent ants from entering structures. Baits can also be placed into weatherproof bait stations to protect them from outside environmental conditions.",
+     "page": "p. 37",
+     "imgFile": "p37-baitstation.jpg"
+    }
    ],
    "questions": [
-    {"id": "c04-s05-t1", "src": "test", "kind": "mc", "q": "Which group of insecticides can cause some ant colonies, particularly pharaoh ants, to divide and grow?", "choices": ["Synthetic pyrethroids", "Insect growth regulators", "Gel baits", "Silica dusts"], "answer": 0, "ref": "p. 36, 'IPM Steps'", "why": "The manual warns that synthetic pyrethroids can cause some colonies to divide and grow, particularly pharaoh ants."},
-    {"id": "c04-s05-t2", "src": "test", "kind": "mc", "style": "scenario", "q": "A coworker sprays a repellent insecticide right around the ant baits you placed. Why is that a mistake?", "choices": ["The spray may contaminate the baits and disrupt trailing and foraging, making the baits less effective", "The spray makes the baits work too quickly", "Repellents attract more species of ants"], "answer": 0, "ref": "p. 37, 'IPM Steps'", "why": "Sprays may contaminate baits, making them undesirable, and disrupt trailing and foraging."},
-    {"id": "c04-s05-t3", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT one of the IPM steps for ants?", "choices": ["Remove boards, rocks, slate, or railroad ties from the outer perimeter", "Seal cracks and openings on the exterior", "Place baits in protected containers or inaccessible locations along ant trails", "Tell clients that baits eliminate a colony immediately"], "answer": 3, "ref": "p. 36, 'IPM Steps'", "why": "You should explain to clients that baits can take time to eliminate a colony."},
-    {"id": "c04-s05-t4", "src": "test", "kind": "mc", "q": "Why are weatherproof bait stations used outdoors?", "choices": ["They protect dry baits and are critical for a successful outdoor perimeter baiting program", "They repel ants from the foundation", "They trap ants so the bait is not needed"], "answer": 0, "ref": "p. 37, 'IPM Steps'", "why": "Weatherproof stations protect dry baits and are critical for a successful outdoor perimeter baiting program."}
+    {
+     "id": "c04-s05-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which group of insecticides can cause some ant colonies, particularly pharaoh ants, to divide and grow?",
+     "choices": [
+      "Synthetic pyrethroids",
+      "Insect growth regulators",
+      "Gel baits",
+      "Silica dusts"
+     ],
+     "answer": 0,
+     "ref": "p. 36, 'IPM Steps'",
+     "why": "The manual warns that synthetic pyrethroids can cause some colonies to divide and grow, particularly pharaoh ants."
+    },
+    {
+     "id": "c04-s05-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A coworker sprays a repellent insecticide right around the ant baits you placed. Why is that a mistake?",
+     "choices": [
+      "The spray may contaminate the baits and disrupt trailing and foraging, making the baits less effective",
+      "The spray makes the baits work too quickly",
+      "Repellents attract more species of ants"
+     ],
+     "answer": 0,
+     "ref": "p. 37, 'IPM Steps'",
+     "why": "Sprays may contaminate baits, making them undesirable, and disrupt trailing and foraging."
+    },
+    {
+     "id": "c04-s05-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT one of the IPM steps for ants?",
+     "choices": [
+      "Remove boards, rocks, slate, or railroad ties from the outer perimeter",
+      "Seal cracks and openings on the exterior",
+      "Place baits in protected containers or inaccessible locations along ant trails",
+      "Tell clients that baits eliminate a colony immediately"
+     ],
+     "answer": 3,
+     "ref": "p. 36, 'IPM Steps'",
+     "why": "You should explain to clients that baits can take time to eliminate a colony."
+    },
+    {
+     "id": "c04-s05-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why are weatherproof bait stations used outdoors?",
+     "choices": [
+      "They protect dry baits and are critical for a successful outdoor perimeter baiting program",
+      "They repel ants from the foundation",
+      "They trap ants so the bait is not needed"
+     ],
+     "answer": 0,
+     "ref": "p. 37, 'IPM Steps'",
+     "why": "Weatherproof stations protect dry baits and are critical for a successful outdoor perimeter baiting program."
+    },
+    {
+     "id": "c04-s05-t5",
+     "src": "test",
+     "kind": "mc",
+     "q": "What happens if a repellent insecticide is applied together with a bait?",
+     "choices": [
+      "It could contaminate the bait and make it undesirable",
+      "It might attract other pests from outside the area",
+      "It makes the bait more effective"
+     ],
+     "answer": 0,
+     "ref": "State exam guide, sample question 8, and pp. 36-37",
+     "why": "Keep repellent sprays away from baits."
+    }
    ]
   },
   {
-   "id": "c04-s06", "chapter": "Chapter 4 · Ant Management", "title": "Ant baits and food preferences", "pages": [37, 37],
+   "id": "c04-s06",
+   "chapter": "Chapter 4 · Ant Management",
+   "title": "Ant baits and food preferences",
+   "pages": [
+    37,
+    37
+   ],
    "body": [
-    {"p": ["**Insecticide baits** provide effective control for ants and reduce the amount of pesticides needed for control.",
-           "They contain a food attractant that is combined with a slow-acting insecticide.",
-           "The foraging workers carry the bait back to the nest, where it is shared with other members of the colony, eventually eliminating the colony.",
-           "Baits containing the active ingredients hydramethylnon, fipronil, indoxacarb, or boric acid are slower-acting products that allow workers to share the baits with the colony before they are killed.",
-           "Ant baits are formulated as gels, liquids, and granular products and are also sold as single-use disposable bait stations.",
-           "**Gel baits** tend to be the best overall formulation for ant control.",
-           "Baits need to be placed next to locations where ants are seen, with gel baits placed as small spots.",
-           "Ants are generally opportunistic feeders, but some ants prefer sugar-rich and/or protein or oily-based foods.",
-           "Some ants feed on **honeydew** (a sugary, sticky liquid secreted by aphids and other sap-feeding insects).",
-           "For an ant baiting program to be successful, you must know the current food preferences of the target ant species so an appropriate bait can be used.",
-           "Because of these food preferences, it is important to correctly identify the species of ant that you are dealing with before selecting the bait.",
-           "When choosing an ant bait, identify the target species to know their preferred food source.",
-           "If they are sweet-feeding ants, a bait that uses a sugar or honeydew-based attractant must be selected, while a bait that uses a protein-based attractant needs to be used for protein-feeding ants.",
-           "However, ants can and do switch their food preference.",
-           "For example, one week, they may prefer a sugar-based food, and the following week, they may have switched their preference to a protein-based food.",
-           "These changes can be based on the time of year and the developmental status of the colony.",
-           "When a colony is just starting and has more eggs and developing larvae, typically in the spring, they will require more protein.",
-           "In contrast, a colony may need higher amounts of carbohydrates (sugar) later in the year, requiring a sugar or honeydew-based bait."]}
+    {
+     "p": [
+      "**Insecticide baits** provide effective control for ants and reduce the amount of pesticides needed for control.",
+      "They contain a food attractant that is combined with a slow-acting insecticide.",
+      "The foraging workers carry the bait back to the nest, where it is shared with other members of the colony, eventually eliminating the colony.",
+      "Baits containing the active ingredients hydramethylnon, fipronil, indoxacarb, or boric acid are slower-acting products that allow workers to share the baits with the colony before they are killed.",
+      "Ant baits are formulated as gels, liquids, and granular products and are also sold as single-use disposable bait stations.",
+      "**Gel baits** tend to be the best overall formulation for ant control.",
+      "Baits need to be placed next to locations where ants are seen, with gel baits placed as small spots.",
+      "Ants are generally opportunistic feeders, but some ants prefer sugar-rich and/or protein or oily-based foods.",
+      "Some ants feed on **honeydew** (a sugary, sticky liquid secreted by aphids and other sap-feeding insects).",
+      "For an ant baiting program to be successful, you must know the current food preferences of the target ant species so an appropriate bait can be used.",
+      "Because of these food preferences, it is important to correctly identify the species of ant that you are dealing with before selecting the bait.",
+      "When choosing an ant bait, identify the target species to know their preferred food source.",
+      "If they are sweet-feeding ants, a bait that uses a sugar or honeydew-based attractant must be selected, while a bait that uses a protein-based attractant needs to be used for protein-feeding ants.",
+      "However, ants can and do switch their food preference.",
+      "For example, one week, they may prefer a sugar-based food, and the following week, they may have switched their preference to a protein-based food.",
+      "These changes can be based on the time of year and the developmental status of the colony.",
+      "When a colony is just starting and has more eggs and developing larvae, typically in the spring, they will require more protein.",
+      "In contrast, a colony may need higher amounts of carbohydrates (sugar) later in the year, requiring a sugar or honeydew-based bait."
+     ]
+    }
    ],
    "questions": [
-    {"id": "c04-s06-t1", "src": "test", "kind": "mc", "q": "Why do ant baits use a slow-acting insecticide?", "choices": ["So workers can share the bait with the colony before they are killed", "So the bait stays fresh longer outdoors", "Because fast-acting insecticides are illegal indoors"], "answer": 0, "ref": "p. 37, first column", "why": "Slower-acting products allow workers to carry the bait back and share it with the colony before they are killed."},
-    {"id": "c04-s06-t2", "src": "test", "kind": "mc", "q": "What is honeydew?", "choices": ["A sugary, sticky liquid secreted by aphids and other sap-feeding insects", "A protein-based ant bait", "The liquid ants use to mark trails", "A sticky material used in traps"], "answer": 0, "ref": "p. 37, first column", "why": "Honeydew is a sugary, sticky liquid secreted by aphids and other sap-feeding insects."},
-    {"id": "c04-s06-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "It is spring, and a new ant colony has many eggs and developing larvae. Which food will the colony require more of?", "choices": ["Protein", "Carbohydrates (sugar)", "Water only"], "answer": 0, "ref": "p. 37, second column", "why": "A colony that is just starting, typically in the spring, requires more protein. It may need more sugar later in the year."},
-    {"id": "c04-s06-t4", "src": "test", "kind": "mc", "q": "Which bait formulation tends to be the best overall for ant control?", "choices": ["Gel baits", "Granular products", "Liquid baits", "Single-use disposable bait stations"], "answer": 0, "ref": "p. 37, first column", "why": "The manual says gel baits tend to be the best overall formulation for ant control."},
-    {"id": "c04-s06-t5", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT named as an active ingredient in slower-acting ant baits?", "choices": ["Hydramethylnon", "Fipronil", "Boric acid", "Pyrethrin"], "answer": 3, "ref": "p. 37, first column", "why": "The four named are hydramethylnon, fipronil, indoxacarb, and boric acid."}
+    {
+     "id": "c04-s06-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why do ant baits use a slow-acting insecticide?",
+     "choices": [
+      "So workers can share the bait with the colony before they are killed",
+      "So the bait stays fresh longer outdoors",
+      "Because fast-acting insecticides are illegal indoors"
+     ],
+     "answer": 0,
+     "ref": "p. 37, first column",
+     "why": "Slower-acting products allow workers to carry the bait back and share it with the colony before they are killed."
+    },
+    {
+     "id": "c04-s06-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is honeydew?",
+     "choices": [
+      "A sugary, sticky liquid secreted by aphids and other sap-feeding insects",
+      "A protein-based ant bait",
+      "The liquid ants use to mark trails",
+      "A sticky material used in traps"
+     ],
+     "answer": 0,
+     "ref": "p. 37, first column",
+     "why": "Honeydew is a sugary, sticky liquid secreted by aphids and other sap-feeding insects."
+    },
+    {
+     "id": "c04-s06-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "It is spring, and a new ant colony has many eggs and developing larvae. Which food will the colony require more of?",
+     "choices": [
+      "Protein",
+      "Carbohydrates (sugar)",
+      "Water only"
+     ],
+     "answer": 0,
+     "ref": "p. 37, second column",
+     "why": "A colony that is just starting, typically in the spring, requires more protein. It may need more sugar later in the year."
+    },
+    {
+     "id": "c04-s06-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which bait formulation tends to be the best overall for ant control?",
+     "choices": [
+      "Gel baits",
+      "Granular products",
+      "Liquid baits",
+      "Single-use disposable bait stations"
+     ],
+     "answer": 0,
+     "ref": "p. 37, first column",
+     "why": "The manual says gel baits tend to be the best overall formulation for ant control."
+    },
+    {
+     "id": "c04-s06-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT named as an active ingredient in slower-acting ant baits?",
+     "choices": [
+      "Hydramethylnon",
+      "Fipronil",
+      "Boric acid",
+      "Pyrethrin"
+     ],
+     "answer": 3,
+     "ref": "p. 37, first column",
+     "why": "The four named are hydramethylnon, fipronil, indoxacarb, and boric acid."
+    }
    ]
   },
   {
-   "id": "c04-s07", "chapter": "Chapter 4 · Ant Management", "title": "Bait placement, sprays, dusts, and prevention", "pages": [37, 38],
+   "id": "c04-s07",
+   "chapter": "Chapter 4 · Ant Management",
+   "title": "Bait placement, sprays, dusts, and prevention",
+   "pages": [
+    37,
+    38
+   ],
    "body": [
-    {"p": ["Baits need to be placed in areas where ant activity has been observed, making certain that children or pets cannot access them.",
-           "A sufficient number of bait placements must be made to satisfy the colony by replacing used ones.",
-           "Control may take **2 weeks or longer** to achieve.",
-           "Areas of high activity may need the application of insecticidal sprays or dusts labeled for ants.",
-           "Be sure to use slow-acting insecticidal treatments when using sprays/dusts with slow-acting baits.",
-           "**Dusts** can be effectively used in voids; some active ingredients, such as silica-based products, give longer-term protection because the silica dust does not break down over time.",
-           "Another active ingredient, **boric acid**, is also effective for most ants when used as a fine dust applied in dry, inaccessible areas where ants are active.",
-           "Boric acid, a **stomach poison**, must be ingested by ants as they groom to be effective."]},
-    {"p": ["**Perimeter treatments** can also prevent ants from entering the structure.",
-           "Nonrepellent sprays are the best choice for trailing ants on the outer perimeter of the structure and when the colony cannot be located indoors.",
-           "Spray the vertical surfaces of foundations up to a maximum height of **3 feet above grade** (ground level).",
-           "Spot spray the trails and entry points.",
-           "A spray can also be used if a colony is located inside a wall void or beneath objects close to the foundation.",
-           "Caution must be taken with pharaoh ants, as repellent sprays, such as pyrethroids, will cause the colony to split, which may result in further problems.",
-           "Ants that persistently nest under concrete slabs might require drilling and injecting a liquid pesticide."]},
-    {"p": ["To prevent future infestations, remove food and water sources and clean up areas where the ants are seen foraging.",
-           "Also maintain structural sanitation: clean up food and liquid spills, store foods and liquids in containers, and dispose of trash regularly.",
-           "Fix water leaks quickly and remove containers that can serve as potential ant nests from around the structure."]}
+    {
+     "p": [
+      "Baits need to be placed in areas where ant activity has been observed, making certain that children or pets cannot access them.",
+      "A sufficient number of bait placements must be made to satisfy the colony by replacing used ones.",
+      "Control may take **2 weeks or longer** to achieve.",
+      "Areas of high activity may need the application of insecticidal sprays or dusts labeled for ants.",
+      "Be sure to use slow-acting insecticidal treatments when using sprays/dusts with slow-acting baits.",
+      "**Dusts** can be effectively used in voids; some active ingredients, such as silica-based products, give longer-term protection because the silica dust does not break down over time.",
+      "Another active ingredient, **boric acid**, is also effective for most ants when used as a fine dust applied in dry, inaccessible areas where ants are active.",
+      "Boric acid, a **stomach poison**, must be ingested by ants as they groom to be effective."
+     ]
+    },
+    {
+     "p": [
+      "**Perimeter treatments** can also prevent ants from entering the structure.",
+      "Nonrepellent sprays are the best choice for trailing ants on the outer perimeter of the structure and when the colony cannot be located indoors.",
+      "Spray the vertical surfaces of foundations up to a maximum height of **3 feet above grade** (ground level).",
+      "Spot spray the trails and entry points.",
+      "A spray can also be used if a colony is located inside a wall void or beneath objects close to the foundation.",
+      "Caution must be taken with pharaoh ants, as repellent sprays, such as pyrethroids, will cause the colony to split, which may result in further problems.",
+      "Ants that persistently nest under concrete slabs might require drilling and injecting a liquid pesticide."
+     ]
+    },
+    {
+     "p": [
+      "To prevent future infestations, remove food and water sources and clean up areas where the ants are seen foraging.",
+      "Also maintain structural sanitation: clean up food and liquid spills, store foods and liquids in containers, and dispose of trash regularly.",
+      "Fix water leaks quickly and remove containers that can serve as potential ant nests from around the structure."
+     ]
+    }
    ],
    "questions": [
-    {"id": "c04-s07-t1", "src": "test", "kind": "mc", "q": "Up to what maximum height should the vertical surfaces of foundations be sprayed for ants?", "choices": ["3 feet above grade", "1 foot above grade", "6 feet above grade", "The full height of the wall"], "answer": 0, "ref": "p. 38, first paragraph", "why": "Spray the vertical surfaces of foundations up to a maximum height of 3 feet above grade, which means ground level."},
-    {"id": "c04-s07-t2", "src": "test", "kind": "mc", "q": "How does boric acid dust work on ants?", "choices": ["It is a stomach poison that must be ingested as they groom", "It repels them from treated areas", "It freezes them on contact", "It prevents eggs from hatching"], "answer": 0, "ref": "p. 37, last paragraph", "why": "Boric acid is a stomach poison. Ants must ingest it as they groom for it to be effective."},
-    {"id": "c04-s07-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "You are dealing with pharaoh ants. Why should you not use a repellent pyrethroid spray?", "choices": ["It will cause the colony to split, which may result in further problems", "Pharaoh ants are attracted to pyrethroids", "Pyrethroids are not labeled for foundations"], "answer": 0, "ref": "p. 38, second column", "why": "Repellent sprays, such as pyrethroids, will cause a pharaoh ant colony to split."},
-    {"id": "c04-s07-t4", "src": "test", "kind": "mc", "q": "Why do silica-based dusts give longer-term protection in voids?", "choices": ["The silica dust does not break down over time", "The silica dust attracts ants from far away", "The silica dust absorbs moisture from the wall"], "answer": 0, "ref": "p. 37, last paragraph", "why": "Silica-based products give longer-term protection because the silica dust does not break down over time."},
-    {"id": "c04-s07-t5", "src": "test", "kind": "mc", "q": "How long may control with ant baits take?", "choices": ["2 weeks or longer", "Less than 24 hours", "Exactly 60 days"], "answer": 0, "ref": "p. 37, second column", "why": "Control with baits may take 2 weeks or longer to achieve."}
+    {
+     "id": "c04-s07-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Up to what maximum height should the vertical surfaces of foundations be sprayed for ants?",
+     "choices": [
+      "3 feet above grade",
+      "1 foot above grade",
+      "6 feet above grade",
+      "The full height of the wall"
+     ],
+     "answer": 0,
+     "ref": "p. 38, first paragraph",
+     "why": "Spray the vertical surfaces of foundations up to a maximum height of 3 feet above grade, which means ground level."
+    },
+    {
+     "id": "c04-s07-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How does boric acid dust work on ants?",
+     "choices": [
+      "It is a stomach poison that must be ingested as they groom",
+      "It repels them from treated areas",
+      "It freezes them on contact",
+      "It prevents eggs from hatching"
+     ],
+     "answer": 0,
+     "ref": "p. 37, last paragraph",
+     "why": "Boric acid is a stomach poison. Ants must ingest it as they groom for it to be effective."
+    },
+    {
+     "id": "c04-s07-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You are dealing with pharaoh ants. Why should you not use a repellent pyrethroid spray?",
+     "choices": [
+      "It will cause the colony to split, which may result in further problems",
+      "Pharaoh ants are attracted to pyrethroids",
+      "Pyrethroids are not labeled for foundations"
+     ],
+     "answer": 0,
+     "ref": "p. 38, second column",
+     "why": "Repellent sprays, such as pyrethroids, will cause a pharaoh ant colony to split."
+    },
+    {
+     "id": "c04-s07-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why do silica-based dusts give longer-term protection in voids?",
+     "choices": [
+      "The silica dust does not break down over time",
+      "The silica dust attracts ants from far away",
+      "The silica dust absorbs moisture from the wall"
+     ],
+     "answer": 0,
+     "ref": "p. 37, last paragraph",
+     "why": "Silica-based products give longer-term protection because the silica dust does not break down over time."
+    },
+    {
+     "id": "c04-s07-t5",
+     "src": "test",
+     "kind": "mc",
+     "q": "How long may control with ant baits take?",
+     "choices": [
+      "2 weeks or longer",
+      "Less than 24 hours",
+      "Exactly 60 days"
+     ],
+     "answer": 0,
+     "ref": "p. 37, second column",
+     "why": "Control with baits may take 2 weeks or longer to achieve."
+    }
    ]
   },
   {
-   "id": "c04-s08", "chapter": "Chapter 4 · Ant Management", "title": "Carpenter ants: identification", "pages": [38, 39],
+   "id": "c04-s08",
+   "chapter": "Chapter 4 · Ant Management",
+   "title": "Carpenter ants: identification",
+   "pages": [
+    38,
+    39
+   ],
    "body": [
-    {"h": "Part 3: Common Species of Pest Ants"},
-    {"h": "Carpenter Ants (Camponotus spp.): Identification"},
-    {"p": ["Carpenter ants are polymorphic, which means that the sizes of individual ants vary within a colony from **1/8 to 1 inch**.",
-           "There is a distinctive smooth side view along the thorax and **one triangle-shaped node** comprising the petiole between the thorax and abdomen.",
-           "Carpenter ants are the largest ants in the Northeast.",
-           "Various species of carpenter ants exhibit different color patterns, but the common structure-invading species, Camponotus pennsylvanicus, is black with golden hairs on the abdomen.",
-           "Others may be a combination of reddish brown and black.",
-           "A small black carpenter ant, Camponotus nearcticus, may be confused with pavement or little black ants."]},
-    {"fig": "p38-carpenter"},
-    {"p": ["Evidence of an infestation includes the presence of coarse sawdust-like wood fragments containing ant and insect body parts that have been pushed out of their galleries.",
-           "The galleries are clean with a **sandpapered appearance** that crosses the wood grain inside moisture-damaged wood.",
-           "**Termite tunnels**, which can be confused for ant galleries, tend to be made in less dense wood (lighter in color) that follows the grain and contains dried mud or soil."]},
-    {"gallery": ["p38-frass", "p39-galleries", "p39-termite"]}
+    {
+     "h": "Part 3: Common Species of Pest Ants"
+    },
+    {
+     "h": "Carpenter Ants (Camponotus spp.): Identification"
+    },
+    {
+     "p": [
+      "Carpenter ants are polymorphic, which means that the sizes of individual ants vary within a colony from **1/8 to 1 inch**.",
+      "There is a distinctive smooth side view along the thorax and **one triangle-shaped node** comprising the petiole between the thorax and abdomen.",
+      "Carpenter ants are the largest ants in the Northeast.",
+      "Various species of carpenter ants exhibit different color patterns, but the common structure-invading species, Camponotus pennsylvanicus, is black with golden hairs on the abdomen.",
+      "Others may be a combination of reddish brown and black.",
+      "A small black carpenter ant, Camponotus nearcticus, may be confused with pavement or little black ants."
+     ]
+    },
+    {
+     "fig": "p38-carpenter"
+    },
+    {
+     "p": [
+      "Evidence of an infestation includes the presence of coarse sawdust-like wood fragments containing ant and insect body parts that have been pushed out of their galleries.",
+      "The galleries are clean with a **sandpapered appearance** that crosses the wood grain inside moisture-damaged wood.",
+      "**Termite tunnels**, which can be confused for ant galleries, tend to be made in less dense wood (lighter in color) that follows the grain and contains dried mud or soil."
+     ]
+    },
+    {
+     "gallery": [
+      "p38-frass",
+      "p39-galleries",
+      "p39-termite"
+     ]
+    }
    ],
    "figures": [
-    {"id": "p38-carpenter", "title": "Figure 4.5: The common species of carpenter ant found in the Northeast is a large, black ant with golden hairs on the abdomen, as seen on this worker.", "page": "p. 38", "imgFile": "p38-carpenter.jpg"},
-    {"id": "p38-frass", "title": "Figure 4.6: An indication of a carpenter ant infestation is the presence of coarse sawdust-like wood fragments with ant and insect body parts that have been pushed out of the galleries.", "page": "p. 38", "imgFile": "p38-frass.jpg"},
-    {"id": "p39-galleries", "title": "Figure 4.7: Carpenter ant galleries are clean with a sandpapered appearance.", "page": "p. 39", "imgFile": "p39-galleries.jpg"},
-    {"id": "p39-termite", "title": "Figure 4.8: Termite-damaged wood has tunnels that follow the wood grain and are packed with dried mud and soil.", "page": "p. 39", "imgFile": "p39-termite.jpg"}
+    {
+     "id": "p38-carpenter",
+     "title": "Figure 4.5: The common species of carpenter ant found in the Northeast is a large, black ant with golden hairs on the abdomen, as seen on this worker.",
+     "page": "p. 38",
+     "imgFile": "p38-carpenter.jpg"
+    },
+    {
+     "id": "p38-frass",
+     "title": "Figure 4.6: An indication of a carpenter ant infestation is the presence of coarse sawdust-like wood fragments with ant and insect body parts that have been pushed out of the galleries.",
+     "page": "p. 38",
+     "imgFile": "p38-frass.jpg"
+    },
+    {
+     "id": "p39-galleries",
+     "title": "Figure 4.7: Carpenter ant galleries are clean with a sandpapered appearance.",
+     "page": "p. 39",
+     "imgFile": "p39-galleries.jpg"
+    },
+    {
+     "id": "p39-termite",
+     "title": "Figure 4.8: Termite-damaged wood has tunnels that follow the wood grain and are packed with dried mud and soil.",
+     "page": "p. 39",
+     "imgFile": "p39-termite.jpg"
+    }
    ],
    "questions": [
-    {"id": "c04-s08-t1", "src": "test", "kind": "mc", "style": "scenario", "q": "You open a wall and find clean galleries with a sandpapered appearance that cross the wood grain. What made them?", "choices": ["Carpenter ants", "Termites", "Pavement ants"], "answer": 0, "ref": "p. 38, 'Carpenter Ants'", "why": "Carpenter ant galleries are clean, look sandpapered, and cross the wood grain. Termite tunnels follow the grain and contain dried mud or soil."},
-    {"id": "c04-s08-t2", "src": "test", "kind": "mc", "q": "What does the common structure-invading carpenter ant, Camponotus pennsylvanicus, look like?", "choices": ["Black with golden hairs on the abdomen", "Shiny brown with deep grooves on the head", "Pale yellow with two nodes"], "answer": 0, "ref": "p. 38, 'Carpenter Ants'", "why": "Camponotus pennsylvanicus is black with golden hairs on the abdomen."},
-    {"id": "c04-s08-t3", "src": "test", "kind": "mc", "q": "What is a sign of a carpenter ant infestation?", "choices": ["Coarse sawdust-like wood fragments containing ant and insect body parts", "Dried mud packed into tunnels", "Small black fecal spots on walls", "A rotten coconut odor"], "answer": 0, "ref": "p. 38, 'Carpenter Ants'", "why": "Carpenter ants push coarse sawdust-like wood fragments with ant and insect body parts out of their galleries."},
-    {"id": "c04-s08-t4", "src": "test", "kind": "mc", "q": "How much can the size of individual carpenter ants vary within a colony?", "choices": ["From 1/8 to 1 inch", "From 1/16 to 1/8 inch", "They are all 1/4 inch long"], "answer": 0, "ref": "p. 38, 'Carpenter Ants'", "why": "Carpenter ants are polymorphic: individuals vary within a colony from 1/8 to 1 inch."},
-    {"id": "c04-s08-t5", "src": "test", "kind": "mc", "q": "How many petiole nodes does a carpenter ant have?", "choices": ["One triangle-shaped node", "Two nodes", "None"], "answer": 0, "ref": "p. 38, 'Carpenter Ants'", "why": "Carpenter ants have one triangle-shaped node between the thorax and abdomen."}
+    {
+     "id": "c04-s08-t1",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You open a wall and find clean galleries with a sandpapered appearance that cross the wood grain. What made them?",
+     "choices": [
+      "Carpenter ants",
+      "Termites",
+      "Pavement ants"
+     ],
+     "answer": 0,
+     "ref": "p. 38, 'Carpenter Ants'",
+     "why": "Carpenter ant galleries are clean, look sandpapered, and cross the wood grain. Termite tunnels follow the grain and contain dried mud or soil."
+    },
+    {
+     "id": "c04-s08-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What does the common structure-invading carpenter ant, Camponotus pennsylvanicus, look like?",
+     "choices": [
+      "Black with golden hairs on the abdomen",
+      "Shiny brown with deep grooves on the head",
+      "Pale yellow with two nodes"
+     ],
+     "answer": 0,
+     "ref": "p. 38, 'Carpenter Ants'",
+     "why": "Camponotus pennsylvanicus is black with golden hairs on the abdomen."
+    },
+    {
+     "id": "c04-s08-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is a sign of a carpenter ant infestation?",
+     "choices": [
+      "Coarse sawdust-like wood fragments containing ant and insect body parts",
+      "Dried mud packed into tunnels",
+      "Small black fecal spots on walls",
+      "A rotten coconut odor"
+     ],
+     "answer": 0,
+     "ref": "p. 38, 'Carpenter Ants'",
+     "why": "Carpenter ants push coarse sawdust-like wood fragments with ant and insect body parts out of their galleries."
+    },
+    {
+     "id": "c04-s08-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "How much can the size of individual carpenter ants vary within a colony?",
+     "choices": [
+      "From 1/8 to 1 inch",
+      "From 1/16 to 1/8 inch",
+      "They are all 1/4 inch long"
+     ],
+     "answer": 0,
+     "ref": "p. 38, 'Carpenter Ants'",
+     "why": "Carpenter ants are polymorphic: individuals vary within a colony from 1/8 to 1 inch."
+    },
+    {
+     "id": "c04-s08-t5",
+     "src": "test",
+     "kind": "mc",
+     "q": "How many petiole nodes does a carpenter ant have?",
+     "choices": [
+      "One triangle-shaped node",
+      "Two nodes",
+      "None"
+     ],
+     "answer": 0,
+     "ref": "p. 38, 'Carpenter Ants'",
+     "why": "Carpenter ants have one triangle-shaped node between the thorax and abdomen."
+    }
    ]
   },
   {
-   "id": "c04-s09", "chapter": "Chapter 4 · Ant Management", "title": "Carpenter ants: biology and damage", "pages": [39, 39],
+   "id": "c04-s09",
+   "chapter": "Chapter 4 · Ant Management",
+   "title": "Carpenter ants: biology and damage",
+   "pages": [
+    39,
+    39
+   ],
    "body": [
-    {"h": "Biology"},
-    {"p": ["Carpenter ants will nest underground, in structures, or a combination of the two.",
-           "The parent colony is made up of the queen, workers, and brood (young).",
-           "As the parent colony grows, it may divide into satellite nests.",
-           "As many as **eight smaller satellite nests** can be in close range to the parent colony.",
-           "It is common to find a satellite nest within a structure, and in these cases, the parent colony containing the queen may be inside a hollow tree close to the building.",
-           "Once established, a nest may take several years to mature.",
-           "The size of the largest individuals indicates the availability of nutrition and the maturity of a carpenter ant colony.",
-           "A mature colony can have several thousand members.",
-           "Colonies overwinter in northern climates and will forage indoors during cold weather.",
-           "These ants are more active at night.",
-           "Carpenter ants feed on various substances, from other insects to seeds and honeydew."]},
-    {"h": "Damage"},
-    {"p": ["Carpenter ants typically **excavate (but do not eat)** damaged wood, especially wood formerly inhabited by termites or weakened by moisture and rot.",
-           "From there, they will extend into sound wood, cavities, wall voids, insulation, foam, or other objects.",
-           "Carpenter ants will occupy the space below roofing tiles where moisture and fungus have damaged the roof sheathing.",
-           "They can cause significant damage over time and must be controlled for the well-being of the structure.",
-           "Colonies can become very large within buildings.",
-           "When colonies are located outside, carpenter ant foragers may only venture indoors for food and water.",
-           "They like sugar-rich foods but also feed on animal matter."]}
+    {
+     "h": "Biology"
+    },
+    {
+     "p": [
+      "Carpenter ants will nest underground, in structures, or a combination of the two.",
+      "The parent colony is made up of the queen, workers, and brood (young).",
+      "As the parent colony grows, it may divide into satellite nests.",
+      "As many as **eight smaller satellite nests** can be in close range to the parent colony.",
+      "It is common to find a satellite nest within a structure, and in these cases, the parent colony containing the queen may be inside a hollow tree close to the building.",
+      "Once established, a nest may take several years to mature.",
+      "The size of the largest individuals indicates the availability of nutrition and the maturity of a carpenter ant colony.",
+      "A mature colony can have several thousand members.",
+      "Colonies overwinter in northern climates and will forage indoors during cold weather.",
+      "These ants are more active at night.",
+      "Carpenter ants feed on various substances, from other insects to seeds and honeydew."
+     ]
+    },
+    {
+     "h": "Damage"
+    },
+    {
+     "p": [
+      "Carpenter ants typically **excavate (but do not eat)** damaged wood, especially wood formerly inhabited by termites or weakened by moisture and rot.",
+      "From there, they will extend into sound wood, cavities, wall voids, insulation, foam, or other objects.",
+      "Carpenter ants will occupy the space below roofing tiles where moisture and fungus have damaged the roof sheathing.",
+      "They can cause significant damage over time and must be controlled for the well-being of the structure.",
+      "Colonies can become very large within buildings.",
+      "When colonies are located outside, carpenter ant foragers may only venture indoors for food and water.",
+      "They like sugar-rich foods but also feed on animal matter."
+     ]
+    }
    ],
    "questions": [
-    {"id": "c04-s09-t1", "src": "test", "kind": "tf", "q": "Carpenter ants eat the wood they excavate.", "answer": false, "ref": "p. 39, 'Damage'", "why": "Carpenter ants excavate damaged wood but do not eat it."},
-    {"id": "c04-s09-t2", "src": "test", "kind": "mc", "style": "scenario", "q": "You find a carpenter ant satellite nest inside a house. Where may the parent colony with the queen be?", "choices": ["Inside a hollow tree close to the building", "Always in the attic", "At least a mile away"], "answer": 0, "ref": "p. 39, 'Biology'", "why": "When a satellite nest is inside a structure, the parent colony may be inside a hollow tree close to the building."},
-    {"id": "c04-s09-t3", "src": "test", "kind": "mc", "q": "As many as how many satellite nests can be in close range to a carpenter ant parent colony?", "choices": ["Eight", "Two", "Twenty", "One hundred"], "answer": 0, "ref": "p. 39, 'Biology'", "why": "As many as eight smaller satellite nests can be in close range to the parent colony."},
-    {"id": "c04-s09-t4", "src": "test", "kind": "mc", "q": "What kind of wood do carpenter ants typically excavate first?", "choices": ["Damaged wood, especially wood formerly inhabited by termites or weakened by moisture and rot", "New, dry, painted wood", "Only living trees"], "answer": 0, "ref": "p. 39, 'Damage'", "why": "They start in damaged wood, formerly inhabited by termites or weakened by moisture and rot, and extend from there into sound wood and other materials."},
-    {"id": "c04-s09-t5", "src": "test", "kind": "mc", "q": "When are carpenter ants more active?", "choices": ["At night", "In the early afternoon", "At midday"], "answer": 0, "ref": "p. 39, 'Biology'", "why": "Carpenter ants are more active at night."}
+    {
+     "id": "c04-s09-t1",
+     "src": "test",
+     "kind": "tf",
+     "q": "Carpenter ants eat the wood they excavate.",
+     "answer": false,
+     "ref": "p. 39, 'Damage'",
+     "why": "Carpenter ants excavate damaged wood but do not eat it."
+    },
+    {
+     "id": "c04-s09-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You find a carpenter ant satellite nest inside a house. Where may the parent colony with the queen be?",
+     "choices": [
+      "Inside a hollow tree close to the building",
+      "Always in the attic",
+      "At least a mile away"
+     ],
+     "answer": 0,
+     "ref": "p. 39, 'Biology'",
+     "why": "When a satellite nest is inside a structure, the parent colony may be inside a hollow tree close to the building."
+    },
+    {
+     "id": "c04-s09-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "As many as how many satellite nests can be in close range to a carpenter ant parent colony?",
+     "choices": [
+      "Eight",
+      "Two",
+      "Twenty",
+      "One hundred"
+     ],
+     "answer": 0,
+     "ref": "p. 39, 'Biology'",
+     "why": "As many as eight smaller satellite nests can be in close range to the parent colony."
+    },
+    {
+     "id": "c04-s09-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "What kind of wood do carpenter ants typically excavate first?",
+     "choices": [
+      "Damaged wood, especially wood formerly inhabited by termites or weakened by moisture and rot",
+      "New, dry, painted wood",
+      "Only living trees"
+     ],
+     "answer": 0,
+     "ref": "p. 39, 'Damage'",
+     "why": "They start in damaged wood, formerly inhabited by termites or weakened by moisture and rot, and extend from there into sound wood and other materials."
+    },
+    {
+     "id": "c04-s09-t5",
+     "src": "test",
+     "kind": "mc",
+     "q": "When are carpenter ants more active?",
+     "choices": [
+      "At night",
+      "In the early afternoon",
+      "At midday"
+     ],
+     "answer": 0,
+     "ref": "p. 39, 'Biology'",
+     "why": "Carpenter ants are more active at night."
+    }
    ]
   },
   {
-   "id": "c04-s10", "chapter": "Chapter 4 · Ant Management", "title": "Carpenter ants: inspection and nonchemical steps", "pages": [39, 40],
+   "id": "c04-s10",
+   "chapter": "Chapter 4 · Ant Management",
+   "title": "Carpenter ants: inspection and nonchemical steps",
+   "pages": [
+    39,
+    40
+   ],
    "body": [
-    {"h": "Management Strategies"},
-    {"p": ["As a first step, inspect the indoor and outdoor building perimeters for sawdust with insect body parts, winged reproductive ants, and moisture-damaged wood.",
-           "A keen observer will take some time to watch ant trails, even at night when they are most active.",
-           "This may lead to the parent colony, which may not be far from the structure but can be difficult to locate.",
-           "Observe large trees closest to the structure at various times of the day for ant activity.",
-           "Additionally, **listening devices** can be used to pinpoint colony locations inside walls.",
-           "Tap the wall with a hard object and listen for movement when using this technique.",
-           "A **moisture meter** should be part of the carpenter ant toolbox to identify moisture-prone areas that are not obvious.",
-           "Locate the colony and attempt to find any satellite nests (which may require careful observation).",
-           "Physically remove indoor nests by hand or with a vacuum, if possible.",
-           "Outdoors, remove wood from the perimeter of the structure, including scrap wood, stumps (if possible), firewood, and railroad ties used for landscaping.",
-           "Cut or trim vegetation, especially tree branches, back from the building, leaving at least a **6-inch gap**.",
-           "Use a permanent sealant to close openings around the foundation, conduits, and windows."]},
-    {"h": "Prevention"},
-    {"p": ["Correcting favorable conditions on the outside perimeter of the structure is only part of a prevention program.",
-           "Often, areas within the structure will be perfect for a carpenter ant invasion.",
-           "During a routine inspection, note conditions that are favorable for pest entry and provide these notes to the client.",
-           "Carpenter ants use moisture- or termite-damaged wood for nesting, so recommendations to protect structural wood from moisture and replace moisture-, fungus-, or termite-damaged wood will help prevent future pest problems."]}
+    {
+     "h": "Management Strategies"
+    },
+    {
+     "p": [
+      "As a first step, inspect the indoor and outdoor building perimeters for sawdust with insect body parts, winged reproductive ants, and moisture-damaged wood.",
+      "A keen observer will take some time to watch ant trails, even at night when they are most active.",
+      "This may lead to the parent colony, which may not be far from the structure but can be difficult to locate.",
+      "Observe large trees closest to the structure at various times of the day for ant activity.",
+      "Additionally, **listening devices** can be used to pinpoint colony locations inside walls.",
+      "Tap the wall with a hard object and listen for movement when using this technique.",
+      "A **moisture meter** should be part of the carpenter ant toolbox to identify moisture-prone areas that are not obvious.",
+      "Locate the colony and attempt to find any satellite nests (which may require careful observation).",
+      "Physically remove indoor nests by hand or with a vacuum, if possible.",
+      "Outdoors, remove wood from the perimeter of the structure, including scrap wood, stumps (if possible), firewood, and railroad ties used for landscaping.",
+      "Cut or trim vegetation, especially tree branches, back from the building, leaving at least a **6-inch gap**.",
+      "Use a permanent sealant to close openings around the foundation, conduits, and windows."
+     ]
+    },
+    {
+     "h": "Prevention"
+    },
+    {
+     "p": [
+      "Correcting favorable conditions on the outside perimeter of the structure is only part of a prevention program.",
+      "Often, areas within the structure will be perfect for a carpenter ant invasion.",
+      "During a routine inspection, note conditions that are favorable for pest entry and provide these notes to the client.",
+      "Carpenter ants use moisture- or termite-damaged wood for nesting, so recommendations to protect structural wood from moisture and replace moisture-, fungus-, or termite-damaged wood will help prevent future pest problems."
+     ]
+    }
    ],
    "questions": [
-    {"id": "c04-s10-t1", "src": "test", "kind": "mc", "q": "Which tool identifies moisture-prone areas that are not obvious?", "choices": ["A moisture meter", "A jeweler's loupe", "A listening device", "A pheromone trap"], "answer": 0, "ref": "p. 39, 'Management Strategies'", "why": "A moisture meter should be part of the carpenter ant toolbox to identify moisture-prone areas that are not obvious."},
-    {"id": "c04-s10-t2", "src": "test", "kind": "mc", "q": "How much of a gap should be left between vegetation and the building?", "choices": ["At least 6 inches", "At least 1 inch", "At least 10 feet"], "answer": 0, "ref": "p. 39, 'Management Strategies'", "why": "Cut or trim vegetation, especially tree branches, back from the building, leaving at least a 6-inch gap."},
-    {"id": "c04-s10-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "You think carpenter ants are nesting inside a wall and have a listening device. What technique does the manual describe?", "choices": ["Tap the wall with a hard object and listen for movement", "Heat the wall and listen for scratching", "Spray the wall first, then listen"], "answer": 0, "ref": "p. 39, 'Management Strategies'", "why": "Tap the wall with a hard object and listen for movement when using a listening device."},
-    {"id": "c04-s10-t4", "src": "test", "kind": "mc", "style": "not", "q": "Which of these is NOT something to look for as a first step when inspecting for carpenter ants?", "choices": ["Sawdust with insect body parts", "Winged reproductive ants", "Moisture-damaged wood", "Rub marks along the walls"], "answer": 3, "ref": "p. 39, 'Management Strategies'", "why": "The first step is to look for sawdust with insect body parts, winged reproductive ants, and moisture-damaged wood."}
+    {
+     "id": "c04-s10-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which tool identifies moisture-prone areas that are not obvious?",
+     "choices": [
+      "A moisture meter",
+      "A jeweler's loupe",
+      "A listening device",
+      "A pheromone trap"
+     ],
+     "answer": 0,
+     "ref": "p. 39, 'Management Strategies'",
+     "why": "A moisture meter should be part of the carpenter ant toolbox to identify moisture-prone areas that are not obvious."
+    },
+    {
+     "id": "c04-s10-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How much of a gap should be left between vegetation and the building?",
+     "choices": [
+      "At least 6 inches",
+      "At least 1 inch",
+      "At least 10 feet"
+     ],
+     "answer": 0,
+     "ref": "p. 39, 'Management Strategies'",
+     "why": "Cut or trim vegetation, especially tree branches, back from the building, leaving at least a 6-inch gap."
+    },
+    {
+     "id": "c04-s10-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You think carpenter ants are nesting inside a wall and have a listening device. What technique does the manual describe?",
+     "choices": [
+      "Tap the wall with a hard object and listen for movement",
+      "Heat the wall and listen for scratching",
+      "Spray the wall first, then listen"
+     ],
+     "answer": 0,
+     "ref": "p. 39, 'Management Strategies'",
+     "why": "Tap the wall with a hard object and listen for movement when using a listening device."
+    },
+    {
+     "id": "c04-s10-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT something to look for as a first step when inspecting for carpenter ants?",
+     "choices": [
+      "Sawdust with insect body parts",
+      "Winged reproductive ants",
+      "Moisture-damaged wood",
+      "Rub marks along the walls"
+     ],
+     "answer": 3,
+     "ref": "p. 39, 'Management Strategies'",
+     "why": "The first step is to look for sawdust with insect body parts, winged reproductive ants, and moisture-damaged wood."
+    }
    ]
   },
   {
-   "id": "c04-s11", "chapter": "Chapter 4 · Ant Management", "title": "Carpenter ants: dusts, liquid barriers, and baits", "pages": [39, 40],
+   "id": "c04-s11",
+   "chapter": "Chapter 4 · Ant Management",
+   "title": "Carpenter ants: dusts, liquid barriers, and baits",
+   "pages": [
+    39,
+    40
+   ],
    "body": [
-    {"p": ["Another control option is the use of **dusts**.",
-           "Dusts are very effective for controlling void-nesting carpenter ants once the location where they are entering and exiting the site has been identified.",
-           "If these methods do not eliminate the colony in a reasonable amount of time or results are required immediately, a liquid insecticide that does not repel the ants (**nonrepellent**) can be used outdoors along and up the side of the foundation to create a barrier from the ground.",
-           "This should eliminate ants that nest outside and forage inside or a structural colony that forages outdoors.",
-           "This technique, although effective, should only be used when ants are actively foraging outdoors (with nighttime temperatures above **60°F**) and after indoor food and water sources are eliminated."]},
-    {"box": "Baiting for Carpenter Ants",
-     "list": ["Carpenter ant baits can effectively eliminate the satellite and parent colonies with minimal effort.",
-              "Outdoors, carpenter ants will establish distinct trails free of debris between parent and satellite colonies. Using carpenter ant baits when ant trails are evident is an effective control measure. Baits should be placed along the trails in bait stations designed to protect the bait from rain, sunlight, and nontarget organisms while providing access to ants.",
-              "For best results, use granular protein baits or a liquid/gel honeydew type of carbohydrate (sugar) based bait in the spring and a liquid/gel honeydew baits in the fall. Carpenter ants readily eat honeydew, so gel baits that mimic honeydew should be used just before, during, and after when honeydew is naturally available.",
-              "Granular baits are also effective when applied indoors in wall voids, under appliances, or other inaccessible places, especially in early to mid-spring."]},
-    {"p": ["Always provide follow-up inspections and necessary treatments or replenishment of baits within **one to two weeks**.",
-           "Clean up piles of sawdust during the first visit and check to see if more appears."]}
+    {
+     "p": [
+      "Another control option is the use of **dusts**.",
+      "Dusts are very effective for controlling void-nesting carpenter ants once the location where they are entering and exiting the site has been identified.",
+      "If these methods do not eliminate the colony in a reasonable amount of time or results are required immediately, a liquid insecticide that does not repel the ants (**nonrepellent**) can be used outdoors along and up the side of the foundation to create a barrier from the ground.",
+      "This should eliminate ants that nest outside and forage inside or a structural colony that forages outdoors.",
+      "This technique, although effective, should only be used when ants are actively foraging outdoors (with nighttime temperatures above **60°F**) and after indoor food and water sources are eliminated."
+     ]
+    },
+    {
+     "box": "Baiting for Carpenter Ants",
+     "list": [
+      "Carpenter ant baits can effectively eliminate the satellite and parent colonies with minimal effort.",
+      "Outdoors, carpenter ants will establish distinct trails free of debris between parent and satellite colonies. Using carpenter ant baits when ant trails are evident is an effective control measure. Baits should be placed along the trails in bait stations designed to protect the bait from rain, sunlight, and nontarget organisms while providing access to ants.",
+      "For best results, use granular protein baits or a liquid/gel honeydew type of carbohydrate (sugar) based bait in the spring and a liquid/gel honeydew baits in the fall. Carpenter ants readily eat honeydew, so gel baits that mimic honeydew should be used just before, during, and after when honeydew is naturally available.",
+      "Granular baits are also effective when applied indoors in wall voids, under appliances, or other inaccessible places, especially in early to mid-spring."
+     ]
+    },
+    {
+     "p": [
+      "Always provide follow-up inspections and necessary treatments or replenishment of baits within **one to two weeks**.",
+      "Clean up piles of sawdust during the first visit and check to see if more appears."
+     ]
+    }
    ],
    "questions": [
-    {"id": "c04-s11-t1", "src": "test", "kind": "mc", "style": "scenario", "q": "You plan a nonrepellent liquid barrier for carpenter ants along the foundation. When should this technique be used?", "choices": ["Only when ants are actively foraging outdoors, with nighttime temperatures above 60°F, and after indoor food and water sources are eliminated", "In winter, when the ants are inside", "Before indoor food and water sources are eliminated"], "answer": 0, "ref": "p. 40, first column", "why": "The barrier only works well when ants are foraging outdoors with nighttime temperatures above 60°F and indoor food and water are gone."},
-    {"id": "c04-s11-t2", "src": "test", "kind": "mc", "q": "Within what time should follow-up inspections and bait replenishment be provided?", "choices": ["Within one to two weeks", "Within 24 hours", "Within six months"], "answer": 0, "ref": "p. 40, second column", "why": "Always provide follow-up inspections and necessary treatments or replenishment of baits within one to two weeks."},
-    {"id": "c04-s11-t3", "src": "test", "kind": "mc", "q": "Which control option is very effective for void-nesting carpenter ants once their entry and exit points are identified?", "choices": ["Dusts", "Light traps", "Pheromone traps"], "answer": 0, "ref": "p. 39, 'Management Strategies'", "why": "Dusts are very effective for void-nesting carpenter ants once the location where they enter and exit has been identified."},
-    {"id": "c04-s11-t4", "src": "test", "kind": "mc", "q": "Why should you clean up piles of sawdust during the first visit?", "choices": ["To check whether more appears", "Because sawdust attracts termites", "Because sawdust contaminates bait"], "answer": 0, "ref": "p. 40, second column", "why": "Clean up the piles during the first visit and check to see if more sawdust appears."},
-    {"id": "c04-s11-t5", "src": "test", "kind": "mc", "style": "not", "q": "Bait stations along outdoor carpenter ant trails should protect the bait from several things. Which of these is NOT one of them?", "choices": ["Rain", "Sunlight", "Nontarget organisms", "The carpenter ants"], "answer": 3, "ref": "p. 40, box 'Baiting for Carpenter Ants'", "why": "Stations protect the bait from rain, sunlight, and nontarget organisms while providing access to ants."}
+    {
+     "id": "c04-s11-t1",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You plan a nonrepellent liquid barrier for carpenter ants along the foundation. When should this technique be used?",
+     "choices": [
+      "Only when ants are actively foraging outdoors, with nighttime temperatures above 60°F, and after indoor food and water sources are eliminated",
+      "In winter, when the ants are inside",
+      "Before indoor food and water sources are eliminated"
+     ],
+     "answer": 0,
+     "ref": "p. 40, first column",
+     "why": "The barrier only works well when ants are foraging outdoors with nighttime temperatures above 60°F and indoor food and water are gone."
+    },
+    {
+     "id": "c04-s11-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Within what time should follow-up inspections and bait replenishment be provided?",
+     "choices": [
+      "Within one to two weeks",
+      "Within 24 hours",
+      "Within six months"
+     ],
+     "answer": 0,
+     "ref": "p. 40, second column",
+     "why": "Always provide follow-up inspections and necessary treatments or replenishment of baits within one to two weeks."
+    },
+    {
+     "id": "c04-s11-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which control option is very effective for void-nesting carpenter ants once their entry and exit points are identified?",
+     "choices": [
+      "Dusts",
+      "Light traps",
+      "Pheromone traps"
+     ],
+     "answer": 0,
+     "ref": "p. 39, 'Management Strategies'",
+     "why": "Dusts are very effective for void-nesting carpenter ants once the location where they enter and exit has been identified."
+    },
+    {
+     "id": "c04-s11-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why should you clean up piles of sawdust during the first visit?",
+     "choices": [
+      "To check whether more appears",
+      "Because sawdust attracts termites",
+      "Because sawdust contaminates bait"
+     ],
+     "answer": 0,
+     "ref": "p. 40, second column",
+     "why": "Clean up the piles during the first visit and check to see if more sawdust appears."
+    },
+    {
+     "id": "c04-s11-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Bait stations along outdoor carpenter ant trails should protect the bait from several things. Which of these is NOT one of them?",
+     "choices": [
+      "Rain",
+      "Sunlight",
+      "Nontarget organisms",
+      "The carpenter ants"
+     ],
+     "answer": 3,
+     "ref": "p. 40, box 'Baiting for Carpenter Ants'",
+     "why": "Stations protect the bait from rain, sunlight, and nontarget organisms while providing access to ants."
+    },
+    {
+     "id": "c04-s11-t6",
+     "src": "test",
+     "kind": "mc",
+     "q": "What ant species will establish distinct debris-free trails outdoors between colonies?",
+     "choices": [
+      "Carpenter ant",
+      "Pavement ant",
+      "Pharaoh ant"
+     ],
+     "answer": 0,
+     "ref": "State exam guide, sample question 4, and pp. 39-40",
+     "why": "Carpenter ants clear trails between their colonies outdoors."
+    }
    ]
   },
   {
-   "id": "c04-s12", "chapter": "Chapter 4 · Ant Management", "title": "Odorous house ants", "pages": [40, 41],
+   "id": "c04-s12",
+   "chapter": "Chapter 4 · Ant Management",
+   "title": "Odorous house ants",
+   "pages": [
+    40,
+    41
+   ],
    "body": [
-    {"h": "Odorous House Ants (Tapinoma sessile): Identification"},
-    {"p": ["Workers are **1/16 to 1/8 inch** long and monomorphic.",
-           "The body is dark in color, the antenna has 12 segments without a club, the thorax is uneven, and the petiole has **one hidden node**.",
-           "There is no circle of hairs at the anal pore.",
-           "A distinctive characteristic is the **rotten coconut odor** they emit when crushed."]},
-    {"fig": "p40-odorous"},
-    {"h": "Biology"},
-    {"p": ["Odorous house ants can develop extremely large colonies but tend to maintain colonies of several thousand workers with many queens.",
-           "Swarmers appear from May through July.",
-           "They mainly prefer sugar-rich foods but will also feed on dead insects and grease."]},
-    {"h": "Damage"},
-    {"p": ["Odorous house ants will nest indoors near sources of moisture and warmth, voids, and termite-damaged wood.",
-           "They become a nuisance as they forage for food and water indoors.",
-           "They nest outside under lumber, firewood, and debris and may trail indoors to forage.",
-           "These ants prefer to feed on foods high in sugar and will farm aphids for their honeydew and can be forced indoors when aphids are controlled or die because of weather (cold or drought)."]},
-    {"h": "Management Strategies"},
-    {"p": ["See Part 2, General Ant Management, earlier in the chapter."]}
+    {
+     "h": "Odorous House Ants (Tapinoma sessile): Identification"
+    },
+    {
+     "p": [
+      "Workers are **1/16 to 1/8 inch** long and monomorphic.",
+      "The body is dark in color, the antenna has 12 segments without a club, the thorax is uneven, and the petiole has **one hidden node**.",
+      "There is no circle of hairs at the anal pore.",
+      "A distinctive characteristic is the **rotten coconut odor** they emit when crushed."
+     ]
+    },
+    {
+     "fig": "p40-odorous"
+    },
+    {
+     "h": "Biology"
+    },
+    {
+     "p": [
+      "Odorous house ants can develop extremely large colonies but tend to maintain colonies of several thousand workers with many queens.",
+      "Swarmers appear from May through July.",
+      "They mainly prefer sugar-rich foods but will also feed on dead insects and grease."
+     ]
+    },
+    {
+     "h": "Damage"
+    },
+    {
+     "p": [
+      "Odorous house ants will nest indoors near sources of moisture and warmth, voids, and termite-damaged wood.",
+      "They become a nuisance as they forage for food and water indoors.",
+      "They nest outside under lumber, firewood, and debris and may trail indoors to forage.",
+      "These ants prefer to feed on foods high in sugar and will farm aphids for their honeydew and can be forced indoors when aphids are controlled or die because of weather (cold or drought)."
+     ]
+    },
+    {
+     "h": "Management Strategies"
+    },
+    {
+     "p": [
+      "See Part 2, General Ant Management, earlier in the chapter."
+     ]
+    }
    ],
    "figures": [
-    {"id": "p40-odorous", "title": "Figure 4.9: Odorous house worker ants are small and dark with an uneven thorax and one hidden node on the petiole.", "page": "p. 40", "imgFile": "p40-odorous.jpg"}
+    {
+     "id": "p40-odorous",
+     "title": "Figure 4.9: Odorous house worker ants are small and dark with an uneven thorax and one hidden node on the petiole.",
+     "page": "p. 40",
+     "imgFile": "p40-odorous.jpg"
+    }
    ],
    "questions": [
-    {"id": "c04-s12-t1", "src": "test", "kind": "mc", "style": "scenario", "q": "You crush a small dark ant and notice an odor like rotten coconut. Which ant is it?", "choices": ["Odorous house ant", "Pavement ant", "Carpenter ant", "Pharaoh ant"], "answer": 0, "ref": "p. 40, 'Odorous House Ants'", "why": "The rotten coconut odor when crushed is a distinctive characteristic of odorous house ants."},
-    {"id": "c04-s12-t2", "src": "test", "kind": "mc", "q": "How is the odorous house ant's petiole described?", "choices": ["It has one hidden node", "It has two nodes", "It has one triangle-shaped node", "It has no node"], "answer": 0, "ref": "p. 40, 'Odorous House Ants'", "why": "The odorous house ant's petiole has one hidden node."},
-    {"id": "c04-s12-t3", "src": "test", "kind": "mc", "q": "What can force odorous house ants indoors?", "choices": ["The aphids they farm are controlled or die because of cold or drought", "Too much honeydew outdoors", "Exterior lights with a high UV output"], "answer": 0, "ref": "p. 41, first column", "why": "They farm aphids for honeydew and can be forced indoors when the aphids are controlled or die because of weather."},
-    {"id": "c04-s12-t4", "src": "test", "kind": "mc", "q": "When do odorous house ant swarmers appear?", "choices": ["May through July", "September through October", "At any time of the year"], "answer": 0, "ref": "p. 40, 'Biology'", "why": "Odorous house ant swarmers appear from May through July."}
+    {
+     "id": "c04-s12-t1",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You crush a small dark ant and notice an odor like rotten coconut. Which ant is it?",
+     "choices": [
+      "Odorous house ant",
+      "Pavement ant",
+      "Carpenter ant",
+      "Pharaoh ant"
+     ],
+     "answer": 0,
+     "ref": "p. 40, 'Odorous House Ants'",
+     "why": "The rotten coconut odor when crushed is a distinctive characteristic of odorous house ants."
+    },
+    {
+     "id": "c04-s12-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How is the odorous house ant's petiole described?",
+     "choices": [
+      "It has one hidden node",
+      "It has two nodes",
+      "It has one triangle-shaped node",
+      "It has no node"
+     ],
+     "answer": 0,
+     "ref": "p. 40, 'Odorous House Ants'",
+     "why": "The odorous house ant's petiole has one hidden node."
+    },
+    {
+     "id": "c04-s12-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What can force odorous house ants indoors?",
+     "choices": [
+      "The aphids they farm are controlled or die because of cold or drought",
+      "Too much honeydew outdoors",
+      "Exterior lights with a high UV output"
+     ],
+     "answer": 0,
+     "ref": "p. 41, first column",
+     "why": "They farm aphids for honeydew and can be forced indoors when the aphids are controlled or die because of weather."
+    },
+    {
+     "id": "c04-s12-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "When do odorous house ant swarmers appear?",
+     "choices": [
+      "May through July",
+      "September through October",
+      "At any time of the year"
+     ],
+     "answer": 0,
+     "ref": "p. 40, 'Biology'",
+     "why": "Odorous house ant swarmers appear from May through July."
+    }
    ]
   },
   {
-   "id": "c04-s13", "chapter": "Chapter 4 · Ant Management", "title": "Pavement ants", "pages": [41, 41],
+   "id": "c04-s13",
+   "chapter": "Chapter 4 · Ant Management",
+   "title": "Pavement ants",
+   "pages": [
+    41,
+    41
+   ],
    "body": [
-    {"h": "Pavement Ants (Tetramorium caespitum): Identification"},
-    {"p": ["Workers are small, about **1/16 to 1/8 inch** long and monomorphic, and queens are 1/4 inch long.",
-           "They are shiny and can vary in color from brown to black, and the antennae have 12 segments with a three-segmented club.",
-           "The petiole has **two nodes**, and a stinger is present.",
-           "The defining characteristic of this ant is the **deeply grooved pattern of lines** on the head and thorax."]},
-    {"fig": "p41-pavement"},
-    {"h": "Biology"},
-    {"p": ["Pavement ants get their name from the habit of locating their nest under concrete slabs and other stonework.",
-           "There may be a few thousand workers and several queens in each colony, and swarmers may appear at any time of the year."]},
-    {"fig": "p41-pavementnest"},
-    {"h": "Damage"},
-    {"p": ["Pavement ant activity does not stop with cold weather; they may appear indoors in winter.",
-           "They will enter through openings such as foundation cracks and nest in walls, behind base moldings, and under floorboards, trailing along pipes or near a heat source.",
-           "These ants will forage up to **30 feet** from the colony.",
-           "Food preferences vary from protein and grease to sweets, which would be any food source high in sugar content; pavement ants will tend to aphids and other honeydew-producing insects.",
-           "They become a nuisance as they forage indoors for food and water."]},
-    {"h": "Management Strategies"},
-    {"p": ["See Part 2, General Ant Management, earlier in the chapter."]}
+    {
+     "h": "Pavement Ants (Tetramorium caespitum): Identification"
+    },
+    {
+     "p": [
+      "Workers are small, about **1/16 to 1/8 inch** long and monomorphic, and queens are 1/4 inch long.",
+      "They are shiny and can vary in color from brown to black, and the antennae have 12 segments with a three-segmented club.",
+      "The petiole has **two nodes**, and a stinger is present.",
+      "The defining characteristic of this ant is the **deeply grooved pattern of lines** on the head and thorax."
+     ]
+    },
+    {
+     "fig": "p41-pavement"
+    },
+    {
+     "h": "Biology"
+    },
+    {
+     "p": [
+      "Pavement ants get their name from the habit of locating their nest under concrete slabs and other stonework.",
+      "There may be a few thousand workers and several queens in each colony, and swarmers may appear at any time of the year."
+     ]
+    },
+    {
+     "fig": "p41-pavementnest"
+    },
+    {
+     "h": "Damage"
+    },
+    {
+     "p": [
+      "Pavement ant activity does not stop with cold weather; they may appear indoors in winter.",
+      "They will enter through openings such as foundation cracks and nest in walls, behind base moldings, and under floorboards, trailing along pipes or near a heat source.",
+      "These ants will forage up to **30 feet** from the colony.",
+      "Food preferences vary from protein and grease to sweets, which would be any food source high in sugar content; pavement ants will tend to aphids and other honeydew-producing insects.",
+      "They become a nuisance as they forage indoors for food and water."
+     ]
+    },
+    {
+     "h": "Management Strategies"
+    },
+    {
+     "p": [
+      "See Part 2, General Ant Management, earlier in the chapter."
+     ]
+    }
    ],
    "figures": [
-    {"id": "p41-pavement", "title": "Figure 4.10: Pavement ants are small and shiny, vary in color from brown to black, and have a petiole with two nodes.", "page": "p. 41", "imgFile": "p41-pavement.jpg"},
-    {"id": "p41-pavementnest", "title": "Figure 4.11: Pavement ants typically nest under concrete and stone.", "page": "p. 41", "imgFile": "p41-pavementnest.jpg"}
+    {
+     "id": "p41-pavement",
+     "title": "Figure 4.10: Pavement ants are small and shiny, vary in color from brown to black, and have a petiole with two nodes.",
+     "page": "p. 41",
+     "imgFile": "p41-pavement.jpg"
+    },
+    {
+     "id": "p41-pavementnest",
+     "title": "Figure 4.11: Pavement ants typically nest under concrete and stone.",
+     "page": "p. 41",
+     "imgFile": "p41-pavementnest.jpg"
+    }
    ],
    "questions": [
-    {"id": "c04-s13-t1", "src": "test", "kind": "mc", "q": "What is the defining characteristic of the pavement ant?", "choices": ["The deeply grooved pattern of lines on the head and thorax", "A rotten coconut odor when crushed", "Golden hairs on the abdomen", "One hidden node"], "answer": 0, "ref": "p. 41, 'Pavement Ants'", "why": "The deeply grooved pattern of lines on the head and thorax is the defining characteristic of the pavement ant."},
-    {"id": "c04-s13-t2", "src": "test", "kind": "mc", "q": "Which of these ants has two petiole nodes?", "choices": ["Pavement ant", "Carpenter ant", "Odorous house ant"], "answer": 0, "ref": "p. 41, 'Pavement Ants'", "why": "The pavement ant has two nodes. The carpenter ant has one triangle-shaped node and the odorous house ant one hidden node."},
-    {"id": "c04-s13-t3", "src": "test", "kind": "mc", "style": "scenario", "q": "In January, small shiny ants are trailing along pipes inside a building. Which ant's activity does not stop with cold weather, according to the manual?", "choices": ["The pavement ant", "The odorous house ant", "No ant is active in winter"], "answer": 0, "ref": "p. 41, 'Damage'", "why": "Pavement ant activity does not stop with cold weather. They may appear indoors in winter and trail along pipes or near a heat source."},
-    {"id": "c04-s13-t4", "src": "test", "kind": "mc", "q": "How far from the colony will pavement ants forage?", "choices": ["Up to 30 feet", "Up to 3 feet", "Up to 300 feet", "Up to a quarter of a mile"], "answer": 0, "ref": "p. 41, 'Damage'", "why": "Pavement ants will forage up to 30 feet from the colony."},
-    {"id": "c04-s13-t5", "src": "test", "kind": "mc", "q": "Where do pavement ants typically nest?", "choices": ["Under concrete slabs and other stonework", "In hollow trees", "In the upper walls of cabinets"], "answer": 0, "ref": "p. 41, 'Biology'", "why": "Pavement ants get their name from locating their nest under concrete slabs and other stonework."}
+    {
+     "id": "c04-s13-r4",
+     "src": "review",
+     "kind": "mc",
+     "q": "What small ant has a shiny brown to black body, two nodes, and a deeply grooved pattern of lines on the head and thorax?",
+     "choices": [
+      "Carpenter ant",
+      "Odorous house ant",
+      "Pavement ant"
+     ],
+     "answer": 2,
+     "ref": "p. 42, Review question 4",
+     "why": "The grooved pattern of lines is the defining characteristic of the pavement ant."
+    },
+    {
+     "id": "c04-s13-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is the defining characteristic of the pavement ant?",
+     "choices": [
+      "The deeply grooved pattern of lines on the head and thorax",
+      "A rotten coconut odor when crushed",
+      "Golden hairs on the abdomen",
+      "One hidden node"
+     ],
+     "answer": 0,
+     "ref": "p. 41, 'Pavement Ants'",
+     "why": "The deeply grooved pattern of lines on the head and thorax is the defining characteristic of the pavement ant."
+    },
+    {
+     "id": "c04-s13-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which of these ants has two petiole nodes?",
+     "choices": [
+      "Pavement ant",
+      "Carpenter ant",
+      "Odorous house ant"
+     ],
+     "answer": 0,
+     "ref": "p. 41, 'Pavement Ants'",
+     "why": "The pavement ant has two nodes. The carpenter ant has one triangle-shaped node and the odorous house ant one hidden node."
+    },
+    {
+     "id": "c04-s13-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "In January, small shiny ants are trailing along pipes inside a building. Which ant's activity does not stop with cold weather, according to the manual?",
+     "choices": [
+      "The pavement ant",
+      "The odorous house ant",
+      "No ant is active in winter"
+     ],
+     "answer": 0,
+     "ref": "p. 41, 'Damage'",
+     "why": "Pavement ant activity does not stop with cold weather. They may appear indoors in winter and trail along pipes or near a heat source."
+    },
+    {
+     "id": "c04-s13-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "How far from the colony will pavement ants forage?",
+     "choices": [
+      "Up to 30 feet",
+      "Up to 3 feet",
+      "Up to 300 feet",
+      "Up to a quarter of a mile"
+     ],
+     "answer": 0,
+     "ref": "p. 41, 'Damage'",
+     "why": "Pavement ants will forage up to 30 feet from the colony."
+    },
+    {
+     "id": "c04-s13-t5",
+     "src": "test",
+     "kind": "mc",
+     "q": "Where do pavement ants typically nest?",
+     "choices": [
+      "Under concrete slabs and other stonework",
+      "In hollow trees",
+      "In the upper walls of cabinets"
+     ],
+     "answer": 0,
+     "ref": "p. 41, 'Biology'",
+     "why": "Pavement ants get their name from locating their nest under concrete slabs and other stonework."
+    }
    ]
   }
  ]

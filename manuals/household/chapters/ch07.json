@@ -139,6 +139,20 @@
      "answer": 0,
      "ref": "p. 64, 'Fly Management'",
      "why": "Fruit or vinegar flies are attracted to rotting fruits and vegetables or beer and wine."
+    },
+    {
+     "id": "c07-s01-t6",
+     "src": "test",
+     "kind": "mc",
+     "q": "What insect goes through complete metamorphosis?",
+     "choices": [
+      "Flies",
+      "Bed bugs",
+      "Cockroaches"
+     ],
+     "answer": 0,
+     "ref": "State exam guide, sample question 2, and p. 64",
+     "why": "Bed bugs and cockroaches have an incomplete life cycle."
     }
    ]
   },

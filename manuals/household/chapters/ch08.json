@@ -1407,6 +1407,20 @@
      "answer": 0,
      "ref": "p. 77, 'Long-Bodied Cellar Spiders'",
      "why": "Cellar spiders are web spinners. Wolf and sac spiders hunt."
+    },
+    {
+     "id": "c08-s10-t6",
+     "src": "test",
+     "kind": "mc",
+     "q": "Daddy longlegs is a name commonly used for what spider?",
+     "choices": [
+      "Long-bodied cellar spider",
+      "Wolf spider",
+      "Yellow sac spider"
+     ],
+     "answer": 0,
+     "ref": "State exam guide, sample question 6, and p. 77",
+     "why": "It is found in cellars, warehouses, garages, and other quiet spots."
     }
    ]
   },

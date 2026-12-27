@@ -637,6 +637,20 @@
      "answer": 0,
      "ref": "p. 56, 'Techniques for Applying Baits'",
      "why": "Remove old placements with a putty knife or similar tool."
+    },
+    {
+     "id": "c06-s05-t6",
+     "src": "test",
+     "kind": "mc",
+     "q": "What type of pesticide application should be used to treat cockroach infestations?",
+     "choices": [
+      "Crack and crevice application",
+      "Broadcast application",
+      "Spot application"
+     ],
+     "answer": 0,
+     "ref": "State exam guide, sample question 5, and p. 56",
+     "why": "Cockroaches hide in cracks and crevices, so the treatment has to go there."
     }
    ]
   },

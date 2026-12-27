@@ -209,11 +209,15 @@ def check(data):
 
 
 def check_answer_key(data):
-    """Every review question must match Appendix A (content/answer-key.json)."""
+    """Every review question must match the manual's printed key (answer-key.json).
+
+    The Core key is a list of letters per chapter. The household key is a map ("2": "C", "6A": "B"), because its
+    matching questions have lettered items, and there every entry must have its question."""
     path = CONTENT / "answer-key.json"
     if not path.exists():
         return
     key = json.loads(path.read_text(encoding="utf-8"))["chapters"]
+    asked = set()
     for s in data["sections"]:
         for q in s.get("questions", []):
             if q.get("src") != "review":
@@ -225,6 +229,16 @@ def check_answer_key(data):
                 err(f"{qw}: cannot read chapter from id or 'Review question N' from ref")
                 continue
             ch = key.get(str(int(m.group(1))))
+            if isinstance(ch, dict) and "answers" not in ch:
+                no = re.search(r"Review question (\d+[A-Z]?)", q.get("ref", ""))
+                want = ch.get(no.group(1)) if no else None
+                got = chr(ord("A") + q["answer"]) if isinstance(q.get("answer"), int) else None
+                if q.get("kind") != "mc" or got != want:
+                    err(f"{qw}: answer {got} disagrees with the printed key ({want})")
+                if no and not q["id"].endswith("-r" + no.group(1).lower()):
+                    err(f"{qw}: id and 'Review question {no.group(1)}' do not match")
+                asked.add((str(int(m.group(1))), no.group(1) if no else ""))
+                continue
             num = int(n.group(1))
             if not ch or num > len(ch["answers"]):
                 warn(f"{qw}: no Appendix A answer for chapter {int(m.group(1))} question {num}")
@@ -236,6 +250,10 @@ def check_answer_key(data):
             if q.get("answer") != want:
                 got = chr(ord("A") + q["answer"]) if isinstance(q.get("answer"), int) else q.get("answer")
                 err(f"{qw}: answer {got} disagrees with Appendix A ({ch['answers'][num - 1]})")
+    for c, ch in key.items():
+        for no in ({} if "answers" in ch else ch):
+            if (c, no) not in asked and any(x.get("id", "").startswith(f"c{int(c):02d}-") for x in data["sections"]):
+                err(f"answer-key.json: chapter {c} question {no} is not asked on any card")
 
 
 def add_narration(data):

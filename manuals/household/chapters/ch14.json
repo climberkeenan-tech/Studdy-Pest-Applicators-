@@ -1562,6 +1562,20 @@
      "answer": 0,
      "ref": "p. 154, 'Droppings'",
      "why": "Droppings help pinpoint infested areas, estimate population size, tell new from old, and show what rodents eat."
+    },
+    {
+     "id": "c14-s10-t6",
+     "src": "test",
+     "kind": "mc",
+     "q": "What rodent has droppings about 1/8 to 1/4 inch long, slender, and typically with pointed tips?",
+     "choices": [
+      "House mouse",
+      "Norway rat",
+      "Roof rat"
+     ],
+     "answer": 0,
+     "ref": "State exam guide, sample question 9, and p. 153",
+     "why": "Rat droppings are larger."
     }
    ]
   },
@@ -4125,6 +4139,20 @@
      "answer": 0,
      "ref": "p. 169, 'Bait Stations'",
      "why": "Stations protect the bait, the rodent's feeding place, and nontarget animals. They do not change the speed of kill."
+    },
+    {
+     "id": "c14-s27-t6",
+     "src": "test",
+     "kind": "mc",
+     "q": "Rodenticides used outdoors and above ground must be placed:",
+     "choices": [
+      "Within 100 feet of buildings",
+      "Within 150 feet of buildings",
+      "Within 200 feet of buildings"
+     ],
+     "answer": 0,
+     "ref": "State exam guide, sample question 10, and p. 169",
+     "why": "Outdoor bait above ground has to stay within 100 feet of a building."
     }
    ]
   },

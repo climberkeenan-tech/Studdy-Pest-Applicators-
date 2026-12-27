@@ -1,0 +1,113 @@
+{
+ "source": "Household manual, 'Putting It Together: Answers', pp. 183 to 186 (photos). Only the multiple-choice and matching questions. Matching items are 2A, 2B and so on; the letter is the position of the right choice as the page asks it.",
+ "note": "Chapter 6, question 3: the printed key pairs B (German cockroach) with 1 and C (Oriental cockroach) with 3, the reverse of what pp. 58 and 59 say. Only 3A (American cockroach) is asked as a review question.",
+ "chapters": {
+  "1": {
+   "4": "B",
+   "5": "B",
+   "6A": "A",
+   "6B": "C",
+   "6C": "C",
+   "6D": "B",
+   "6E": "B",
+   "6F": "A",
+   "6G": "B"
+  },
+  "2": {
+   "2": "C",
+   "3": "B",
+   "4A": "A",
+   "4B": "E",
+   "4C": "D",
+   "4D": "F",
+   "4E": "B",
+   "4F": "C"
+  },
+  "3": {
+   "1": "C",
+   "2": "B",
+   "4A": "A",
+   "4B": "B",
+   "4C": "A",
+   "4D": "A",
+   "4E": "B",
+   "4F": "A",
+   "4G": "B",
+   "4H": "A",
+   "5": "B",
+   "6": "A"
+  },
+  "4": {
+   "1": "B",
+   "4": "C"
+  },
+  "5": {
+   "1": "C",
+   "2": "C",
+   "4": "A"
+  },
+  "6": {
+   "1A": "A",
+   "1B": "B",
+   "1C": "C",
+   "2": "C",
+   "3A": "A",
+   "4": "B"
+  },
+  "7": {
+   "1": "A"
+  },
+  "8": {
+   "1": "C",
+   "3": "A",
+   "4": "B"
+  },
+  "9": {
+   "1": "B",
+   "2": "A",
+   "3": "B"
+  },
+  "10": {
+   "1": "A",
+   "3": "C"
+  },
+  "11": {
+   "2": "A",
+   "3A": "A",
+   "3D": "C",
+   "3F": "F",
+   "4": "C",
+   "5": "B"
+  },
+  "12": {
+   "2": "A",
+   "3": "C",
+   "4": "C",
+   "5": "A",
+   "6A": "C",
+   "6B": "E",
+   "6C": "A",
+   "6D": "D",
+   "6E": "B"
+  },
+  "13": {
+   "2": "B",
+   "4": "A",
+   "5": "C",
+   "6": "A",
+   "8": "C"
+  },
+  "14": {
+   "2A": "A",
+   "2B": "B",
+   "2C": "B",
+   "2D": "B",
+   "2E": "A",
+   "2F": "A",
+   "2G": "B",
+   "3": "B",
+   "4": "B",
+   "6": "B"
+  }
+ }
+}

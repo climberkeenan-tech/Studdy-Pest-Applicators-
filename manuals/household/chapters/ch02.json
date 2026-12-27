@@ -80,6 +80,40 @@
    ],
    "questions": [
     {
+     "id": "c02-s01-r4a",
+     "src": "review",
+     "kind": "mc",
+     "q": "Match the pest with the disease or health issue associated with it: carpet beetles.",
+     "choices": [
+      "Dermal allergies",
+      "Hantavirus",
+      "Histoplasmosis",
+      "Lyme disease",
+      "Salmonella",
+      "Stings"
+     ],
+     "answer": 0,
+     "ref": "p. 23, Review question 4A",
+     "why": "The hairs of carpet beetle larvae can cause allergic reactions in some people."
+    },
+    {
+     "id": "c02-s01-r4d",
+     "src": "review",
+     "kind": "mc",
+     "q": "Match the pest with the disease or health issue associated with it: wasps and bees.",
+     "choices": [
+      "Dermal allergies",
+      "Hantavirus",
+      "Histoplasmosis",
+      "Lyme disease",
+      "Salmonella",
+      "Stings"
+     ],
+     "answer": 5,
+     "ref": "p. 23, Review question 4D",
+     "why": "Allergic reactions to insect stings are a common risk with structural pests."
+    },
+    {
      "id": "c02-s01-t1",
      "src": "test",
      "kind": "mc",
@@ -133,6 +167,20 @@
      "answer": false,
      "ref": "p. 18, 'Part 1: Asthma and Allergies'",
      "why": "The manual says the most common and potentially severe type of allergy is from respiratory exposure in sensitive individuals. It can lead to both chronic risks and acute asthma."
+    },
+    {
+     "id": "c02-s01-t5",
+     "src": "test",
+     "kind": "mc",
+     "q": "What are the three ways household and health-related pests impact human health?",
+     "choices": [
+      "Asthma and allergies, bites and stings, and disease transmission",
+      "Noise, smell, and stains",
+      "Fire, flooding, and electric shock"
+     ],
+     "answer": 0,
+     "ref": "p. 23, Putting It Together question 1",
+     "why": "The chapter covers each of these three in turn."
     }
    ]
   },
@@ -203,6 +251,37 @@
     }
    ],
    "questions": [
+    {
+     "id": "c02-s02-r2",
+     "src": "review",
+     "kind": "mc",
+     "q": "What term is used to describe an organism that carries a disease-causing organism from one host to another?",
+     "choices": [
+      "Ectoparasite",
+      "Parasite",
+      "Vector"
+     ],
+     "answer": 2,
+     "ref": "p. 23, Review question 2",
+     "why": "Cockroaches, flies, mosquitoes, and ticks are well-known vectors."
+    },
+    {
+     "id": "c02-s02-r4b",
+     "src": "review",
+     "kind": "mc",
+     "q": "Match the pest with the disease or health issue associated with it: cockroaches.",
+     "choices": [
+      "Dermal allergies",
+      "Hantavirus",
+      "Histoplasmosis",
+      "Lyme disease",
+      "Salmonella",
+      "Stings"
+     ],
+     "answer": 4,
+     "ref": "p. 23, Review question 4B",
+     "why": "Cockroaches contaminate food and food-preparation surfaces with Salmonella."
+    },
     {
      "id": "c02-s02-t1",
      "src": "test",
@@ -329,6 +408,23 @@
    ],
    "questions": [
     {
+     "id": "c02-s03-r4c",
+     "src": "review",
+     "kind": "mc",
+     "q": "Match the pest with the disease or health issue associated with it: ticks.",
+     "choices": [
+      "Dermal allergies",
+      "Hantavirus",
+      "Histoplasmosis",
+      "Lyme disease",
+      "Salmonella",
+      "Stings"
+     ],
+     "answer": 3,
+     "ref": "p. 23, Review question 4C",
+     "why": "The blacklegged tick is the vector of Lyme disease."
+    },
+    {
      "id": "c02-s03-t1",
      "src": "test",
      "kind": "mc",
@@ -438,6 +534,40 @@
     }
    ],
    "questions": [
+    {
+     "id": "c02-s04-r4e",
+     "src": "review",
+     "kind": "mc",
+     "q": "Match the pest with the disease or health issue associated with it: white-footed mice.",
+     "choices": [
+      "Dermal allergies",
+      "Hantavirus",
+      "Histoplasmosis",
+      "Lyme disease",
+      "Salmonella",
+      "Stings"
+     ],
+     "answer": 1,
+     "ref": "p. 23, Review question 4E",
+     "why": "White-footed and deer mice may carry the potentially deadly hantavirus disease."
+    },
+    {
+     "id": "c02-s04-r4f",
+     "src": "review",
+     "kind": "mc",
+     "q": "Match the pest with the disease or health issue associated with it: bird or bat droppings.",
+     "choices": [
+      "Dermal allergies",
+      "Hantavirus",
+      "Histoplasmosis",
+      "Lyme disease",
+      "Salmonella",
+      "Stings"
+     ],
+     "answer": 2,
+     "ref": "p. 23, Review question 4F",
+     "why": "Histoplasmosis is found where dried bird or bat droppings have built up in large quantities."
+    },
     {
      "id": "c02-s04-t1",
      "src": "test",
@@ -559,6 +689,20 @@
     }
    ],
    "questions": [
+    {
+     "id": "c02-s05-r3",
+     "src": "review",
+     "kind": "mc",
+     "q": "Which of the following is an ectoparasite?",
+     "choices": [
+      "Cockroach",
+      "Flea",
+      "Rat"
+     ],
+     "answer": 1,
+     "ref": "p. 23, Review question 3",
+     "why": "Ectoparasites live on the outside of a host. Fleas, ticks, mites, and lice are examples."
+    },
     {
      "id": "c02-s05-t1",
      "src": "test",

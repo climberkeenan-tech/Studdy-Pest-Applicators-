@@ -490,7 +490,7 @@ const pauseFor = n => Math.min(300000, 20000 * Math.pow(2, Math.min(Math.max(n, 
 /* ----- field log: what the real store did on this device. One small document per device in the viewer's own
    private space, for whoever maintains this page (CLAUDE.md, "Field log"). It holds counts, timings and error
    codes, never answers or progress, and nothing in it can stop a save. */
-const BUILD = 'f858d1393b';
+const BUILD = '6c139e1fd2';
 const LOG_KEY = 'pas-fieldlog-v1';
 const flog = (() => { const d = lsGet(LOG_KEY); return isMap(d) && d.v === 1 && typeof d.dev === 'string' && isMap(d.n) ? d : { v: 1, dev: Math.random().toString(36).slice(2, 10), first: Date.now(), loads: 0, n: {} }; })();
 flog.loads++;
@@ -896,7 +896,8 @@ function startQuiz(mode, sid, ids) {
    join of two copies already handles like a card's attempts. */
 const BOOK_KEY = 'pas-booktest-v1', BOOK_AT = '@book', BOOK_PASS = 70;
 const lsDel = k => { try { localStorage.removeItem(k); } catch (e) {} };
-const bookNo = q => { const m = /Review question (\d+)/.exec(q.ref || '') || /-r(\d+)$/.exec(q.id); return m ? +m[1] : 0; };
+const bookLbl = q => { const m = /Review question (\d+[A-Z]?)/.exec(q.ref || '') || /-r(\d+)$/.exec(q.id); return m ? m[1] : ''; };      // "4", or "6A" for one item of a matching question
+const bookNo = q => { const l = bookLbl(q); return (parseInt(l, 10) || 0) + (/[A-Z]$/.test(l) ? (l.charCodeAt(l.length - 1) - 64) / 100 : 0); };
 const bookCh = q => { const m = /^c(\d+)-/.exec(q.id); return m ? +m[1] : 0; };
 const BOOK = (() => { const all = []; for (const s of REAL) for (const q of s.questions || []) if (q.src === 'review' && q.kind === 'mc') all.push(q); return all.sort((a, b) => bookCh(a) - bookCh(b) || bookNo(a) - bookNo(b)).map(q => q.id); })();
 function bookSaved() {
@@ -2389,7 +2390,7 @@ function removeDock() { const d = $('#dock'); if (d) d.remove(); }
 function viewQuiz() {
   const quiz = S.quiz; if (!quiz) return viewHome();
   const cur = quiz.cur, q = Q[cur.id], s = SEC[q.sid];
-  const title = quiz.mode === 'book' ? 'Book test · Chapter ' + bookCh(q) + ', question ' + bookNo(q) : quiz.mode === 'rapid' ? 'Rapid round' : quiz.mode === 'drill' ? 'Weak-spot drill' : 'Card quiz';
+  const title = quiz.mode === 'book' ? 'Book test · Chapter ' + bookCh(q) + ', question ' + bookLbl(q) : quiz.mode === 'rapid' ? 'Rapid round' : quiz.mode === 'drill' ? 'Weak-spot drill' : 'Card quiz';
   const done = quiz.i + (cur.result ? 1 : 0);
   const tags = [];
   if (q.src === 'review') tags.push('<span class="pill review">Manual review question</span>');

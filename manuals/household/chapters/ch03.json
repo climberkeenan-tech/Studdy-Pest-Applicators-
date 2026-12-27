@@ -244,6 +244,32 @@
    ],
    "questions": [
     {
+     "id": "c03-s02-r4a",
+     "src": "review",
+     "kind": "mc",
+     "q": "Insect or arachnid: which one has six legs?",
+     "choices": [
+      "Insect",
+      "Arachnid"
+     ],
+     "answer": 0,
+     "ref": "p. 32, Review question 4A",
+     "why": "Insects have three pairs of legs."
+    },
+    {
+     "id": "c03-s02-r4f",
+     "src": "review",
+     "kind": "mc",
+     "q": "Insect or arachnid: which one has three body segments?",
+     "choices": [
+      "Insect",
+      "Arachnid"
+     ],
+     "answer": 0,
+     "ref": "p. 32, Review question 4F",
+     "why": "They are the head, thorax, and abdomen."
+    },
+    {
      "id": "c03-s02-t1",
      "src": "test",
      "kind": "mc",
@@ -400,6 +426,33 @@
    ],
    "questions": [
     {
+     "id": "c03-s03-r4d",
+     "src": "review",
+     "kind": "mc",
+     "q": "Insect or arachnid: which one has wings in most cases?",
+     "choices": [
+      "Insect",
+      "Arachnid"
+     ],
+     "answer": 0,
+     "ref": "p. 32, Review question 4D",
+     "why": "Most adult insects have two pairs of wings. Arachnids have none."
+    },
+    {
+     "id": "c03-s03-r6",
+     "src": "review",
+     "kind": "mc",
+     "q": "What type of mouthparts are used by insects to feed on solid food sources?",
+     "choices": [
+      "Chewing mouthparts",
+      "Piercing-sucking mouthparts",
+      "Sponging-sucking mouthparts"
+     ],
+     "answer": 0,
+     "ref": "p. 32, Review question 6",
+     "why": "Toothed jaws, called mandibles, bite and tear solid materials."
+    },
+    {
      "id": "c03-s03-t1",
      "src": "test",
      "kind": "mc",
@@ -454,6 +507,20 @@
      "answer": false,
      "ref": "p. 27, 'Insects'",
      "why": "The manual says immature insects do not have fully developed, functional wings."
+    },
+    {
+     "id": "c03-s03-t5",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which insects lap up exposed fluids with their mouthparts?",
+     "choices": [
+      "Insects with sponging mouthparts, such as many flies",
+      "Insects with chewing mouthparts, such as cockroaches",
+      "Insects with piercing-sucking mouthparts, such as bed bugs"
+     ],
+     "answer": 0,
+     "ref": "p. 32, Putting It Together question 3, and p. 28, 'Mouthparts'",
+     "why": "Piercing-sucking mouthparts have a needlelike feeding tube, and chewing mouthparts have toothed jaws."
     }
    ]
   },
@@ -553,6 +620,59 @@
     }
    ],
    "questions": [
+    {
+     "id": "c03-s04-r1",
+     "src": "review",
+     "kind": "mc",
+     "q": "Insects have ___ body segments, and arachnids have ___ body segments.",
+     "choices": [
+      "2, 3",
+      "3, 1",
+      "3, 2"
+     ],
+     "answer": 2,
+     "ref": "p. 32, Review question 1",
+     "why": "Arachnids have a cephalothorax and an abdomen. Insects have a head, thorax, and abdomen."
+    },
+    {
+     "id": "c03-s04-r4b",
+     "src": "review",
+     "kind": "mc",
+     "q": "Insect or arachnid: which one has eight legs?",
+     "choices": [
+      "Insect",
+      "Arachnid"
+     ],
+     "answer": 1,
+     "ref": "p. 32, Review question 4B",
+     "why": "Arachnids have four pairs of legs."
+    },
+    {
+     "id": "c03-s04-r4c",
+     "src": "review",
+     "kind": "mc",
+     "q": "Insect or arachnid: which one has antennae?",
+     "choices": [
+      "Insect",
+      "Arachnid"
+     ],
+     "answer": 0,
+     "ref": "p. 32, Review question 4C",
+     "why": "Adult arachnids have no wings or antennae."
+    },
+    {
+     "id": "c03-s04-r4e",
+     "src": "review",
+     "kind": "mc",
+     "q": "Insect or arachnid: which one has two body segments?",
+     "choices": [
+      "Insect",
+      "Arachnid"
+     ],
+     "answer": 1,
+     "ref": "p. 32, Review question 4E",
+     "why": "They are the cephalothorax and the abdomen."
+    },
     {
      "id": "c03-s04-t1",
      "src": "test",
@@ -908,6 +1028,60 @@
     }
    ],
    "questions": [
+    {
+     "id": "c03-s07-r2",
+     "src": "review",
+     "kind": "mc",
+     "q": "What type of life cycle do ants have?",
+     "choices": [
+      "Ametamorphosis",
+      "Complete metamorphosis",
+      "Incomplete metamorphosis"
+     ],
+     "answer": 1,
+     "ref": "p. 32, Review question 2",
+     "why": "Flies, bees, and wasps have complete metamorphosis too."
+    },
+    {
+     "id": "c03-s07-r4g",
+     "src": "review",
+     "kind": "mc",
+     "q": "Insect or arachnid: which one undergoes ametamorphosis?",
+     "choices": [
+      "Insect",
+      "Arachnid"
+     ],
+     "answer": 1,
+     "ref": "p. 32, Review question 4G",
+     "why": "Ametamorphosis is a more primitive version of incomplete metamorphosis."
+    },
+    {
+     "id": "c03-s07-r4h",
+     "src": "review",
+     "kind": "mc",
+     "q": "Insect or arachnid: which one undergoes complete metamorphosis?",
+     "choices": [
+      "Insect",
+      "Arachnid"
+     ],
+     "answer": 0,
+     "ref": "p. 32, Review question 4H",
+     "why": "Many insects, such as flies and ants, go through egg, larva, pupa, and adult."
+    },
+    {
+     "id": "c03-s07-r5",
+     "src": "review",
+     "kind": "mc",
+     "q": "What are the development stages that make up complete metamorphosis?",
+     "choices": [
+      "Egg, instar, pupa, adult",
+      "Egg, larva, pupa, adult",
+      "Egg, nymph, adult"
+     ],
+     "answer": 1,
+     "ref": "p. 32, Review question 5",
+     "why": "Egg, nymph, and adult are the stages of incomplete metamorphosis."
+    },
     {
      "id": "c03-s07-t1",
      "src": "test",

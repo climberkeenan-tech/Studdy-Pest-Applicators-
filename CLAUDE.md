@@ -63,6 +63,9 @@ www.paplants.pa.gov (Pesticide Programs, Certification Exam Locations) or pennsy
   that exist. Both were for the first typing. **Now edit the JSON directly.**
 - `tools/crop_household.py` cuts the pictures (`manuals/household/crops/chNN.json` holds the boxes).
 - Not needed, by the user's decision: the other packet papers (laws booklet, hypersensitivity and transport sheets).
+- **Recordings**: all 180 (179 cards and the practice card, 4.2 hours for the last 103) are on the page since
+  2026-12-27. `MANUAL=household <venv python> tools/listen.py` heard all 3,964 sentences: 0.29% of sounds differ, and
+  every flagged word was found in the audio (loudness and length). Nothing had to be recorded again.
 - Updating the page: `mcp__claude-artifacts__list_files`, then `publish_files` with `index.html` and the new
   `audio/<card>.<p>.mp3` files (64 MiB per call). Files not named stay.
 

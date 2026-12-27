@@ -1,0 +1,1881 @@
+{
+ "chapter": 13,
+ "pages": [
+  129,
+  144
+ ],
+ "sections": [
+  {
+   "id": "c13-s01",
+   "chapter": "Chapter 13 · Pesticide Application in Sensitive Sites",
+   "title": "Chapter goals, and what makes a site sensitive",
+   "pages": [
+    129,
+    130
+   ],
+   "body": [
+    {
+     "box": "Key Terms",
+     "p": [
+      "You should be able to discuss each term after studying this chapter."
+     ],
+     "list": [
+      "Food",
+      "Food and feed handling establishment",
+      "Food area",
+      "Nonfood area",
+      "Sensitive site"
+     ]
+    },
+    {
+     "box": "Learning Objectives",
+     "p": [
+      "After studying this chapter, you should be able to:"
+     ],
+     "ol": [
+      "List the factors that make an establishment or facility a sensitive site.",
+      "Explain how to implement a successful pest control program in a sensitive site.",
+      "Identify the types of businesses that are classified as a food and feed handling establishment.",
+      "Discuss how pesticides can be applied in food and feed handling establishments, schools and day care facilities, health care facilities and nursing homes, and zoos, pet stores, and animal care facilities.",
+      "Summarize how other agencies and vendors impact pest control programs in food and feed handling establishments.",
+      "Identify the additional requirements for Pennsylvania schools under Acts 35 and 36.",
+      "Name sterile environments found within a health care facility.",
+      "Explain how the Animal Welfare Act affects pest control services in zoos, pet stores, and animal care facilities."
+     ]
+    },
+    {
+     "h": "Sensitive Sites"
+    },
+    {
+     "p": [
+      "Pest management programs in some accounts are considered sensitive and pose special challenges.",
+      "Accounts that are more complicated to manage include **food-related businesses, schools and day care facilities, medical facilities and nursing homes, and animal-related facilities**.",
+      "These accounts are **sensitive sites** due to occupants or environments that are vulnerable to:"
+     ]
+    },
+    {
+     "list": [
+      "The pests themselves and the diseases they spread.",
+      "Exposures to pesticides applied to control the pests and the pesticide residues left after the application."
+     ]
+    },
+    {
+     "p": [
+      "When servicing these types of accounts, be aware that the use of pesticides to manage pests may be questioned by the site managers, occupants, and other stakeholders, which further complicates the management of these sensitive sites.",
+      "Be sure to have **records** verifying the need to use pesticides and product labels indicating their appropriate use for each situation.",
+      "Just as important is discussing how to implement practices to minimize pests so that pesticide use can be reduced or eliminated in the future."
+     ]
+    },
+    {
+     "box": "Breakout Box 13.1: Most Overlooked Harborages in Commercial Kitchens",
+     "p": [
+      "The following sites are important hiding spots that are frequently overlooked or missed when inspecting commercial kitchens:"
+     ],
+     "list": [
+      "Dishwashing machines",
+      "Electrical junction boxes",
+      "False ceilings",
+      "Floor drains",
+      "Portable tray racks",
+      "Refrigeration units",
+      "Soft drink dispensers and storage",
+      "Unused equipment",
+      "Wall voids"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c13-s01-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why is a site called sensitive?",
+     "choices": [
+      "Its occupants or environment are vulnerable to the pests or to the pesticides",
+      "It is hard to find on a map",
+      "It has never been treated before"
+     ],
+     "answer": 0,
+     "ref": "p. 130, 'Pesticide Application in Sensitive Sites'",
+     "why": "The occupants or environment may be harmed by pests and their diseases, or by pesticides and residues."
+    },
+    {
+     "id": "c13-s01-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT one of the three main issues that make a facility a sensitive site?",
+     "choices": [
+      "The size of the parking lot",
+      "Occupants who are vulnerable to the pests or the diseases they spread",
+      "Occupants who are vulnerable to pesticides or residues",
+      "The environmental conditions within or around the facility"
+     ],
+     "answer": 0,
+     "ref": "p. 143, Putting It Together question 1",
+     "why": "The three issues are vulnerability to pests, vulnerability to pesticides, and the environmental conditions."
+    },
+    {
+     "id": "c13-s01-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which harborage is on the manual's list of the most overlooked in commercial kitchens?",
+     "choices": [
+      "False ceilings",
+      "Windowsills",
+      "Menu boards"
+     ],
+     "answer": 0,
+     "ref": "p. 130, Breakout Box 13.1",
+     "why": "The list includes dishwashing machines, junction boxes, false ceilings, floor drains, and wall voids."
+    },
+    {
+     "id": "c13-s01-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A school principal questions why you used a pesticide. What should you have ready?",
+     "choices": [
+      "Records verifying the need for it, and the product label",
+      "A verbal promise that it is safe",
+      "A bill for the service"
+     ],
+     "answer": 0,
+     "ref": "p. 130, 'Pesticide Application in Sensitive Sites'",
+     "why": "Records show the need, and the label shows the appropriate use."
+    }
+   ]
+  },
+  {
+   "id": "c13-s02",
+   "chapter": "Chapter 13 · Pesticide Application in Sensitive Sites",
+   "title": "IPM in sensitive sites, step by step",
+   "pages": [
+    130,
+    131
+   ],
+   "body": [
+    {
+     "h": "Part 1: Integrated Pest Management in Sensitive Sites"
+    },
+    {
+     "p": [
+      "Implementing an integrated pest management (IPM) program and its control strategies are crucial for establishing a successful pest management program in sensitive site accounts.",
+      "Putting these strategies into place as part of the daily routine at the site is essential."
+     ]
+    },
+    {
+     "p": [
+      "Remember, IPM is a science-based decision-making process that emphasizes knowledge of the pest's biology, the use of preventive control tactics when feasible, and the proper use of pesticides as needed.",
+      "To implement a successful pest management program, collect baseline information for the site's unique environment, pest problems, and key locations that favor pests.",
+      "The applicator will need a good understanding of:"
+     ]
+    },
+    {
+     "list": [
+      "Which pests may become an issue.",
+      "Which pests are most damaging to the operation of the site.",
+      "How pests might gain access.",
+      "Where infestations are likely to occur.",
+      "How to prevent an infestation from occurring.",
+      "How to manage pest issues before they become a large problem."
+     ]
+    },
+    {
+     "h": "The Seven Steps"
+    },
+    {
+     "ol": [
+      "**Meet with the site manager** to discuss pest-related issues they have experienced in the past and the pests that are of most concern to them.",
+      "**Conduct a thorough inspection** to identify conditions contributing to pest problems, including outside areas.",
+      "**Conduct monitoring** throughout the pest management program to identify new problem areas and determine the effectiveness of current control measures.",
+      "**Select nonchemical control methods** based on the monitoring information along with the pest's biology and habits.",
+      "**Carefully determine how pesticides can be applied** to minimize exposure when nonchemical options have been exhausted or unsuccessful.",
+      "**Document and maintain records** on pest conditions and control measures that have been used.",
+      "**Communicate constantly** with site managers and staff regarding pests and the pest management program."
+     ]
+    },
+    {
+     "p": [
+      "The first meeting should also alert you to areas of concern, such as machinery hazards, high occupancy areas, sterile environments, and restricted access areas, so the site can be properly assessed with minimal disruption to operations.",
+      "Remember that pests do not infest a facility uniformly in either space or time. They may infest only certain areas or only during a certain time of year.",
+      "Using **cultural controls** reduces the attractiveness of these sensitive sites for pest harborage, food, and water. This is the key to long-term pest control."
+     ]
+    },
+    {
+     "h": "Customized Programs"
+    },
+    {
+     "p": [
+      "The decision to use pesticides in a sensitive site must be carefully evaluated on what, when, where, and how they can be applied to minimize exposure to occupants and the environment.",
+      "A **customized pest management program** is required for each account because each site has unique pest situations and problem areas."
+     ]
+    },
+    {
+     "p": [
+      "Sensitive sites are not limited to these commercial facilities but can be present in any account.",
+      "Before making an application, carefully inspect the site to determine if sensitive areas, such as exposed food, nurseries, toys, pets (including fish tanks and birds), or pet bedding, are present."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c13-s02-r2",
+     "src": "review",
+     "kind": "mc",
+     "q": "Since sensitive accounts each have unique pests and problem areas specific to the facility, a pest control program:",
+     "choices": [
+      "Must have a preapproved list of pesticides that may be applied",
+      "Needs to be customized to accommodate special conditions at each facility",
+      "Should be based on a successful pest control program in a similar facility"
+     ],
+     "answer": 1,
+     "ref": "p. 143, Review question 2",
+     "why": "Each site has unique pest situations and problem areas, so each account needs a customized program."
+    },
+    {
+     "id": "c13-s02-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is the first step of an IPM program in a sensitive account?",
+     "choices": [
+      "Meet with the site manager",
+      "Apply a pesticide",
+      "Set traps in every room"
+     ],
+     "answer": 0,
+     "ref": "p. 143, Putting It Together question 3, and p. 130",
+     "why": "First the meeting, then a thorough inspection, then monitoring."
+    },
+    {
+     "id": "c13-s02-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "When may pesticides be considered in a sensitive site?",
+     "choices": [
+      "When nonchemical options have been exhausted or unsuccessful",
+      "As the first step",
+      "Once a month as a routine"
+     ],
+     "answer": 0,
+     "ref": "p. 131, 'Part 1: Integrated Pest Management in Sensitive Sites'",
+     "why": "Nonchemical methods come first. Pesticides follow only if those fail."
+    },
+    {
+     "id": "c13-s02-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is monitoring for?",
+     "choices": [
+      "Finding new problem areas and seeing whether control measures work",
+      "Checking that staff arrive on time",
+      "Choosing the cheapest pesticide"
+     ],
+     "answer": 0,
+     "ref": "pp. 130-131, 'Part 1: Integrated Pest Management in Sensitive Sites'",
+     "why": "Monitoring goes on throughout the program."
+    },
+    {
+     "id": "c13-s02-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You are about to treat an ordinary home and see a fish tank and a baby's toys. What does the manual say about this?",
+     "choices": [
+      "Sensitive areas can be present in any account, so inspect for them before an application",
+      "Only commercial buildings count as sensitive",
+      "Homes never need an inspection"
+     ],
+     "answer": 0,
+     "ref": "p. 131, 'Part 1: Integrated Pest Management in Sensitive Sites'",
+     "why": "Look for exposed food, nurseries, toys, pets, fish tanks, birds, and pet bedding."
+    }
+   ]
+  },
+  {
+   "id": "c13-s03",
+   "chapter": "Chapter 13 · Pesticide Application in Sensitive Sites",
+   "title": "Food and feed handling establishments: the three types",
+   "pages": [
+    131,
+    132
+   ],
+   "body": [
+    {
+     "h": "Part 2: Food and Feed Handling Establishments"
+    },
+    {
+     "h": "Terminology"
+    },
+    {
+     "p": [
+      "When applying pesticides to food and feed handling establishments, applicators must ensure that no pesticide contamination or residue gets into food or feed during the entire application process.",
+      "The U.S. Food and Drug Administration (FDA) defines **food** as \"items used to produce food or drink for man or other animals and items used for making parts of any of these items.\""
+     ]
+    },
+    {
+     "p": [
+      "The FDA further defines a **food and feed handling establishment** as an area or place **other than a private residence** where food (human or animal) is held, processed, prepared, and/or served.",
+      "Commercial businesses that are food handling establishments fall under the following categories."
+     ]
+    },
+    {
+     "h": "Food Service Establishments"
+    },
+    {
+     "p": [
+      "**Food service establishments** are any food handling establishment whose main business includes **selling food directly to consumers**.",
+      "The manufacture or processing of food by this type of establishment is only an incidental part of their business.",
+      "This includes restaurants, cafeterias, taverns, delicatessens, mess halls, school and institutional dining areas, hospitals, mobile canteens, vending machines, **grocery stores, and markets**."
+     ]
+    },
+    {
+     "h": "Manufacturing Establishments"
+    },
+    {
+     "p": [
+      "**Manufacturing establishments** are any food handling establishment whose main business involves the production or packaging of **man-made foods** that are normally intended to be sold through or by food service establishments.",
+      "These foods generally contain two or more ingredients that have been altered in such a way that has changed their basic identity.",
+      "This includes factories that manufacture candy, ice cream, spaghetti or macaroni, food mixes, or breakfast cereal, and bakeries, breweries, wineries, soft drink bottling plants, and pizza plants."
+     ]
+    },
+    {
+     "h": "Processing Establishments"
+    },
+    {
+     "p": [
+      "**Processing establishments** are any food handling establishment whose principal business is to improve or preserve **raw agricultural commodities** in a way that maintains their basic composition.",
+      "These establishments may sell their products directly to consumers or to food service or food handling establishments.",
+      "This includes establishments that engage in:"
+     ]
+    },
+    {
+     "list": [
+      "The slaughter or packing of meats, poultry, and seafood.",
+      "The processing of dairy products.",
+      "The processing of spices and herbs, edible fats and oils, beverages (coffee, tea), and frozen fresh food.",
+      "Fruit and vegetable canneries, pickle factories, and grain mills."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c13-s03-r4",
+     "src": "review",
+     "kind": "mc",
+     "q": "What classification of food and feed handling establishment is a grocery store?",
+     "choices": [
+      "Food service establishment",
+      "Manufacturing establishment",
+      "Processing establishment"
+     ],
+     "answer": 0,
+     "ref": "p. 143, Review question 4",
+     "why": "Grocery stores and markets sell food directly to consumers, so they are food service establishments."
+    },
+    {
+     "id": "c13-s03-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What kind of establishment is a bakery?",
+     "choices": [
+      "Manufacturing establishment",
+      "Food service establishment",
+      "Processing establishment"
+     ],
+     "answer": 0,
+     "ref": "pp. 131-132, 'Terminology'",
+     "why": "Bakeries make man-made foods whose ingredients have changed their basic identity."
+    },
+    {
+     "id": "c13-s03-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What kind of establishment is a grain mill?",
+     "choices": [
+      "Processing establishment",
+      "Food service establishment",
+      "Manufacturing establishment"
+     ],
+     "answer": 0,
+     "ref": "p. 132, 'Terminology'",
+     "why": "Processing establishments improve or preserve raw agricultural commodities while keeping their basic composition."
+    },
+    {
+     "id": "c13-s03-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT a food and feed handling establishment by the FDA's definition?",
+     "choices": [
+      "A private home kitchen",
+      "A school cafeteria",
+      "A vending machine",
+      "A brewery"
+     ],
+     "answer": 0,
+     "ref": "p. 131, 'Terminology'",
+     "why": "The definition covers an area or place other than a private residence."
+    },
+    {
+     "id": "c13-s03-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A plant slaughters and packs poultry. How is it classified?",
+     "choices": [
+      "Processing establishment",
+      "Manufacturing establishment",
+      "Food service establishment"
+     ],
+     "answer": 0,
+     "ref": "p. 132, 'Terminology'",
+     "why": "Slaughter and packing of meats, poultry, and seafood are processing."
+    }
+   ]
+  },
+  {
+   "id": "c13-s04",
+   "chapter": "Chapter 13 · Pesticide Application in Sensitive Sites",
+   "title": "Food areas, nonfood areas, and what the label allows",
+   "pages": [
+    132,
+    133
+   ],
+   "body": [
+    {
+     "h": "Food and Nonfood Areas"
+    },
+    {
+     "p": [
+      "The FDA breaks down food handling establishments into food and nonfood areas.",
+      "These classifications are based on the **function of the area** and exposure to food and food preparation surfaces."
+     ]
+    },
+    {
+     "p": [
+      "**Food areas** are those parts of a food handling establishment for receiving, serving, storage (dry, cold, frozen, or raw), packaging (canning, bottling, wrapping, boxing), preparing (cleaning, slicing, cooking, grinding), storing edible waste, and enclosed processing systems (mills and dairies)."
+     ]
+    },
+    {
+     "p": [
+      "**Nonfood areas** of a food handling establishment include garbage rooms, restrooms, floor drains to sewers, entryways and vestibules, offices, locker rooms, machine rooms, boiler rooms, garages, custodial closets, and product storage areas **after products have been canned or bottled**."
+     ]
+    },
+    {
+     "gallery": [
+      "p132-kitchen",
+      "p132-closet"
+     ]
+    },
+    {
+     "h": "Legal Requirements"
+    },
+    {
+     "p": [
+      "The U.S. Environmental Protection Agency (EPA) has established procedures and terms that must be followed when pesticide applications are made to food and feed handling establishments.",
+      "In order to use a pesticide in a food and feed handling establishment, the **product label must specifically list** that it can be used in a food and feed handling establishment.",
+      "The label will further indicate the specific area within a food handling establishment where it can be applied, food or nonfood area, along with when and how it can be applied."
+     ]
+    },
+    {
+     "p": [
+      "Because of contamination concerns, many pesticides labeled for use in food areas are strictly limited to **crack and crevice applications**.",
+      "The labels of these products often allow crack and crevice applications to be made in food areas while the establishment is operating, provided **exposed food is covered or removed**.",
+      "However, these products cannot be applied to food handling surfaces.",
+      "Labels of other products may not allow general surface applications in food areas or to areas where food is exposed while the establishment is operating.",
+      "Other products may prohibit their use in food areas but allow their use in nonfood areas."
+     ]
+    },
+    {
+     "p": [
+      "Contaminating food or feed in food and feed handling establishments with pesticides could cause residues that can be dangerous, illegal, and grounds for **destroying** the contaminated food or feed items."
+     ]
+    },
+    {
+     "box": "Figure 13.3: What One Label Says",
+     "p": [
+      "For a pesticide to be used in a food area of a food handling establishment, it must be specifically listed on the product label.",
+      "Application to food and feed areas should be made as a spot or crack-and-crevice treatment.",
+      "Serving areas are also considered a food or feed area when food is exposed and the facility is in operation.",
+      "Do not apply to areas or surfaces where food or feed, food utensils, or food-processing surfaces may come into contact and become contaminated.",
+      "Do not apply to areas that are routinely washed, such as cracks and crevices in tops of tables, food preparation surfaces, and holding surfaces for prepared foods."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p132-kitchen",
+     "title": "Figure 13.1: This commercial kitchen is an example of a food handling area.",
+     "page": "p. 132",
+     "imgFile": "p132-kitchen.jpg"
+    },
+    {
+     "id": "p132-closet",
+     "title": "Figure 13.2: Nonfood areas include custodial closets, offices, machine and boiler rooms, and product storage areas after they have been canned or bottled.",
+     "page": "p. 132",
+     "imgFile": "p132-closet.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c13-s04-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which of these is a nonfood area of a food handling establishment?",
+     "choices": [
+      "A custodial closet",
+      "A cold storage room for raw meat",
+      "A room where food is wrapped"
+     ],
+     "answer": 0,
+     "ref": "p. 132, 'Terminology'",
+     "why": "Nonfood areas include closets, offices, restrooms, garbage rooms, and boiler rooms."
+    },
+    {
+     "id": "c13-s04-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What must be true before you use a pesticide in a food handling establishment?",
+     "choices": [
+      "The label specifically lists that it can be used there",
+      "The manager says it is safe",
+      "The product has no odor"
+     ],
+     "answer": 0,
+     "ref": "p. 132, 'Legal Requirements'",
+     "why": "The label must specifically list food and feed handling establishments, and say where, when, and how."
+    },
+    {
+     "id": "c13-s04-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What type of application are many pesticides limited to in food areas?",
+     "choices": [
+      "Crack and crevice",
+      "Broadcast",
+      "Space"
+     ],
+     "answer": 0,
+     "ref": "p. 132, 'Legal Requirements'",
+     "why": "Because of contamination concerns, many labels allow only crack and crevice applications in food areas."
+    },
+    {
+     "id": "c13-s04-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A bottling plant stores soda after it has been bottled. What kind of area is this storage room?",
+     "choices": [
+      "A nonfood area",
+      "A food area",
+      "An enclosed processing system"
+     ],
+     "answer": 0,
+     "ref": "p. 132, 'Terminology'",
+     "why": "Product storage areas count as nonfood areas once products have been canned or bottled."
+    },
+    {
+     "id": "c13-s04-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT a food area?",
+     "choices": [
+      "A floor drain to a sewer",
+      "A receiving area",
+      "A place where edible waste is stored",
+      "An enclosed processing system such as a mill"
+     ],
+     "answer": 0,
+     "ref": "p. 132, 'Terminology'",
+     "why": "Floor drains to sewers are nonfood areas."
+    }
+   ]
+  },
+  {
+   "id": "c13-s05",
+   "chapter": "Chapter 13 · Pesticide Application in Sensitive Sites",
+   "title": "Other laws: FDA and the Food Safety Modernization Act",
+   "pages": [
+    133,
+    134
+   ],
+   "body": [
+    {
+     "h": "Other Laws and Regulations"
+    },
+    {
+     "p": [
+      "Besides the EPA and the Federal Insecticide, Fungicide, and Rodenticide Act (FIFRA), food handling establishments also fall under other agencies' authority and regulations."
+     ]
+    },
+    {
+     "h": "Food and Drug Administration"
+    },
+    {
+     "p": [
+      "The **Food and Drug Administration (FDA)** is the primary federal agency responsible for overseeing the food processing industry through the **Federal Food, Drug and Cosmetic Act (FFDCA)**.",
+      "It further requires that food, drugs, and devices be accurately labeled and handled in a manner that prevents them from becoming contaminated."
+     ]
+    },
+    {
+     "p": [
+      "The FFDCA is the federal law that provides oversight for the safety of food, along with drugs, medical devices, and cosmetics.",
+      "It prohibits foods, drugs, medical devices, and cosmetics that have been **adulterated or misbranded** from being manufactured or distributed.",
+      "The FDA's primary focus is on food that pertains to agricultural commodities after harvest and the production of processed food products.",
+      "To help with this process, the FDA collects samples of raw agricultural commodities and processed foods and analyzes them to determine if **pesticide residues** are present.",
+      "If residues are found, the FDA ensures that levels do not exceed established **tolerance limits**."
+     ]
+    },
+    {
+     "p": [
+      "The FDA can request that manufacturers voluntarily recall a product found to be in violation or the FDA can seize and destroy the product.",
+      "To further ensure food safety, the FDA established the **Good Manufacturing Practices** regulations, which are a set of minimum requirements focusing on the processes used to make food products.",
+      "Under these provisions, the definition of pest control states \"Pests must not be allowed in any area of a food plant.\"",
+      "The use of pesticides to control pests in the food plant is permitted, but only in a manner that prevents the contamination of food, food-contact surfaces, and food-packaging materials."
+     ]
+    },
+    {
+     "h": "Food Safety Modernization Act"
+    },
+    {
+     "p": [
+      "The **Food Safety Modernization Act (FSMA)** is another law under the FDA that pertains to food production.",
+      "It is designed to prevent **foodborne illness** in the food supply chain.",
+      "Since pests carry foodborne pathogens that can be left on food products and surfaces used to prepare food, they pose a risk to food safety.",
+      "To protect foods from contamination, the rules have specific actions that must be followed to prevent pest infestations and exclude them from food manufacturing, processing, packing, and holding areas.",
+      "**Routine pest monitoring must be performed** at an establishment.",
+      "In addition, the establishment must have pest control guidelines in place that specify that preventive control measures will be implemented when a pest is detected.",
+      "These rules only apply to foods that are regulated by the FDA."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c13-s05-r5",
+     "src": "review",
+     "kind": "mc",
+     "q": "Which of the following food laws fall under the authority of the Food and Drug Administration?",
+     "choices": [
+      "Federal Meat Inspection Act",
+      "Food Quality Protection Act",
+      "Food Safety Modernization Act"
+     ],
+     "answer": 2,
+     "ref": "p. 143, Review question 5",
+     "why": "The FSMA is under the FDA. The Federal Meat Inspection Act is administered by the USDA."
+    },
+    {
+     "id": "c13-s05-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which agency is the primary federal agency overseeing the food processing industry?",
+     "choices": [
+      "Food and Drug Administration (FDA)",
+      "Environmental Protection Agency (EPA)",
+      "United States Department of Agriculture (USDA)"
+     ],
+     "answer": 0,
+     "ref": "p. 133, 'Food and Drug Administration'",
+     "why": "The FDA does this through the Federal Food, Drug and Cosmetic Act."
+    },
+    {
+     "id": "c13-s05-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is the Food Safety Modernization Act designed to prevent?",
+     "choices": [
+      "Foodborne illness in the food supply chain",
+      "Misuse of pesticides in homes",
+      "Cruelty to animals"
+     ],
+     "answer": 0,
+     "ref": "p. 133, 'Food and Drug Administration'",
+     "why": "Pests carry foodborne pathogens, so the rules require pest monitoring and exclusion."
+    },
+    {
+     "id": "c13-s05-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "The FDA finds pesticide residue on a food above the tolerance limit. What can it do?",
+     "choices": [
+      "Request a recall, or seize and destroy the product",
+      "Only send a letter to the applicator",
+      "Lower the price of the product"
+     ],
+     "answer": 0,
+     "ref": "p. 133, 'Food and Drug Administration'",
+     "why": "The FDA can request a voluntary recall or can seize and destroy the product."
+    },
+    {
+     "id": "c13-s05-t4",
+     "src": "test",
+     "kind": "tf",
+     "q": "Good Manufacturing Practices forbid all use of pesticides in a food plant.",
+     "answer": false,
+     "ref": "p. 133, 'Food and Drug Administration'",
+     "why": "Pesticides are permitted, but only in a manner that prevents contamination."
+    }
+   ]
+  },
+  {
+   "id": "c13-s06",
+   "chapter": "Chapter 13 · Pesticide Application in Sensitive Sites",
+   "title": "USDA, health departments, and third-party vendors",
+   "pages": [
+    134,
+    134
+   ],
+   "body": [
+    {
+     "h": "United States Department of Agriculture"
+    },
+    {
+     "p": [
+      "The **United States Department of Agriculture (USDA)** oversees the processing and production of **meats, poultry, and dairy products** to ensure they are safe for human consumption.",
+      "This is done through the **Federal Meat Inspection Act** and the **Federal Poultry Inspection Act**, which establish sanitary standards that must be implemented by meat and poultry processing plants.",
+      "These acts are administered by the USDA's Food Safety and Inspection Service."
+     ]
+    },
+    {
+     "p": [
+      "Under the provisions of these acts, meat and poultry establishments need to design and implement **pest control programs** to ensure that meat and poultry products are not adulterated by pests or by the products used to control them.",
+      "These programs focus on the use of pesticides and other chemicals within or around an establishment.",
+      "They also address how pests will be prevented from entering the establishment and how the facility's grounds will be maintained to prevent harborage and breeding."
+     ]
+    },
+    {
+     "h": "State and Local Health Departments"
+    },
+    {
+     "p": [
+      "**State and local health departments** regularly inspect restaurants and other businesses serving food to ensure that safe food handling procedures are being used and the establishment is pest free.",
+      "Generally, inspectors are looking to verify the establishment is implementing safety measures to protect food from contamination by food handlers, foodborne diseases, cross-contamination, and other sources.",
+      "A large part of these inspections is dedicated to the pest control component to ensure that rodents and other pests are not present.",
+      "Their presence is often a good indicator that the establishment is not following good hygiene practices and probably has a **sanitation issue**.",
+      "Establishments found in violation of these health codes run the risk of being **shut down** by the health department."
+     ]
+    },
+    {
+     "h": "Third-Party Vendors"
+    },
+    {
+     "p": [
+      "Food handling establishments often hire **third-party vendors** (or businesses) as consultants to independently assess their operations.",
+      "These experts conduct inspections and audits that ensure the food processing companies are following appropriate regulations.",
+      "They also inspect pest control programs, safety practices, and production methods to ensure quality products are manufactured under current industry standards."
+     ]
+    },
+    {
+     "p": [
+      "Third-party vendors may set their own requirements, including audits of the pest management providers' pesticide applicator licenses, employee training in pest management and good manufacturing practices, and minimum spacing standards for monitoring devices in and around the establishment.",
+      "These standards may be derived from predetermined formulas rather than onsite inspections and may not align with the best placement of devices at a given facility."
+     ]
+    },
+    {
+     "p": [
+      "When disagreements arise, the easiest way to appease all parties is to maintain **at least the minimum standard** of the third-party vendor, plus install additional traps and stations where appropriate based on inspections and past pest activity."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c13-s06-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which agency oversees meat, poultry, and dairy products?",
+     "choices": [
+      "USDA",
+      "FDA",
+      "EPA"
+     ],
+     "answer": 0,
+     "ref": "p. 134, 'United States Department of Agriculture'",
+     "why": "The USDA works through the Federal Meat Inspection Act and the Federal Poultry Inspection Act."
+    },
+    {
+     "id": "c13-s06-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Who regularly inspects restaurants for safe food handling and pests?",
+     "choices": [
+      "State and local health departments",
+      "The Department of Transportation",
+      "The Animal and Plant Health Inspection Service"
+     ],
+     "answer": 0,
+     "ref": "p. 134, 'State and Local Health Departments'",
+     "why": "They can shut down an establishment that violates the health codes."
+    },
+    {
+     "id": "c13-s06-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A third-party vendor wants more monitoring devices than you think are needed. What does the manual suggest?",
+     "choices": [
+      "Keep at least the vendor's minimum, and add devices where inspections show a need",
+      "Ignore the vendor's standard",
+      "Remove all devices until the dispute is over"
+     ],
+     "answer": 0,
+     "ref": "p. 134, 'Third-Party Vendors'",
+     "why": "Meeting the minimum and adding devices based on inspections satisfies all parties."
+    },
+    {
+     "id": "c13-s06-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT something a third-party vendor is described as doing?",
+     "choices": [
+      "Shutting down a restaurant for health code violations",
+      "Auditing applicator licenses",
+      "Setting minimum spacing for monitoring devices",
+      "Inspecting pest control programs"
+     ],
+     "answer": 0,
+     "ref": "p. 134, 'State and Local Health Departments' and 'Third-Party Vendors'",
+     "why": "Closing an establishment is a power of the health department."
+    }
+   ]
+  },
+  {
+   "id": "c13-s07",
+   "chapter": "Chapter 13 · Pesticide Application in Sensitive Sites",
+   "title": "The pest control logbook",
+   "pages": [
+    134,
+    135
+   ],
+   "body": [
+    {
+     "h": "Pest Control Logbook"
+    },
+    {
+     "p": [
+      "Maintaining a **logbook** at the establishment to consolidate and organize copies of all applicator licenses, documentation of training, and service reports **simplifies audits** by third-party vendors while providing an easy communication point between the establishment manager and the pest control operator.",
+      "The pest control provider should check and review the logbook at the **beginning of each service** and update the logbook at the **end of each service**."
+     ]
+    },
+    {
+     "box": "Breakout Box 13.2: Pest Control Logbook",
+     "p": [
+      "A pest control logbook at a food and feed handling establishment should include:"
+     ],
+     "list": [
+      "Photocopies of current pesticide applicator licenses for all employees who service the account.",
+      "Photocopies of additional credentials and training for all employees who service the account.",
+      "Copies of all service visit records in chronological order, going back at least **3 years**.",
+      "A summary sheet that allows easy comparison of monitoring device catches over time.",
+      "A pest issues log sheet for facility personnel to document issues for pest control providers between service visits."
+     ]
+    },
+    {
+     "box": "Each Service Record Should Detail",
+     "list": [
+      "The name of the pest control provider and the names of anyone they spoke to at the establishment.",
+      "The service date and time.",
+      "What areas the pest control provider checked and where any issues were found.",
+      "What issues or problems were identified.",
+      "What corrective actions were recommended to the establishment and why.",
+      "What actions were taken by the pest control provider."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c13-s07-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How far back should the service visit records in the logbook go?",
+     "choices": [
+      "At least 3 years",
+      "At least 6 months",
+      "At least 10 years"
+     ],
+     "answer": 0,
+     "ref": "p. 135, Breakout Box 13.2",
+     "why": "Copies of all service visit records are kept in chronological order for at least 3 years."
+    },
+    {
+     "id": "c13-s07-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "When should the pest control provider review the logbook?",
+     "choices": [
+      "At the beginning of each service",
+      "Once a year",
+      "Only during an audit"
+     ],
+     "answer": 0,
+     "ref": "p. 135, 'Third-Party Vendors'",
+     "why": "Review it at the beginning of each service and update it at the end."
+    },
+    {
+     "id": "c13-s07-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Kitchen staff see a cockroach between your service visits. Where should they write this down?",
+     "choices": [
+      "On the pest issues log sheet in the logbook",
+      "On the pesticide label",
+      "On the applicator's license"
+     ],
+     "answer": 0,
+     "ref": "p. 135, Breakout Box 13.2",
+     "why": "The log sheet lets facility personnel document issues between service visits."
+    },
+    {
+     "id": "c13-s07-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT listed as part of the logbook?",
+     "choices": [
+      "Prices of the pesticides used",
+      "Copies of applicator licenses",
+      "A summary sheet of monitoring device catches",
+      "Service visit records"
+     ],
+     "answer": 0,
+     "ref": "p. 135, Breakout Box 13.2",
+     "why": "The logbook holds licenses, training, service records, the summary sheet, and the pest issues log sheet."
+    }
+   ]
+  },
+  {
+   "id": "c13-s08",
+   "chapter": "Chapter 13 · Pesticide Application in Sensitive Sites",
+   "title": "Schools and day cares: risks, IPM, and communication",
+   "pages": [
+    135,
+    136
+   ],
+   "body": [
+    {
+     "h": "Part 3: Schools and Day Care Facilities"
+    },
+    {
+     "p": [
+      "In this section, \"schools\" refers to both schools and day cares, and \"children\" refers to both children and students from pre-kindergarten age through high school."
+     ]
+    },
+    {
+     "p": [
+      "The possible adverse health effects of using pesticides in schools and day cares where children and students may be exposed to the pesticide or residues has become an increasing concern.",
+      "However, schools must be kept pest free because of their potential to cause infectious diseases and allergic reactions.",
+      "At the same time, many school buildings have environmental conditions that are conducive to pest infestations:"
+     ]
+    },
+    {
+     "list": [
+      "Large spaces for the storage, preparation, and consumption of food.",
+      "Significant amounts of trash and garbage to dispose of every day.",
+      "Many people coming and going into the building throughout the day."
+     ]
+    },
+    {
+     "p": [
+      "Children and school personnel can be exposed anytime during the school day as they spend a significant amount of time inside classrooms and cafeterias and even outside on playgrounds.",
+      "An exposure can occur whether applications are made before children enter the building or even after they leave.",
+      "The types of exposures depend on the pesticide used and how it is applied."
+     ]
+    },
+    {
+     "fig": "p135-playground"
+    },
+    {
+     "p": [
+      "Pesticides are not all the same. They have differing toxicities, application methods, and formulations.",
+      "Keep in mind that pesticides should **never be applied as routine or preventive treatments** in or around schools.",
+      "Pests should be managed by using smart, sensible, and sustainable control methods."
+     ]
+    },
+    {
+     "p": [
+      "Using an **integrated pest management (IPM)** program can significantly reduce the potential for children and school personnel to be exposed to pests and pesticides.",
+      "IPM is a **proactive rather than reactive** pest control plan that eliminates the need for the routine and repetitive use of pesticides."
+     ]
+    },
+    {
+     "h": "Communication"
+    },
+    {
+     "p": [
+      "Communication with teachers and staff plays a critical role in the success of the pest control program.",
+      "It is one of the simplest, least expensive, and most effective ways to help manage pest problems.",
+      "However, **two-way communication** between the applicator and school staff must be established to be effective.",
+      "The applicator needs to reinforce the importance of pest proofing and sanitation to building maintenance and food service personnel.",
+      "School personnel should be encouraged to report pest sightings, suggest ways to reduce pests, such as improving sanitation practices, or make repairs to reduce pest access.",
+      "Both the applicator and school personnel should report pest sightings and control actions in a **logbook** that can be reviewed."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p135-playground",
+     "title": "Figure 13.4: Pests that can create health risks for children and staff must be managed. An example is inspecting and managing stinging insects and their nests in and around playgrounds, school grounds, and buildings.",
+     "page": "p. 135",
+     "imgFile": "p135-playground.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c13-s08-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How should pesticides be used in schools?",
+     "choices": [
+      "Never as routine or preventive treatments",
+      "Every month as prevention",
+      "Only before the school year starts"
+     ],
+     "answer": 0,
+     "ref": "p. 136, 'Part 3: Schools and Day Care Facilities'",
+     "why": "Routine or preventive treatments are not allowed under the manual's guidance. IPM comes first."
+    },
+    {
+     "id": "c13-s08-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What does it mean that IPM is proactive?",
+     "choices": [
+      "It works to remove the reasons for pests before problems grow",
+      "It waits until pests are reported",
+      "It uses a stronger pesticide each time"
+     ],
+     "answer": 0,
+     "ref": "p. 136, 'Part 3: Schools and Day Care Facilities'",
+     "why": "IPM eliminates the need for routine and repetitive use of pesticides."
+    },
+    {
+     "id": "c13-s08-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT a reason the manual gives for pests in school buildings?",
+     "choices": [
+      "Too many windows",
+      "Large spaces where food is stored, prepared, and eaten",
+      "Trash and garbage every day",
+      "Many people coming and going"
+     ],
+     "answer": 0,
+     "ref": "p. 135, 'Part 3: Schools and Day Care Facilities'",
+     "why": "Food, trash, and people coming and going make schools attractive to pests."
+    },
+    {
+     "id": "c13-s08-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A cafeteria worker sees ants. What should happen under a good school IPM program?",
+     "choices": [
+      "The worker reports it in the logbook, and the applicator reviews it",
+      "The worker sprays the ants",
+      "Nothing, until the next yearly visit"
+     ],
+     "answer": 0,
+     "ref": "p. 136, 'Communication'",
+     "why": "Both the applicator and school personnel report sightings and control actions in the logbook."
+    }
+   ]
+  },
+  {
+   "id": "c13-s09",
+   "chapter": "Chapter 13 · Pesticide Application in Sensitive Sites",
+   "title": "Applying pesticides in schools",
+   "pages": [
+    136,
+    137
+   ],
+   "body": [
+    {
+     "h": "Applying Pesticides"
+    },
+    {
+     "p": [
+      "Note that an IPM program does not exclude the use of pesticides but rather encourages the use of multiple control strategies and, when deemed necessary, the application of pesticides.",
+      "However, when a pesticide must be used, select one that poses the **least risk to people and the environment** but is still effective.",
+      "Since children are at the greatest risk from exposure to pesticides due to their **small body size**, the EPA recommends the prudent use of pesticides in schools.",
+      "School leaders should outline specific pest control objectives for each site (classrooms, cafeteria, locker rooms, playground, athletic fields, etc.) in the school's IPM plan."
+     ]
+    },
+    {
+     "p": [
+      "Pest management objectives serve as a broad guide for pests and their control strategies for the overall school facility.",
+      "For example, the objective for a cafeteria might include producing and serving healthy and nutritious foods that are free of pests, disease, and unnecessary pesticide residues.",
+      "IPM programs take advantage of all appropriate pest management strategies, including the heavy reliance on **cultural** practices, then implement **mechanical** options, followed by **biological** means if appropriate, and then the careful use of **pesticides**."
+     ]
+    },
+    {
+     "p": [
+      "Pests that pose a significant risk to human health and safety, structural integrity, or economic loss should be controlled immediately.",
+      "This often requires using pesticides to target pest populations by providing a temporary and quick reduction.",
+      "The EPA recommends using a managed approach for pest control in schools that uses regular monitoring and inspections.",
+      "And remember that pesticides are only used **when and where pests are present**."
+     ]
+    },
+    {
+     "p": [
+      "Be sure to read pesticide labels to select the right pesticide for the job needed and again to apply and store it properly. This is especially important in school settings.",
+      "Be aware that some pesticide residues can remain for an extended time following an application.",
+      "These types of pesticides should not be applied when children and school personnel are present or expected to be present."
+     ]
+    },
+    {
+     "box": "Figure 13.5: What One Label Says About Schools",
+     "p": [
+      "Some product labels have specific use restrictions regarding the product's use in classrooms.",
+      "When used in schools, do not apply to classrooms while in use.",
+      "Allow treated areas to dry thoroughly before reoccupying."
+     ]
+    },
+    {
+     "h": "Recommendations to Minimize Exposure"
+    },
+    {
+     "list": [
+      "Choose a pesticide labeled for the specific site and the pest being targeted.",
+      "Only treat infested areas and apply pesticides using a **crack and crevice or spot treatment** whenever possible.",
+      "Limit the use of liquid sprays, foggers, or volatile formulations. Instead, use a **bait formulation** when possible. Baits maximize the pest's exposure to the pesticide while minimizing human exposure.",
+      "**Rodenticides** must be placed into tamper-resistant bait stations and placed in locations that are not accessible to children.",
+      "Properly ventilate areas after pesticide applications.",
+      "Keep copies of pesticide labels and Safety Data Sheets (SDS) in easily accessible locations (IPM coordinator's office, nurse's office, facilities manager's office, etc.).",
+      "Stay in frequent contact with school personnel."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c13-s09-r6",
+     "src": "review",
+     "kind": "mc",
+     "q": "What type of pesticide formulation should be used in schools?",
+     "choices": [
+      "Bait formulations",
+      "Volatile formulations",
+      "Wettable powder formulations"
+     ],
+     "answer": 0,
+     "ref": "p. 143, Review question 6",
+     "why": "Baits maximize the pest's exposure while minimizing human exposure."
+    },
+    {
+     "id": "c13-s09-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why are children at the greatest risk from pesticide exposure?",
+     "choices": [
+      "Their small body size",
+      "They spend less time indoors",
+      "They cannot read labels"
+     ],
+     "answer": 0,
+     "ref": "p. 136, 'Applying Pesticides'",
+     "why": "Because of their small body size, the EPA recommends the prudent use of pesticides in schools."
+    },
+    {
+     "id": "c13-s09-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "In what order does the manual list IPM strategies for schools?",
+     "choices": [
+      "Cultural, mechanical, biological, then pesticides",
+      "Pesticides, biological, mechanical, then cultural",
+      "Mechanical, pesticides, cultural, then biological"
+     ],
+     "answer": 0,
+     "ref": "p. 136, 'Applying Pesticides'",
+     "why": "Cultural practices get heavy reliance, and pesticides come last."
+    },
+    {
+     "id": "c13-s09-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A school has mice in a storage room. How must a rodenticide be placed there?",
+     "choices": [
+      "In tamper-resistant bait stations in locations not accessible to children",
+      "Loose behind the shelves",
+      "On paper plates along the wall"
+     ],
+     "answer": 0,
+     "ref": "p. 137, 'Applying Pesticides'",
+     "why": "Rodenticides in schools always go into tamper-resistant bait stations."
+    },
+    {
+     "id": "c13-s09-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT a recommendation for schools?",
+     "choices": [
+      "Use foggers whenever possible",
+      "Treat only infested areas",
+      "Ventilate after an application",
+      "Keep labels and Safety Data Sheets easy to reach"
+     ],
+     "answer": 0,
+     "ref": "p. 137, 'Applying Pesticides'",
+     "why": "Limit liquid sprays, foggers, and volatile formulations. Use baits when possible."
+    }
+   ]
+  },
+  {
+   "id": "c13-s10",
+   "chapter": "Chapter 13 · Pesticide Application in Sensitive Sites",
+   "title": "Pennsylvania school rules: Act 35 and Act 36",
+   "pages": [
+    137,
+    138
+   ],
+   "body": [
+    {
+     "h": "Additional School Requirements"
+    },
+    {
+     "p": [
+      "Pennsylvania has additional requirements, **Acts 35 and 36**, regarding pest control in public school systems that fall under the Public School Code.",
+      "This includes each public school district, intermediate unit, area vocational-technical schools, and childcare facilities."
+     ]
+    },
+    {
+     "h": "Act 35: Integrated Pest Management Programs"
+    },
+    {
+     "p": [
+      "**Act 35** directs schools to adopt an **Integrated Pest Management (IPM) plan** that specifies how a school's pest management program will be implemented using IPM.",
+      "It further requires the school to designate an **IPM coordinator** to oversee the implementation of the program.",
+      "**Records** of all pesticides applied to school property must be maintained, except for those that are specifically exempt, along with all nonpesticide control measures used to manage pests.",
+      "In addition, the IPM plan must be continually evaluated to ensure the objectives of the pest control program are being met."
+     ]
+    },
+    {
+     "h": "Act 36: Notification of Pesticide Treatments at Schools"
+    },
+    {
+     "p": [
+      "**Act 36** contains provisions requiring **prior notification** to individuals working in the school and to parents and guardians of students enrolled in the school before a pesticide application is made in a school building or to school grounds.",
+      "Specific responsibilities regarding notification have been assigned to certified pesticide applicators and school administrators.",
+      "These requirements pertain to **all pesticide applicators** regardless of their category certifications."
+     ]
+    },
+    {
+     "p": [
+      "Before a pesticide application is made in a school building or on school grounds, the certified pesticide applicator must complete a **pest control information sheet** and a **pest control sign**.",
+      "The information sheet, which can be printed or shared electronically, must contain the following information:"
+     ]
+    },
+    {
+     "list": [
+      "Date of the treatment.",
+      "Name, address, and phone number of the applicator.",
+      "Pesticide(s) used."
+     ]
+    },
+    {
+     "p": [
+      "The certified applicator must provide the completed information sheet and sign to the school administrator or building manager.",
+      "The pest control sign must be printed at least **8 1/2 inches by 11 inches** and posted as required.",
+      "Documentation must be maintained by the applicator that the information sheet and sign were provided to the school."
+     ]
+    },
+    {
+     "gallery": [
+      "p138-sheet",
+      "p139-entry",
+      "p139-fence"
+     ]
+    },
+    {
+     "h": "The 7-Hour Rule"
+    },
+    {
+     "p": [
+      "A pesticide cannot be applied in a **common access area** within a school building or on school grounds when children are expected to be in the area for classes or extracurricular activities within **7 hours** of the application.",
+      "However, the school may authorize an **emergency** pesticide application when pests pose an immediate threat to the health and safety of children or employees."
+     ]
+    },
+    {
+     "h": "Exemptions"
+    },
+    {
+     "p": [
+      "The following situations are exempt from the Act 36 requirements for providing the information sheet, sign, and notification:"
+     ]
+    },
+    {
+     "list": [
+      "Application of disinfectants and sanitizers.",
+      "Application of self-containerized baits in areas not accessible to students.",
+      "Application of gel-type baits placed in cracks, crevices, or voids.",
+      "Application of swimming pool maintenance chemicals."
+     ]
+    },
+    {
+     "p": [
+      "However, pesticide application **records must still be maintained** when baits and swimming pool maintenance chemicals are used."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p138-sheet",
+     "title": "Figure 13.6: An example of a Pest Control Information Sheet that certified pesticide applicators must fill out and provide to the school before making a pesticide application.",
+     "page": "p. 138",
+     "imgFile": "p138-sheet.jpg"
+    },
+    {
+     "id": "p139-entry",
+     "title": "Figure 13.7: A primary entryway into a school would be considered a common access area to post a pest control sign for a pesticide application being made inside a school building.",
+     "page": "p. 139",
+     "imgFile": "p139-entry.jpg"
+    },
+    {
+     "id": "p139-fence",
+     "title": "Figure 13.8: A pest control sign for an outdoor pesticide application should also be posted at a common access area in addition to posting one at the outdoor application site.",
+     "page": "p. 139",
+     "imgFile": "p139-fence.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c13-s10-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What does Act 35 require schools to have?",
+     "choices": [
+      "An IPM plan and an IPM coordinator",
+      "A certified applicator on staff",
+      "A monthly pesticide treatment"
+     ],
+     "answer": 0,
+     "ref": "p. 137, 'Act 35: Integrated Pest Management Programs'",
+     "why": "Act 35 is about the IPM plan. Act 36 is about notification."
+    },
+    {
+     "id": "c13-s10-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What does Act 36 require?",
+     "choices": [
+      "Prior notification before a pesticide application at a school",
+      "An IPM plan for every school",
+      "A yearly inspection by the health department"
+     ],
+     "answer": 0,
+     "ref": "p. 137, 'Act 36: Notification of Pesticide Treatments at Schools'",
+     "why": "Staff, parents, and guardians must be notified before the application."
+    },
+    {
+     "id": "c13-s10-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Children will be in a classroom at 8 in the morning. What is the latest time you may finish a non-emergency application there?",
+     "choices": [
+      "1 in the morning",
+      "6 in the morning",
+      "7 in the morning"
+     ],
+     "answer": 0,
+     "ref": "p. 138, 'Act 36: Notification of Pesticide Treatments at Schools'",
+     "why": "Children may not be expected in the area within 7 hours of the application. Seven hours before 8 is 1 in the morning."
+    },
+    {
+     "id": "c13-s10-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "What size must the pest control sign be at least?",
+     "choices": [
+      "8 1/2 inches by 11 inches",
+      "3 inches by 5 inches",
+      "24 inches by 36 inches"
+     ],
+     "answer": 0,
+     "ref": "p. 138, 'Act 36: Notification of Pesticide Treatments at Schools'",
+     "why": "The sign must be printed at least 8 1/2 by 11 inches."
+    },
+    {
+     "id": "c13-s10-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT exempt from the Act 36 information sheet, sign, and notification?",
+     "choices": [
+      "A liquid spray along the classroom baseboards",
+      "Disinfectants",
+      "Gel bait placed in a crack",
+      "Swimming pool maintenance chemicals"
+     ],
+     "answer": 0,
+     "ref": "p. 138, 'Exemptions'",
+     "why": "Disinfectants, self-containerized baits out of students' reach, gel baits in cracks, and pool chemicals are exempt."
+    },
+    {
+     "id": "c13-s10-t6",
+     "src": "test",
+     "kind": "tf",
+     "q": "No records are needed when an exempt bait is used in a school.",
+     "answer": false,
+     "ref": "p. 138, 'Exemptions'",
+     "why": "Application records must still be maintained for baits and swimming pool maintenance chemicals."
+    }
+   ]
+  },
+  {
+   "id": "c13-s11",
+   "chapter": "Chapter 13 · Pesticide Application in Sensitive Sites",
+   "title": "Health care facilities and nursing homes",
+   "pages": [
+    138,
+    140
+   ],
+   "body": [
+    {
+     "h": "Part 4: Health Care Facilities and Nursing Homes"
+    },
+    {
+     "p": [
+      "Pests and pest control in health care facilities and nursing homes (both will be referred to as medical facilities) pose some of the same issues as schools and day care facilities.",
+      "This is due to their similar favorable environmental conditions that attract pests: large spaces for food storage, preparation, and consumption, significant amounts of daily trash and garbage, and many people coming and going throughout the day.",
+      "Be aware that **patients and their visitors** can also be sources of how some pests get inside the facilities and start a new infestation."
+     ]
+    },
+    {
+     "p": [
+      "Pests in medical facilities can bring added threats to the health and well-being of patients and residents who may already have compromised health conditions.",
+      "Structural pests can be responsible for serious health problems through:"
+     ]
+    },
+    {
+     "list": [
+      "**Direct contact** with patients and residents.",
+      "**Indirect exposure** from disease-causing bacteria spread by insects that increase the risk of infection.",
+      "Contaminating **sterile environments** like intensive care units and operating rooms, as well as equipment, supplies, and a variety of surfaces within the facility."
+     ]
+    },
+    {
+     "fig": "p139-hospital"
+    },
+    {
+     "p": [
+      "Medical facilities need to be free of pests that pose health risks.",
+      "At the same time, the patients, residents, employees, and visitors, as well as food areas and sterile environments, must be protected from exposure to pesticides and pesticide residues."
+     ]
+    },
+    {
+     "p": [
+      "Control measures in a medical facility must be based on information obtained from inspections and monitoring.",
+      "Developing **pest-specific action plans** with appropriate control measures is valuable so treatments can quickly be implemented when a pest is found.",
+      "**Cockroaches, ants, and flies** are the most problematic and frequently encountered pests in medical facilities, with **ants being the most difficult to control**.",
+      "Infestations, particularly cockroaches, usually start in areas where food is prepared and stored."
+     ]
+    },
+    {
+     "p": [
+      "Like other pest control programs, pest management options must be coordinated and communicated with the medical facility personnel so normal operations can continue and disruptions to patient and resident care are minimized."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p139-hospital",
+     "title": "Figure 13.9: Pest control in health care facilities and nursing homes poses special problems due to sanitation issues and the unique threats structural pests can have on the health and well-being of patients and residents.",
+     "page": "p. 139",
+     "imgFile": "p139-hospital.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c13-s11-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which pests are the most difficult to control in medical facilities?",
+     "choices": [
+      "Ants",
+      "Cockroaches",
+      "Flies"
+     ],
+     "answer": 0,
+     "ref": "p. 140, 'Part 4: Health Care Facilities and Nursing Homes'",
+     "why": "Cockroaches, ants, and flies are the most frequent, and ants are the most difficult."
+    },
+    {
+     "id": "c13-s11-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which of these is a sterile environment in a health care facility?",
+     "choices": [
+      "An operating room",
+      "A cafeteria",
+      "A lobby"
+     ],
+     "answer": 0,
+     "ref": "p. 139, 'Part 4: Health Care Facilities and Nursing Homes'",
+     "why": "Intensive care units and operating rooms are the manual's examples."
+    },
+    {
+     "id": "c13-s11-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT one of the three ways a pest infestation can harm a health care facility?",
+     "choices": [
+      "By raising the cost of food",
+      "Through direct contact with patients and residents",
+      "Through indirect exposure by spreading disease-causing bacteria",
+      "By contaminating sterile environments"
+     ],
+     "answer": 0,
+     "ref": "p. 144, Putting It Together question 7",
+     "why": "Direct contact, indirect exposure, and contaminated sterile environments are the three."
+    },
+    {
+     "id": "c13-s11-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "Where do cockroach infestations in medical facilities usually start?",
+     "choices": [
+      "In areas where food is prepared and stored",
+      "In operating rooms",
+      "In parking areas"
+     ],
+     "answer": 0,
+     "ref": "p. 140, 'Part 4: Health Care Facilities and Nursing Homes'",
+     "why": "Infestations, particularly cockroaches, usually start near food."
+    },
+    {
+     "id": "c13-s11-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A nursing home suddenly has bed bugs in one room only. What source does the manual tell you to keep in mind?",
+     "choices": [
+      "A patient or visitor may have brought them in",
+      "The air conditioning",
+      "The pesticide used last year"
+     ],
+     "answer": 0,
+     "ref": "p. 139, 'Part 4: Health Care Facilities and Nursing Homes'",
+     "why": "Patients and visitors can bring pests in and start a new infestation."
+    }
+   ]
+  },
+  {
+   "id": "c13-s12",
+   "chapter": "Chapter 13 · Pesticide Application in Sensitive Sites",
+   "title": "Pesticide use in medical facilities",
+   "pages": [
+    140,
+    140
+   ],
+   "body": [
+    {
+     "h": "Pesticide Use"
+    },
+    {
+     "p": [
+      "The **routine application of pesticides should not be made** in health care facilities.",
+      "To minimize the need to use a pesticide to control a pest problem, make sure sanitation practices are being used.",
+      "However, a pesticide will be needed if nonchemical pest control methods fail to control the pest problem.",
+      "Remember, pesticide applications should be made only to control an **active infestation** and only to areas where the pest is active.",
+      "The decision to control a pest problem is based on the information obtained from inspecting and monitoring the area.",
+      "This information can also be used to determine the cause of the infestation so it can be quickly addressed and corrected."
+     ]
+    },
+    {
+     "p": [
+      "When a pesticide is needed, choose the most effective product that is appropriate: the **least toxic, nonresidual, and nonvolatile, such as baits**.",
+      "In addition, a product that can be accurately applied to targeted areas should be used.",
+      "Confirm that the pesticide is **labeled for use in hospitals and medical care facilities** when choosing one and verify the areas within the facility where it can be used.",
+      "Liquid and aerosol pesticides may have limited use in areas within the facility that contain monitoring equipment, other medical equipment, and computers."
+     ]
+    },
+    {
+     "p": [
+      "Pesticides should not be applied to areas that are occupied or where patients, residents, or staff are in the immediate area.",
+      "Make sure everyone is in an area where they will not be exposed.",
+      "Be aware of any **re-entry times** listed on the label and notify the medical facility's staff about this restriction.",
+      "However, some patients or residents may have medical issues preventing them from being moved from a room.",
+      "Depending on the pesticide used, it might be prudent to recommend opening windows or running a fan after the application to help ventilate the area.",
+      "In these situations, the use and selection of pesticides will be very limited and the use of **bait formulations** may be the only practical option."
+     ]
+    },
+    {
+     "p": [
+      "Discuss and coordinate with the medical facility's staff before making any pesticide application, including food service areas.",
+      "Staff should also be notified at least **24 hours** before the application.",
+      "Maintaining good documentation is important when providing pest control services in a medical facility.",
+      "Documentation can include notes from inspections and monitoring, indicating the presence and number of pests.",
+      "This information can prove valuable in tracking pest trends or if future concerns regarding exposure to pests or pesticides are raised."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c13-s12-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How long before an application should medical facility staff be notified?",
+     "choices": [
+      "At least 24 hours",
+      "At least 1 hour",
+      "At least 7 days"
+     ],
+     "answer": 0,
+     "ref": "p. 140, 'Pesticide Use'",
+     "why": "Discuss, coordinate, and give at least 24 hours of notice."
+    },
+    {
+     "id": "c13-s12-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What kind of pesticide should you choose for a medical facility?",
+     "choices": [
+      "The least toxic, nonresidual, and nonvolatile, such as a bait",
+      "A volatile product that spreads through the air",
+      "The product with the longest residual"
+     ],
+     "answer": 0,
+     "ref": "p. 140, 'Pesticide Use'",
+     "why": "Baits fit this description and can be placed accurately."
+    },
+    {
+     "id": "c13-s12-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A patient cannot be moved from a room with ants. What may be the only practical option?",
+     "choices": [
+      "A bait formulation",
+      "A total release fogger",
+      "A liquid spray over the bed area"
+     ],
+     "answer": 0,
+     "ref": "p. 140, 'Pesticide Use'",
+     "why": "Where patients cannot be moved, choices are very limited, and baits may be the only option."
+    },
+    {
+     "id": "c13-s12-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT right for pesticide use in a health care facility?",
+     "choices": [
+      "Treat every room on a routine schedule",
+      "Treat only an active infestation",
+      "Tell staff about re-entry times",
+      "Check that the label allows use in medical care facilities"
+     ],
+     "answer": 0,
+     "ref": "p. 140, 'Pesticide Use'",
+     "why": "Routine applications should not be made in health care facilities."
+    }
+   ]
+  },
+  {
+   "id": "c13-s13",
+   "chapter": "Chapter 13 · Pesticide Application in Sensitive Sites",
+   "title": "Zoos and pet stores: the Animal Welfare Act",
+   "pages": [
+    140,
+    141
+   ],
+   "body": [
+    {
+     "h": "Part 5: Zoos, Pet Stores, and Animal Care Facilities"
+    },
+    {
+     "p": [
+      "Pests and pest control in zoos, pet stores, and other animal care facilities (all these places will be referred to as animal facilities) also pose unique problems and challenges, especially around exotic animals such as birds, reptiles, fish, insects, and spiders.",
+      "Animal facilities provide pests with ideal conditions to live and survive by giving them readily available harborages, a constant supply of food and water, and ideal temperatures.",
+      "A robust integrated pest management program plays an important role in maintaining the overall condition of the facility and the health and welfare of the animals."
+     ]
+    },
+    {
+     "h": "The Animal Welfare Act"
+    },
+    {
+     "p": [
+      "Pest management programs are required under the **Animal Welfare Act (AWA)**, which sets general standards for the humane care and treatment that must be provided for certain animals that are bred for commercial sale, sold sight unseen (internet sales), exhibited to the public, used in biomedical research, or transported commercially.",
+      "The **Animal and Plant Health Inspection Service (APHIS)** of the United States Department of Agriculture (USDA) is responsible for enforcing provisions of the AWA."
+     ]
+    },
+    {
+     "p": [
+      "The AWA states that an **effective pest control program must be established**.",
+      "This program must control insects, external parasites affecting dogs and cats, and pest birds and mammals.",
+      "Housekeeping and sanitation requirements state that \"premises where housing facilities are located, including buildings and surrounding grounds, must reduce or eliminate breeding and living areas for rodents and other pests and vermin.\""
+     ]
+    },
+    {
+     "h": "Integrated Pest Management Program"
+    },
+    {
+     "p": [
+      "Implement an IPM program to achieve long-term pest control and manage pests at a level that will not impact the safety of the animals.",
+      "Remember to include nonanimal areas, such as storage areas, in the pest control program.",
+      "The facility's staff must keep the pest control technician informed about pests and pest sightings, while the technician must discuss control options with the animal facility staff before using any control measure."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c13-s13-r8",
+     "src": "review",
+     "kind": "mc",
+     "q": "The Animal Welfare Act requires:",
+     "choices": [
+      "An active pest infestation must be documented before control measures can be taken",
+      "An approved list of pesticides be maintained",
+      "An effective pest control program must be established"
+     ],
+     "answer": 2,
+     "ref": "p. 144, Review question 8",
+     "why": "The AWA states that an effective pest control program must be established."
+    },
+    {
+     "id": "c13-s13-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Who enforces the Animal Welfare Act?",
+     "choices": [
+      "The Animal and Plant Health Inspection Service (APHIS) of the USDA",
+      "The Food and Drug Administration",
+      "The state health department"
+     ],
+     "answer": 0,
+     "ref": "p. 141, 'The Animal Welfare Act'",
+     "why": "APHIS is part of the United States Department of Agriculture."
+    },
+    {
+     "id": "c13-s13-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT covered by the Animal Welfare Act, as the manual describes it?",
+     "choices": [
+      "Animals kept only for wild hunting",
+      "Animals exhibited to the public",
+      "Animals bred for commercial sale",
+      "Animals used in biomedical research"
+     ],
+     "answer": 0,
+     "ref": "p. 141, 'The Animal Welfare Act'",
+     "why": "The manual lists commercial breeding, sight-unseen sales, exhibition, biomedical research, and commercial transport."
+    }
+   ]
+  },
+  {
+   "id": "c13-s14",
+   "chapter": "Chapter 13 · Pesticide Application in Sensitive Sites",
+   "title": "Pesticides around animals, aquariums, and fish",
+   "pages": [
+    141,
+    142
+   ],
+   "body": [
+    {
+     "h": "Pesticide Use"
+    },
+    {
+     "p": [
+      "When choosing control options, consider the most effective and least toxic pest control measures.",
+      "Products often have limitations and restrictions associated with their use in animal care facilities due to the sensitivity of many animals to certain pesticides.",
+      "Use restrictions are under **Environmental Hazards** or **Directions For Use** sections of product labels.",
+      "All food and water should be removed before making the application.",
+      "**Fogging should not be used unless the animals can be removed**, and aerosols should only be used for treating wall voids by injecting the product into the void.",
+      "Before implementing any control measure, make sure to obtain the **approval of the animal facility's staff**.",
+      "The top priority should be the **safety of the animals**."
+     ]
+    },
+    {
+     "box": "Figure 13.10: What Labels Say About Animals",
+     "list": [
+      "When used in zoos, remove animals and cover or remove animal food and water prior to application.",
+      "Remove pets and cover or remove pet food, water, and fish bowls prior to application.",
+      "Remove pets and birds and cover fish aquariums before spraying. Avoid exposing reptiles to this product."
+     ]
+    },
+    {
+     "h": "Aquariums and Fish"
+    },
+    {
+     "p": [
+      "Particular attention must be given to aquariums and ornamental fish ponds since some commonly used insecticides are toxic to fish, especially the **pyrethroid** group of insecticides.",
+      "When making an indoor application, the labels normally require the **tank to be covered and aerators or filtration pumps to be disconnected or turned off** since they draw outside air into the water."
+     ]
+    },
+    {
+     "fig": "p142-fish"
+    },
+    {
+     "box": "Figure 13.12: An Environmental Hazards Statement",
+     "p": [
+      "This product is extremely toxic to fish and aquatic invertebrates.",
+      "Remove from premises or tightly cover fish tanks and disconnect aerators when applying indoors where such containers are present."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p142-fish",
+     "title": "Figure 13.11: Attention must be given to aquariums (left) and ornamental fish ponds (right) since some commonly used insecticides are toxic to fish, especially the pyrethroid group of insecticides.",
+     "page": "p. 142",
+     "imgFile": "p142-fish.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c13-s14-t1",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You must spray near a fish tank indoors. What do labels normally require?",
+     "choices": [
+      "Cover the tank and turn off or disconnect the aerator and filtration pump",
+      "Turn the aerator up to clean the water",
+      "Move the fish closer to a window"
+     ],
+     "answer": 0,
+     "ref": "p. 142, 'Pesticide Use'",
+     "why": "Aerators and pumps draw outside air into the water, and pyrethroids are toxic to fish."
+    },
+    {
+     "id": "c13-s14-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "When may fogging be used in an animal facility?",
+     "choices": [
+      "Only when the animals can be removed",
+      "Whenever the animals are asleep",
+      "Only on weekends"
+     ],
+     "answer": 0,
+     "ref": "p. 142, 'Pesticide Use'",
+     "why": "Fogging should not be used unless the animals can be removed."
+    },
+    {
+     "id": "c13-s14-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Where on a label do you find restrictions about use around animals and fish?",
+     "choices": [
+      "Under Environmental Hazards or Directions For Use",
+      "Under the brand name",
+      "On the price tag"
+     ],
+     "answer": 0,
+     "ref": "p. 141, 'Pesticide Use'",
+     "why": "These two sections hold the precautions about animals and fish."
+    }
+   ]
+  }
+ ]
+}

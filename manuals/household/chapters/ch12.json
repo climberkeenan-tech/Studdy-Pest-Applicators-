@@ -1,0 +1,2383 @@
+{
+ "chapter": 12,
+ "pages": [
+  113,
+  128
+ ],
+ "sections": [
+  {
+   "id": "c12-s01",
+   "chapter": "Chapter 12 · Insecticides and Application Methods",
+   "title": "Chapter goals, and how insecticides control insects",
+   "pages": [
+    113,
+    114
+   ],
+   "body": [
+    {
+     "box": "Key Terms",
+     "p": [
+      "You should be able to discuss each term after studying this chapter."
+     ],
+     "list": [
+      "Bait aversion",
+      "Biorational insecticide",
+      "Broadcast or general treatment",
+      "Crack and crevice treatment",
+      "Knockdown insecticide",
+      "Mode of action",
+      "Non-repellent insecticide",
+      "Non-residual insecticide",
+      "Perimeter or barrier treatment",
+      "Repellent insecticide",
+      "Site of action",
+      "Space treatment",
+      "Spot or targeted treatment",
+      "Synergist",
+      "Void treatment"
+     ]
+    },
+    {
+     "box": "Learning Objectives",
+     "p": [
+      "After studying this chapter, you should be able to:"
+     ],
+     "ol": [
+      "Describe how insecticides can enter an insect's body.",
+      "Explain the modes of action associated with insecticides.",
+      "Compare conventional insecticides to biorational insecticides.",
+      "Discuss the different types of biorational insecticides.",
+      "Describe the difference between a repellent and non-repellent insecticide.",
+      "Identify the common insecticide application methods used for structural pest management.",
+      "Explain how to reduce insecticide resistance.",
+      "Explain how to calculate a perimeter in linear feet, an area in square feet, and a volume in cubic feet."
+     ]
+    },
+    {
+     "h": "Part 1: How Insecticides Control Insects"
+    },
+    {
+     "p": [
+      "An insecticide's active ingredient, toxicity, formulation, rate, and method of application all affect how it controls the target insect.",
+      "Insecticides can have **residual activity** where they remain active and provide control for an extended period.",
+      "Or they can be **non-residual**, meaning they provide immediate control but have no long-term activity because they rapidly break down.",
+      "Some insecticides immediately kill the insect upon contact, while others take time to affect the insect.",
+      "When using insecticides outdoors, be aware of possible effects on nontarget insects, especially beneficial insects such as pollinators."
+     ]
+    },
+    {
+     "p": [
+      "Remember, with an integrated pest management (IPM) program, insecticides are typically used **after other control measures** have been tried but were unsuccessful.",
+      "However, in some situations, pesticides may be the most effective means of controlling the pest or reducing populations quickly before other control measures are started."
+     ]
+    },
+    {
+     "p": [
+      "Inspections and monitoring will help identify the insect pest, its developmental stages, and also provide insight on current environmental conditions.",
+      "This information is then used to help select the best insecticide based on its toxicity, formulation, how it is applied, and the ideal time to make the application under the current conditions.",
+      "These insecticide factors (formulation, toxicity, application method, and timing) all play an important role in the effectiveness of the control program."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c12-s01-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is a non-residual insecticide?",
+     "choices": [
+      "One that gives immediate control but has no long-term activity because it breaks down rapidly",
+      "One that stays active for months",
+      "One that leaves a stain on treated surfaces"
+     ],
+     "answer": 0,
+     "ref": "p. 114, 'Part 1: How Insecticides Control Insects'",
+     "why": "Non-residual products break down rapidly. Residual products remain active for an extended period."
+    },
+    {
+     "id": "c12-s01-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "In an IPM program, when are insecticides typically used?",
+     "choices": [
+      "After other control measures have been tried but were unsuccessful",
+      "Before any inspection",
+      "On a fixed monthly schedule"
+     ],
+     "answer": 0,
+     "ref": "p. 114, 'Part 1: How Insecticides Control Insects'",
+     "why": "Insecticides usually come after other measures, though sometimes they are the quickest way to reduce a population."
+    },
+    {
+     "id": "c12-s01-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You plan to spray outdoors near flowering plants. What does the manual tell you to be aware of?",
+     "choices": [
+      "Possible effects on beneficial insects such as pollinators",
+      "The color of the flowers",
+      "The age of the building"
+     ],
+     "answer": 0,
+     "ref": "p. 114, 'Part 1: How Insecticides Control Insects'",
+     "why": "Outdoor insecticides can affect nontarget insects, especially pollinators."
+    },
+    {
+     "id": "c12-s01-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT one of the factors the manual lists for the effectiveness of an insecticide?",
+     "choices": [
+      "Price",
+      "Formulation",
+      "Application method",
+      "Timing"
+     ],
+     "answer": 0,
+     "ref": "p. 114, 'Part 1: How Insecticides Control Insects'",
+     "why": "Formulation, toxicity, application method, and timing all play an important role."
+    }
+   ]
+  },
+  {
+   "id": "c12-s02",
+   "chapter": "Chapter 12 · Insecticides and Application Methods",
+   "title": "How insecticides enter the insect",
+   "pages": [
+    114,
+    115
+   ],
+   "body": [
+    {
+     "h": "How Insecticides Enter the Insect"
+    },
+    {
+     "p": [
+      "Insecticides can be generally grouped by how they contact and enter the insect's body in three general ways: **contact, systemic, and stomach poisons**."
+     ]
+    },
+    {
+     "h": "Contact Insecticides"
+    },
+    {
+     "p": [
+      "**Contact insecticides** kill the pest upon touching it.",
+      "These products are especially effective when a large infestation exists.",
+      "With these insecticides, the spray either needs to directly contact the pest itself or the pest must contact residues where the insecticide was applied, such as areas where the pest hides and feeds.",
+      "These products are absorbed through the insect's exoskeleton or respiratory system through its **spiracles** (external openings in the exoskeleton used for breathing).",
+      "For contact insecticides to be effective, **thorough coverage** of surfaces is important."
+     ]
+    },
+    {
+     "fig": "p114-contact"
+    },
+    {
+     "p": [
+      "Contact insecticides are most effective when applied during the pest's most vulnerable developmental stage: the **nymph or larva** stage.",
+      "Environmental conditions such as temperature, humidity, sunlight, wind, and rain may affect the performance and longevity of a contact insecticide when used either inside or outside a structure."
+     ]
+    },
+    {
+     "h": "Systemic Insecticides"
+    },
+    {
+     "p": [
+      "**Systemic insecticides** control pests that **feed on plants**.",
+      "The insecticide is absorbed into the plant, killing the insect as it feeds on plant tissue or sap.",
+      "Some systemics do not move very far from where they are applied, while others will translocate (or move) to other parts of the plant.",
+      "Unlike contact insecticides, systemic products move throughout the plant, so they are less affected by environmental conditions."
+     ]
+    },
+    {
+     "p": [
+      "Depending on the application method and the insects involved, systemic insecticides have little or no direct contact with beneficial insects.",
+      "Systemic products remain active for relatively long periods but also take time, from days to months, for a plant to absorb them.",
+      "Therefore, properly **timing** the application is essential to target the pest during its vulnerable stages."
+     ]
+    },
+    {
+     "h": "Stomach Poisons"
+    },
+    {
+     "p": [
+      "**Stomach poisons** are ingested by the insect, either directly or indirectly.",
+      "These insecticides are ingested **directly** when the insects eat a food-based bait formulation.",
+      "They are ingested **indirectly** when they eat a food source that has been sprayed with the insecticide or when they groom insecticide residues from the surface of their exoskeleton.",
+      "After ingesting the insecticide, the insect metabolizes it, resulting in death."
+     ]
+    },
+    {
+     "p": [
+      "Stomach poison refers to how the pesticide **enters the insect's body**, not to its mode of action.",
+      "Many stomach poisons kill the insect by affecting organ systems other than the stomach.",
+      "For example, boric acid can kill insects if they eat it, but it can also affect their nervous system."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p114-contact",
+     "title": "Figure 12.1: Contact insecticides must contact the pest itself or the pest must contact residues where the insecticide was applied, such as areas where pests hide and feed.",
+     "page": "p. 114",
+     "imgFile": "p114-contact.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c12-s02-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How does a contact insecticide control an insect?",
+     "choices": [
+      "It kills when the insect touches the spray or its residue, through the exoskeleton or the spiracles",
+      "It is absorbed into a plant that the insect eats",
+      "It must be eaten by the insect"
+     ],
+     "answer": 0,
+     "ref": "p. 128, Putting It Together question 1, and p. 114, 'Contact Insecticides'",
+     "why": "Contact products are absorbed through the exoskeleton or respiratory system, so thorough coverage matters."
+    },
+    {
+     "id": "c12-s02-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How does a systemic insecticide control an insect?",
+     "choices": [
+      "A plant absorbs it, and the insect dies as it feeds on plant tissue or sap",
+      "The insect walks across a treated floor",
+      "The insect breathes in a fog"
+     ],
+     "answer": 0,
+     "ref": "p. 128, Putting It Together question 1, and p. 115, 'Systemic Insecticides'",
+     "why": "Systemics control pests that feed on plants, and proper timing is essential."
+    },
+    {
+     "id": "c12-s02-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "How can an insect ingest a stomach poison indirectly?",
+     "choices": [
+      "By grooming residues from its exoskeleton",
+      "By eating a bait",
+      "By breathing through its spiracles"
+     ],
+     "answer": 0,
+     "ref": "p. 115, 'Stomach Poisons'",
+     "why": "Eating a bait is direct. Grooming residues or eating sprayed food is indirect."
+    },
+    {
+     "id": "c12-s02-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "When are contact insecticides most effective?",
+     "choices": [
+      "During the nymph or larva stage",
+      "During the egg stage",
+      "During the adult stage"
+     ],
+     "answer": 0,
+     "ref": "p. 114, 'Contact Insecticides'",
+     "why": "The nymph or larva is the pest's most vulnerable developmental stage."
+    },
+    {
+     "id": "c12-s02-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Rain falls soon after an outdoor treatment. Which type of insecticide is less affected once it is inside the plant?",
+     "choices": [
+      "Systemic",
+      "Contact",
+      "Space spray"
+     ],
+     "answer": 0,
+     "ref": "p. 115, 'Systemic Insecticides'",
+     "why": "Systemic products move throughout the plant, so weather affects them less."
+    },
+    {
+     "id": "c12-s02-t6",
+     "src": "test",
+     "kind": "tf",
+     "q": "Stomach poison describes the mode of action of an insecticide.",
+     "answer": false,
+     "ref": "p. 115, 'Stomach Poisons'",
+     "why": "It describes how the pesticide enters the body, not how it kills."
+    }
+   ]
+  },
+  {
+   "id": "c12-s03",
+   "chapter": "Chapter 12 · Insecticides and Application Methods",
+   "title": "Modes of action: nerves, water balance, and energy",
+   "pages": [
+    115,
+    115
+   ],
+   "body": [
+    {
+     "h": "Modes of Action: How Insecticides Work"
+    },
+    {
+     "p": [
+      "The **mode of action** is how the pesticide kills the insect.",
+      "For example, the mode of action could prevent the insect from being able to digest and metabolize food, cause the nervous system to stop communicating with the body, cause dehydration, or disrupt its ability to develop into an adult."
+     ]
+    },
+    {
+     "p": [
+      "Using an insecticide with the **same mode of action repeatedly** allows some insects to eventually resist the effects of the insecticide.",
+      "This concept will be discussed in more detail later in this chapter."
+     ]
+    },
+    {
+     "h": "Nerve Agents"
+    },
+    {
+     "p": [
+      "**Nerve agents** kill insect pests by negatively affecting the insect's nervous system.",
+      "The insecticide interacts with the insect's nervous system, causing it to malfunction.",
+      "This results in seizures, paralysis, or the impairment of other organs, which eventually kills the insect.",
+      "In some cases, the insecticide kills the insect immediately."
+     ]
+    },
+    {
+     "h": "Water Balance Disruptors (or Desiccants)"
+    },
+    {
+     "p": [
+      "Insects have a thin, waxy coating (**cuticle**) that covers their exoskeletons to prevent water loss.",
+      "Water balance disrupting insecticides scratch through this waxy coating into the exoskeleton or absorb the oils from the cuticle, causing the insect to lose water and **dehydrate**.",
+      "These insecticides, including **diatomaceous earth and silica gel**, are known as **desiccants**."
+     ]
+    },
+    {
+     "h": "Energy Production Disruptors"
+    },
+    {
+     "p": [
+      "All organisms must generate energy from the food they consume.",
+      "Several classes of insecticides inhibit or disrupt an insect's ability to produce energy.",
+      "Initially, the insect has enough stored energy to perform its basic bodily functions.",
+      "At first it can eat and digest food following exposure to the insecticide, but it cannot produce energy from the food.",
+      "Eventually, the insect runs out of energy, stops eating and moving, and dies.",
+      "Depending on the insecticide, these processes can be disrupted by different methods to shut down energy production."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c12-s03-r2",
+     "src": "review",
+     "kind": "mc",
+     "q": "What type of insecticide kills the insect by scratching its exoskeleton, causing it to lose water and dehydrate?",
+     "choices": [
+      "Desiccant",
+      "Insect growth regulator",
+      "Nerve agent"
+     ],
+     "answer": 0,
+     "ref": "p. 128, Review question 2",
+     "why": "Desiccants such as diatomaceous earth and silica gel scratch or absorb the waxy coating, and the insect dries out."
+    },
+    {
+     "id": "c12-s03-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What does mode of action mean?",
+     "choices": [
+      "How the pesticide kills the insect",
+      "How the pesticide is applied",
+      "How the pesticide is packaged"
+     ],
+     "answer": 0,
+     "ref": "p. 115, 'Modes of Action: How Insecticides Work'",
+     "why": "Mode of action is how the product kills, for example through the nerves or by dehydration."
+    },
+    {
+     "id": "c12-s03-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which of these is a desiccant?",
+     "choices": [
+      "Silica gel",
+      "Methoprene",
+      "Pyrethrin"
+     ],
+     "answer": 0,
+     "ref": "p. 115, 'Water Balance Disruptors (or Desiccants)'",
+     "why": "Diatomaceous earth and silica gel are desiccants."
+    },
+    {
+     "id": "c12-s03-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "After a treatment, insects have seizures and become paralyzed before they die. Which mode of action fits?",
+     "choices": [
+      "Nerve agent",
+      "Water balance disruptor",
+      "Energy production disruptor"
+     ],
+     "answer": 0,
+     "ref": "p. 115, 'Nerve Agents'",
+     "why": "Nerve agents make the nervous system malfunction, which causes seizures and paralysis."
+    },
+    {
+     "id": "c12-s03-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of an insect exposed to an energy production disruptor?",
+     "choices": [
+      "It dies at once from water loss",
+      "At first it can still eat and digest food",
+      "It cannot produce energy from its food",
+      "It runs out of energy, stops moving, and dies"
+     ],
+     "answer": 0,
+     "ref": "p. 115, 'Energy Production Disruptors'",
+     "why": "The insect first lives on stored energy, then runs out and dies. Water loss is the work of desiccants."
+    }
+   ]
+  },
+  {
+   "id": "c12-s04",
+   "chapter": "Chapter 12 · Insecticides and Application Methods",
+   "title": "Insect growth regulators (IGRs)",
+   "pages": [
+    115,
+    116
+   ],
+   "body": [
+    {
+     "h": "Insect Growth Regulators"
+    },
+    {
+     "p": [
+      "**Insect growth regulators (IGRs)** do not kill insects outright but prohibit or delay their development.",
+      "IGRs do **not typically kill adults** but only kill insects at key life stages.",
+      "IGRs with **chitin synthesis inhibitors** kill the insect by preventing it from properly forming an exoskeleton after it molts.",
+      "Other IGRs mimic the activity of **juvenile hormones**, causing the insect to develop into a deformed or sterile adult."
+     ]
+    },
+    {
+     "fig": "p116-igr"
+    },
+    {
+     "p": [
+      "Insects are **not likely to become resistant** to IGRs.",
+      "Since mammals do not molt like insects, these pesticides are typically not very toxic to humans and animals.",
+      "IGRs are often applied along with insecticides with different modes of action to control pests such as fleas, cockroaches, ants, and stored product pests.",
+      "Other IGRs are available for public health pests such as mosquitoes and ticks, while still others are used to manage termites.",
+      "IGRs are also used in pet pest control products, including flea and tick collars."
+     ]
+    },
+    {
+     "p": [
+      "Methoprene, hydroprene, and pyriproxyfen are three insect growth regulators commonly used by the structural pest control industry."
+     ]
+    },
+    {
+     "h": "Methoprene"
+    },
+    {
+     "p": [
+      "**Methoprene** acts like an insect hormone to control **fleas**.",
+      "It interferes with the immature flea's ability to grow and develop, preventing it from molting, laying eggs, or hatching normally."
+     ]
+    },
+    {
+     "h": "Hydroprene"
+    },
+    {
+     "p": [
+      "**Hydroprene** also mimics insect hormones and interferes with the insect's ability to develop and reproduce.",
+      "But its effects, such as sterility, body changes, water loss, and premature death, depend on the specific pest species.",
+      "Hydroprene controls **cockroaches, drain and fruit flies, bed bugs, and stored product pests**.",
+      "Cockroaches exposed to hydroprene will become deformed, develop crinkled wings, and become sterile."
+     ]
+    },
+    {
+     "h": "Pyriproxyfen"
+    },
+    {
+     "p": [
+      "**Pyriproxyfen** also mimics insect hormones and prevents immature insects from maturing into adults.",
+      "When applied to adult insects, pyriproxyfen reduces their fertility and prevents their eggs from hatching."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p116-igr",
+     "title": "Figure 12.2: Some insect growth regulators (IGRs) prevent the insect's exoskeleton from properly forming after it molts.",
+     "page": "p. 116",
+     "imgFile": "p116-igr.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c12-s04-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What do insect growth regulators do?",
+     "choices": [
+      "They prohibit or delay an insect's development",
+      "They kill adult insects on contact",
+      "They dry out the insect"
+     ],
+     "answer": 0,
+     "ref": "p. 115, 'Insect Growth Regulators'",
+     "why": "IGRs work at key life stages and do not typically kill adults."
+    },
+    {
+     "id": "c12-s04-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why are IGRs typically not very toxic to humans and animals?",
+     "choices": [
+      "Mammals do not molt like insects",
+      "They break down in water",
+      "They are made only from plants"
+     ],
+     "answer": 0,
+     "ref": "p. 116, 'Insect Growth Regulators'",
+     "why": "IGRs act on molting and insect hormones, which mammals do not share."
+    },
+    {
+     "id": "c12-s04-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which IGR does the manual describe as controlling fleas?",
+     "choices": [
+      "Methoprene",
+      "Hydroprene",
+      "Boric acid"
+     ],
+     "answer": 0,
+     "ref": "p. 116, 'Insect Growth Regulators'",
+     "why": "Methoprene keeps immature fleas from molting, laying eggs, or hatching normally."
+    },
+    {
+     "id": "c12-s04-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "After a treatment you find adult cockroaches with crinkled wings. Which product explains this?",
+     "choices": [
+      "Hydroprene",
+      "Silica gel",
+      "Pyrethrin"
+     ],
+     "answer": 0,
+     "ref": "p. 116, 'Insect Growth Regulators'",
+     "why": "Cockroaches exposed to hydroprene become deformed, develop crinkled wings, and become sterile."
+    },
+    {
+     "id": "c12-s04-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of IGRs?",
+     "choices": [
+      "Insects quickly become resistant to them",
+      "They are often applied with insecticides that have other modes of action",
+      "Some keep the exoskeleton from forming properly",
+      "They are used in flea and tick collars"
+     ],
+     "answer": 0,
+     "ref": "p. 116, 'Insect Growth Regulators'",
+     "why": "Insects are not likely to become resistant to IGRs."
+    }
+   ]
+  },
+  {
+   "id": "c12-s05",
+   "chapter": "Chapter 12 · Insecticides and Application Methods",
+   "title": "Conventional insecticides and synergists",
+   "pages": [
+    116,
+    117
+   ],
+   "body": [
+    {
+     "h": "Insecticide Classes"
+    },
+    {
+     "p": [
+      "Another way insecticides are classified is by similarities in their chemical composition and how they are manufactured.",
+      "They are typically grouped as either **conventional** or **biorational** insecticides."
+     ]
+    },
+    {
+     "h": "Conventional Insecticides"
+    },
+    {
+     "p": [
+      "**Conventional insecticides**, also referred to as synthetic insecticides, tend to be the most common type of insecticide.",
+      "The active ingredients are chemically manufactured from man-made materials and usually control several species of insect pests with a single application.",
+      "In addition, conventional insecticides normally provide extended control and are fast-acting and dependable.",
+      "However, they are often **broad-spectrum** insecticides: they kill all insects, both pest species and beneficial insects.",
+      "Although some older chemistries have been associated with environmental and human health issues, the newer synthetic insecticides tend to be more pest-specific, less environmentally risky, and less toxic to humans."
+     ]
+    },
+    {
+     "p": [
+      "One common group of synthetic insecticides is the **pyrethroids**.",
+      "This group was developed to mimic the naturally occurring insecticide **pyrethrin**.",
+      "Synthetic pyrethroids have improved activity and longer residual control than natural pyrethrin.",
+      "These synthetic products cause the insect's nerves to fire uncontrollably, which causes twitching, spasms, and eventual death."
+     ]
+    },
+    {
+     "p": [
+      "Another group of synthetic insecticides that mimic plant-derived insecticides are the **neonicotinoids**.",
+      "These insecticides are based on the chemical makeup of another naturally occurring insecticide, **nicotine**.",
+      "This group of insecticides also affects the insect's central nervous system.",
+      "However, neonicotinoids used outdoors raise concerns because they are **toxic to bees and other pollinators**."
+     ]
+    },
+    {
+     "h": "Synergists"
+    },
+    {
+     "p": [
+      "**Synergists** are chemicals that have very little effect on insects when used alone.",
+      "But when added to an insecticide, they become more effective at killing pests.",
+      "Many insects can break down some insecticides, which gives them time to recover after their exposure.",
+      "Synergists **stop or block this process**, giving the insecticide more time to work on controlling the pest.",
+      "This reduces the insect's recovery following the application."
+     ]
+    },
+    {
+     "p": [
+      "Synergists are widely used in canned insecticides or pressurized liquid spray products, particularly those containing pyrethrin and pyrethroids, helping to reduce the amount of active ingredient needed to control the pest and increase the product's killing power.",
+      "**Piperonyl butoxide (PBO)** and **MGK-264** are two commonly used synergists that are usually combined with pyrethrin and pyrethroid insecticides to make them more effective."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c12-s05-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What natural insecticide do pyrethroids mimic?",
+     "choices": [
+      "Pyrethrin",
+      "Nicotine",
+      "Boron"
+     ],
+     "answer": 0,
+     "ref": "p. 116, 'Conventional Insecticides'",
+     "why": "Pyrethroids mimic pyrethrin. Neonicotinoids are based on nicotine."
+    },
+    {
+     "id": "c12-s05-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is a synergist?",
+     "choices": [
+      "A chemical with little effect alone that makes an insecticide more effective",
+      "An insecticide that kills only one species",
+      "A powder that dries out insects"
+     ],
+     "answer": 0,
+     "ref": "pp. 116-117, 'Synergists'",
+     "why": "Synergists block the insect from breaking down the insecticide."
+    },
+    {
+     "id": "c12-s05-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which of these is a synergist?",
+     "choices": [
+      "Piperonyl butoxide (PBO)",
+      "Limonene",
+      "Methoprene"
+     ],
+     "answer": 0,
+     "ref": "p. 117, 'Synergists'",
+     "why": "PBO and MGK-264 are the two commonly used synergists."
+    },
+    {
+     "id": "c12-s05-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "What does broad-spectrum mean?",
+     "choices": [
+      "It kills all insects, pests and beneficial insects alike",
+      "It works in all weather",
+      "It kills only the target pest"
+     ],
+     "answer": 0,
+     "ref": "p. 116, 'Conventional Insecticides'",
+     "why": "Conventional insecticides are often broad-spectrum."
+    },
+    {
+     "id": "c12-s05-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A customer keeps bees next to the house. Which group of insecticides raises a special concern outdoors?",
+     "choices": [
+      "Neonicotinoids",
+      "Insect growth regulators",
+      "Desiccants"
+     ],
+     "answer": 0,
+     "ref": "p. 116, 'Conventional Insecticides'",
+     "why": "Neonicotinoids are toxic to bees and other pollinators."
+    }
+   ]
+  },
+  {
+   "id": "c12-s06",
+   "chapter": "Chapter 12 · Insecticides and Application Methods",
+   "title": "Biorational insecticides",
+   "pages": [
+    117,
+    118
+   ],
+   "body": [
+    {
+     "h": "Biorational Insecticides"
+    },
+    {
+     "p": [
+      "**Biorational insecticides**, also called biopesticides or reduced-risk pesticides, have active ingredients that can be synthetic or made from natural compounds.",
+      "These insecticides have **few adverse effects on humans or the environment**."
+     ]
+    },
+    {
+     "p": [
+      "Biorational insecticides are quite different from conventional broad-spectrum insecticides since they do not control pests in the same way.",
+      "Normally, biorational insecticides have **no residual activity after they have dried**, resulting in minimal effects on the environment.",
+      "Biorational insecticides can be grouped as **botanicals, inorganics, insect growth regulators, and microbial-based** insecticides."
+     ]
+    },
+    {
+     "h": "Botanicals"
+    },
+    {
+     "p": [
+      "**Botanical insecticides**, which are made from plants, have been around for centuries.",
+      "One of the oldest botanicals is **pyrethrum**, which is made from the flowers of certain varieties of chrysanthemums.",
+      "Pyrethrum mainly acts as a contact insecticide and is a commonly used botanical insecticide in structural pest management."
+     ]
+    },
+    {
+     "p": [
+      "Many of the products classified as minimum risk pesticides, or **25(b) products**, by the U.S. Environmental Protection Agency are oils derived from plants, such as eugenol or clove oil, cinnamon oil, and limonene (an extract from citrus peels).",
+      "Even though these insecticides are naturally derived and exempt from federal registration, they still come under the same state and other federal regulations as conventional pesticides."
+     ]
+    },
+    {
+     "h": "Inorganic Insecticides"
+    },
+    {
+     "p": [
+      "**Inorganic insecticides** are normally made of naturally occurring deposits of minerals or chemical compounds that are mined.",
+      "This includes boron, which is used to make **boric acid**.",
+      "This compound acts as a stomach poison and a desiccant.",
+      "Another type of inorganic insecticide uses the shell remains of fossilized diatoms (tiny aquatic organisms) to make **diatomaceous earth and silica gel**.",
+      "Both products are desiccants because the sharp edges of the diatoms scratch the insect's exoskeleton, causing its internal tissues to dry out.",
+      "These insecticides are **slow-acting but provide long residual activity**."
+     ]
+    },
+    {
+     "h": "Insect Growth Regulators"
+    },
+    {
+     "p": [
+      "As was previously discussed, insect growth regulators, or IGRs, are a group of compounds that disrupt the growth and development of insects.",
+      "They typically have a very low toxicity to humans and animals."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c12-s06-r3",
+     "src": "review",
+     "kind": "mc",
+     "q": "Which of the following is a general characteristic of a biorational pesticide?",
+     "choices": [
+      "Broad-spectrum",
+      "Long residual activity",
+      "Minimal environmental effects"
+     ],
+     "answer": 2,
+     "ref": "p. 128, Review question 3",
+     "why": "Biorational insecticides normally have no residual activity after they dry, so their effects on the environment are minimal."
+    },
+    {
+     "id": "c12-s06-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is pyrethrum made from?",
+     "choices": [
+      "Chrysanthemum flowers",
+      "Citrus peels",
+      "Fossilized diatoms"
+     ],
+     "answer": 0,
+     "ref": "p. 117, 'Botanicals'",
+     "why": "Pyrethrum is one of the oldest botanicals and acts mainly as a contact insecticide."
+    },
+    {
+     "id": "c12-s06-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How does boric acid work?",
+     "choices": [
+      "As a stomach poison and a desiccant",
+      "As an insect growth regulator",
+      "As a synergist"
+     ],
+     "answer": 0,
+     "ref": "p. 117, 'Inorganic Insecticides'",
+     "why": "Boric acid is made from boron, an inorganic material."
+    },
+    {
+     "id": "c12-s06-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You need an inorganic product that keeps working for a long time in a dry wall void, even if it is slow. Which one fits?",
+     "choices": [
+      "Diatomaceous earth",
+      "Pyrethrum",
+      "Clove oil"
+     ],
+     "answer": 0,
+     "ref": "p. 117, 'Inorganic Insecticides'",
+     "why": "Diatomaceous earth and silica gel are slow-acting but provide long residual activity."
+    },
+    {
+     "id": "c12-s06-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT one of the groups of biorational insecticides?",
+     "choices": [
+      "Pyrethroids",
+      "Botanicals",
+      "Inorganics",
+      "Microbial-based insecticides"
+     ],
+     "answer": 0,
+     "ref": "p. 117, 'Biorational Insecticides'",
+     "why": "Pyrethroids are conventional (synthetic) insecticides."
+    },
+    {
+     "id": "c12-s06-t5",
+     "src": "test",
+     "kind": "tf",
+     "q": "A 25(b) product is exempt from all state and federal regulations.",
+     "answer": false,
+     "ref": "p. 117, 'Botanicals'",
+     "why": "It is exempt from federal registration, but the same state and other federal regulations still apply."
+    }
+   ]
+  },
+  {
+   "id": "c12-s07",
+   "chapter": "Chapter 12 · Insecticides and Application Methods",
+   "title": "Microbial-based products",
+   "pages": [
+    117,
+    118
+   ],
+   "body": [
+    {
+     "h": "Microbial-Based Products"
+    },
+    {
+     "p": [
+      "**Microbial-based products** are insecticides that use a microorganism (**bacteria or fungi**) as an active ingredient to control insect pests.",
+      "Bacillus thuringiensis israelensis, or **Bti**, is a naturally occurring bacteria commonly used to control **mosquitoes and black flies**.",
+      "However, other microbial-based products for structural pest management are currently very limited."
+     ]
+    },
+    {
+     "p": [
+      "One microbial-based product is available for **bed bugs**.",
+      "It contains the naturally occurring fungal spores **Beauveria bassiana** Strain GHA, which are contained in an oil formulation.",
+      "The fungal spores act like a contact insecticide.",
+      "They stick to the feet and outer cuticle of the bed bug's exoskeleton when they come into contact with treated surfaces."
+     ]
+    },
+    {
+     "p": [
+      "Upon contacting a bed bug, the spores germinate and penetrate its exoskeleton, developing in the circulatory system, where they invade the bed bug's body.",
+      "Infected bed bugs take fungal spores back to harborages, where the spores are **transferred to other bed bugs** by direct contact.",
+      "Bed bugs are killed within **4 to 10 days** after exposure to the spores.",
+      "This product is sensitive to **humidity** and may be less effective or persistent in very dry environments."
+     ]
+    },
+    {
+     "fig": "p118-aprehend"
+    }
+   ],
+   "figures": [
+    {
+     "id": "p118-aprehend",
+     "title": "Figure 12.3: One microbial-based product is available for bed bugs containing the naturally occurring fungal spores Beauveria bassiana.",
+     "page": "p. 118",
+     "imgFile": "p118-aprehend.jpg",
+     "explain": [
+      "Infected bed bugs carry these fungal spores back to harborages, transferring them to other bed bugs by direct contact."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c12-s07-r4",
+     "src": "review",
+     "kind": "mc",
+     "q": "What group of biorational insecticides use bacteria or fungi as an active ingredient?",
+     "choices": [
+      "Botanical",
+      "Inorganic",
+      "Microbial"
+     ],
+     "answer": 2,
+     "ref": "p. 128, Review question 4",
+     "why": "Microbial-based products use a microorganism as the active ingredient."
+    },
+    {
+     "id": "c12-s07-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is Bti commonly used to control?",
+     "choices": [
+      "Mosquitoes and black flies",
+      "Bed bugs",
+      "Cockroaches"
+     ],
+     "answer": 0,
+     "ref": "p. 117, 'Microbial-Based Products'",
+     "why": "Bti is a naturally occurring bacteria used against mosquitoes and black flies."
+    },
+    {
+     "id": "c12-s07-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How soon are bed bugs killed after exposure to Beauveria bassiana spores?",
+     "choices": [
+      "Within 4 to 10 days",
+      "Within an hour",
+      "Within 4 to 10 weeks"
+     ],
+     "answer": 0,
+     "ref": "p. 118, 'Microbial-Based Products'",
+     "why": "The spores germinate, penetrate the exoskeleton, and invade the body."
+    },
+    {
+     "id": "c12-s07-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A building is very dry in winter. Why might the fungal bed bug product work less well there?",
+     "choices": [
+      "It is sensitive to humidity",
+      "It freezes in winter",
+      "Bed bugs leave dry buildings"
+     ],
+     "answer": 0,
+     "ref": "p. 118, 'Microbial-Based Products'",
+     "why": "The product may be less effective or persistent in very dry environments."
+    },
+    {
+     "id": "c12-s07-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of the fungal product for bed bugs?",
+     "choices": [
+      "It works only if the bed bug eats it",
+      "Its spores stick to the feet and cuticle",
+      "Infected bed bugs pass the spores to others",
+      "It comes in an oil formulation"
+     ],
+     "answer": 0,
+     "ref": "p. 118, 'Microbial-Based Products'",
+     "why": "The spores act like a contact insecticide."
+    }
+   ]
+  },
+  {
+   "id": "c12-s08",
+   "chapter": "Chapter 12 · Insecticides and Application Methods",
+   "title": "Repellent insecticides",
+   "pages": [
+    118,
+    119
+   ],
+   "body": [
+    {
+     "h": "Other Insecticide Characteristics: Repellency"
+    },
+    {
+     "p": [
+      "Besides an insecticide's mode of action, **repellency** is an additional property to consider when selecting a product.",
+      "Insecticides are either repellent or non-repellent to the target pest or pests."
+     ]
+    },
+    {
+     "p": [
+      "Selecting a product based on its repellency depends on the intent of the application.",
+      "Using the wrong repellency can make the pest problem worse.",
+      "For instance, at times, using a repellent insecticide indoors may make the pests search for new areas, increasing the areas of infestation."
+     ]
+    },
+    {
+     "h": "Repellent Insecticides"
+    },
+    {
+     "p": [
+      "**Repellent insecticides** make an area unappealing and cause pests to move away from that location.",
+      "Because repellent insecticides create a chemical barrier, they are effective in **preventing pests from entering** a structure, such as thresholds, expansion joints, large doors, and similar areas.",
+      "When specifically dealing with ants, repellent insecticides may cause the colonies of some ant species to split (**bud**), forming additional colonies."
+     ]
+    },
+    {
+     "p": [
+      "The specific mechanism of repellency can vary across different insecticides.",
+      "Some repellent insecticides are **contact stimulants**, meaning they cause insects to move more when they contact the pesticide.",
+      "These often will not make the insects move in one direction or another but move more overall, eventually causing them to leave the treated area.",
+      "In general, contact stimulants tend to be longer-lasting but can only affect the insect when directly contacting treated surfaces."
+     ]
+    },
+    {
+     "p": [
+      "Other repellent pesticides are **olfactory repellents**, which repel insects by smell.",
+      "Olfactory repellents may cause a directional response or simply stimulate movement.",
+      "These repellents tend to repel for shorter periods but may repel insects from larger areas along with repelling flying insects."
+     ]
+    },
+    {
+     "p": [
+      "Pesticide labels are often unclear about the repellent properties of an insecticide.",
+      "While there are exceptions, pyrethrin and most pyrethroids are contact stimulant repellents, and many botanical insecticides are olfactory repellents.",
+      "Many of the neonicotinoid insecticides tend to be **non-repellent**."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c12-s08-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What can happen when a repellent insecticide is used on some ant species?",
+     "choices": [
+      "The colony splits (buds) and forms additional colonies",
+      "The queen leaves the building",
+      "The ants stop looking for food"
+     ],
+     "answer": 0,
+     "ref": "p. 118, 'Repellent Insecticides'",
+     "why": "Repellents may cause colonies of some ant species to bud."
+    },
+    {
+     "id": "c12-s08-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You want to keep pests from coming in at a large door and its threshold. Which type of insecticide fits?",
+     "choices": [
+      "Repellent",
+      "Bait",
+      "Insect growth regulator"
+     ],
+     "answer": 0,
+     "ref": "p. 118, 'Repellent Insecticides'",
+     "why": "Repellents create a chemical barrier that prevents pests from entering a structure."
+    },
+    {
+     "id": "c12-s08-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of olfactory repellents?",
+     "choices": [
+      "They work only when the insect touches the treated surface",
+      "They repel insects by smell",
+      "They repel for shorter periods than contact stimulants",
+      "Many botanical insecticides are olfactory repellents"
+     ],
+     "answer": 0,
+     "ref": "p. 118, 'Repellent Insecticides'",
+     "why": "Contact stimulants need contact. Olfactory repellents work by smell, over larger areas."
+    }
+   ]
+  },
+  {
+   "id": "c12-s09",
+   "chapter": "Chapter 12 · Insecticides and Application Methods",
+   "title": "Knockdown insecticides and flushing agents",
+   "pages": [
+    119,
+    119
+   ],
+   "body": [
+    {
+     "h": "Knockdown"
+    },
+    {
+     "p": [
+      "Repellent insecticides can also provide a quick knockdown of insects.",
+      "**Knockdown insecticides** cause partial paralysis of insects following an application.",
+      "Exposure to these products causes twitching or some movement that usually precedes death.",
+      "For example, some insecticides, such as pyrethroids, cause knockdown within a few minutes, while other compounds act much slower.",
+      "This depends on the pest species being targeted and the method of application."
+     ]
+    },
+    {
+     "h": "Flushing Agent"
+    },
+    {
+     "p": [
+      "**Flushing agents** are another type of repellent insecticide. They irritate pests, forcing them out of harborages.",
+      "These insecticides are typically used as an **inspection tool** for cockroaches and bed bugs to help locate areas where control efforts should be focused.",
+      "They are applied as an aerosol, liquid, or dust to cracks, crevices, and other areas where cockroaches and bed bugs can be found.",
+      "Flushing agents commonly contain pyrethrins, pyrethrum, and repellent pyrethroids as the active ingredient."
+     ]
+    },
+    {
+     "p": [
+      "Typically, flushing agents have very little or no residual activity, so most insect pests are only temporarily affected, but those directly contacted may be killed.",
+      "Because of this, flushing agents are used in conjunction with **residual insecticides**.",
+      "Another use of flushing agents is to force pests out of hiding so they contact treated surfaces following the application of a residual insecticide.",
+      "However, flushing agents may irritate the insects enough to prevent them from taking bait formulations."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c12-s09-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is a flushing agent mainly used for?",
+     "choices": [
+      "Forcing pests out of harborages during an inspection",
+      "Rinsing out spray tanks",
+      "Giving months of residual control"
+     ],
+     "answer": 0,
+     "ref": "p. 119, 'Flushing Agent'",
+     "why": "Flushing agents irritate cockroaches and bed bugs so that you can see where they hide."
+    },
+    {
+     "id": "c12-s09-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What does a knockdown insecticide do?",
+     "choices": [
+      "It causes partial paralysis of insects",
+      "It keeps insects from molting",
+      "It dries out insects over weeks"
+     ],
+     "answer": 0,
+     "ref": "p. 119, 'Repellent Insecticides'",
+     "why": "Knockdown brings twitching that usually precedes death. Pyrethroids do this within minutes."
+    },
+    {
+     "id": "c12-s09-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why are flushing agents used together with residual insecticides?",
+     "choices": [
+      "They have very little or no residual activity of their own",
+      "They make the residual insecticide smell better",
+      "They keep insects inside their harborages"
+     ],
+     "answer": 0,
+     "ref": "p. 119, 'Flushing Agent'",
+     "why": "Flushed insects then touch the surfaces treated with the residual insecticide."
+    },
+    {
+     "id": "c12-s09-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You flush cockroaches from a cabinet where you also want to use bait. What is the risk?",
+     "choices": [
+      "The irritated insects may not take the bait",
+      "The bait becomes a flushing agent",
+      "The cockroaches grow resistant at once"
+     ],
+     "answer": 0,
+     "ref": "p. 119, 'Flushing Agent'",
+     "why": "Flushing agents may irritate insects enough to prevent them from taking bait."
+    }
+   ]
+  },
+  {
+   "id": "c12-s10",
+   "chapter": "Chapter 12 · Insecticides and Application Methods",
+   "title": "Non-repellent insecticides and baits",
+   "pages": [
+    119,
+    120
+   ],
+   "body": [
+    {
+     "h": "Non-Repellent Insecticides"
+    },
+    {
+     "p": [
+      "Insects do not detect **non-repellent insecticides**, so they will still enter treated areas.",
+      "Insects will be exposed to the insecticide through direct contact, usually by walking across the insecticide following its application.",
+      "Because stomach poisons must be ingested, they are also non-repellent insecticides.",
+      "When treating insects such as cockroaches, non-repellent insecticides do not cause them to move to new locations within a structure.",
+      "In addition, choose non-repellent insecticides so cockroaches still continue to feed even if bait placements become contaminated."
+     ]
+    },
+    {
+     "p": [
+      "When controlling ants, a non-repellent insecticide should be used to control those ant species that have the potential to **bud**."
+     ]
+    },
+    {
+     "h": "Baits"
+    },
+    {
+     "p": [
+      "**Baits** are an example of a non-repellent insecticide.",
+      "To be effective, they must attract the target pest so they can be consumed.",
+      "Baits are a combination of a **slow-acting active ingredient** mixed with a **food-type substance** that attracts the target pest.",
+      "They are applied in bait stations or directly into cracks and crevices and are available as gels, liquids, granules, or prefilled single-use bait stations."
+     ]
+    },
+    {
+     "p": [
+      "As a rule, baits are odorless, produce no vapors, have low human toxicity, and last for long periods.",
+      "**Avoid using repellent insecticide sprays around baits** because they can contaminate the bait, preventing target pests from feeding on it.",
+      "In addition, bait placements and stations should regularly be checked and replaced because, over time, they can dry out or turn rancid, becoming unattractive."
+     ]
+    },
+    {
+     "p": [
+      "Baits have become the **primary insecticide formulation** used in structural pest management, particularly for ants and cockroaches.",
+      "When used for ants, baits contain attractants made of carbohydrates (sugars), proteins, oils, or a combination of these materials.",
+      "In most cases, **gel and liquid ant baits** primarily contain carbohydrate attractants, while **granular baits** tend to use protein and/or oil attractants."
+     ]
+    },
+    {
+     "fig": "p120-antbait"
+    },
+    {
+     "p": [
+      "The effectiveness of an attractant will depend on the targeted species of ant, the time of year the bait is used, and competing food sources.",
+      "Ant baits must also be slow-acting to ensure the entire colony will be controlled.",
+      "To kill an ant colony, foraging ants must **return to the nest**, share the bait with other workers, larvae, and queen(s), and recruit more foragers to return to the bait."
+     ]
+    },
+    {
+     "p": [
+      "Baits used to control cockroaches are designed to be directly consumed by the cockroach since they are not social insects.",
+      "However, baits can indirectly control cockroaches if they eat the **feces or carcasses** of cockroaches that feed on a bait."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p120-antbait",
+     "title": "Figure 12.4: Baits have become the primary insecticide formulation for ant control.",
+     "page": "p. 120",
+     "imgFile": "p120-antbait.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c12-s10-r5",
+     "src": "review",
+     "kind": "mc",
+     "q": "Which of the following is a type of non-repellent insecticide?",
+     "choices": [
+      "Bait",
+      "Flushing agent",
+      "Foam"
+     ],
+     "answer": 0,
+     "ref": "p. 128, Review question 5",
+     "why": "Baits must be eaten, so they are non-repellent. Flushing agents are repellent."
+    },
+    {
+     "id": "c12-s10-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why must ant baits be slow-acting?",
+     "choices": [
+      "So foragers can carry the bait back and share it with the whole colony",
+      "So the bait does not dry out",
+      "So it lasts through the winter"
+     ],
+     "answer": 0,
+     "ref": "p. 120, 'Baits'",
+     "why": "Foraging ants must return to the nest and share the bait with workers, larvae, and queen(s)."
+    },
+    {
+     "id": "c12-s10-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A coworker sprays a repellent insecticide right next to bait placements. What is the problem?",
+     "choices": [
+      "The spray can contaminate the bait, and the pests stop feeding on it",
+      "The bait becomes too strong",
+      "The spray turns into a bait"
+     ],
+     "answer": 0,
+     "ref": "p. 119, 'Baits'",
+     "why": "Avoid repellent sprays around baits. This is also one of the state's sample exam topics."
+    },
+    {
+     "id": "c12-s10-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which attractant do gel and liquid ant baits mainly contain?",
+     "choices": [
+      "Carbohydrates (sugars)",
+      "Proteins",
+      "Oils"
+     ],
+     "answer": 0,
+     "ref": "p. 120, 'Baits'",
+     "why": "Granular baits tend to use protein or oil attractants."
+    },
+    {
+     "id": "c12-s10-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "How can a bait kill cockroaches that never touched it?",
+     "choices": [
+      "They eat the feces or carcasses of cockroaches that fed on it",
+      "They smell the bait",
+      "Workers bring the bait to the nest"
+     ],
+     "answer": 0,
+     "ref": "p. 120, 'Baits'",
+     "why": "Cockroaches are not social insects and do not share food, but they eat feces and carcasses."
+    },
+    {
+     "id": "c12-s10-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of baits as a rule?",
+     "choices": [
+      "They act as a chemical barrier that drives pests away",
+      "They are odorless and produce no vapors",
+      "They have low human toxicity",
+      "They can dry out or turn rancid over time"
+     ],
+     "answer": 0,
+     "ref": "p. 119, 'Baits'",
+     "why": "Baits attract the pest. A barrier is the job of a repellent insecticide."
+    }
+   ]
+  },
+  {
+   "id": "c12-s11",
+   "chapter": "Chapter 12 · Insecticides and Application Methods",
+   "title": "Application methods: broadcast, crack and crevice, perimeter",
+   "pages": [
+    120,
+    121
+   ],
+   "body": [
+    {
+     "h": "Part 2: Pesticide Application Methods"
+    },
+    {
+     "p": [
+      "The Environmental Protection Agency (EPA) has defined specific application methods for managing structural pests.",
+      "You need to know and understand these terms to ensure pesticides are properly applied."
+     ]
+    },
+    {
+     "h": "Broadcast or General Treatment"
+    },
+    {
+     "p": [
+      "A **broadcast or general treatment** is an application made to a **broad surface area** such as floors, walls, and crawlspaces or as an outdoor application to turf and ornamental plants.",
+      "Typically, broadcast applications are made using a liquid spray or granules."
+     ]
+    },
+    {
+     "h": "Crack and Crevice Treatment"
+    },
+    {
+     "p": [
+      "A **crack and crevice treatment** is where small amounts of the pesticide are applied **directly into openings or gaps** (cracks and crevices) of buildings, cabinets, and similar areas where pests may live, hide, or enter a structure.",
+      "These openings or gaps commonly occur at expansion joints, between different construction elements (for example, wood on concrete), and underneath equipment and flooring.",
+      "Baits, dusts, liquids, and aerosols are typically applied into cracks and crevices."
+     ]
+    },
+    {
+     "fig": "p120-crack"
+    },
+    {
+     "box": "Figure 12.6: A Crack and Crevice Label",
+     "p": [
+      "Some insecticide labels may specify that applications are limited to a crack and crevice.",
+      "Inject into cracks and crevices or void spaces where insects may be harboring, living, and breeding.",
+      "In light infestations or maintenance treatments, move the injection tube along cracks and crevices at the rate of 1 linear foot per second.",
+      "For heavy infestations or clean-out treatments, move the injection tube along cracks and crevices at the rate of 6 inches per second.",
+      "Several holes may be required in long-running voids."
+     ]
+    },
+    {
+     "h": "Perimeter or Barrier Treatment"
+    },
+    {
+     "p": [
+      "A **perimeter or barrier treatment** is an insecticide application made around the **exterior of a structure's foundation** to prevent pest entry.",
+      "Typically, it involves applying a liquid or granular insecticide to soil or mulch around the foundation of a structure.",
+      "Usually, the application extends **1 to 2 feet** from the foundation but can be up to **10 feet**.",
+      "When using a liquid insecticide, a coarse spray can also be applied to the foundation wall up to a height of **2 to 3 feet**."
+     ]
+    },
+    {
+     "fig": "p121-perimeter"
+    },
+    {
+     "box": "Figure 12.8: A Perimeter Label",
+     "p": [
+      "Treat area adjacent to buildings in a band up to 10 feet wide.",
+      "Also treat the building foundation to a height of 2 to 3 feet in areas where pests are active or can find entrance.",
+      "Apply just enough dilution to adequately cover the area without excessive dripping or runoff.",
+      "If mulch is heavy, rake it back to expose soil before treating.",
+      "Avoid contact with treated surfaces until dry."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p120-crack",
+     "title": "Figure 12.5: Crack and crevice treatments are where small amounts of an insecticide are applied directly into openings and gaps.",
+     "page": "p. 120",
+     "imgFile": "p120-crack.jpg"
+    },
+    {
+     "id": "p121-perimeter",
+     "title": "Figure 12.7: Perimeter or barrier treatments normally extend 1 to 2 feet from the foundation but can be up to 10 feet.",
+     "page": "p. 121",
+     "imgFile": "p121-perimeter.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c12-s11-r6a",
+     "src": "review",
+     "kind": "mc",
+     "q": "For each application method, select the area or way it is used. Broadcast:",
+     "choices": [
+      "An application made around the exterior of foundations.",
+      "An application that is made into an empty space of construction elements.",
+      "An application made to broad surface areas.",
+      "An application of a non-residual insecticide into the air as an aerosol or an ultrafine spray.",
+      "An application that applies small amounts of pesticide directly into areas where pests may live or hide."
+     ],
+     "answer": 2,
+     "ref": "p. 128, Review question 6A",
+     "why": "Broadcast treatments cover broad areas such as floors, walls, crawlspaces, or turf."
+    },
+    {
+     "id": "c12-s11-r6b",
+     "src": "review",
+     "kind": "mc",
+     "q": "For each application method, select the area or way it is used. Crack and crevice:",
+     "choices": [
+      "An application made around the exterior of foundations.",
+      "An application that is made into an empty space of construction elements.",
+      "An application made to broad surface areas.",
+      "An application of a non-residual insecticide into the air as an aerosol or an ultrafine spray.",
+      "An application that applies small amounts of pesticide directly into areas where pests may live or hide."
+     ],
+     "answer": 4,
+     "ref": "p. 128, Review question 6B",
+     "why": "Small amounts go directly into openings or gaps where pests live, hide, or enter."
+    },
+    {
+     "id": "c12-s11-r6c",
+     "src": "review",
+     "kind": "mc",
+     "q": "For each application method, select the area or way it is used. Perimeter:",
+     "choices": [
+      "An application made around the exterior of foundations.",
+      "An application that is made into an empty space of construction elements.",
+      "An application made to broad surface areas.",
+      "An application of a non-residual insecticide into the air as an aerosol or an ultrafine spray.",
+      "An application that applies small amounts of pesticide directly into areas where pests may live or hide."
+     ],
+     "answer": 0,
+     "ref": "p. 128, Review question 6C",
+     "why": "A perimeter or barrier treatment goes around the outside of the foundation to prevent pest entry."
+    },
+    {
+     "id": "c12-s11-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How far from the foundation does a perimeter treatment usually extend?",
+     "choices": [
+      "1 to 2 feet, but it can be up to 10 feet",
+      "10 to 20 feet",
+      "6 inches at most"
+     ],
+     "answer": 0,
+     "ref": "p. 121, 'Perimeter or Barrier Treatment'",
+     "why": "A liquid can also go up the foundation wall to a height of 2 to 3 feet."
+    },
+    {
+     "id": "c12-s11-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You inject a small amount of insecticide into the gap where a wooden cabinet meets a concrete floor. What type of treatment is this?",
+     "choices": [
+      "Crack and crevice",
+      "Broadcast",
+      "Space"
+     ],
+     "answer": 0,
+     "ref": "p. 121, 'Crack and Crevice Treatment'",
+     "why": "Gaps between different construction elements are typical crack and crevice sites."
+    }
+   ]
+  },
+  {
+   "id": "c12-s12",
+   "chapter": "Chapter 12 · Insecticides and Application Methods",
+   "title": "Application methods: space, spot, and void",
+   "pages": [
+    121,
+    122
+   ],
+   "body": [
+    {
+     "h": "Space Treatment"
+    },
+    {
+     "p": [
+      "A **space treatment** is the application of a **non-residual insecticide** as an aerosol or ultrafine spray **into the air** to control flying insects and exposed crawling insects in confined spaces.",
+      "These applications use a fogger or mister to produce spray droplets that remain airborne for an extended time, usually **1 to 2 hours**.",
+      "The spray droplets do not penetrate cracks and crevices and only control those insects directly contacted by the spray."
+     ]
+    },
+    {
+     "h": "Spot or Targeted Treatment"
+    },
+    {
+     "p": [
+      "A **spot or targeted treatment** is the application of a liquid insecticide to a **limited-size surface area** on which insects are likely to be found.",
+      "The area cannot exceed **2 square feet** (for example, a 1-foot by 2-foot area) but can be any shape.",
+      "This includes areas like floors, interior and exterior walls, and the undersides of equipment.",
+      "The total area of treated spots may not exceed **20 percent** of the total area."
+     ]
+    },
+    {
+     "fig": "p122-spot"
+    },
+    {
+     "box": "Figure 12.10: A Spot Treatment Label",
+     "p": [
+      "Labels can specify that applications are limited to a spot treatment.",
+      "Hold nozzle between 12 to 18 inches from the surface to be treated.",
+      "Release product at a rate of 4 seconds per 2 square feet.",
+      "Each spot treatment must not exceed 2 square feet."
+     ]
+    },
+    {
+     "h": "Void Treatment"
+    },
+    {
+     "p": [
+      "A **void treatment** is the application of a **residual insecticide into an empty space**, such as those found inside walls or ceilings, behind kickplates, or inside table legs.",
+      "This type of application is typically made using a **dust or foam** formulation since the insecticide needs to spread out and cover all surfaces of the void.",
+      "When making these applications, avoid overapplying or using too much pressure, which may result in the insecticide escaping through cracks onto nontarget areas.",
+      "In some cases, drilling a hole to access a void may be necessary to apply the pesticide."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p122-spot",
+     "title": "Figure 12.9: A spot treatment does not exceed 2 square feet, an area that is 1 foot by 2 feet.",
+     "page": "p. 122",
+     "imgFile": "p122-spot.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c12-s12-r6d",
+     "src": "review",
+     "kind": "mc",
+     "q": "For each application method, select the area or way it is used. Space:",
+     "choices": [
+      "An application made around the exterior of foundations.",
+      "An application that is made into an empty space of construction elements.",
+      "An application made to broad surface areas.",
+      "An application of a non-residual insecticide into the air as an aerosol or an ultrafine spray.",
+      "An application that applies small amounts of pesticide directly into areas where pests may live or hide."
+     ],
+     "answer": 3,
+     "ref": "p. 128, Review question 6D",
+     "why": "Space treatments use a fogger or mister to put droplets into the air."
+    },
+    {
+     "id": "c12-s12-r6e",
+     "src": "review",
+     "kind": "mc",
+     "q": "For each application method, select the area or way it is used. Void:",
+     "choices": [
+      "An application made around the exterior of foundations.",
+      "An application that is made into an empty space of construction elements.",
+      "An application made to broad surface areas.",
+      "An application of a non-residual insecticide into the air as an aerosol or an ultrafine spray.",
+      "An application that applies small amounts of pesticide directly into areas where pests may live or hide."
+     ],
+     "answer": 1,
+     "ref": "p. 128, Review question 6E",
+     "why": "Voids are empty spaces such as those inside walls or ceilings or behind kickplates."
+    },
+    {
+     "id": "c12-s12-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is the largest area allowed for one spot treatment?",
+     "choices": [
+      "2 square feet",
+      "10 square feet",
+      "20 square feet"
+     ],
+     "answer": 0,
+     "ref": "p. 122, 'Spot or Targeted Treatment'",
+     "why": "A spot cannot exceed 2 square feet, and all spots together cannot exceed 20 percent of the total area."
+    },
+    {
+     "id": "c12-s12-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which formulations are typically used for a void treatment?",
+     "choices": [
+      "Dust or foam",
+      "Granules",
+      "Paste bait"
+     ],
+     "answer": 0,
+     "ref": "p. 122, 'Void Treatment'",
+     "why": "Dust and foam spread out and cover all surfaces of the void."
+    },
+    {
+     "id": "c12-s12-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You fog a room for flying insects. What about insects hiding deep in the cracks?",
+     "choices": [
+      "The droplets do not reach them",
+      "The droplets kill them within 1 to 2 hours",
+      "They are controlled by the residue"
+     ],
+     "answer": 0,
+     "ref": "p. 121, 'Space Treatment'",
+     "why": "Droplets do not penetrate cracks and crevices, and the product is non-residual."
+    },
+    {
+     "id": "c12-s12-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A room has 100 square feet of floor. How much of it may be treated in total with spot treatments?",
+     "choices": [
+      "20 square feet",
+      "2 square feet",
+      "50 square feet"
+     ],
+     "answer": 0,
+     "ref": "p. 122, 'Spot or Targeted Treatment'",
+     "why": "The total of all spots may not exceed 20 percent of the total area, and 20 percent of 100 is 20."
+    }
+   ]
+  },
+  {
+   "id": "c12-s13",
+   "chapter": "Chapter 12 · Insecticides and Application Methods",
+   "title": "Pesticide resistance",
+   "pages": [
+    122,
+    123
+   ],
+   "body": [
+    {
+     "h": "Part 3: Pesticide Resistance"
+    },
+    {
+     "p": [
+      "**Insecticide resistance** can become a serious problem when a particular insect species is frequently treated using the **same product or very similar products**.",
+      "Initially, most of the individuals in a pest population will be killed by the insecticide, but over time, fewer individuals may be killed.",
+      "This is due to slight **genetic differences** in some individuals who can survive the insecticide application.",
+      "The surviving individuals are able to pass this resistant trait onto their offspring.",
+      "Resistance happens more quickly in pests with a **high reproductive rate** (several generations a year).",
+      "Eventually, these resistant individuals make up most of the pest population, resulting in the failure of the insecticide to control the pests because of their resistance."
+     ]
+    },
+    {
+     "fig": "p123-resistance"
+    },
+    {
+     "p": [
+      "To address these concerns regarding resistance, insecticides have been classified by the **Insecticide Resistance Action Committee (IRAC)** based on their mode of action, such as interfering with the insect's nerves or muscles or affecting their growth or development.",
+      "The mode of action is broken down further into **sites of action**, which refer to the specific biological systems or locations affected within the pest.",
+      "Each type of insecticide site of action has been assigned a number, called the **group number**, which is displayed on many product labels.",
+      "In Figure 12.12, Advion WDG is a Group 22 insecticide, which indicates it is a nerve agent."
+     ]
+    },
+    {
+     "fig": "p123-label"
+    },
+    {
+     "p": [
+      "This classification system allows applicators to easily identify those insecticides with the same site of action (they have the same group number) so a product with a different site of action can be selected.",
+      "When the group number is not provided on a pesticide label, it can be determined by looking up the product's active ingredient(s)."
+     ]
+    },
+    {
+     "h": "Preventing Resistance"
+    },
+    {
+     "p": [
+      "Several measures can be taken to prevent resistance:"
+     ]
+    },
+    {
+     "list": [
+      "Always follow IPM principles and use nonchemical methods first to reduce insecticide dependency.",
+      "Only apply insecticides when needed and follow the label instructions, making sure to apply the insecticide properly.",
+      "Finally, insecticides with **different sites of action** should be rotated or combined into a pest management program."
+     ]
+    },
+    {
+     "p": [
+      "Combining control measures will reduce the chance of a pest population developing resistance to a particular pesticide.",
+      "Some examples of structural pests that have developed insecticide resistance include **bed bugs, German cockroaches, house flies, and red flour beetles**."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p123-resistance",
+     "title": "Figure 12.11: The repeated application of insecticides with the same mode of action can lead to the development of a pest population that becomes resistant to that particular group of insecticides.",
+     "page": "p. 123",
+     "imgFile": "p123-resistance.jpg",
+     "explain": [
+      "The dark insects are resistant.",
+      "The insecticide will initially kill most pests (Application 1).",
+      "Those not killed pass on their resistance traits to future generations (Application 2).",
+      "At some point, the insecticide will no longer be effective (Application 3)."
+     ]
+    },
+    {
+     "id": "p123-label",
+     "title": "Figure 12.12: A numbering system displayed on many product labels has been developed to identify insecticides with the same mode of action.",
+     "page": "p. 123",
+     "imgFile": "p123-label.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c12-s13-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What does the group number on an insecticide label show?",
+     "choices": [
+      "The insecticide's site of action",
+      "The product's toxicity category",
+      "The number of pests it controls"
+     ],
+     "answer": 0,
+     "ref": "p. 123, 'Part 3: Pesticide Resistance'",
+     "why": "Products with the same group number have the same site of action."
+    },
+    {
+     "id": "c12-s13-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Your Group 22 insecticide has stopped controlling German cockroaches. What should you choose next?",
+     "choices": [
+      "A product with a different group number",
+      "A higher dose of the same product",
+      "Another product from Group 22"
+     ],
+     "answer": 0,
+     "ref": "p. 123, 'Part 3: Pesticide Resistance'",
+     "why": "Rotate to a product with a different site of action."
+    },
+    {
+     "id": "c12-s13-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "In which pests does resistance develop more quickly?",
+     "choices": [
+      "Pests with a high reproductive rate",
+      "Pests that live outdoors",
+      "Pests with large bodies"
+     ],
+     "answer": 0,
+     "ref": "p. 122, 'Part 3: Pesticide Resistance'",
+     "why": "Several generations a year let resistant individuals take over the population faster."
+    },
+    {
+     "id": "c12-s13-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "What are sites of action?",
+     "choices": [
+      "The specific biological systems or locations affected within the pest",
+      "The places in a building where an insecticide is applied",
+      "The places where a pest hides"
+     ],
+     "answer": 0,
+     "ref": "p. 123, 'Part 3: Pesticide Resistance'",
+     "why": "The mode of action is broken down further into sites of action."
+    },
+    {
+     "id": "c12-s13-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT a way to prevent resistance?",
+     "choices": [
+      "Use the same product at every visit",
+      "Use nonchemical methods first",
+      "Apply insecticides only when needed",
+      "Rotate insecticides with different sites of action"
+     ],
+     "answer": 0,
+     "ref": "p. 123, 'Part 3: Pesticide Resistance'",
+     "why": "Frequent use of the same or very similar products is what causes resistance."
+    }
+   ]
+  },
+  {
+   "id": "c12-s14",
+   "chapter": "Chapter 12 · Insecticides and Application Methods",
+   "title": "Bait aversion",
+   "pages": [
+    123,
+    124
+   ],
+   "body": [
+    {
+     "h": "Bait Aversion"
+    },
+    {
+     "p": [
+      "Another issue facing the pest control industry is **bait aversion**, which **cockroaches** have displayed.",
+      "Bait aversion is an inherited behavior where some insect pests within a population **stop eating a specific bait product** because it is no longer appetizing, causing them to seek another food source.",
+      "Bait aversion results from the same brand of bait being used or overused for a long time in the same area."
+     ]
+    },
+    {
+     "p": [
+      "This trait is similar to pesticide resistance and is corrected in a similar manner.",
+      "Instead of being resistant to the active ingredient, it is due to a **food ingredient** in the bait.",
+      "Over time, the individual pests that do not feed on the bait survive and pass this behavior on to their offspring.",
+      "Eventually, the population will be made up of individuals who have an aversion to this bait."
+     ]
+    },
+    {
+     "p": [
+      "Know the signs associated with bait aversion versus those associated with poor bait placements or sanitation-related issues.",
+      "When control is not achieved, it can be from bait aversion if:"
+     ]
+    },
+    {
+     "list": [
+      "The bait has been properly placed.",
+      "Sanitation is not an issue.",
+      "Baits are not contaminated.",
+      "Pests are seen ignoring the bait."
+     ]
+    },
+    {
+     "p": [
+      "An effective baiting program should show results within **one or two days**.",
+      "Bait aversion can be avoided by routinely switching bait products every **3 to 4 months** or at least every 6 months."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c12-s14-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What causes bait aversion?",
+     "choices": [
+      "A food ingredient in the bait that the pests no longer eat",
+      "Resistance to the active ingredient",
+      "Bait placed too close to a wall"
+     ],
+     "answer": 0,
+     "ref": "p. 124, 'Bait Aversion'",
+     "why": "The pests avoid the food part of the bait. Resistance concerns the active ingredient."
+    },
+    {
+     "id": "c12-s14-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How often should bait products be switched to avoid bait aversion?",
+     "choices": [
+      "Every 3 to 4 months, or at least every 6 months",
+      "Every week",
+      "Every 2 years"
+     ],
+     "answer": 0,
+     "ref": "p. 124, 'Bait Aversion'",
+     "why": "Routinely switching products keeps an averse population from building up."
+    },
+    {
+     "id": "c12-s14-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "How soon should an effective baiting program show results?",
+     "choices": [
+      "Within one or two days",
+      "Within one or two months",
+      "Within a year"
+     ],
+     "answer": 0,
+     "ref": "p. 124, 'Bait Aversion'",
+     "why": "Results should show within one or two days."
+    },
+    {
+     "id": "c12-s14-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Your cockroach bait is placed well, the kitchen is clean, and the bait is not contaminated, but roaches walk past it. What do you suspect?",
+     "choices": [
+      "Bait aversion",
+      "Poor sanitation",
+      "Too much bait"
+     ],
+     "answer": 0,
+     "ref": "p. 124, 'Bait Aversion'",
+     "why": "Pests ignoring clean, well-placed bait point to bait aversion."
+    },
+    {
+     "id": "c12-s14-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of bait aversion?",
+     "choices": [
+      "Only one insect in a population can have it",
+      "It is an inherited behavior",
+      "It has been seen in cockroaches",
+      "It comes from using the same brand of bait for a long time in one area"
+     ],
+     "answer": 0,
+     "ref": "pp. 123-124, 'Bait Aversion'",
+     "why": "Survivors pass the behavior on until most of the population has it."
+    }
+   ]
+  },
+  {
+   "id": "c12-s15",
+   "chapter": "Chapter 12 · Insecticides and Application Methods",
+   "title": "Calculations: units, perimeter, and area",
+   "pages": [
+    124,
+    125
+   ],
+   "body": [
+    {
+     "h": "Part 4: Calculations"
+    },
+    {
+     "p": [
+      "Applying the appropriate amount of pesticide in a given area is a key part of controlling pests in and around a structure.",
+      "Pesticide labels of products used for structural pest control typically specify the amount of material that can be applied in an area.",
+      "Three basic measurements are commonly referenced on the labels of these products: **linear feet, square feet, and cubic feet**."
+     ]
+    },
+    {
+     "p": [
+      "Calculating the treatment area for most structures is a relatively simple process since most are rectangular.",
+      "Where areas, such as rooms, have an irregular shape, break the overall area down into smaller sections of common geometric shapes, typically rectangles.",
+      "The areas of each of these smaller sections are then added to get the total area for a room."
+     ]
+    },
+    {
+     "fig": "fig-12-13"
+    },
+    {
+     "h": "Measuring the Treatment Area"
+    },
+    {
+     "list": [
+      "**Linear foot (LF)** is a unit of length equal to 12 inches. Use it to measure the perimeter of a structure or a room.",
+      "**Square foot** is a unit of area equal to one foot wide by one foot long. Use it to measure the area of a room or structure.",
+      "**Cubic foot** is a unit of volume equal to one foot wide by one foot long by one foot high. Use it to calculate the total amount of air space in a room."
+     ]
+    },
+    {
+     "h": "Calculating the Perimeter"
+    },
+    {
+     "p": [
+      "A **perimeter** is measured by adding the lengths of each side of an area together.",
+      "A perimeter is calculated in **linear feet**.",
+      "Finding a rectangular perimeter adds the two lengths and two widths together, whereas a triangular perimeter would add the three sides together.",
+      "What is the perimeter of the structure shown in Figure 12.14?"
+     ]
+    },
+    {
+     "fig": "fig-12-14"
+    },
+    {
+     "ol": [
+      "Two lengths: 2 times 80 feet is 160 feet.",
+      "Two widths: 2 times 30 feet is 60 feet.",
+      "160 plus 60 is **220 linear feet**."
+     ]
+    },
+    {
+     "h": "Calculating the Area"
+    },
+    {
+     "p": [
+      "The **area** of a square or rectangular room or structure is measured by multiplying the length by the width.",
+      "An area is calculated in **square feet**.",
+      "What is the area of the structure shown in Figure 12.15?"
+     ]
+    },
+    {
+     "fig": "fig-12-15"
+    },
+    {
+     "p": [
+      "50 feet times 20 feet is **1,000 square feet**."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "fig-12-13",
+     "title": "Figure 12.13: Common shapes and formulas that can be used to determine area.",
+     "page": "p. 124",
+     "svgFile": "fig-12-13.svg",
+     "explain": [
+      "Rectangle: length times width.",
+      "Trapezoid: add the two parallel sides a and b, divide by 2, then multiply by the height.",
+      "Circle: 3.14 times the radius times the radius.",
+      "Triangle: base times height, divided by 2."
+     ]
+    },
+    {
+     "id": "fig-12-14",
+     "title": "Figure 12.14: Measurements of a simple structure: length 80 feet, width 30 feet.",
+     "page": "p. 125",
+     "svgFile": "fig-12-14.svg"
+    },
+    {
+     "id": "fig-12-15",
+     "title": "Figure 12.15: Measurements of a simple structure: length 50 feet, width 20 feet.",
+     "page": "p. 125",
+     "svgFile": "fig-12-15.svg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c12-s15-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which unit is used for a perimeter?",
+     "choices": [
+      "Linear feet",
+      "Square feet",
+      "Cubic feet"
+     ],
+     "answer": 0,
+     "ref": "p. 125, 'Calculating the Perimeter'",
+     "why": "Perimeter is a length, so it is in linear feet."
+    },
+    {
+     "id": "c12-s15-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A rectangular building is 60 feet long and 40 feet wide. What is its perimeter?",
+     "choices": [
+      "200 linear feet",
+      "100 linear feet",
+      "2,400 linear feet"
+     ],
+     "answer": 0,
+     "ref": "p. 125, 'Calculating the Perimeter'",
+     "why": "2 times 60 is 120, and 2 times 40 is 80. Together they make 200."
+    },
+    {
+     "id": "c12-s15-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A room is 30 feet long and 12 feet wide. What is its area?",
+     "choices": [
+      "360 square feet",
+      "84 square feet",
+      "42 square feet"
+     ],
+     "answer": 0,
+     "ref": "p. 125, 'Calculating the Area'",
+     "why": "Area is length times width: 30 times 12 is 360."
+    },
+    {
+     "id": "c12-s15-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "How do you find the area of a triangle?",
+     "choices": [
+      "Base times height, divided by 2",
+      "Base times height",
+      "Add the three sides"
+     ],
+     "answer": 0,
+     "ref": "p. 124, Figure 12.13",
+     "why": "Adding the three sides gives the perimeter, not the area."
+    },
+    {
+     "id": "c12-s15-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT a measurement commonly used on structural pest control labels?",
+     "choices": [
+      "Acres",
+      "Linear feet",
+      "Square feet",
+      "Cubic feet"
+     ],
+     "answer": 0,
+     "ref": "p. 124, 'Part 4: Calculations'",
+     "why": "The three basic measurements are linear feet, square feet, and cubic feet."
+    },
+    {
+     "id": "c12-s15-t6",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "An L-shaped room splits into a 20 by 10 foot part and a 10 by 10 foot part. What is its total area?",
+     "choices": [
+      "300 square feet",
+      "200 square feet",
+      "2,000 square feet"
+     ],
+     "answer": 0,
+     "ref": "p. 124, 'Part 4: Calculations'",
+     "why": "20 times 10 is 200, and 10 times 10 is 100. Add the parts: 300."
+    }
+   ]
+  },
+  {
+   "id": "c12-s16",
+   "chapter": "Chapter 12 · Insecticides and Application Methods",
+   "title": "Calculations: volume and complex structures",
+   "pages": [
+    125,
+    128
+   ],
+   "body": [
+    {
+     "h": "Calculating the Volume"
+    },
+    {
+     "p": [
+      "The **volume** of a square or rectangular room or structure is measured by multiplying the length by the width by the height.",
+      "A volume is calculated in **cubic feet**.",
+      "The application rates for aerosols and ultralow volume (ULV) insecticides are typically based on cubic feet measurements.",
+      "What is the volume of the main structure of the building in Figure 12.16?"
+     ]
+    },
+    {
+     "fig": "fig-12-16"
+    },
+    {
+     "p": [
+      "80 feet times 20 feet times 20 feet is **32,000 cubic feet**."
+     ]
+    },
+    {
+     "p": [
+      "A triangular area could be encountered when making applications to attics of structures with peaked roofs.",
+      "To calculate the volume of a triangular area, multiply the length by the width by the height and then **divide that total by 2**.",
+      "The manual's example uses 80 times 20 times 20, divided by 2, which is 16,000 cubic feet.",
+      "Note: the drawing in the manual gives the attic a height of 10 feet, not 20.",
+      "With 10 feet the answer would be 8,000 cubic feet.",
+      "Remember the method: length times width times height, divided by 2."
+     ]
+    },
+    {
+     "h": "Calculating the Perimeter and Area of a Complex Structure"
+    },
+    {
+     "p": [
+      "Sometimes, rooms or structures are large and made up of several shapes.",
+      "In these situations, calculate the measurements of each shape and then add the measurements together to get a total for the treatment site.",
+      "Calculate the outside perimeter and area of the structure shown in Figure 12.17."
+     ]
+    },
+    {
+     "fig": "fig-12-17"
+    },
+    {
+     "p": [
+      "**Outside perimeter:** walk around the outside and add every wall.",
+      "120 plus 80 plus 60 plus 30 plus 60 plus 50 is **400 linear feet**.",
+      "**Area:** add the two rooms.",
+      "Room A is 60 times 30, which is 1,800 square feet.",
+      "Room B is 120 times 50, which is 6,000 square feet.",
+      "The total area is **7,800 square feet**."
+     ]
+    },
+    {
+     "h": "Putting It Together: Question 7"
+    },
+    {
+     "p": [
+      "The manual asks for the inside perimeter, the area, and the volume of this structure."
+     ]
+    },
+    {
+     "fig": "fig-12-ex7"
+    },
+    {
+     "p": [
+      "**Inside perimeter:** Room A is 30 plus 20 plus 30 plus 20, which is 100 feet. Room B is 50 plus 20 plus 50 plus 20, which is 140 feet. Together they are **240 linear feet**.",
+      "The shared wall counts in both rooms."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "fig-12-16",
+     "title": "Figure 12.16: Measurements of a simple building: length 80 feet, width 20 feet, main height 20 feet, attic height 10 feet.",
+     "page": "p. 126",
+     "svgFile": "fig-12-16.svg"
+    },
+    {
+     "id": "fig-12-17",
+     "title": "Figure 12.17: Measurements of a complex structure.",
+     "page": "p. 126",
+     "svgFile": "fig-12-17.svg",
+     "explain": [
+      "Room A is 60 feet by 30 feet.",
+      "Room B is 120 feet by 50 feet."
+     ]
+    },
+    {
+     "id": "fig-12-ex7",
+     "title": "Question 7: Room A is 30 feet by 20 feet, Room B is 50 feet by 20 feet, and the height is 10 feet.",
+     "page": "p. 128",
+     "svgFile": "fig-12-ex7.svg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c12-s16-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What unit is volume calculated in?",
+     "choices": [
+      "Cubic feet",
+      "Square feet",
+      "Linear feet"
+     ],
+     "answer": 0,
+     "ref": "p. 125, 'Calculating the Volume'",
+     "why": "Volume is length times width times height, in cubic feet."
+    },
+    {
+     "id": "c12-s16-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Question 7 of the manual: Room A is 30 by 20 feet and Room B is 50 by 20 feet. What is the total area?",
+     "choices": [
+      "1,600 square feet",
+      "240 square feet",
+      "16,000 square feet"
+     ],
+     "answer": 0,
+     "ref": "p. 128, Putting It Together question 7",
+     "why": "30 times 20 is 600, and 50 times 20 is 1,000. Together they are 1,600."
+    },
+    {
+     "id": "c12-s16-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Question 7 of the manual: the rooms are 30 by 20 feet and 50 by 20 feet, and 10 feet high. What is the volume?",
+     "choices": [
+      "16,000 cubic feet",
+      "1,600 cubic feet",
+      "8,000 cubic feet"
+     ],
+     "answer": 0,
+     "ref": "p. 128, Putting It Together question 7",
+     "why": "The area is 1,600 square feet. Times the height of 10 feet makes 16,000."
+    },
+    {
+     "id": "c12-s16-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Question 7 of the manual: Room A is 30 by 20 feet and Room B is 50 by 20 feet. What is the inside perimeter?",
+     "choices": [
+      "240 linear feet",
+      "200 linear feet",
+      "1,600 linear feet"
+     ],
+     "answer": 0,
+     "ref": "p. 128, Putting It Together question 7",
+     "why": "Room A is 100 and Room B is 140. Inside, the shared wall counts in both rooms."
+    },
+    {
+     "id": "c12-s16-t5",
+     "src": "test",
+     "kind": "mc",
+     "q": "How do you calculate the volume of an attic under a peaked roof?",
+     "choices": [
+      "Length times width times height, divided by 2",
+      "Length times width times height",
+      "Length plus width plus height"
+     ],
+     "answer": 0,
+     "ref": "p. 126, 'Calculating the Volume'",
+     "why": "The attic is triangular, so it holds half of a box of the same size."
+    },
+    {
+     "id": "c12-s16-t6",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You must fog a room that is 20 feet long, 15 feet wide, and 10 feet high. What volume do you use for the label rate?",
+     "choices": [
+      "3,000 cubic feet",
+      "300 cubic feet",
+      "45 cubic feet"
+     ],
+     "answer": 0,
+     "ref": "p. 125, 'Calculating the Volume'",
+     "why": "20 times 15 times 10 is 3,000. Aerosol and ULV rates are typically based on cubic feet."
+    }
+   ]
+  }
+ ]
+}

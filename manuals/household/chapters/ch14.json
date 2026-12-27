@@ -1,0 +1,4277 @@
+{
+ "chapter": 14,
+ "pages": [
+  145,
+  171
+ ],
+ "sections": [
+  {
+   "id": "c14-s01",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Chapter goals, and the commensal rodents",
+   "pages": [
+    145,
+    146
+   ],
+   "body": [
+    {
+     "box": "Key Terms",
+     "p": [
+      "You should be able to discuss each term after studying this chapter."
+     ],
+     "list": [
+      "Anticoagulant rodenticide",
+      "Bait block",
+      "Bait shyness",
+      "Commensal",
+      "Glue trap or glue board",
+      "Multiple-catch or multi-catch trap",
+      "Multiple-feed rodenticide",
+      "Neophobic",
+      "Packet bait or place pack",
+      "Primary poisoning",
+      "Rub or grease mark",
+      "Runway",
+      "Secondary poisoning",
+      "Single-feed rodenticide",
+      "Snap trap",
+      "Stop-feed rodenticide",
+      "Tamper-resistant bait station",
+      "Tracking powder",
+      "Translocation"
+     ]
+    },
+    {
+     "box": "Learning Objectives",
+     "p": [
+      "After studying this chapter, you should be able to:"
+     ],
+     "ol": [
+      "Describe the appearance, behavior, biology, and damage of the house mouse, Norway rat, deer mouse, and roof rat.",
+      "Explain the differences between mouse and rat droppings.",
+      "List signs of rodent activity.",
+      "Explain the role of monitoring, sanitation, and exclusion in a rodent control program.",
+      "Identify the three types of traps used for rodent control.",
+      "List effective baits used for trapping mice and rats.",
+      "Discuss how to properly place traps.",
+      "State how rodenticides are classified by mode of action and by feeding characteristics.",
+      "List the types of rodenticide baits.",
+      "Explain how tracking powders are used.",
+      "Discuss the risks associated with rodenticide use.",
+      "State how rodenticide bait stations need to be placed."
+     ]
+    },
+    {
+     "h": "Part 1: Introduction to Rodents"
+    },
+    {
+     "p": [
+      "The most significant pest rodents are the **house mouse** and **Norway rat**, which are common throughout Pennsylvania.",
+      "A third rodent, the **roof rat**, also known as the ship or black rat, is not common in the state.",
+      "However, they can become a problem in commercial harbor areas like Philadelphia and Erie.",
+      "Roof rats are very successful in warmer regions."
+     ]
+    },
+    {
+     "p": [
+      "All three species are members of the family Muridae, or Old World mice and rats.",
+      "None of them are native to North America. They were introduced here unintentionally in the ships of explorers and colonists.",
+      "House mice, Norway rats, and roof rats are always pests to people and their environment, which sets them apart from most other vertebrate animals in Pennsylvania."
+     ]
+    },
+    {
+     "p": [
+      "They have adapted so well to living around people that populations not living around people are relatively uncommon, suggesting that they may depend on humans for survival.",
+      "Because of this association, these rodents are commonly called **commensal**: a relationship between two species where one benefits without affecting the other."
+     ]
+    },
+    {
+     "p": [
+      "Besides the three commensal rodents, **deer mice** and **white-footed mice** may also become pests of structures.",
+      "They are typically considered to be less of a pest problem, but these native mice have similar behaviors and cause similar damage as commensal rodents.",
+      "Rodents are significant pests in every type of agricultural and community (rural or urban) setting."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s01-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which rodents are the most significant pest rodents in Pennsylvania?",
+     "choices": [
+      "The house mouse and the Norway rat",
+      "The roof rat and the deer mouse",
+      "The white-footed mouse and the roof rat"
+     ],
+     "answer": 0,
+     "ref": "p. 146, 'Part 1: Introduction to Rodents'",
+     "why": "The house mouse and Norway rat are common throughout Pennsylvania. The roof rat is not common in the state."
+    },
+    {
+     "id": "c14-s01-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What does commensal mean?",
+     "choices": [
+      "A relationship between two species where one benefits without affecting the other",
+      "A relationship between two species where both benefit",
+      "A species that lives only in the wild"
+     ],
+     "answer": 0,
+     "ref": "p. 146, 'Part 1: Introduction to Rodents'",
+     "why": "In a commensal relationship one species benefits without affecting the other."
+    },
+    {
+     "id": "c14-s01-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT a commensal rodent?",
+     "choices": [
+      "Deer mouse",
+      "House mouse",
+      "Norway rat",
+      "Roof rat"
+     ],
+     "answer": 0,
+     "ref": "p. 146, 'Part 1: Introduction to Rodents'",
+     "why": "The deer mouse is a native, wild mouse. The house mouse, Norway rat, and roof rat are the three commensal rodents."
+    },
+    {
+     "id": "c14-s01-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A pest control company in Pennsylvania gets a call about roof rats. Where is this most likely?",
+     "choices": [
+      "A commercial harbor area in Philadelphia",
+      "A farm in the middle of the state",
+      "A suburban home far from water"
+     ],
+     "answer": 0,
+     "ref": "p. 146, 'Part 1: Introduction to Rodents'",
+     "why": "Roof rats are not common in the state, but they can become a problem in commercial harbor areas like Philadelphia and Erie."
+    },
+    {
+     "id": "c14-s01-t5",
+     "src": "test",
+     "kind": "tf",
+     "q": "House mice, Norway rats, and roof rats are native to North America.",
+     "answer": false,
+     "ref": "p. 146, 'Part 1: Introduction to Rodents'",
+     "why": "They were introduced unintentionally in the ships of explorers and colonists."
+    }
+   ]
+  },
+  {
+   "id": "c14-s02",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "House mouse: identification and biology",
+   "pages": [
+    146,
+    148
+   ],
+   "body": [
+    {
+     "h": "House Mouse (Mus musculus)"
+    },
+    {
+     "h": "Identification"
+    },
+    {
+     "p": [
+      "House mice are small and slender, typically weighing **1/2 to 1 ounce** and measuring **6 to 8 inches** in length, including their long, thin, nearly hairless tail with obvious scaly rings.",
+      "Their tails are the same length or slightly longer than their body.",
+      "They have large, sparsely haired ears, a slightly pointed snout, and large, black, slightly protruding eyes.",
+      "House mice are usually light gray or brown with a lighter belly."
+     ]
+    },
+    {
+     "fig": "p146-housemouse"
+    },
+    {
+     "h": "Biology"
+    },
+    {
+     "p": [
+      "House mice are mainly nocturnal and secretive.",
+      "They have poor eyesight, relying on their senses of hearing, smell, taste, and touch.",
+      "Their nests are constructed from shredded fibrous material such as paper, burlap, or similar items.",
+      "These nests generally appear ball-shaped, usually 4 to 6 inches in diameter.",
+      "Nests are typically built in structural voids, undisturbed stored products or debris, or outdoor burrows."
+     ]
+    },
+    {
+     "p": [
+      "House mice can breed year-round indoors but mainly in the spring and fall outdoors.",
+      "Females may have **5 to 10 litters per year** with five or six young in each litter.",
+      "The young are born 19 to 21 days after mating. However, if females are still nursing, the birth of the next set of offspring will be delayed.",
+      "A female house mouse can mate again within 2 days after giving birth."
+     ]
+    },
+    {
+     "p": [
+      "Offspring are born hairless and with their eyes closed.",
+      "After 2 weeks, the young are covered with hair, and their eyes and ears are open.",
+      "They begin to make short excursions from the nest and eat solid food at 3 weeks.",
+      "Weaning soon follows, and they become sexually mature at 6 to 10 weeks."
+     ]
+    },
+    {
+     "p": [
+      "Adult house mice have remarkable physical abilities and balance.",
+      "They can enter structures by gnawing, climbing, jumping, and swimming.",
+      "The house mouse's small body size allows it to easily hide and be moved to new sites.",
+      "If a mouse can get its head through an opening, it can squeeze the rest of its body through.",
+      "Because of this, a mouse can squeeze through a **1/4 inch opening**."
+     ]
+    },
+    {
+     "fig": "p149-opening"
+    }
+   ],
+   "figures": [
+    {
+     "id": "p146-housemouse",
+     "title": "Figure 14.1: House mice are small, curious rodents with long, thin, nearly hairless tails that are the same length to slightly longer than their bodies.",
+     "page": "p. 146",
+     "imgFile": "p146-housemouse.jpg"
+    },
+    {
+     "id": "p149-opening",
+     "title": "Figure 14.3: If a mouse can get its head through an opening as small as a 1/4 inch, it can squeeze the rest of its body through.",
+     "page": "p. 149",
+     "imgFile": "p149-opening.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s02-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is the smallest opening the manual says a mouse can squeeze through?",
+     "choices": [
+      "1/4 inch",
+      "1/2 inch",
+      "3/4 inch"
+     ],
+     "answer": 0,
+     "ref": "p. 148, 'Biology'",
+     "why": "If a mouse can get its head through a 1/4 inch opening, the rest of its body can follow."
+    },
+    {
+     "id": "c14-s02-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How long is a house mouse's tail?",
+     "choices": [
+      "The same length or slightly longer than its body",
+      "Much shorter than its body",
+      "Half the length of its body"
+     ],
+     "answer": 0,
+     "ref": "p. 146, 'Identification'",
+     "why": "A house mouse's tail is as long as or slightly longer than its body, thin, and nearly hairless with scaly rings."
+    },
+    {
+     "id": "c14-s02-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "How many litters may a female house mouse have in a year?",
+     "choices": [
+      "5 to 10",
+      "1 or 2",
+      "15 to 20"
+     ],
+     "answer": 0,
+     "ref": "p. 147, 'Biology'",
+     "why": "Females may have 5 to 10 litters per year with five or six young in each."
+    },
+    {
+     "id": "c14-s02-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of house mice?",
+     "choices": [
+      "They rely mainly on excellent eyesight",
+      "They are mainly nocturnal and secretive",
+      "They build ball-shaped nests 4 to 6 inches in diameter",
+      "They can breed year-round indoors"
+     ],
+     "answer": 0,
+     "ref": "p. 146, 'Biology'",
+     "why": "House mice have poor eyesight. They rely on hearing, smell, taste, and touch."
+    },
+    {
+     "id": "c14-s02-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "In a basement you find a ball of shredded paper about 5 inches across inside an undisturbed box. Which rodent's nest does this match?",
+     "choices": [
+      "House mouse",
+      "Norway rat",
+      "Roof rat"
+     ],
+     "answer": 0,
+     "ref": "p. 146, 'Biology'",
+     "why": "House mouse nests are ball-shaped, 4 to 6 inches in diameter, and made of shredded material like paper or burlap."
+    }
+   ]
+  },
+  {
+   "id": "c14-s03",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "House mouse: home range, feeding, and damage",
+   "pages": [
+    148,
+    149
+   ],
+   "body": [
+    {
+     "h": "House Mouse: Home Range and Behavior"
+    },
+    {
+     "p": [
+      "A house mouse's home range is typically **10 to 30 feet** in diameter, seldom traveling farther than this distance.",
+      "Mice are very territorial and actively explore their territory daily, often leaving their nest up to 40 times a day.",
+      "House mice are extremely **curious** within their home range, constantly exploring and investigating their environment and memorizing the locations of pathways, obstacles, food and water, shelter, and other elements."
+     ]
+    },
+    {
+     "fig": "p149-range"
+    },
+    {
+     "p": [
+      "House mice sample new foods as they become available, contributing to effective bait trapping.",
+      "However, house mice are secretive and very nervous about moving in the open.",
+      "They prefer areas with more cover and would rather run behind objects or along the baseboards of walls."
+     ]
+    },
+    {
+     "h": "Damage"
+    },
+    {
+     "p": [
+      "House mice are **nibblers** and prefer seeds and grains but eat most of the food humans consume.",
+      "A house mouse does not need much food to survive: about **1/10 ounce** of dry food a day.",
+      "They often feed 20 or more times each night, although they have two main feeding times: at dusk and just before dawn.",
+      "They can survive with little or no water by obtaining moisture from their food.",
+      "But they will readily drink water when it is available."
+     ]
+    },
+    {
+     "p": [
+      "More food is lost to **contamination** from house mice than to feeding.",
+      "They contaminate at least **10 times** the amount of food they eat, causing food that is either contaminated or suspected of being contaminated to be discarded."
+     ]
+    },
+    {
+     "p": [
+      "House mice can also cause structural damage through their gnawing and nesting habits.",
+      "They gnaw to enter sites for food, water, or nesting materials or to hide or nest.",
+      "This may cause extensive damage to insulation in walls and attics.",
+      "Also, house mice often make nests in large electrical appliances and junction boxes where they gnaw on wires, causing short circuits, fires, or other expensive malfunctions."
+     ]
+    },
+    {
+     "p": [
+      "House mice can also transmit various diseases to humans through their contamination of food items."
+     ]
+    },
+    {
+     "list": [
+      "Salmonellosis (food poisoning)",
+      "Rickettsialpox",
+      "Lymphocytic choriomeningitis",
+      "Leptospirosis",
+      "Ratbite fever",
+      "Tapeworms"
+     ]
+    },
+    {
+     "p": [
+      "They also carry the organism that causes ringworm."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p149-range",
+     "title": "Figure 14.4: Home ranges. Deer mouse 10 to 50 feet, house mouse 10 to 30 feet, Norway rat 100 to 150 feet.",
+     "page": "p. 149",
+     "imgFile": "p149-range.jpg",
+     "explain": [
+      "A Norway rat's home range typically extends about 100 to 150 feet from its nest.",
+      "By comparison, a deer mouse's home range rarely extends beyond 50 feet and the house mouse's home range rarely extends more than 30 feet."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s03-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is the typical home range of a house mouse?",
+     "choices": [
+      "10 to 30 feet in diameter",
+      "100 to 150 feet in diameter",
+      "300 feet in diameter"
+     ],
+     "answer": 0,
+     "ref": "p. 148, 'Biology'",
+     "why": "House mice seldom travel farther than 10 to 30 feet. Rats range much farther."
+    },
+    {
+     "id": "c14-s03-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How much of the food do house mice contaminate, compared with what they eat?",
+     "choices": [
+      "At least 10 times the amount they eat",
+      "About the same amount they eat",
+      "Half the amount they eat"
+     ],
+     "answer": 0,
+     "ref": "p. 148, 'Damage'",
+     "why": "More food is lost to contamination than to feeding: at least 10 times what they eat."
+    },
+    {
+     "id": "c14-s03-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "When are the two main feeding times of house mice?",
+     "choices": [
+      "At dusk and just before dawn",
+      "At noon and at midnight",
+      "In the middle of the morning and in the afternoon"
+     ],
+     "answer": 0,
+     "ref": "p. 148, 'Damage'",
+     "why": "House mice may feed 20 or more times a night, but mainly at dusk and just before dawn."
+    },
+    {
+     "id": "c14-s03-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You set a new trap in a house mouse's territory. How is the mouse most likely to react?",
+     "choices": [
+      "It investigates the new object",
+      "It avoids the new object for several days",
+      "It leaves the building for good"
+     ],
+     "answer": 0,
+     "ref": "p. 148, 'Biology'",
+     "why": "House mice are extremely curious and constantly explore their home range."
+    },
+    {
+     "id": "c14-s03-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of house mice?",
+     "choices": [
+      "They must have open water every day to survive",
+      "They run along the baseboards of walls",
+      "They prefer seeds and grains",
+      "They may nest in electrical appliances and gnaw on wires"
+     ],
+     "answer": 0,
+     "ref": "p. 148, 'Damage'",
+     "why": "House mice can survive with little or no water by getting moisture from their food."
+    }
+   ]
+  },
+  {
+   "id": "c14-s04",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Norway rat: identification and biology",
+   "pages": [
+    149,
+    151
+   ],
+   "body": [
+    {
+     "h": "Norway Rat (Rattus norvegicus)"
+    },
+    {
+     "h": "Identification"
+    },
+    {
+     "p": [
+      "Norway rats are large, stocky rodents, about **12 to 18 inches** long, from their snout to tail tip.",
+      "They are the **largest commensal rodent** with an average weight of 1 pound.",
+      "The snout of Norway rats is **blunt**, and they have short ears and a naked, hairless, and scaly tail that is **shorter than their body**.",
+      "Their fur is coarse and shaggy, with their upper body brownish or reddish-gray to blackish with a whitish-gray belly.",
+      "However, a very young rat can be difficult to tell apart from a mature house mouse."
+     ]
+    },
+    {
+     "fig": "p149-norwayrat"
+    },
+    {
+     "h": "Biology"
+    },
+    {
+     "p": [
+      "Like house mice, Norway rats are mainly nocturnal and secretive with poor eyesight, relying on their keen senses of hearing, smell, taste, and touch.",
+      "Rats are also **color-blind**, so brightly colored baits can be used for safety purposes if they do not alter the bait's odor or taste.",
+      "Norway rats have remarkable physical abilities, agility, and balance.",
+      "They are excellent swimmers who can enter structures by gnawing, climbing, and jumping."
+     ]
+    },
+    {
+     "p": [
+      "Norway rats will nest wherever they find a safe, protected site near food and water.",
+      "Indoor nests usually occur in existing voids, underneath equipment, or in heavy clutter, and usually on the lower levels of a structure.",
+      "Nests can also be built outside in sewers, holes in walls, under dumpsters, inside abandoned furniture and equipment, etc."
+     ]
+    },
+    {
+     "p": [
+      "Norway rats are **burrowers** and dig outdoor burrows under rocks, concrete slabs, landscape timbers, and thick ground vegetation.",
+      "Burrows are dug into the ground with one main entrance and hidden **bolt holes** used for emergencies.",
+      "These shallow burrows are rarely more than 18 inches deep and typically less than 3 feet long with a central nesting site.",
+      "When conditions are conducive to infestation, rats will live in colonies with a social structure of dominant and subordinate males and ranking females."
+     ]
+    },
+    {
+     "fig": "p150-nest"
+    },
+    {
+     "fig": "p150-burrow"
+    }
+   ],
+   "figures": [
+    {
+     "id": "p149-norwayrat",
+     "title": "Figure 14.5: Norway rats are large, stocky rodents with hairless, scaly tails that are shorter than their bodies.",
+     "page": "p. 149",
+     "imgFile": "p149-norwayrat.jpg"
+    },
+    {
+     "id": "p150-nest",
+     "title": "Figure 14.6: Norway rats often make nests outdoors under dense vegetation, building foundations, landscape timbers, and concrete slabs.",
+     "page": "p. 150",
+     "imgFile": "p150-nest.jpg"
+    },
+    {
+     "id": "p150-burrow",
+     "title": "Figure 14.7: Rat burrows have one shallow main entrance, rarely more than 18 inches deep, and 3 feet long with a central nesting chamber and extra bolt (escape) holes.",
+     "page": "p. 150",
+     "imgFile": "p150-burrow.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s04-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which commensal rodent is the largest?",
+     "choices": [
+      "Norway rat",
+      "Roof rat",
+      "House mouse"
+     ],
+     "answer": 0,
+     "ref": "p. 149, 'Identification'",
+     "why": "The Norway rat is the largest commensal rodent, with an average weight of 1 pound."
+    },
+    {
+     "id": "c14-s04-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How does a Norway rat's tail compare with its body?",
+     "choices": [
+      "It is shorter than the body, hairless, and scaly",
+      "It is longer than the head and body",
+      "It is furry and has two colors"
+     ],
+     "answer": 0,
+     "ref": "p. 149, 'Identification'",
+     "why": "The Norway rat's tail is naked, scaly, and shorter than its body. The roof rat's tail is the long one."
+    },
+    {
+     "id": "c14-s04-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why can brightly colored baits be used for rats?",
+     "choices": [
+      "Rats are color-blind",
+      "Rats are attracted to bright colors",
+      "Bright colors hide the bait's odor"
+     ],
+     "answer": 0,
+     "ref": "pp. 149-150, 'Biology'",
+     "why": "Rats are color-blind, so bright baits can be used for safety if the color does not alter odor or taste."
+    },
+    {
+     "id": "c14-s04-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "What are bolt holes?",
+     "choices": [
+      "Hidden openings of a rat burrow used for emergencies",
+      "Holes gnawed in walls to reach electrical wires",
+      "The main entrance of a rat burrow"
+     ],
+     "answer": 0,
+     "ref": "p. 150, 'Biology'",
+     "why": "A burrow has one main entrance, and hidden bolt holes serve as escape routes."
+    },
+    {
+     "id": "c14-s04-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You find a burrow under a concrete slab beside a loading dock, about a foot deep. Which rodent most likely dug it?",
+     "choices": [
+      "Norway rat",
+      "Roof rat",
+      "Deer mouse"
+     ],
+     "answer": 0,
+     "ref": "p. 150, 'Biology'",
+     "why": "Norway rats are burrowers and dig under rocks, slabs, landscape timbers, and thick vegetation."
+    }
+   ]
+  },
+  {
+   "id": "c14-s05",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Norway rat: life cycle, range, and fear of new things",
+   "pages": [
+    150,
+    151
+   ],
+   "body": [
+    {
+     "h": "Norway Rat: Reproduction"
+    },
+    {
+     "p": [
+      "Norway rats can breed throughout the year, with peaks in spring and fall.",
+      "Females come into heat a few days after birthing a litter and again every 4 or 5 days.",
+      "Gestation is 21 to 23 days with litters of **6 to 12 young**.",
+      "The average female rat has **four to six litters** per year and typically weans about 20 offspring successfully."
+     ]
+    },
+    {
+     "p": [
+      "Newborn rats are hairless and born with their eyes closed.",
+      "They can eat solid food and are weaned at 2 1/2 to 3 weeks, becoming completely independent in 3 to 4 weeks, and sexually mature at 3 months.",
+      "Rats can also be very aggressive toward each other over food, shelter, or young."
+     ]
+    },
+    {
+     "h": "How Rats Get In"
+    },
+    {
+     "p": [
+      "Adult rats can enter structures just like house mice.",
+      "Like a mouse, a rat can compress its body surprisingly flat.",
+      "If a rat can get its head through an opening, around **1/2 inch**, it can get the rest of its body through.",
+      "Rats are excellent swimmers, capable of swimming up to **half a mile** and being underwater for 30 seconds.",
+      "They can enter structures through sewer pipes or toilets."
+     ]
+    },
+    {
+     "h": "Home Range and Behavior"
+    },
+    {
+     "p": [
+      "A rat's home range is typically **100 to 150 feet** in diameter, and they will seldom travel farther than 300 feet for food.",
+      "Like mice, rats have a strong memory of the movements required to navigate their territory.",
+      "However, a rat's behavior in the environment is quite different from that of a house mouse."
+     ]
+    },
+    {
+     "p": [
+      "Rats are **neophobic**, which is the fear of new objects that appear in their home range.",
+      "They will not investigate new objects, including traps, for at least a few days after they are placed.",
+      "This requires placing **pre-baited traps** before they are set to increase their effectiveness."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s05-r3",
+     "src": "review",
+     "kind": "mc",
+     "q": "What characteristic of Norway rats makes trapping them more difficult than house mice?",
+     "choices": [
+      "Norway rats are very aggressive",
+      "Norway rats fear anything new",
+      "Norway rats have a small home range"
+     ],
+     "answer": 1,
+     "ref": "p. 171, Review question 3",
+     "why": "Rats are neophobic: they avoid new objects, including traps, for at least a few days."
+    },
+    {
+     "id": "c14-s05-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What does neophobic mean?",
+     "choices": [
+      "Afraid of new objects in the home range",
+      "Active mainly at night",
+      "Unable to see colors"
+     ],
+     "answer": 0,
+     "ref": "p. 151, 'Biology'",
+     "why": "Neophobic is the fear of new objects that appear in the home range."
+    },
+    {
+     "id": "c14-s05-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What size opening does the manual give for a rat?",
+     "choices": [
+      "Around 1/2 inch",
+      "Around 1/4 inch",
+      "Around 2 inches"
+     ],
+     "answer": 0,
+     "ref": "p. 150, 'Biology'",
+     "why": "A rat needs an opening of about 1/2 inch. A mouse needs only about 1/4 inch."
+    },
+    {
+     "id": "c14-s05-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "How far will rats seldom travel beyond for food?",
+     "choices": [
+      "300 feet",
+      "30 feet",
+      "1 mile"
+     ],
+     "answer": 0,
+     "ref": "p. 151, 'Biology'",
+     "why": "The home range is typically 100 to 150 feet, and rats seldom travel farther than 300 feet for food."
+    },
+    {
+     "id": "c14-s05-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You need to trap Norway rats in a warehouse. What should you do before you set the traps?",
+     "choices": [
+      "Place the traps with bait but not set, so the rats get used to them",
+      "Set the traps at once, because rats explore anything new",
+      "Move the traps to a new place every night"
+     ],
+     "answer": 0,
+     "ref": "p. 151, 'Biology'",
+     "why": "Rats avoid new objects for days, so pre-baited, unset traps are placed first."
+    },
+    {
+     "id": "c14-s05-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of Norway rats?",
+     "choices": [
+      "They cannot swim",
+      "They can enter through sewer pipes or toilets",
+      "They have litters of 6 to 12 young",
+      "They can be very aggressive toward each other"
+     ],
+     "answer": 0,
+     "ref": "p. 150, 'Biology'",
+     "why": "Rats are excellent swimmers. They can swim up to half a mile and stay underwater for 30 seconds."
+    }
+   ]
+  },
+  {
+   "id": "c14-s06",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Norway rat: damage, and telling mice and rats apart",
+   "pages": [
+    148,
+    151
+   ],
+   "body": [
+    {
+     "h": "Norway Rat: Damage"
+    },
+    {
+     "p": [
+      "Norway rats will feed on and contaminate any type of human food in a structure.",
+      "A male will consume an average of about one ounce daily, which is comparable to a bait block, while a pregnant female will consume three to four ounces daily.",
+      "When given a choice, they prefer a nutritionally balanced diet, choosing fresh, wholesome items often high in **protein** versus stale or contaminated foods.",
+      "Foods like cereal grains, meats and fish, nuts, pet foods, and some types of fruit are preferred."
+     ]
+    },
+    {
+     "p": [
+      "Rats require **1/2 to 1 ounce of water** daily when feeding on dry foods but need less when feeding on moist foods.",
+      "Food items commonly found in household garbage provide them with a fairly balanced diet that also satisfies some of their water needs.",
+      "Most of their feeding occurs between dusk and midnight."
+     ]
+    },
+    {
+     "p": [
+      "Rats cause structural damage to buildings by burrowing and gnawing.",
+      "They can undermine building foundations and slabs.",
+      "Rats may also gnaw on electrical wires or water pipes, either in structures or below ground.",
+      "In addition, they can damage structures by gnawing openings through doors, windowsills, walls, ceilings, and floors.",
+      "Considerable damage to insulated structures can occur from rats burrowing and nesting in walls and attics."
+     ]
+    },
+    {
+     "gallery": [
+      "p151-foundation",
+      "p151-wires"
+     ]
+    },
+    {
+     "p": [
+      "Among the diseases that rats may transmit to humans or livestock are murine typhus, leptospirosis, trichinosis, salmonellosis (food poisoning), and ratbite fever.",
+      "Various rodents can carry plague, which is more commonly associated with roof rats than Norway rats."
+     ]
+    },
+    {
+     "gallery": [
+      "p147-mice",
+      "p147-norway",
+      "p147-roof"
+     ]
+    },
+    {
+     "box": "Table 14.1: House Mouse Against Norway Rat",
+     "list": [
+      "Snout: the house mouse's is pointed, the Norway rat's is blunt.",
+      "Eyes: large and slightly protruding in the house mouse, small in the Norway rat.",
+      "Ears: the house mouse's are large and can be pulled completely over the eye. The Norway rat's are small and cannot be pulled over the eye.",
+      "Tail: slightly longer or the same length as the head and body in the house mouse, shorter than the head and body in the Norway rat.",
+      "Droppings: 1/8 to 1/4 inch, slender, usually with pointed tips for the house mouse. 3/4 to 1 inch, capsule-shaped with rounded tips for the Norway rat.",
+      "Width of each front tooth (incisor): 3/64 inch in the house mouse, 5/64 inch in the Norway rat."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p151-foundation",
+     "title": "Figure 14.8: Rodent burrows can undermine building foundations and slabs.",
+     "page": "p. 151",
+     "imgFile": "p151-foundation.jpg"
+    },
+    {
+     "id": "p151-wires",
+     "title": "Figure 14.9: Rats can cause structural damage by gnawing on electrical wires.",
+     "page": "p. 151",
+     "imgFile": "p151-wires.jpg"
+    },
+    {
+     "id": "p147-mice",
+     "title": "Figure 14.2: Adult rodents drawn to scale. The deer mouse has a white belly, while the house mouse has a pale brown or gray belly.",
+     "page": "p. 147",
+     "imgFile": "p147-mice.jpg"
+    },
+    {
+     "id": "p147-norway",
+     "title": "Figure 14.2: The Norway rat is the largest.",
+     "page": "p. 147",
+     "imgFile": "p147-norway.jpg"
+    },
+    {
+     "id": "p147-roof",
+     "title": "Figure 14.2: The roof rat has the longest tail.",
+     "page": "p. 147",
+     "imgFile": "p147-roof.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s06-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How much water do rats need each day when they feed on dry foods?",
+     "choices": [
+      "1/2 to 1 ounce",
+      "None, they get all moisture from dry food",
+      "8 ounces"
+     ],
+     "answer": 0,
+     "ref": "p. 151, 'Damage'",
+     "why": "Rats need 1/2 to 1 ounce of water daily on dry foods, and less on moist foods."
+    },
+    {
+     "id": "c14-s06-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "You compare a house mouse with a Norway rat. Which features belong to the Norway rat?",
+     "choices": [
+      "Blunt snout, small eyes, small ears, and a tail shorter than its body",
+      "Pointed snout, large ears, and a tail as long as its body",
+      "Bulging eyes, white belly, and a tail with two colors"
+     ],
+     "answer": 0,
+     "ref": "p. 171, Putting It Together question 1, and p. 148, Table 14.1",
+     "why": "The Norway rat is stocky with a blunt snout, small eyes and ears, and a thick, scaly tail shorter than its body."
+    },
+    {
+     "id": "c14-s06-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "When does most of the feeding by Norway rats occur?",
+     "choices": [
+      "Between dusk and midnight",
+      "Just before dawn",
+      "In the middle of the day"
+     ],
+     "answer": 0,
+     "ref": "p. 151, 'Damage'",
+     "why": "Rats feed mostly between dusk and midnight."
+    },
+    {
+     "id": "c14-s06-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Along a wall you find droppings nearly 1 inch long, shaped like capsules with rounded tips. Which rodent left them?",
+     "choices": [
+      "Norway rat",
+      "House mouse",
+      "Roof rat"
+     ],
+     "answer": 0,
+     "ref": "p. 148, Table 14.1",
+     "why": "Norway rat droppings are 3/4 to 1 inch long with rounded tips. Roof rat droppings are about 1/2 inch with pointed tips."
+    },
+    {
+     "id": "c14-s06-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT listed as a disease rats may transmit?",
+     "choices": [
+      "Lyme disease",
+      "Leptospirosis",
+      "Trichinosis",
+      "Murine typhus"
+     ],
+     "answer": 0,
+     "ref": "p. 151, 'Damage'",
+     "why": "The manual lists murine typhus, leptospirosis, trichinosis, salmonellosis, and ratbite fever."
+    }
+   ]
+  },
+  {
+   "id": "c14-s07",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Deer mice: identification and biology",
+   "pages": [
+    151,
+    152
+   ],
+   "body": [
+    {
+     "h": "Deer Mice"
+    },
+    {
+     "p": [
+      "Because the **deer mouse** (Peromyscus maniculatus) and **white-footed mouse** (Peromyscus leucopus) are very similar in appearance, biology, and habits, they will be discussed together and referred to as deer mice.",
+      "Both mice are pests of structures and are found throughout Pennsylvania, where they are more common in rural or semirural areas.",
+      "Although not considered commensal rodents, their habits and control are very similar to those of the house mouse, Norway rat, and roof rat."
+     ]
+    },
+    {
+     "h": "Identification"
+    },
+    {
+     "p": [
+      "Deer mice have short, soft, dense fur that resembles the color of deer, with a buff to deep brown colored upper body and a **sharply contrasting white belly**.",
+      "These mice are roughly the same size as the house mouse, averaging 6 inches long (including tail).",
+      "Their tails are relatively long, distinctly **bicolored** with dark above and light below, and covered with short fur.",
+      "Deer mice weigh 1/2 to 1 1/4 ounces and have large white feet, large ears, and **bulging large black eyes**."
+     ]
+    },
+    {
+     "gallery": [
+      "p152-deermouse",
+      "p152-deermouse2"
+     ]
+    },
+    {
+     "h": "Biology"
+    },
+    {
+     "p": [
+      "These mice have good vision, and their large eyes are well adapted for night vision.",
+      "They also have a highly developed sense of smell and good hearing.",
+      "Their physical abilities are similar to house mice and they are good climbers.",
+      "Touch is another important sense for deer mice. They have sensitive long whiskers to guide their movements along edges."
+     ]
+    },
+    {
+     "p": [
+      "Deer mice build their nests in out-of-the-way locations.",
+      "Outdoors, they typically nest under boards or logs, sheds, wood piles, and similar sites.",
+      "Indoors, these mice mostly nest in the same sites used by house mice.",
+      "However, they are more likely to nest in **trees or other high locations** than house mice.",
+      "The nests of deer mice can be over a foot in diameter and are lined with shredded paper, insulation, or cloth.",
+      "Deer mice often nest indoors but forage outside or vice versa. Self-sustaining, reproducing populations that live and feed indoors are relatively uncommon with these mice but more common with house mice."
+     ]
+    },
+    {
+     "fig": "p152-deernest"
+    }
+   ],
+   "figures": [
+    {
+     "id": "p152-deermouse",
+     "title": "Figure 14.10: Deer mice have a darker-colored upper body with a sharply contrasting white belly.",
+     "page": "p. 152",
+     "imgFile": "p152-deermouse.jpg"
+    },
+    {
+     "id": "p152-deermouse2",
+     "title": "Figure 14.10: They have bulging eyes, large ears, and relatively long, distinctly bicolored tails.",
+     "page": "p. 152",
+     "imgFile": "p152-deermouse2.jpg"
+    },
+    {
+     "id": "p152-deernest",
+     "title": "Figure 14.11: A deer mouse is near its nest, which is a tangled ball of shredded grasses, leaves, and plant stems.",
+     "page": "p. 152",
+     "imgFile": "p152-deernest.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s07-r2b",
+     "src": "review",
+     "kind": "mc",
+     "q": "House mouse or deer mouse: which one has large, bulging eyes?",
+     "choices": [
+      "House mouse",
+      "Deer mouse"
+     ],
+     "answer": 1,
+     "ref": "p. 171, Review question 2B",
+     "why": "Deer mice have large, bulging black eyes. A house mouse's eyes protrude only slightly."
+    },
+    {
+     "id": "c14-s07-r2c",
+     "src": "review",
+     "kind": "mc",
+     "q": "House mouse or deer mouse: which one has a bicolored tail?",
+     "choices": [
+      "House mouse",
+      "Deer mouse"
+     ],
+     "answer": 1,
+     "ref": "p. 171, Review question 2C",
+     "why": "A deer mouse's tail is dark above and light below."
+    },
+    {
+     "id": "c14-s07-r2d",
+     "src": "review",
+     "kind": "mc",
+     "q": "House mouse or deer mouse: which one is more likely to nest in trees?",
+     "choices": [
+      "House mouse",
+      "Deer mouse"
+     ],
+     "answer": 1,
+     "ref": "p. 171, Review question 2D",
+     "why": "Deer mice are more likely than house mice to nest in trees or other high locations."
+    },
+    {
+     "id": "c14-s07-r2g",
+     "src": "review",
+     "kind": "mc",
+     "q": "House mouse or deer mouse: which one has a distinct white belly?",
+     "choices": [
+      "House mouse",
+      "Deer mouse"
+     ],
+     "answer": 1,
+     "ref": "p. 171, Review question 2G",
+     "why": "The deer mouse has a sharply contrasting white belly."
+    },
+    {
+     "id": "c14-s07-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which other mouse does the manual discuss together with the deer mouse, because the two are so similar?",
+     "choices": [
+      "The white-footed mouse",
+      "The house mouse",
+      "The harvest mouse"
+     ],
+     "answer": 0,
+     "ref": "p. 151, 'Deer Mice'",
+     "why": "The deer mouse and white-footed mouse are very similar in appearance, biology, and habits."
+    },
+    {
+     "id": "c14-s07-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "In a cabin you catch a 6-inch mouse with a brown back, white feet, and a furry tail that is dark on top and light below. What is it?",
+     "choices": [
+      "A deer mouse",
+      "A house mouse",
+      "A young Norway rat"
+     ],
+     "answer": 0,
+     "ref": "p. 152, 'Identification'",
+     "why": "White feet, a white belly, and a bicolored tail with short fur mark a deer mouse."
+    }
+   ]
+  },
+  {
+   "id": "c14-s08",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Deer mice: behavior, damage, and hantavirus",
+   "pages": [
+    152,
+    153
+   ],
+   "body": [
+    {
+     "h": "Deer Mice: Breeding and Home Range"
+    },
+    {
+     "p": [
+      "Deer mice breed seasonally, usually with two peaks, one in spring and the other in late summer or early fall.",
+      "Breeding usually stops in summer and winter.",
+      "Both the mother and father cooperate in raising the young."
+     ]
+    },
+    {
+     "p": [
+      "These mice do not hibernate and remain active and feed all year.",
+      "However, they may try to get into homes, garages, outbuildings, and other structures during the **late fall**.",
+      "The home range of deer mice is approximately a **50-foot radius**, which is larger than that of the house mouse.",
+      "They do not aggressively defend their territories like the house mouse."
+     ]
+    },
+    {
+     "h": "Damage"
+    },
+    {
+     "p": [
+      "Both of these mice will eat vegetable and animal foods with a preference for seeds, fruits, nuts, and insects.",
+      "They are very adaptable and will eat nearly anything.",
+      "Deer mice store or **\"cache\"** large amounts of food near their nests by carrying the food in their cheek pouches.",
+      "Most of these caches are made in the fall when seeds and nuts are abundant."
+     ]
+    },
+    {
+     "p": [
+      "Deer mice urinate and defecate directly in their nests.",
+      "After a few weeks, the nests become foul, and the female moves on to make a new nest.",
+      "Areas frequented by these mice can become full of nests as they continuously build new ones.",
+      "These long-term nesting areas can become noticeably foul smelling, but not to the extent of the house mouse.",
+      "This behavior of continued large nest-building can make deer mice more destructive as they gather new nesting materials and soiled nests decay in inaccessible locations."
+     ]
+    },
+    {
+     "p": [
+      "Deer mice are involved in the spread of **hantavirus**, a rare but potentially deadly disease.",
+      "Hantavirus is spread when people inhale airborne dust particles contaminated with mouse urine, droppings, or saliva."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s08-r2a",
+     "src": "review",
+     "kind": "mc",
+     "q": "House mouse or deer mouse: which one is commensal?",
+     "choices": [
+      "House mouse",
+      "Deer mouse"
+     ],
+     "answer": 0,
+     "ref": "p. 171, Review question 2A",
+     "why": "The house mouse is a commensal rodent. The deer mouse is wild."
+    },
+    {
+     "id": "c14-s08-r2e",
+     "src": "review",
+     "kind": "mc",
+     "q": "House mouse or deer mouse: which one lives and breeds indoors?",
+     "choices": [
+      "House mouse",
+      "Deer mouse"
+     ],
+     "answer": 0,
+     "ref": "p. 171, Review question 2E",
+     "why": "Self-sustaining populations that live and feed indoors are common with house mice and uncommon with deer mice."
+    },
+    {
+     "id": "c14-s08-r2f",
+     "src": "review",
+     "kind": "mc",
+     "q": "House mouse or deer mouse: which one has a 10-to-30-foot home range?",
+     "choices": [
+      "House mouse",
+      "Deer mouse"
+     ],
+     "answer": 0,
+     "ref": "p. 171, Review question 2F",
+     "why": "The house mouse ranges 10 to 30 feet. The deer mouse's home range is about a 50-foot radius."
+    },
+    {
+     "id": "c14-s08-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How do people get hantavirus from deer mice?",
+     "choices": [
+      "By inhaling dust contaminated with mouse urine, droppings, or saliva",
+      "By eating undercooked meat",
+      "By being bitten by a flea from the mouse"
+     ],
+     "answer": 0,
+     "ref": "p. 153, 'Damage'",
+     "why": "Hantavirus spreads when people inhale contaminated airborne dust particles."
+    },
+    {
+     "id": "c14-s08-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How do deer mice carry the food that they cache?",
+     "choices": [
+      "In their cheek pouches",
+      "On their backs",
+      "With their tails"
+     ],
+     "answer": 0,
+     "ref": "p. 153, 'Damage'",
+     "why": "Deer mice carry seeds and nuts in their cheek pouches and store them near their nests, mostly in the fall."
+    },
+    {
+     "id": "c14-s08-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of deer mice?",
+     "choices": [
+      "They hibernate in the winter",
+      "They may try to get into homes in the late fall",
+      "They urinate and defecate in their nests",
+      "The mother and father cooperate in raising the young"
+     ],
+     "answer": 0,
+     "ref": "p. 152, 'Biology'",
+     "why": "Deer mice do not hibernate. They remain active and feed all year."
+    }
+   ]
+  },
+  {
+   "id": "c14-s09",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Roof rat, and Table 14.1 side by side",
+   "pages": [
+    148,
+    153
+   ],
+   "body": [
+    {
+     "h": "Roof Rat (Rattus rattus)"
+    },
+    {
+     "h": "Identification"
+    },
+    {
+     "p": [
+      "Roof rats are smaller than Norway rats (averaging 5 to 9 ounces), with a long, **sleek body** and smooth, soft fur that is typically black or dark shades of brown or gray.",
+      "They have pointy faces with prominent eyes and large ears with very little hair.",
+      "Their hairless, scaly, black tail is **longer than the length of their head and body**."
+     ]
+    },
+    {
+     "fig": "p153-roofrat"
+    },
+    {
+     "h": "Biology"
+    },
+    {
+     "p": [
+      "The reproductive rate of the roof rat is slightly slower and smaller than that of the Norway rat because they have fewer litters per year (three to four) with fewer pups per litter (average six).",
+      "Roof rats have very similar behaviors to Norway rats: secretive, wary, and fearful of new objects in their territories.",
+      "However, they are weaker diggers, swimmers, and gnawers than Norway rats but are more agile and **better climbers**.",
+      "Roof rats nest, travel, and forage **up high** using tree limbs, utility lines, conduits, and pipes."
+     ]
+    },
+    {
+     "p": [
+      "Both outdoor and indoor nests are located in hidden, hard-to-reach areas.",
+      "Typically, outdoor nests are above the ground level.",
+      "Indoor nests are most likely found overhead in sites that include attics, ceilings and wall voids, in pipe chases, on top of equipment or stacked materials, and on the upper surfaces of structural roof and ceiling beams."
+     ]
+    },
+    {
+     "h": "Damage"
+    },
+    {
+     "p": [
+      "Roof rats tend to consume more **fruits, seeds, and insects** than the high-protein diet favored by Norway rats.",
+      "However, roof rats are omnivorous like Norway rats and will feed on almost anything.",
+      "The damage caused by roof rats is about the same as that caused by Norway rats and is hard to differentiate.",
+      "Roof rats tend to be considerably more challenging to control because their high nests, runways, and foraging areas are more difficult and dangerous to access than the ground-level habitats preferred by Norway rats."
+     ]
+    },
+    {
+     "box": "Table 14.1: Deer Mouse and Roof Rat",
+     "list": [
+      "Habitat: the deer mouse is wild, the roof rat is commensal.",
+      "Snout: pointed in both.",
+      "Eyes: very large and bulging in the deer mouse, medium in the roof rat.",
+      "Tail: slightly shorter or the same length as head and body in the deer mouse, longer than head and body in the roof rat.",
+      "Droppings: 1/8 to 1/4 inch and slender for the deer mouse. 1/2 inch with pointed tips, often curved, for the roof rat."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p153-roofrat",
+     "title": "Figure 14.12: Roof rats are typically black with a long, sleek body and soft fur.",
+     "page": "p. 153",
+     "imgFile": "p153-roofrat.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s09-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which rodent's tail is longer than its head and body?",
+     "choices": [
+      "Roof rat",
+      "Norway rat",
+      "Deer mouse"
+     ],
+     "answer": 0,
+     "ref": "p. 153, 'Identification'",
+     "why": "The roof rat's black, scaly tail is longer than its head and body."
+    },
+    {
+     "id": "c14-s09-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Compared with Norway rats, roof rats are:",
+     "choices": [
+      "Better climbers but weaker diggers and swimmers",
+      "Better diggers but weaker climbers",
+      "Larger and stockier"
+     ],
+     "answer": 0,
+     "ref": "p. 153, 'Biology'",
+     "why": "Roof rats are more agile and climb better, but they are weaker diggers, swimmers, and gnawers."
+    },
+    {
+     "id": "c14-s09-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why are roof rats more challenging to control than Norway rats?",
+     "choices": [
+      "Their high nests and runways are difficult and dangerous to access",
+      "They are not afraid of new objects",
+      "They eat only one type of food"
+     ],
+     "answer": 0,
+     "ref": "p. 153, 'Damage'",
+     "why": "Roof rats live up high, which is harder and more dangerous to reach than ground level."
+    },
+    {
+     "id": "c14-s09-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "In a harbor warehouse you find droppings about 1/2 inch long, curved with pointed tips, on top of a ceiling beam. Which rodent do you suspect?",
+     "choices": [
+      "Roof rat",
+      "Norway rat",
+      "House mouse"
+     ],
+     "answer": 0,
+     "ref": "p. 148, Table 14.1, and p. 153, 'Biology'",
+     "why": "Roof rat droppings are 1/2 inch with pointed tips, and roof rats travel and nest overhead."
+    },
+    {
+     "id": "c14-s09-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Where would you least expect to find a roof rat's nest? Pick the site that does NOT fit.",
+     "choices": [
+      "In a burrow under a concrete slab",
+      "In an attic",
+      "In a pipe chase",
+      "On top of stacked materials"
+     ],
+     "answer": 0,
+     "ref": "p. 153, 'Biology'",
+     "why": "Roof rats nest above ground. Burrows under slabs are typical of Norway rats."
+    }
+   ]
+  },
+  {
+   "id": "c14-s10",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Rodent signs: droppings and safe cleanup",
+   "pages": [
+    153,
+    154
+   ],
+   "body": [
+    {
+     "h": "Rodent Signs"
+    },
+    {
+     "p": [
+      "The presence of **droppings, tracks, urine, and rub or grease marks** found along runways and close to feeding areas and harborages are an indication of mice or rats within a structure.",
+      "Other evidence includes gnawing on doors, ledges, stored materials, or other surfaces where mice and rats are present."
+     ]
+    },
+    {
+     "h": "Droppings"
+    },
+    {
+     "p": [
+      "Droppings (fecal pellets) are a key indicator of rodent activity and can help identify the rodent type.",
+      "In addition, the location of the droppings can be used to:"
+     ]
+    },
+    {
+     "list": [
+      "Pinpoint infested areas.",
+      "Estimate population size based on their abundance.",
+      "Determine if the infestation is new or old.",
+      "Determine what the rodents are eating based on its color."
+     ]
+    },
+    {
+     "p": [
+      "Each mouse and rat produces between **50 and 100 fecal pellets** every day.",
+      "The highest number of droppings will be found in locations where rodents rest or feed.",
+      "**Fresh droppings** are typically black, soft, putty-like, and moist but harden and dry out after a few hours or days."
+     ]
+    },
+    {
+     "p": [
+      "The droppings of an adult house mouse and deer mouse are nearly identical, about **1/8 to 1/4 inch** in length, about the size of a grain of rice, with at least one pointed end.",
+      "Roof rat droppings are about **1/2 inch** long and often curved with one pointed end.",
+      "Norway rat pellets are much larger, up to **3/4 to 1 inch** long, capsule-shaped, and mostly straight with blunt ends."
+     ]
+    },
+    {
+     "fig": "p154-droppings"
+    },
+    {
+     "h": "Working Safely Around Droppings"
+    },
+    {
+     "p": [
+      "When working around nesting sites that have accumulations of dried urine and droppings, you need to protect yourself against airborne particles by wearing a **respirator with a HEPA filter** along with gloves, coveralls, and boots.",
+      "Before removing any dead rodent carcasses, nesting material, droppings, and feces, they should be sprayed with a disinfectant or bleach solution until they are very wet.",
+      "Allow this solution to soak in for about **5 minutes** to prevent dust and spores from becoming airborne.",
+      "Once the area has been cleaned, it must be scrubbed with a disinfectant.",
+      "When finished, wash your hands with soap and water before removing the gloves.",
+      "All personal protective equipment must also be cleaned."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p154-droppings",
+     "title": "Figure 14.13: Droppings (not shown to scale) are a key indicator of rodent activity and can help identify them based on their size and shape.",
+     "page": "p. 154",
+     "imgFile": "p154-droppings.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s10-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which rodent has droppings 1/8 to 1/4 inch long, slender, usually with pointed tips?",
+     "choices": [
+      "House mouse",
+      "Norway rat",
+      "Roof rat"
+     ],
+     "answer": 0,
+     "ref": "p. 154, 'Droppings', and p. 148, Table 14.1",
+     "why": "House mouse droppings are 1/8 to 1/4 inch, about the size of a grain of rice."
+    },
+    {
+     "id": "c14-s10-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What do fresh rodent droppings look like?",
+     "choices": [
+      "Black, soft, putty-like, and moist",
+      "Gray, hard, and dry",
+      "White and powdery"
+     ],
+     "answer": 0,
+     "ref": "p. 154, 'Droppings'",
+     "why": "Fresh droppings harden and dry out after a few hours or days."
+    },
+    {
+     "id": "c14-s10-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "How many fecal pellets does each mouse or rat produce every day?",
+     "choices": [
+      "Between 50 and 100",
+      "Between 5 and 10",
+      "Between 500 and 1,000"
+     ],
+     "answer": 0,
+     "ref": "p. 154, 'Droppings'",
+     "why": "Each mouse and rat produces between 50 and 100 pellets a day."
+    },
+    {
+     "id": "c14-s10-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You must clean out an old mouse nest full of dry droppings. What do you do first, after putting on your protective equipment?",
+     "choices": [
+      "Spray everything with disinfectant or bleach solution until very wet and let it soak about 5 minutes",
+      "Sweep the droppings into a pile",
+      "Vacuum the dry nest right away"
+     ],
+     "answer": 0,
+     "ref": "p. 154, 'Droppings'",
+     "why": "Wetting and soaking keeps contaminated dust from becoming airborne."
+    },
+    {
+     "id": "c14-s10-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is something the location and look of droppings does NOT tell you?",
+     "choices": [
+      "The age of each rodent",
+      "Which areas are infested",
+      "Whether the infestation is new or old",
+      "What the rodents are eating"
+     ],
+     "answer": 0,
+     "ref": "p. 154, 'Droppings'",
+     "why": "Droppings help pinpoint infested areas, estimate population size, tell new from old, and show what rodents eat."
+    }
+   ]
+  },
+  {
+   "id": "c14-s11",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Rodent signs: tracks, runways, and rub marks",
+   "pages": [
+    154,
+    155
+   ],
+   "body": [
+    {
+     "h": "Tracks"
+    },
+    {
+     "p": [
+      "Rodent **tracks** found in dust are another sign of activity.",
+      "A mouse's footprint is about **3/8 inch** long, while a rat's footprint is much larger, usually about **3/4 inch** long.",
+      "Both rats and mice have **four toes on their front paws and five on their hind paws**.",
+      "Both mice and rats may also leave a line in the middle of their tracks where the tail drags on the ground."
+     ]
+    },
+    {
+     "fig": "p154-tracks"
+    },
+    {
+     "p": [
+      "A technique that can help verify the presence of rodents by showing their tracks is to make a **tracking patch**.",
+      "This is done by applying flour or talc to a 4- by 12-inch area on the floor.",
+      "(Later, on page 156, the manual says not to use flour because it may attract insect pests.)"
+     ]
+    },
+    {
+     "h": "Runways"
+    },
+    {
+     "p": [
+      "Rodent **runways** are another sign of activity.",
+      "These are routes that mice or rats repeatedly follow between food, water, and nesting sites.",
+      "Indoor runways are hard to identify, but active runways are **dust-free** and often found along rafters, wall and floor joints, and the edges of equipment and stored materials.",
+      "Outdoor active runways tend to appear as smooth, compacted, beaten paths on the ground that are free of vegetation.",
+      "They are typically found next to walls, along fences and buildings, and under bushes."
+     ]
+    },
+    {
+     "p": [
+      "As rodents move about their territory, oil and dirt will rub off their fur as they brush against things.",
+      "These areas are called **rub or grease marks** and build up in runways, becoming noticeable because of their dark, greasy appearance."
+     ]
+    },
+    {
+     "fig": "p155-rub"
+    }
+   ],
+   "figures": [
+    {
+     "id": "p154-tracks",
+     "title": "Figure 14.14: A comparison of mouse and rat footprints, which can be visible in dust, snow, or muddy areas.",
+     "page": "p. 154",
+     "imgFile": "p154-tracks.jpg"
+    },
+    {
+     "id": "p155-rub",
+     "title": "Figure 14.15: Rub marks found along runways and openings are created by the oil and dirt from a rodent's fur rubbing off on objects in these commonly used areas.",
+     "page": "p. 155",
+     "imgFile": "p155-rub.jpg",
+     "explain": [
+      "If these marks smear easily when rubbed with a pencil eraser, then the runway is actively being used."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s11-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How many toes do rats and mice have?",
+     "choices": [
+      "Four on the front paws and five on the hind paws",
+      "Five on the front paws and four on the hind paws",
+      "Five on all paws"
+     ],
+     "answer": 0,
+     "ref": "p. 154, 'Tracks'",
+     "why": "Both rats and mice have four toes in front and five behind."
+    },
+    {
+     "id": "c14-s11-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What are rodent runways?",
+     "choices": [
+      "Routes rodents repeatedly follow between food, water, and nesting sites",
+      "Holes gnawed through walls",
+      "Tunnels used only for escape"
+     ],
+     "answer": 0,
+     "ref": "p. 154, 'Runways'",
+     "why": "Runways are the routes used again and again. Active ones indoors are dust-free."
+    },
+    {
+     "id": "c14-s11-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What makes rub or grease marks?",
+     "choices": [
+      "Oil and dirt from the rodent's fur",
+      "Urine that has dried",
+      "Spilled bait"
+     ],
+     "answer": 0,
+     "ref": "p. 155, 'Runways'",
+     "why": "Oil and dirt rub off the fur as rodents brush against things."
+    },
+    {
+     "id": "c14-s11-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You rub a dark greasy mark along a pipe with a pencil eraser and it smears easily. What does that tell you?",
+     "choices": [
+      "The runway is actively being used",
+      "The mark is old and the rodents are gone",
+      "The mark was made by insects"
+     ],
+     "answer": 0,
+     "ref": "p. 155, Figure 14.15",
+     "why": "A mark that smears easily is fresh, so the runway is in use."
+    },
+    {
+     "id": "c14-s11-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT a sign of an active outdoor runway?",
+     "choices": [
+      "Tall grass growing in the path",
+      "A smooth, compacted path",
+      "A path along a wall or fence",
+      "A path under bushes"
+     ],
+     "answer": 0,
+     "ref": "p. 155, 'Runways'",
+     "why": "Active outdoor runways are smooth, beaten paths that are free of vegetation."
+    },
+    {
+     "id": "c14-s11-t6",
+     "src": "test",
+     "kind": "mc",
+     "q": "You find rodent footprints about 3/4 inch long in the dust. Which rodent made them?",
+     "choices": [
+      "A rat",
+      "A house mouse",
+      "A deer mouse"
+     ],
+     "answer": 0,
+     "ref": "p. 154, 'Tracks'",
+     "why": "A rat's footprint is usually about 3/4 inch long. A mouse's is about 3/8 inch."
+    }
+   ]
+  },
+  {
+   "id": "c14-s12",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Nonchemical management: sanitation and exclusion",
+   "pages": [
+    155,
+    156
+   ],
+   "body": [
+    {
+     "h": "Part 2: Nonchemical Rodent Management"
+    },
+    {
+     "h": "Sanitation and Exclusion"
+    },
+    {
+     "p": [
+      "Eliminating a rodent's access to **food, water, or shelter** is key to an effective long-term rodent control program.",
+      "Remove debris, such as piles of waste, lumber, or trash, used feed sacks, and abandoned large appliances to substantially reduce the harborages for rodents.",
+      "Maintain a **2-foot-wide zone** around buildings free of vegetation and debris to help keep rodents from entering structures.",
+      "Store large food items, pet food, and seeds in rodent-proof glass or metal containers to eliminate their access.",
+      "Keep lids on trash cans and close dumpsters at night to make the area less attractive to mice and rats."
+     ]
+    },
+    {
+     "p": [
+      "**Rodent exclusion, or rodent-proofing**, is the process of finding and sealing all potential entry points into a building to keep rodents from gaining access or to keep them from moving into new areas within the structure.",
+      "Rodent exclusion can be as simple as repairing screens and caulking cracks or as complex as major building repairs.",
+      "Exclusion can provide permanent control if done correctly but can be labor-intensive."
+     ]
+    },
+    {
+     "fig": "p155-mesh"
+    },
+    {
+     "p": [
+      "If a rodent can get its head through an opening (about 1/4 inch for an adult mouse and 1/2 inch for a rat), it can squeeze the rest of its body through the opening.",
+      "An easy way to check an opening is with a **wooden pencil**.",
+      "If the pencil fits under a door or into the space around a pipe, a mouse could probably squeeze through."
+     ]
+    },
+    {
+     "fig": "p156-squeeze"
+    },
+    {
+     "p": [
+      "If an opening is too small to squeeze through, rodents will try to enlarge it with their teeth.",
+      "Choose materials for rodent-proofing carefully since they can gnaw through **wood, lead, aluminum, plasterboard, cinder block, and uncured concrete**.",
+      "Foundation openings should be filled with materials like hardware cloth, sheet metal, steel wool, copper mesh, or broken glass and then sealed using concrete mortar, plaster, or patching compounds."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p155-mesh",
+     "title": "Figure 14.16: Rodent exclusion is the process of sealing potential entry points into a building. A simple exclusion technique, as shown here, is covering openings with wire mesh.",
+     "page": "p. 155",
+     "imgFile": "p155-mesh.jpg"
+    },
+    {
+     "id": "p156-squeeze",
+     "title": "Figure 14.17: A mouse can squeeze through a 1/4-inch opening (about the thickness of a wooden pencil) and a rat through a 1/2-inch opening.",
+     "page": "p. 156",
+     "imgFile": "p156-squeeze.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s12-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is rodent exclusion?",
+     "choices": [
+      "Finding and sealing all potential entry points into a building",
+      "Trapping rodents and releasing them outside",
+      "Placing bait stations around a building"
+     ],
+     "answer": 0,
+     "ref": "p. 155, 'Sanitation and Exclusion'",
+     "why": "Exclusion, or rodent-proofing, keeps rodents out by sealing entry points."
+    },
+    {
+     "id": "c14-s12-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How wide a zone around buildings should be kept free of vegetation and debris?",
+     "choices": [
+      "2 feet",
+      "6 inches",
+      "10 feet"
+     ],
+     "answer": 0,
+     "ref": "p. 155, 'Sanitation and Exclusion'",
+     "why": "A 2-foot-wide clear zone helps keep rodents from entering structures."
+    },
+    {
+     "id": "c14-s12-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which material is NOT something rodents can gnaw through, according to the manual's list?",
+     "choices": [
+      "Sheet metal",
+      "Aluminum",
+      "Cinder block",
+      "Uncured concrete"
+     ],
+     "answer": 0,
+     "ref": "p. 156, 'Sanitation and Exclusion'",
+     "why": "Rodents can gnaw wood, lead, aluminum, plasterboard, cinder block, and uncured concrete. Sheet metal is used to fill openings."
+    },
+    {
+     "id": "c14-s12-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A wooden pencil fits under a customer's back door. What do you tell them?",
+     "choices": [
+      "A mouse could probably squeeze through the gap",
+      "The gap is too small for any rodent",
+      "Only insects can use a gap that size"
+     ],
+     "answer": 0,
+     "ref": "pp. 155-156, 'Sanitation and Exclusion'",
+     "why": "A pencil is about 1/4 inch thick, and that is enough for a mouse."
+    },
+    {
+     "id": "c14-s12-t5",
+     "src": "test",
+     "kind": "mc",
+     "q": "How should pet food and seeds be stored to keep rodents out?",
+     "choices": [
+      "In rodent-proof glass or metal containers",
+      "In plastic bags on a high shelf",
+      "In cardboard boxes with lids"
+     ],
+     "answer": 0,
+     "ref": "p. 155, 'Sanitation and Exclusion'",
+     "why": "Glass or metal containers are rodent-proof."
+    }
+   ]
+  },
+  {
+   "id": "c14-s13",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Monitoring: tracking patches, monitoring blocks, and UV light",
+   "pages": [
+    156,
+    157
+   ],
+   "body": [
+    {
+     "h": "Monitoring"
+    },
+    {
+     "h": "Tracking Patches"
+    },
+    {
+     "p": [
+      "A **tracking patch** is another tool that can help identify and monitor rodent activity.",
+      "They help identify the species by showing footprints and tail drags, as well as the level of activity and direction in which they are moving.",
+      "Tracking patches use an unscented, nontoxic powder like **talc, clay, or powdered limestone**.",
+      "Do not use flour because it may attract insect pests, and never use rodenticide tracking powders."
+     ]
+    },
+    {
+     "p": [
+      "Place tracking patches on flat surfaces in areas of suspected rodent activity, such as near suspected runways or rub marks.",
+      "A tracking patch consists of a light dusting of the powder in these areas with an appropriate patch size being about 4 by 12 inches.",
+      "When inspecting tracking patches, shine a flashlight at an angle so the tracks cast a shadow."
+     ]
+    },
+    {
+     "h": "Nontoxic Monitoring (Bait) Blocks"
+    },
+    {
+     "p": [
+      "**Nontoxic rodent monitoring blocks** effectively determine and monitor rodent activity, including areas where toxic baits may not be allowed.",
+      "They do not contain a rodenticide but are made from the same food-grade materials as those blocks containing a rodenticide."
+     ]
+    },
+    {
+     "p": [
+      "Monitoring blocks can be placed in bait stations and other sites to provide positive evidence of rodent activity and to identify areas for trap or rodenticide placement.",
+      "Activity and species of rodents can be confirmed due to feeding and teeth marks found on the blocks.",
+      "Monitoring blocks can also contain colored dyes or additives to make droppings glow under ultraviolet light to help identify fresh deposits.",
+      "Like rodenticide blocks, nontoxic bait blocks must be inspected periodically for feeding activity and replaced with fresh blocks as needed."
+     ]
+    },
+    {
+     "h": "Ultraviolet (UV) Light Inspection"
+    },
+    {
+     "p": [
+      "Another monitoring tool that helps determine rodent activity is **ultraviolet light**, commonly called UV or blacklight.",
+      "Ultraviolet light is invisible to the human eye.",
+      "Both wet and dry rodent urine will glow **bluish-white** under ultraviolet light.",
+      "Rodents are constantly urinating in feeding and travel areas.",
+      "Urine may be found in puddles, but it is more typically seen as droplets that are dribbled constantly every day."
+     ]
+    },
+    {
+     "fig": "p157-uv"
+    },
+    {
+     "p": [
+      "In the food industry, any food product found with urine on it is considered to be **contaminated**.",
+      "The food industry uses portable ultraviolet lights to identify rodent urine on food items.",
+      "These same portable ultraviolet lights can be used by the pest control industry to detect rodent urine and help:"
+     ]
+    },
+    {
+     "list": [
+      "Find high-activity areas to help determine the placement of rodent traps and bait.",
+      "Determine where rodents are entering a building.",
+      "Demonstrate the extent of a rodent infestation."
+     ]
+    },
+    {
+     "p": [
+      "In addition, some rodenticide manufacturers incorporate a nontoxic additive to bait formulations that cause rodent droppings to glow under UV lights.",
+      "This helps identify recent rodent activity and track movements."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p157-uv",
+     "title": "Figure 14.18: Ultraviolet lights cause rodent urine to glow with a bluish-white color, as seen with these fresh deer mouse urine droplets on a tile floor in a kitchen.",
+     "page": "p. 157",
+     "imgFile": "p157-uv.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s13-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How does rodent urine look under ultraviolet light?",
+     "choices": [
+      "It glows bluish-white",
+      "It glows red",
+      "It turns black"
+     ],
+     "answer": 0,
+     "ref": "p. 156, 'Ultraviolet (UV) Light Inspection'",
+     "why": "Both wet and dry rodent urine glow bluish-white under UV light."
+    },
+    {
+     "id": "c14-s13-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why does the manual say not to use flour in a tracking patch?",
+     "choices": [
+      "It may attract insect pests",
+      "Rodents are afraid of it",
+      "It does not show footprints"
+     ],
+     "answer": 0,
+     "ref": "p. 156, 'Tracking Patches'",
+     "why": "Use an unscented, nontoxic powder like talc, clay, or powdered limestone instead."
+    },
+    {
+     "id": "c14-s13-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is a nontoxic monitoring block?",
+     "choices": [
+      "A block of food-grade material without a rodenticide that shows feeding and teeth marks",
+      "A block with a low dose of rodenticide",
+      "A concrete block that anchors a bait station"
+     ],
+     "answer": 0,
+     "ref": "p. 156, 'Nontoxic Monitoring (Bait) Blocks'",
+     "why": "Monitoring blocks contain no rodenticide. They confirm activity through feeding and teeth marks."
+    },
+    {
+     "id": "c14-s13-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You must check for rodents in an area where toxic baits are not allowed. Which tool fits?",
+     "choices": [
+      "Nontoxic monitoring blocks",
+      "Rodenticide tracking powder",
+      "Single-feed rodenticide blocks"
+     ],
+     "answer": 0,
+     "ref": "p. 156, 'Nontoxic Monitoring (Bait) Blocks'",
+     "why": "Nontoxic blocks can monitor rodents even where toxic baits may not be allowed."
+    },
+    {
+     "id": "c14-s13-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these should NEVER be used for a tracking patch?",
+     "choices": [
+      "Rodenticide tracking powder",
+      "Talc",
+      "Clay",
+      "Powdered limestone"
+     ],
+     "answer": 0,
+     "ref": "p. 156, 'Tracking Patches'",
+     "why": "Tracking patches use a nontoxic powder. Never use rodenticide tracking powders."
+    }
+   ]
+  },
+  {
+   "id": "c14-s14",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Traps: why use them, and snap trap baits",
+   "pages": [
+    157,
+    158
+   ],
+   "body": [
+    {
+     "h": "Traps"
+    },
+    {
+     "p": [
+      "Trapping can be a very effective method for controlling rodents, especially mice.",
+      "Traps are effective in managing both small and large rodent populations.",
+      "With small populations, the use of traps is generally **preferred over rodenticides**.",
+      "Traps pose a lower hazard, especially when used in or near food handling areas, where children and pets could be exposed, and also in the sensitive sites discussed in Chapter 13."
+     ]
+    },
+    {
+     "p": [
+      "The most common traps used for mice and rats are the **snap trap, glue trap, and multiple-catch trap**.",
+      "Traps offer the following significant advantages in rodent control:"
+     ]
+    },
+    {
+     "list": [
+      "There is no risk of environmental contamination.",
+      "Toxic baits cannot be carried away to other sites by rodents.",
+      "They are ideal for use in sites where the use of pesticides may not be acceptable or where the amount of pesticide used must be kept to a minimum.",
+      "They are effective against both small and large rodent populations.",
+      "They provide immediate visual evidence of successful control.",
+      "Rodents are instantly trapped and can no longer feed or contaminate food. A poisoned rodent may stay active for several days, continuing to feed and contaminate food.",
+      "Traps hold the rodent, or carcass, for disposal, avoiding odor and insect problems that occur when rodents die in hidden or inaccessible locations."
+     ]
+    },
+    {
+     "p": [
+      "Traps can simply be placed on the ground in areas with mouse and Norway rat infestations.",
+      "However, traps for **roof rats** may need to be fastened to walls, tree limbs, vines, pipes, cables, and conduits from a ladder, requiring more safety precautions, time, effort, and equipment to place and check each control device."
+     ]
+    },
+    {
+     "h": "Snap Traps"
+    },
+    {
+     "p": [
+      "The traditional spring-operated mousetrap, or **snap trap**, is still the standard trap used today.",
+      "These traps are cheap, easy to use, and effective, usually killing the rodent immediately when trapped.",
+      "Larger versions are designed for rats.",
+      "Snap traps are also available with an expanded trigger or larger treadle (trip pedal or plate) to improve trapping success.",
+      "House mice and Norway rats have different behaviors, so the type of bait used, trap location, and number of traps will vary."
+     ]
+    },
+    {
+     "fig": "p158-snaptraps"
+    },
+    {
+     "h": "Select the Bait"
+    },
+    {
+     "p": [
+      "Snap traps can be baited with an attractant such as a food bait, nesting material for mice, or left unbaited.",
+      "However, fresh bait can increase a trap's effectiveness and should be replaced each time the trap is reset.",
+      "Mice like to nibble on many different foods, while rats prefer foods they usually eat."
+     ]
+    },
+    {
+     "list": [
+      "Effective baits for **mice** include peanut butter, chocolate, raw bacon, cereal, nuts, and nesting material, like cotton balls.",
+      "**Norway rats** prefer baits that use peanut butter, hot dog slices, raw bacon, nuts, canned tuna, or sardines packed in water."
+     ]
+    },
+    {
+     "p": [
+      "Press baits like peanut butter onto the trigger, while other baits can be secured with string or dental floss.",
+      "This prevents the mouse or rat from easily removing the bait without setting off the trap."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p158-snaptraps",
+     "title": "Figure 14.19: Snap traps come in larger sizes for rats (left) and smaller sizes for mice with larger expanded triggers that improve success (middle) or with smaller conventional triggers (right).",
+     "page": "p. 158",
+     "imgFile": "p158-snaptraps.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s14-r4",
+     "src": "review",
+     "kind": "mc",
+     "q": "What is a good bait for trapping rats?",
+     "choices": [
+      "Cotton ball",
+      "Hot dog",
+      "Onion"
+     ],
+     "answer": 1,
+     "ref": "p. 171, Review question 4",
+     "why": "Norway rats prefer peanut butter, hot dog slices, raw bacon, nuts, canned tuna, or sardines. Cotton balls are for mice."
+    },
+    {
+     "id": "c14-s14-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What are the three most common types of traps for mice and rats?",
+     "choices": [
+      "Snap, glue, and multiple-catch traps",
+      "Snap, light, and pheromone traps",
+      "Glue, pitfall, and bottle traps"
+     ],
+     "answer": 0,
+     "ref": "p. 157, 'Traps'",
+     "why": "The manual names the snap trap, glue trap, and multiple-catch trap."
+    },
+    {
+     "id": "c14-s14-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why can cotton balls work as bait for mice?",
+     "choices": [
+      "Mice use them as nesting material",
+      "Mice eat them",
+      "They smell like food"
+     ],
+     "answer": 0,
+     "ref": "p. 158, 'Select the Bait'",
+     "why": "Nesting material, like cotton balls, attracts mice."
+    },
+    {
+     "id": "c14-s14-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A rodent problem in a bakery is small, and food is everywhere. What does the manual generally prefer?",
+     "choices": [
+      "Traps",
+      "Tracking powder",
+      "Liquid bait"
+     ],
+     "answer": 0,
+     "ref": "p. 157, 'Traps'",
+     "why": "With small populations, traps are generally preferred over rodenticides, especially near food."
+    },
+    {
+     "id": "c14-s14-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT an advantage of traps?",
+     "choices": [
+      "The rodent stays active for several days",
+      "There is no risk of environmental contamination",
+      "They give immediate visual evidence of control",
+      "They hold the carcass for disposal"
+     ],
+     "answer": 0,
+     "ref": "p. 157, 'Traps'",
+     "why": "It is a poisoned rodent that may stay active for days. A trap stops the rodent instantly."
+    }
+   ]
+  },
+  {
+   "id": "c14-s15",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Snap traps: placement, number, and safety",
+   "pages": [
+    158,
+    159
+   ],
+   "body": [
+    {
+     "h": "Trap Placement"
+    },
+    {
+     "p": [
+      "Mice are very curious and usually explore new things, but rats are wary of anything new in their territory and will initially avoid them.",
+      "Also, if a rat escapes a set trap, it will likely avoid similar traps in the future."
+     ]
+    },
+    {
+     "p": [
+      "At the beginning of a trapping program, place **baited traps unset** for a few days or a week so rodents, especially rats, get used to them.",
+      "This reduces the chance of a rat tripping the trap without getting caught.",
+      "Traps can be placed without bait if there is a plentiful food supply.",
+      "Traps can also be made more attractive to rodents by sprinkling a food item like cereal, oatmeal, dog food, or birdseed around the trap."
+     ]
+    },
+    {
+     "p": [
+      "Appropriate trap placement improves results.",
+      "Concentrate traps in suspected areas of rodent activity, especially in areas with a large number of droppings, versus evenly spacing them around the perimeter of a room or building.",
+      "For mice, trapping results can be improved by moving boxes, pallets, shelves, or other objects to create new runways leading to the traps.",
+      "This is especially effective in areas that narrow down like a funnel, which forces the mice into the trap.",
+      "Mice will thoroughly investigate these changes. Because of this behavior, mice can be quickly controlled by trapping."
+     ]
+    },
+    {
+     "p": [
+      "Single traps should be set so the **trigger end is against the wall** or the object they are being placed against.",
+      "If two traps must be placed end-to-end parallel against the wall or an object, make sure the **trigger end is facing out**."
+     ]
+    },
+    {
+     "gallery": [
+      "p159-trap-a",
+      "p159-trap-b",
+      "p159-trap-c"
+     ]
+    },
+    {
+     "p": [
+      "Rat traps should be fastened to an object or placed in a heavy-duty bait station to prevent trapped rats from dragging the trap away.",
+      "Traps also need to be placed in bait stations where pets, children, and the public have access to them or where a trapped rodent could contaminate nearby food.",
+      "Do not place snap traps directly above food products or food preparation areas."
+     ]
+    },
+    {
+     "h": "Quantity of Traps"
+    },
+    {
+     "p": [
+      "Place more traps in areas of high activity and fewer in other areas.",
+      "Be sure to use enough traps, especially when trapping mice. Not using enough traps is a common mistake.",
+      "A **large number of snap traps set for a short time** will be much more effective than a small number of traps set for a longer time.",
+      "**Mousetraps** should be placed no more than **10 feet apart** and, in the case of heavy infestations, closer together or even two or three in a row next to each other.",
+      "**Rat traps** should be placed about **10 to 20 feet apart**."
+     ]
+    },
+    {
+     "h": "Safety Considerations"
+    },
+    {
+     "p": [
+      "When handling and setting traps, wear disposable nitrile or latex gloves to protect yourself from exposure to diseases.",
+      "In addition, gloves should be worn when handling rodent carcasses.",
+      "Place the carcass in a plastic bag for disposal in the trash."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p159-trap-a",
+     "title": "Figure 14.20 A: A single trap should be set with the trigger against the wall.",
+     "page": "p. 159",
+     "imgFile": "p159-trap-a.jpg"
+    },
+    {
+     "id": "p159-trap-b",
+     "title": "Figure 14.20 B: Two to three traps can be placed side-by-side to catch rodents that may be jumping a single trap.",
+     "page": "p. 159",
+     "imgFile": "p159-trap-b.jpg"
+    },
+    {
+     "id": "p159-trap-c",
+     "title": "Figure 14.20 C: Two traps can also be placed end-to-end to catch rodents that may be jumping a single trap.",
+     "page": "p. 159",
+     "imgFile": "p159-trap-c.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s15-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How should a single snap trap be placed at a wall?",
+     "choices": [
+      "With the trigger end against the wall",
+      "With the trigger end facing the room",
+      "Upside down, a foot from the wall"
+     ],
+     "answer": 0,
+     "ref": "p. 158, 'Trap Placement'",
+     "why": "A single trap goes with its trigger end against the wall, where rodents run."
+    },
+    {
+     "id": "c14-s15-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How far apart should mousetraps be placed at most?",
+     "choices": [
+      "10 feet",
+      "30 feet",
+      "50 feet"
+     ],
+     "answer": 0,
+     "ref": "p. 159, 'Quantity of Traps'",
+     "why": "Mousetraps go no more than 10 feet apart, and closer in heavy infestations."
+    },
+    {
+     "id": "c14-s15-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "How far apart should rat traps be placed?",
+     "choices": [
+      "About 10 to 20 feet",
+      "About 1 to 2 feet",
+      "About 50 to 100 feet"
+     ],
+     "answer": 0,
+     "ref": "p. 159, 'Quantity of Traps'",
+     "why": "Rat traps are placed about 10 to 20 feet apart."
+    },
+    {
+     "id": "c14-s15-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You have 60 snap traps for a mouse problem. What is the most effective plan?",
+     "choices": [
+      "Set all of them for a short time, close together where activity is high",
+      "Set five of them and leave them for two months",
+      "Space them evenly around the building"
+     ],
+     "answer": 0,
+     "ref": "pp. 158-159, 'Trap Placement' and 'Quantity of Traps'",
+     "why": "Many traps for a short time beat a few traps for a long time, and they belong where the activity is."
+    },
+    {
+     "id": "c14-s15-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these should you NOT do with snap traps?",
+     "choices": [
+      "Place them directly above food preparation areas",
+      "Fasten rat traps to an object",
+      "Wear disposable gloves when setting them",
+      "Place them unset for a few days before rats are trapped"
+     ],
+     "answer": 0,
+     "ref": "p. 158, 'Trap Placement'",
+     "why": "Snap traps may not go directly above food products or food preparation areas."
+    },
+    {
+     "id": "c14-s15-t6",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A heavy mouse infestation: the mice seem to be jumping over your single traps. What does the manual show?",
+     "choices": [
+      "Place two or three traps side-by-side",
+      "Turn the trigger away from the wall",
+      "Remove the bait"
+     ],
+     "answer": 0,
+     "ref": "p. 159, Figure 14.20",
+     "why": "Two to three traps side-by-side, or two end-to-end, catch rodents that jump a single trap."
+    }
+   ]
+  },
+  {
+   "id": "c14-s16",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Multiple-catch traps and glue traps",
+   "pages": [
+    159,
+    161
+   ],
+   "body": [
+    {
+     "h": "Multiple-Catch Traps"
+    },
+    {
+     "p": [
+      "The **multiple-catch or multi-catch trap** is an effective control tool for mice but is **not large enough for rats**.",
+      "These traps are also referred to as wind-up or automatic repeating traps."
+     ]
+    },
+    {
+     "p": [
+      "Multiple-catch traps work because mice are curious and investigate new things in their territory.",
+      "Mice are drawn to the dark interior of the trap and will usually enter the small entrance hole without hesitation.",
+      "These traps capture mice using a spring-loaded mechanism or one-way door, which funnels them into a holding compartment, allowing several live mice to be captured.",
+      "The presence of live mice in the trap also serves as an attractant to other mice, further enticing them into the trap.",
+      "The benefit of this trap is keeping captured mice out of plain view."
+     ]
+    },
+    {
+     "fig": "p160-multicatch"
+    },
+    {
+     "p": [
+      "Multiple-catch traps should be placed flush against walls, runways, dark corners, and straight vertical edges of objects so the openings are parallel to the wall or object.",
+      "Place these traps near each other since the house mouse's home range is only 10 to 30 feet in diameter.",
+      "Rearrange cluttered areas so objects are near the trap, forcing the mice to re-explore and relearn an area, increasing the chances of trap success."
+     ]
+    },
+    {
+     "p": [
+      "Multiple-catch traps should be checked **at least weekly** and more frequently in warm conditions or heavy infestations.",
+      "Checking the traps before any mice die is vital to prevent attracting pests that feed on dead or dying animals.",
+      "Wear gloves when opening the trap, and make sure no mice escape.",
+      "Trapped mice should be killed humanely, with a sharp blow to the back of the head, and disposed of in the same way that is used with snap traps."
+     ]
+    },
+    {
+     "h": "Glue Traps (Glue Boards)"
+    },
+    {
+     "p": [
+      "**Glue traps or glue boards** catch rodents alive when they contact a sticky, glue-like material that covers a cardboard or plastic tray.",
+      "Glue traps are frequently used for mice, but larger glue traps are available for rats.",
+      "They can be either unscented or have an artificial scent, such as peanut butter, to attract rodents.",
+      "Do not place oily baits directly on the glue trap's surface, because the **oil dissolves the glue**.",
+      "Instead, put the bait, such as peanut butter, in a soda or water bottle cap and place the cap in the middle of the glue trap."
+     ]
+    },
+    {
+     "fig": "p160-glue"
+    }
+   ],
+   "figures": [
+    {
+     "id": "p160-multicatch",
+     "title": "Figure 14.21: Multiple-catch traps, or multi-catch traps, have a repeating wind-up mechanism or a one-way door that allows several mice to be trapped.",
+     "page": "p. 160",
+     "imgFile": "p160-multicatch.jpg"
+    },
+    {
+     "id": "p160-glue",
+     "title": "Figure 14.22: Glue traps catch a rodent alive when it contacts a glue-like material that covers a cardboard or plastic tray.",
+     "page": "p. 160",
+     "imgFile": "p160-glue.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s16-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "For which rodent are multiple-catch traps NOT suitable, because of their size?",
+     "choices": [
+      "Rats",
+      "House mice",
+      "Deer mice"
+     ],
+     "answer": 0,
+     "ref": "p. 160, 'Multiple-Catch Traps'",
+     "why": "Multiple-catch traps are not large enough for rats."
+    },
+    {
+     "id": "c14-s16-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How often should multiple-catch traps be checked?",
+     "choices": [
+      "At least weekly",
+      "Once a month",
+      "Only when they are full"
+     ],
+     "answer": 0,
+     "ref": "p. 160, 'Multiple-Catch Traps'",
+     "why": "Check at least weekly, and more often in warm conditions or heavy infestations."
+    },
+    {
+     "id": "c14-s16-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why must peanut butter not go directly on a glue trap?",
+     "choices": [
+      "The oil dissolves the glue",
+      "Rodents do not like peanut butter",
+      "It dries out the cardboard"
+     ],
+     "answer": 0,
+     "ref": "p. 161, 'Glue Traps (Glue Boards)'",
+     "why": "Oil dissolves the glue, so put the bait in a bottle cap in the middle of the trap."
+    },
+    {
+     "id": "c14-s16-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "What attracts more mice into a multiple-catch trap that already holds a mouse?",
+     "choices": [
+      "The presence of live mice in the trap",
+      "The smell of dead mice",
+      "Light inside the trap"
+     ],
+     "answer": 0,
+     "ref": "p. 160, 'Multiple-Catch Traps'",
+     "why": "Live mice in the trap act as an attractant to other mice."
+    },
+    {
+     "id": "c14-s16-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You set multiple-catch traps along a warehouse wall. How should the openings be placed?",
+     "choices": [
+      "Parallel to the wall, with the trap flush against it",
+      "Facing the middle of the room",
+      "Facing up"
+     ],
+     "answer": 0,
+     "ref": "p. 160, 'Multiple-Catch Traps'",
+     "why": "The trap sits flush against the wall so the openings are parallel to it, where mice run."
+    }
+   ]
+  },
+  {
+   "id": "c14-s17",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Glue traps: limits and placement",
+   "pages": [
+    161,
+    161
+   ],
+   "body": [
+    {
+     "h": "Glue Traps: What to Watch For"
+    },
+    {
+     "p": [
+      "Glue traps are cheaper than snap traps and are easy to place.",
+      "However, be aware of a few environmental factors when using glue traps.",
+      "The boards should not be set near **open flames, hot surfaces, wet and dusty areas, and cold conditions**, as these will make the trap ineffective.",
+      "Some rodents will recognize that the trap is dangerous and avoid it by jumping over it.",
+      "Place **two traps together** to help solve this issue."
+     ]
+    },
+    {
+     "p": [
+      "Glue traps will also catch **unintended animals** like insects, lizards, birds, etc.",
+      "They can also stick to children who may contact them or even catch some unconventional pets in a science classroom, such as insects, arachnids, reptiles, birds, small rodents, or other small animals.",
+      "So place the traps out of their reach, or in tamper-resistant bait stations.",
+      "**Vegetable oil** can be used to remove animals that were accidentally caught."
+     ]
+    },
+    {
+     "h": "Glue Trap Placement"
+    },
+    {
+     "p": [
+      "Glue trap placement is similar to snap traps, with a few differences.",
+      "Glue traps should **not be placed in corners** since mice and rats are caught less frequently there.",
+      "These traps should also be **parallel along runways**, not perpendicular to walls.",
+      "When trapping rats, invest in glue traps large enough to capture them and fasten the traps to the surface where they are placed.",
+      "Fastening the traps prevents partially caught rats from dragging the traps elsewhere."
+     ]
+    },
+    {
+     "p": [
+      "One major disadvantage to glue traps is that many people consider them to be an **inhumane** method of rodent control.",
+      "Trapped rodents can struggle and squeal when caught and usually die due to dehydration or starvation.",
+      "When disposing of rats and mice, follow the same procedures used for disposing of rodents caught in snap or multiple-catch traps, making sure to kill live rodents humanely."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s17-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Where should glue traps NOT be placed, because fewer rodents are caught there?",
+     "choices": [
+      "In corners",
+      "Along runways",
+      "Along walls"
+     ],
+     "answer": 0,
+     "ref": "p. 161, 'Glue Traps (Glue Boards)'",
+     "why": "Mice and rats are caught less frequently in corners."
+    },
+    {
+     "id": "c14-s17-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What can be used to free an animal caught by accident on a glue trap?",
+     "choices": [
+      "Vegetable oil",
+      "Soap and water",
+      "Bleach solution"
+     ],
+     "answer": 0,
+     "ref": "p. 161, 'Glue Traps (Glue Boards)'",
+     "why": "Vegetable oil can be used to remove animals that were accidentally caught."
+    },
+    {
+     "id": "c14-s17-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What does the manual call one major disadvantage of glue traps?",
+     "choices": [
+      "Many people consider them inhumane",
+      "They cost more than snap traps",
+      "They work only for rats"
+     ],
+     "answer": 0,
+     "ref": "p. 161, 'Glue Traps (Glue Boards)'",
+     "why": "Trapped rodents struggle and usually die of dehydration or starvation, so many people consider glue traps inhumane."
+    },
+    {
+     "id": "c14-s17-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Mice in a storage room are jumping over your glue trap. What does the manual suggest?",
+     "choices": [
+      "Place two traps together",
+      "Move the trap to a corner",
+      "Warm the trap near a heater"
+     ],
+     "answer": 0,
+     "ref": "p. 161, 'Glue Traps (Glue Boards)'",
+     "why": "Two traps together are harder to jump over."
+    },
+    {
+     "id": "c14-s17-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these does NOT make a glue trap ineffective?",
+     "choices": [
+      "Being placed parallel to a runway",
+      "Dust",
+      "Cold conditions",
+      "Water"
+     ],
+     "answer": 0,
+     "ref": "p. 161, 'Glue Traps (Glue Boards)'",
+     "why": "Parallel along the runway is the correct placement. Dust, wet areas, cold, and heat make glue traps ineffective."
+    }
+   ]
+  },
+  {
+   "id": "c14-s18",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Rodenticides: how they are classified, and bait shyness",
+   "pages": [
+    161,
+    163
+   ],
+   "body": [
+    {
+     "h": "Part 3: Chemical Rodent Management"
+    },
+    {
+     "h": "Rodenticide Overview"
+    },
+    {
+     "p": [
+      "**Rodenticides** are chemicals designed to kill rodents.",
+      "When using toxic baits to control rodents and other nuisance animals, the U.S. EPA requires the specific pest (animal) to be listed on the label.",
+      "Currently, fewer than ten active ingredients are used in rodenticides and are classified in two ways."
+     ]
+    },
+    {
+     "p": [
+      "The first is by their **mode of action** (how they kill the rodent).",
+      "They are grouped as either an anticoagulant or a non-anticoagulant rodenticide."
+     ]
+    },
+    {
+     "list": [
+      "An **anticoagulant rodenticide** causes rodents to bleed to death when the bait is eaten.",
+      "A **non-anticoagulant rodenticide** might affect the rodent's respiration or other bodily functions."
+     ]
+    },
+    {
+     "p": [
+      "The second way rodenticides are classified is based on **feeding characteristics**."
+     ]
+    },
+    {
+     "list": [
+      "**Single-feed rodenticides** kill the rodent after a single feeding.",
+      "**Multiple-feed rodenticides** (also called multi-feed or multiple-dose) require multiple feedings over time to kill the rodent."
+     ]
+    },
+    {
+     "p": [
+      "Some rodenticides are also classified as **stop-feed rodenticides** as they cause the rodent to stop eating the rodenticide after consuming a lethal dose, which can occur after a single feeding or multiple feedings."
+     ]
+    },
+    {
+     "p": [
+      "Most rodenticides are formulated as baits using various food attractants.",
+      "When using rodenticides, you must protect children, pets, and nontarget animals from contacting the bait.",
+      "All rodenticides have warnings on the product label telling the applicator to place rodenticide baits \"in locations not accessible to children, pets, wildlife, and domestic animals, or in tamper-resistant bait stations.\""
+     ]
+    },
+    {
+     "h": "Hoarding and Bait Shyness"
+    },
+    {
+     "p": [
+      "Another consideration when using rodenticides relates to the behavior of rats, where they will often **cache (hide) or hoard** food in hidden locations that may or may not be eaten when other food sources become scarce.",
+      "This habit is important for two reasons.",
+      "First, the rats can **translocate** (move) the rodenticide to a location not permitted by the product label.",
+      "Second, they will hoard the rodenticide while feeding on other food sources.",
+      "These behaviors will make a rodenticide baiting program ineffective."
+     ]
+    },
+    {
+     "p": [
+      "**Bait shyness** is a behavior displayed by a rodent, either a rat or mouse, where it consumes a rodenticide bait that causes an ill effect within a few hours but does not kill them.",
+      "These animals then relate the illness to the bait, which alerts them to avoid it in the future."
+     ]
+    },
+    {
+     "p": [
+      "In addition to baits, which are available in various forms, **tracking powder** is the other type of rodenticide formulation.",
+      "As the name suggests, these products are mixed with a talc-like powder.",
+      "If the rodent does not accept one formulation or style of rodenticide, others can be tried."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s18-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "In what two ways are rodenticides classified?",
+     "choices": [
+      "By mode of action and by feeding characteristics",
+      "By color and by price",
+      "By rodent species and by package size"
+     ],
+     "answer": 0,
+     "ref": "p. 171, Putting It Together question 5, and p. 161, 'Rodenticide Overview'",
+     "why": "Mode of action: anticoagulant or non-anticoagulant. Feeding characteristics: single-feed or multiple-feed."
+    },
+    {
+     "id": "c14-s18-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How does an anticoagulant rodenticide kill a rodent?",
+     "choices": [
+      "The rodent bleeds to death",
+      "The rodent cannot breathe",
+      "The rodent starves"
+     ],
+     "answer": 0,
+     "ref": "p. 161, 'Rodenticide Overview'",
+     "why": "Anticoagulants stop the blood from clotting, so the rodent dies of bleeding."
+    },
+    {
+     "id": "c14-s18-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is bait shyness?",
+     "choices": [
+      "Avoiding a bait that made the rodent ill but did not kill it",
+      "Fear of any new object in the home range",
+      "Hiding bait to eat it later"
+     ],
+     "answer": 0,
+     "ref": "p. 163, 'Rodenticide Overview'",
+     "why": "The rodent relates its illness to the bait and avoids it in the future."
+    },
+    {
+     "id": "c14-s18-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is a stop-feed rodenticide?",
+     "choices": [
+      "One that causes the rodent to stop eating it after consuming a lethal dose",
+      "One that makes the bait taste bitter to children",
+      "One that needs feedings over 2 to 3 weeks"
+     ],
+     "answer": 0,
+     "ref": "p. 161, 'Rodenticide Overview'",
+     "why": "After a lethal dose, from one or several feedings, the rodent stops eating the bait."
+    },
+    {
+     "id": "c14-s18-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Loose bait placed for rats is gone, but the rats are still active and eat other food. What behavior is the most likely reason?",
+     "choices": [
+      "Hoarding",
+      "Grooming",
+      "Molting"
+     ],
+     "answer": 0,
+     "ref": "p. 163, 'Rodenticide Overview'",
+     "why": "Rats often cache bait in hidden locations and keep feeding on other food, which makes baiting ineffective."
+    }
+   ]
+  },
+  {
+   "id": "c14-s19",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Anticoagulant rodenticides",
+   "pages": [
+    162,
+    163
+   ],
+   "body": [
+    {
+     "h": "Anticoagulant Rodenticides"
+    },
+    {
+     "p": [
+      "Anticoagulant rodenticides prevent the rodent's blood from **coagulating (clotting)**.",
+      "Rodents that eat a toxic dose of an anticoagulant bait die a slow death from internal bleeding.",
+      "Because the rodent's health slowly weakens over several days, they do not associate feeding on the bait with their illness.",
+      "As a result, rodents **seldom develop bait shyness** to these products."
+     ]
+    },
+    {
+     "p": [
+      "The anticoagulant rodenticides are generally less toxic to humans and pets than other rodenticides.",
+      "Large quantities would have to be eaten over several days to be fatal.",
+      "In fact, low doses of some anticoagulant active ingredients are given to patients at risk of blood clots or stroke.",
+      "Because of the delay in ingesting the bait and the severe symptoms, humans, pets, or livestock can be given an antidote of **vitamin K** to treat poisoning."
+     ]
+    },
+    {
+     "h": "First-Generation Anticoagulants"
+    },
+    {
+     "p": [
+      "The earliest anticoagulant rodenticides, such as **warfarin**, are called first-generation anticoagulants.",
+      "The most commonly used active ingredients in this group are **chlorophacinone** and **diphacinone**, which are **multiple-dose** rodenticides.",
+      "The bait normally has to be available continuously to the rodent over a **2- to 3-week period** for control with death occurring in 5 to 7 days."
+     ]
+    },
+    {
+     "h": "Second-Generation Anticoagulants"
+    },
+    {
+     "p": [
+      "Some mice and rats developed **resistance** to warfarin and other early anticoagulants, resulting in the development of a new group of active ingredients known as the second-generation anticoagulants, including **brodifacoum, bromadiolone, difenacoum, and difethialone**."
+     ]
+    },
+    {
+     "p": [
+      "These anticoagulants typically kill rodents after a **single feeding** or, at most, after a few feedings.",
+      "Second-generation anticoagulants require the rodent to consume a much lower dose of the product compared to first-generation anticoagulants to be toxic.",
+      "Some require a mouse to eat just a few pellets or bites of a block to be fatally poisoned.",
+      "However, it still takes 2 or more days for the poisoned rodents to begin dying."
+     ]
+    },
+    {
+     "box": "Table 14.2: Characteristics of Anticoagulant Rodenticides",
+     "list": [
+      "First-generation (chlorophacinone, diphacinone, warfarin): multiple feed, antidote vitamin K, secondary poisoning hazard low, time to kill 5 to 7 days, not stop-feed.",
+      "Second-generation (brodifacoum, bromadiolone, difenacoum, difethialone): single feed, antidote vitamin K, secondary poisoning hazard high, time to kill 2 to 5 days, not stop-feed."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s19-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is the antidote for anticoagulant rodenticides?",
+     "choices": [
+      "Vitamin K",
+      "Vitamin C",
+      "There is no antidote"
+     ],
+     "answer": 0,
+     "ref": "p. 163, 'Anticoagulant Rodenticides'",
+     "why": "Vitamin K treats anticoagulant poisoning. The non-anticoagulants have no antidote."
+    },
+    {
+     "id": "c14-s19-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which of these is a first-generation anticoagulant?",
+     "choices": [
+      "Diphacinone",
+      "Brodifacoum",
+      "Bromethalin"
+     ],
+     "answer": 0,
+     "ref": "p. 163, 'First-Generation Anticoagulants'",
+     "why": "Warfarin, chlorophacinone, and diphacinone are first-generation anticoagulants."
+    },
+    {
+     "id": "c14-s19-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why were second-generation anticoagulants developed?",
+     "choices": [
+      "Some mice and rats became resistant to the early anticoagulants",
+      "The early anticoagulants killed too fast",
+      "Rodents became bait-shy to vitamin K"
+     ],
+     "answer": 0,
+     "ref": "p. 163, 'Second-Generation Anticoagulants'",
+     "why": "Resistance to warfarin and other early anticoagulants led to the new group."
+    },
+    {
+     "id": "c14-s19-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why do rodents seldom become bait-shy to anticoagulants?",
+     "choices": [
+      "They weaken slowly and do not connect the illness with the bait",
+      "They die within minutes",
+      "The bait has no taste"
+     ],
+     "answer": 0,
+     "ref": "p. 163, 'Anticoagulant Rodenticides'",
+     "why": "The rodent's health declines over several days, so it does not associate the bait with the illness."
+    },
+    {
+     "id": "c14-s19-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of second-generation anticoagulants?",
+     "choices": [
+      "The bait must be available for 2 to 3 weeks",
+      "They typically kill after a single feeding",
+      "Their secondary poisoning hazard is high",
+      "A much lower dose is toxic"
+     ],
+     "answer": 0,
+     "ref": "pp. 162-163, Table 14.2 and 'Second-Generation Anticoagulants'",
+     "why": "It is the first-generation bait that normally has to be available continuously for 2 to 3 weeks."
+    },
+    {
+     "id": "c14-s19-t6",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A dog ate a bait that contains bromadiolone. Which statement fits?",
+     "choices": [
+      "It is an anticoagulant, and vitamin K is the antidote",
+      "It is a non-anticoagulant, and there is no antidote",
+      "It is harmless to dogs"
+     ],
+     "answer": 0,
+     "ref": "pp. 162-163, Table 14.2 and 'Anticoagulant Rodenticides'",
+     "why": "Bromadiolone is a second-generation anticoagulant. Vitamin K is the antidote."
+    }
+   ]
+  },
+  {
+   "id": "c14-s20",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Non-anticoagulant rodenticides",
+   "pages": [
+    162,
+    164
+   ],
+   "body": [
+    {
+     "h": "Non-Anticoagulant Rodenticides"
+    },
+    {
+     "p": [
+      "**Bromethalin, cholecalciferol, and zinc phosphide** are the three active ingredients that fall under the classification of non-anticoagulant rodenticides.",
+      "These products are a diverse group of rodenticides.",
+      "They all have different chemical make-ups, affect body organs differently, and produce various toxic effects."
+     ]
+    },
+    {
+     "p": [
+      "**Bromethalin** is categorized as a stop-feed product because rodents that eat a toxic dose stop feeding even though death may not occur for another 1 to 4 days.",
+      "It is considered a single-feed rodenticide because only small amounts of bromethalin are needed to kill a rodent.",
+      "Bait shyness with this product is not an issue."
+     ]
+    },
+    {
+     "p": [
+      "**Cholecalciferol** is also a stop-feed rodenticide, but multiple feedings for several days are usually necessary before feeding stops.",
+      "Again, bait shyness is not an issue with this product."
+     ]
+    },
+    {
+     "p": [
+      "**Zinc phosphide** is an acute, single-feed rodenticide.",
+      "The formulation is typically a powder but is also available as a pellet.",
+      "It is **fast-acting**, with the rodent usually showing signs of exposure within 15 minutes to 1 hour after ingestion and dying within a few hours."
+     ]
+    },
+    {
+     "box": "Table 14.3: Characteristics of Non-Anticoagulant Rodenticides",
+     "list": [
+      "Bromethalin: disrupts the nervous system. Single feed, time to kill 24 to 36 hours.",
+      "Cholecalciferol: causes calcium imbalance. Single feed, time to kill 2 to 4 days.",
+      "Zinc phosphide: inhibits cellular function. Single feed, time to kill within 24 hours.",
+      "All three: **no antidote**, secondary poisoning hazard low, stop-feed."
+     ]
+    },
+    {
+     "p": [
+      "The times in this table do not match the text exactly.",
+      "The text says 1 to 4 days for bromethalin and several feedings for cholecalciferol."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s20-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which of these is a non-anticoagulant rodenticide?",
+     "choices": [
+      "Bromethalin",
+      "Bromadiolone",
+      "Brodifacoum"
+     ],
+     "answer": 0,
+     "ref": "p. 163, 'Non-Anticoagulant Rodenticides'",
+     "why": "The three non-anticoagulants are bromethalin, cholecalciferol, and zinc phosphide."
+    },
+    {
+     "id": "c14-s20-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How does cholecalciferol kill rodents?",
+     "choices": [
+      "It causes a calcium imbalance",
+      "It disrupts the nervous system",
+      "It causes internal bleeding"
+     ],
+     "answer": 0,
+     "ref": "p. 162, Table 14.3",
+     "why": "Cholecalciferol causes calcium imbalance. Bromethalin acts on the nervous system."
+    },
+    {
+     "id": "c14-s20-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which rodenticide is fast-acting, with signs 15 minutes to 1 hour after it is eaten?",
+     "choices": [
+      "Zinc phosphide",
+      "Warfarin",
+      "Cholecalciferol"
+     ],
+     "answer": 0,
+     "ref": "p. 164, 'Non-Anticoagulant Rodenticides'",
+     "why": "Zinc phosphide is an acute, single-feed rodenticide."
+    },
+    {
+     "id": "c14-s20-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is the antidote for bromethalin?",
+     "choices": [
+      "There is none",
+      "Vitamin K",
+      "Calcium"
+     ],
+     "answer": 0,
+     "ref": "p. 162, Table 14.3",
+     "why": "None of the non-anticoagulants has an antidote."
+    },
+    {
+     "id": "c14-s20-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of all three non-anticoagulants?",
+     "choices": [
+      "They all work the same way in the body",
+      "They have no antidote",
+      "They are stop-feed rodenticides",
+      "Their secondary poisoning hazard is listed as low"
+     ],
+     "answer": 0,
+     "ref": "pp. 162-163, Table 14.3 and 'Non-Anticoagulant Rodenticides'",
+     "why": "They have different chemical make-ups and affect body organs differently."
+    }
+   ]
+  },
+  {
+   "id": "c14-s21",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Primary and secondary poisoning",
+   "pages": [
+    164,
+    164
+   ],
+   "body": [
+    {
+     "h": "Nontarget Rodenticide Poisonings"
+    },
+    {
+     "p": [
+      "Rodenticides are designed to be toxic when consumed.",
+      "Because rodents, humans, dogs, and cats are all **mammals**, their bodies work in a similar manner.",
+      "When any type of mammal eats a rodenticide, it affects them in the same way.",
+      "However, the toxicity of rodenticides to humans or pets varies from slightly toxic to moderately toxic to very toxic."
+     ]
+    },
+    {
+     "p": [
+      "Two types of poisonings are associated with rodenticides: primary and secondary."
+     ]
+    },
+    {
+     "p": [
+      "**Primary poisonings** occur when the nontarget animal eats or comes in **direct contact** with the rodenticide.",
+      "This is how children, pets, and other nontarget animals are harmed or even killed by rodenticides."
+     ]
+    },
+    {
+     "p": [
+      "**Secondary poisonings** occur when nontarget animals, such as dogs or cats, predatory or scavenging animals, or birds of prey **eat poisoned rodent carcasses** that have rodenticides stored in their body tissues or undigested baits in their mouth or stomach.",
+      "Secondary poisoning pertains to nontarget animals consuming rat carcasses more than mouse carcasses due to the rat's larger size."
+     ]
+    },
+    {
+     "box": "Table 14.4: Secondary Poisoning Risks to Birds and Mammals",
+     "list": [
+      "Warfarin: low for birds, low for mammals.",
+      "Chlorophacinone: low for birds, high for mammals.",
+      "Diphacinone: moderate for birds, high for mammals.",
+      "Bromadiolone: moderate for birds, high for mammals.",
+      "Difethialone: high for birds, high for mammals.",
+      "Brodifacoum: high for birds, high for mammals.",
+      "Bromethalin: low for birds and mammals, based on limited evidence.",
+      "Cholecalciferol: low for birds and mammals, based on limited evidence.",
+      "Zinc phosphide: low for birds, low for mammals.",
+      "Strychnine: possible for birds and mammals, insufficient data."
+     ]
+    },
+    {
+     "p": [
+      "Rodenticide secondary poisoning risks are caused by eating poisoned prey."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s21-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is secondary poisoning?",
+     "choices": [
+      "A nontarget animal eats a poisoned rodent",
+      "A nontarget animal eats the bait itself",
+      "A rodent eats the bait a second time"
+     ],
+     "answer": 0,
+     "ref": "p. 164, 'Nontarget Rodenticide Poisonings'",
+     "why": "Secondary poisoning comes from eating poisoned rodent carcasses. Eating the bait directly is primary poisoning."
+    },
+    {
+     "id": "c14-s21-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A child finds loose bait pellets behind a sofa and eats one. What type of poisoning is this?",
+     "choices": [
+      "Primary poisoning",
+      "Secondary poisoning",
+      "Bait shyness"
+     ],
+     "answer": 0,
+     "ref": "p. 164, 'Nontarget Rodenticide Poisonings'",
+     "why": "The child ate the rodenticide directly, which is primary poisoning."
+    },
+    {
+     "id": "c14-s21-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why are rat carcasses a bigger secondary poisoning concern than mouse carcasses?",
+     "choices": [
+      "Rats are larger",
+      "Rats never hide after eating bait",
+      "Mice do not store rodenticide in their tissues"
+     ],
+     "answer": 0,
+     "ref": "p. 164, 'Nontarget Rodenticide Poisonings'",
+     "why": "Because of the rat's larger size, the concern is greater with rat carcasses."
+    },
+    {
+     "id": "c14-s21-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which rodenticide has a high secondary poisoning risk for both birds and mammals?",
+     "choices": [
+      "Brodifacoum",
+      "Warfarin",
+      "Zinc phosphide"
+     ],
+     "answer": 0,
+     "ref": "p. 164, Table 14.4",
+     "why": "Brodifacoum and difethialone are listed as high for both birds and mammals."
+    },
+    {
+     "id": "c14-s21-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT an example of secondary poisoning?",
+     "choices": [
+      "A dog chews open a bait packet and eats the pellets",
+      "A hawk eats a poisoned rat",
+      "A cat eats a mouse that ate bait",
+      "A fox eats a poisoned rat carcass"
+     ],
+     "answer": 0,
+     "ref": "p. 164, 'Nontarget Rodenticide Poisonings'",
+     "why": "Eating the bait itself is primary poisoning."
+    }
+   ]
+  },
+  {
+   "id": "c14-s22",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Bait basics, bait blocks, and pellets",
+   "pages": [
+    164,
+    166
+   ],
+   "body": [
+    {
+     "h": "Rodenticide Formulations"
+    },
+    {
+     "p": [
+      "Most rodenticides are mainly formulated as baits but can also be tracking powders.",
+      "Baits usually come in a solid form and are made from food-based products. However, a liquid bait is also available.",
+      "When selecting a rodenticide's formulation and type of product, consider the target rodent, application site, and surrounding environment."
+     ]
+    },
+    {
+     "p": [
+      "Some bait types are better suited for certain situations.",
+      "Be sure to identify potential hazards and safety concerns associated with the site.",
+      "If the rodent refuses one type of bait, try switching to another kind.",
+      "Putting out **many small bait placements** versus a few large ones is better with mice."
+     ]
+    },
+    {
+     "p": [
+      "Always use **fresh bait** and replace it often.",
+      "Throw away bait that has become moldy or contaminated due to insects, odors, or exposure to insecticides being applied for other pests.",
+      "Always wear appropriate personal protective equipment when handling any rodenticide, especially waterproof or chemical-resistant gloves.",
+      "Remember, **all baits must be removed at the end of the control program**."
+     ]
+    },
+    {
+     "fig": "p165-spoiled"
+    },
+    {
+     "h": "Food Baits"
+    },
+    {
+     "p": [
+      "Rodenticide baits are made from food-based products such as fish oil, molasses, or peanut butter to attract rodents.",
+      "They are typically colored with a bright, conspicuous dye for identification.",
+      "If a child or pet comes in contact with or eats a rodenticide bait, these **dyes will leave a stain** in their mouth if eaten and on a child's hands if handled."
+     ]
+    },
+    {
+     "p": [
+      "**Bitrex** is also added to most rodenticides, giving them a **bitter taste** that discourages animals, other than rodents, from eating the bait.",
+      "Some rodenticide baits are now incorporating an additive that makes a rodent's droppings glow bright green under ultraviolet light.",
+      "This provides a quick and easy way to identify and track a rodent's movement.",
+      "Baits are available in blocks, pellets, and packets."
+     ]
+    },
+    {
+     "h": "Bait Blocks"
+    },
+    {
+     "p": [
+      "**Bait blocks** are made by combining a food bait and rodenticide with **paraffin (wax)**.",
+      "These blocks have a standard height and width and are weather-resistant even in damp sites.",
+      "Blocks are typically made with holes and grooves so they can be secured on rods or with wire to prevent rodents from moving rodenticides to a different location, known as **translocation**.",
+      "Besides being attractive as food, they also appeal to rodents for gnawing."
+     ]
+    },
+    {
+     "fig": "p165-block"
+    },
+    {
+     "p": [
+      "Preferred uses for bait blocks include:"
+     ]
+    },
+    {
+     "list": [
+      "Sites that are damp or have insect infestations. The paraffin in the blocks protects the bait from moisture and insects.",
+      "Sites where translocation could be a problem since blocks secured inside bait stations are the least likely to be moved or hoarded by rodents."
+     ]
+    },
+    {
+     "h": "Pellet Baits"
+    },
+    {
+     "p": [
+      "**Pellet baits** combine food bait and a rodenticide that is compressed and formed into small pellets, which are attractive to mice and rats.",
+      "Pellets are the most **cost-effective** solid bait, but their major disadvantage is that rodents can easily translocate the pellets to new locations.",
+      "Single pellets can be used for baiting outdoor rat burrows.",
+      "Pellets must be placed at least **6 inches down** into the holes of active rat burrows."
+     ]
+    },
+    {
+     "fig": "p166-pellets"
+    }
+   ],
+   "figures": [
+    {
+     "id": "p165-spoiled",
+     "title": "Figure 14.23: Throw away bait that has become moldy or contaminated due to insects, like the bait pictured.",
+     "page": "p. 165",
+     "imgFile": "p165-spoiled.jpg"
+    },
+    {
+     "id": "p165-block",
+     "title": "Figure 14.24: Bait blocks combine the rodenticide and food bait using paraffin. This makes them practical for use in damp locations.",
+     "page": "p. 165",
+     "imgFile": "p165-block.jpg"
+    },
+    {
+     "id": "p166-pellets",
+     "title": "Figure 14.25: Pellets are the only type of solid bait formulation that can be used for baiting outdoor rat burrows.",
+     "page": "p. 166",
+     "imgFile": "p166-pellets.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s22-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "What does the paraffin in bait blocks do?",
+     "choices": [
+      "It protects the bait from moisture and insects",
+      "It makes the bait taste bitter",
+      "It makes the bait act faster"
+     ],
+     "answer": 0,
+     "ref": "p. 165, 'Bait Blocks'",
+     "why": "Paraffin (wax) makes blocks weather-resistant, so they suit damp sites."
+    },
+    {
+     "id": "c14-s22-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What does translocation mean?",
+     "choices": [
+      "Rodents move the rodenticide to a different location",
+      "Rodents refuse a new bait",
+      "The bait melts in the sun"
+     ],
+     "answer": 0,
+     "ref": "p. 165, 'Bait Blocks'",
+     "why": "Blocks secured on rods or with wire prevent rodents from moving the bait."
+    },
+    {
+     "id": "c14-s22-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why is Bitrex added to most rodenticides?",
+     "choices": [
+      "Its bitter taste discourages animals other than rodents from eating the bait",
+      "It attracts rodents with a sweet smell",
+      "It keeps the bait from getting moldy"
+     ],
+     "answer": 0,
+     "ref": "p. 165, 'Food Baits'",
+     "why": "Bitrex tastes bitter and discourages other animals from eating the bait."
+    },
+    {
+     "id": "c14-s22-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "How deep must pellets be placed in an active rat burrow?",
+     "choices": [
+      "At least 6 inches down",
+      "At the entrance",
+      "At least 3 feet down"
+     ],
+     "answer": 0,
+     "ref": "p. 166, 'Pellet Baits'",
+     "why": "Pellets go at least 6 inches down into the holes of active burrows."
+    },
+    {
+     "id": "c14-s22-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A damp crawl space has rodents and insects. Rodents have carried bait away before. Which bait fits best?",
+     "choices": [
+      "Bait blocks secured inside bait stations",
+      "Loose pellets",
+      "Loose meal bait"
+     ],
+     "answer": 0,
+     "ref": "p. 165, 'Bait Blocks'",
+     "why": "Blocks resist moisture and insects, and secured blocks are the least likely to be moved."
+    },
+    {
+     "id": "c14-s22-t6",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT right about using rodenticide baits?",
+     "choices": [
+      "Leave the baits in place when the control program ends",
+      "Replace the bait often",
+      "Wear waterproof or chemical-resistant gloves",
+      "Use many small placements for mice"
+     ],
+     "answer": 0,
+     "ref": "p. 165, 'Rodenticide Formulations'",
+     "why": "All baits must be removed at the end of the control program."
+    }
+   ]
+  },
+  {
+   "id": "c14-s23",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Packet, meal, and seed baits",
+   "pages": [
+    166,
+    167
+   ],
+   "body": [
+    {
+     "h": "Packet Baits (Place Packs)"
+    },
+    {
+     "p": [
+      "**Packet baits or place packs** (or pacs) include pellet baits, meal baits, or seed baits packaged in small cellophane, plastic, or paper packets.",
+      "The packets keep the bait fresh.",
+      "Another advantage of place packs is that they provide evidence of activity when the rodents chew on the packs to get the bait."
+     ]
+    },
+    {
+     "fig": "p166-packs"
+    },
+    {
+     "p": [
+      "Preferred uses for packet baits include:"
+     ]
+    },
+    {
+     "list": [
+      "Damp areas, because the packet provides more protection from moisture than if the bait is loose.",
+      "Sites with infestations of stored product insects, since the packet helps protect the bait from insects.",
+      "Any time monitoring of bait acceptance by rodents is needed, since the pack will be chewed open if there is active feeding."
+     ]
+    },
+    {
+     "p": [
+      "The following should be **avoided** with packet baits:"
+     ]
+    },
+    {
+     "list": [
+      "Used as outside burrow baiting, which is prohibited because rats can move or push the packets out of the burrow.",
+      "Tossed into unreachable areas with no possibility of retrieving the bait.",
+      "Used where hoarded bait could contaminate food or nontarget sites."
+     ]
+    },
+    {
+     "h": "Meal Baits"
+    },
+    {
+     "p": [
+      "**Meal baits** are composed of seeds and grains, usually rolled oats coated with rodenticide.",
+      "Typically, meal baits are applied in situations similar to those where pellets are used, with a few differences:"
+     ]
+    },
+    {
+     "list": [
+      "Since meal baits are smaller than pellets, they are more difficult for rodents to translocate. However, species with cheek pouches, such as deer mice, can cache large amounts of meal baits.",
+      "Meal baits are very prone to spoilage if exposed to moisture."
+     ]
+    },
+    {
+     "h": "Seed Baits"
+    },
+    {
+     "p": [
+      "**Seed baits** consist of various types of seeds mice find attractive, such as millet and canary seed.",
+      "Like meal baits, they are coated with rodenticide.",
+      "These baits are especially effective against **house mice and deer mice** and often compete well against other food sources in the rodent's environment.",
+      "However, they are very prone to translocation and hoarding."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p166-packs",
+     "title": "Figure 14.26: Packet baits, or place packs, are small packets that contain either a pelleted, meal, or seed bait.",
+     "page": "p. 166",
+     "imgFile": "p166-packs.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s23-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why is it prohibited to use packet baits in outside burrows?",
+     "choices": [
+      "Rats can move or push the packets out of the burrow",
+      "The packets melt in the ground",
+      "The packets attract stored product insects"
+     ],
+     "answer": 0,
+     "ref": "p. 166, 'Packet Baits (Place Packs)'",
+     "why": "Packets can be pushed out of the burrow, where nontarget animals could reach them."
+    },
+    {
+     "id": "c14-s23-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT an advantage of place packs?",
+     "choices": [
+      "They can be tossed into areas you cannot reach",
+      "They keep the bait fresh",
+      "Chewed packs show that rodents are feeding",
+      "They protect the bait from moisture better than loose bait"
+     ],
+     "answer": 0,
+     "ref": "p. 166, 'Packet Baits (Place Packs)'",
+     "why": "Tossing packs where they cannot be retrieved must be avoided."
+    },
+    {
+     "id": "c14-s23-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which rodents are seed baits especially effective against?",
+     "choices": [
+      "House mice and deer mice",
+      "Norway rats",
+      "Roof rats"
+     ],
+     "answer": 0,
+     "ref": "p. 167, 'Seed Baits'",
+     "why": "Seed baits attract mice, but they are very prone to translocation and hoarding."
+    },
+    {
+     "id": "c14-s23-t4",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is a drawback of meal baits?",
+     "choices": [
+      "They spoil easily if exposed to moisture",
+      "They are too large for mice",
+      "They contain wax"
+     ],
+     "answer": 0,
+     "ref": "p. 167, 'Meal Baits'",
+     "why": "Meal baits are very prone to spoilage from moisture."
+    }
+   ]
+  },
+  {
+   "id": "c14-s24",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Soft baits and liquid baits",
+   "pages": [
+    167,
+    167
+   ],
+   "body": [
+    {
+     "h": "Soft Baits (Pouches)"
+    },
+    {
+     "p": [
+      "**Soft baits** are the newest type of rodenticide bait.",
+      "They are soft and made of food-grade products.",
+      "Soft baits come in individual pouches designed to attract rodents by allowing the odor of the bait to penetrate through the pouch.",
+      "The pouches are designed to be placed on the rods in bait stations.",
+      "These baits tend to have better acceptance by rodents versus other bait types.",
+      "Since soft baits do not contain any paraffin wax, there is no bait aversion by rodents who shy away from other bait types that have waxy surfaces.",
+      "Soft baits will not become moldy and can be used in any climate, especially in areas with **high temperatures**."
+     ]
+    },
+    {
+     "fig": "p167-soft"
+    },
+    {
+     "h": "Liquid Baits"
+    },
+    {
+     "p": [
+      "**Liquid baits** can effectively control rats when available **water is scarce**.",
+      "They are also effective when food baits may not be accepted, abundant outside food sources are available, or rodents are hoarding food baits.",
+      "This is especially true of rats living in sites such as grain elevators or mills because their diet is primarily dry grain.",
+      "However, liquid baits are easily spilled and must be placed in specialized bait stations or chicken feeder fonts.",
+      "Liquid bait use is limited to **commercial locations** and cannot be used outdoors or in residential sites to protect other animals, such as dogs or livestock, from exposure."
+     ]
+    },
+    {
+     "gallery": [
+      "p167-liquid",
+      "p167-font"
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p167-soft",
+     "title": "Figure 14.27: Soft bait pouches are made of food-grade products and will not become moldy.",
+     "page": "p. 167",
+     "imgFile": "p167-soft.jpg"
+    },
+    {
+     "id": "p167-liquid",
+     "title": "Figure 14.28: Liquid baits can effectively control rats where available water is scarce and food is abundant and cannot be eliminated.",
+     "page": "p. 167",
+     "imgFile": "p167-liquid.jpg"
+    },
+    {
+     "id": "p167-font",
+     "title": "Figure 14.29: Liquid baits are easily spilled and require specialized bait stations or chicken fonts.",
+     "page": "p. 167",
+     "imgFile": "p167-font.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s24-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Which bait type suits areas with high temperatures?",
+     "choices": [
+      "Soft bait",
+      "Meal bait",
+      "Paraffin bait blocks"
+     ],
+     "answer": 0,
+     "ref": "p. 167, 'Soft Baits (Pouches)'",
+     "why": "Soft baits contain no wax and can be used in any climate."
+    },
+    {
+     "id": "c14-s24-t2",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Rats live in a grain elevator where dry grain is everywhere and water is scarce. Which bait fits?",
+     "choices": [
+      "Liquid bait in a specialized station",
+      "Seed bait scattered on the floor",
+      "Meal bait near a wet drain"
+     ],
+     "answer": 0,
+     "ref": "p. 167, 'Liquid Baits'",
+     "why": "Liquid baits work well where water is scarce and rats live on dry grain."
+    },
+    {
+     "id": "c14-s24-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "Where may liquid baits be used?",
+     "choices": [
+      "Only in commercial locations, indoors",
+      "In homes and yards",
+      "Anywhere outdoors"
+     ],
+     "answer": 0,
+     "ref": "p. 167, 'Liquid Baits'",
+     "why": "They cannot be used outdoors or in residential sites."
+    },
+    {
+     "id": "c14-s24-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT true of soft baits?",
+     "choices": [
+      "They contain paraffin wax",
+      "They come in pouches that let the odor through",
+      "They are designed to go on the rods in bait stations",
+      "They will not become moldy"
+     ],
+     "answer": 0,
+     "ref": "p. 167, 'Soft Baits (Pouches)'",
+     "why": "Soft baits contain no wax, so rodents that dislike waxy baits still accept them."
+    }
+   ]
+  },
+  {
+   "id": "c14-s25",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Tracking powders",
+   "pages": [
+    168,
+    168
+   ],
+   "body": [
+    {
+     "h": "Tracking Powders"
+    },
+    {
+     "p": [
+      "A **tracking powder** is a rodenticide combined with talc or powdery clay as a carrier.",
+      "They are applied to inaccessible areas where rats and mice live and travel.",
+      "Tracking powders are designed to take advantage of a rodent's behavior of **grooming itself**, especially mice.",
+      "When a rat or mouse contacts or travels through a tracking powder, it sticks to the rodent's fur and feet.",
+      "As the rodent licks itself while grooming, the powder is ingested.",
+      "If a tracking powder has zinc phosphide in it, once it contacts the rodent's stomach acids, **phosphine gas** is created, impairing the rodent's cellular function."
+     ]
+    },
+    {
+     "p": [
+      "Tracking powders can kill rodents even when food and water are plentiful.",
+      "It might be the only effective formulation for use in infested sites where bait acceptance by rodents is poor or they have either become bait-shy or trap-shy."
+     ]
+    },
+    {
+     "p": [
+      "Tracking powders are usually applied with a **bulb or bellows duster**.",
+      "They should be applied more heavily than an insecticide dust, but never more than **1/8-inch thick**.",
+      "Tracking powders are not designed to provide long-term control and should only be applied to limited areas.",
+      "All tracking powders are classified as **restricted use pesticides** due to their acute toxicity and risk of inhalation exposure."
+     ]
+    },
+    {
+     "h": "Precautions When Using Tracking Powders"
+    },
+    {
+     "p": [
+      "Because tracking powders are more concentrated and are potentially more hazardous than baits, special precautions must be taken with these products.",
+      "The active ingredient in tracking powders is generally **five to 40 times more concentrated** than those in rodenticide baits.",
+      "Care must be used when applying tracking powder to avoid overuse and misuse of the product.",
+      "To be effective, they must be applied to areas accessible to rodents, while at the same time, they must be applied so they are inaccessible to nontarget organisms (humans, pets, wildlife)."
+     ]
+    },
+    {
+     "p": [
+      "Tracking powders should **never be used in suspended ceilings, around air ventilation systems, or near food or food preparation areas**.",
+      "The powder can become airborne, contaminating nontarget areas and surfaces.",
+      "Although tracking powders can be used in outside burrows, the burrows must access the interior of the building.",
+      "Therefore, using tracking powders in outside burrows that do not enter the building interior is a **misuse**."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s25-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How does a tracking powder get into a rodent's body?",
+     "choices": [
+      "The rodent licks it off its fur and feet while grooming",
+      "The rodent eats it with bait",
+      "The rodent breathes it in as a gas"
+     ],
+     "answer": 0,
+     "ref": "p. 168, 'Tracking Powders'",
+     "why": "The powder sticks to the fur and feet and is swallowed during grooming."
+    },
+    {
+     "id": "c14-s25-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How thick may a tracking powder be applied at most?",
+     "choices": [
+      "1/8 inch",
+      "1/2 inch",
+      "1 inch"
+     ],
+     "answer": 0,
+     "ref": "p. 168, 'Tracking Powders'",
+     "why": "Apply it more heavily than an insecticide dust, but never more than 1/8-inch thick."
+    },
+    {
+     "id": "c14-s25-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "How are all tracking powders classified?",
+     "choices": [
+      "As restricted use pesticides",
+      "As general use pesticides",
+      "As minimum risk pesticides"
+     ],
+     "answer": 0,
+     "ref": "p. 168, 'Tracking Powders'",
+     "why": "They are restricted use pesticides because of acute toxicity and the risk of inhalation."
+    },
+    {
+     "id": "c14-s25-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A rat burrow in a lawn does not lead into any building. May you put tracking powder in it?",
+     "choices": [
+      "No, that would be a misuse",
+      "Yes, all outside burrows are allowed",
+      "Yes, if the powder is less than 1/8 inch thick"
+     ],
+     "answer": 0,
+     "ref": "p. 168, 'Precautions When Using Tracking Powders'",
+     "why": "Outside burrows may be treated only if they access the interior of the building."
+    },
+    {
+     "id": "c14-s25-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Where may tracking powder be used? Pick the place that is NOT forbidden.",
+     "choices": [
+      "In an inaccessible wall void where mice travel",
+      "In a suspended ceiling",
+      "Around an air ventilation system",
+      "Near a food preparation area"
+     ],
+     "answer": 0,
+     "ref": "p. 168, 'Tracking Powders' and 'Precautions When Using Tracking Powders'",
+     "why": "Tracking powders go in inaccessible areas where rodents live and travel, never where powder can become airborne or reach food."
+    }
+   ]
+  },
+  {
+   "id": "c14-s26",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Matching the product to the job, and safety guidelines",
+   "pages": [
+    168,
+    169
+   ],
+   "body": [
+    {
+     "h": "Matching the Product to the Job"
+    },
+    {
+     "p": [
+      "When using rodenticides, applicators must avoid depending on a **single rodenticide product**, using that product the same way at every job regardless of the conditions, or always using that product to control mice or rats.",
+      "Rodent baiting should never be an automatic process.",
+      "No single rodenticide product is effective in all situations.",
+      "Remember, when choosing a rodenticide product, these factors must be considered:"
+     ]
+    },
+    {
+     "list": [
+      "Rodent species to be controlled.",
+      "Formulation.",
+      "Where it can be applied.",
+      "How it must be applied.",
+      "Speed of kill."
+     ]
+    },
+    {
+     "h": "Safety Guidelines"
+    },
+    {
+     "p": [
+      "Rodenticides pose risks because of their potential for poisoning children, pets, other nontarget animals, and birds of prey.",
+      "They must be appropriately applied to minimize the risks of unintentional poisonings.",
+      "Always **read the rodenticide label carefully each time** you use the product.",
+      "Do not assume you remember the use directions and precautions listed on the label from the last time the product was used.",
+      "Labels are complex and can have very different directions from one product to another.",
+      "In addition, labels are often updated and may have different application directions, use rates, restrictions, or precautions on new containers of the same rodenticide product."
+     ]
+    },
+    {
+     "p": [
+      "All rodenticides have warnings on the label telling the applicator to place the bait \"in locations not accessible to children, pets, wildlife, and domestic animals, or in tamper-resistant bait stations.\"",
+      "The label does not list accessible sites, so determining if a site is accessible will depend on the location of the application and the potential for children and animals to contact the rodenticide.",
+      "In addition, rodenticide labels require **extra-strong bait stations** in areas open to hooved livestock, raccoons, bears, or other potentially destructive animals or areas prone to vandalism.",
+      "Do everything you can to minimize the risk of accidental poisonings."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s26-r6",
+     "src": "review",
+     "kind": "mc",
+     "q": "Tamper-resistant bait stations must be used when placed:",
+     "choices": [
+      "Along perimeter fences greater than 100 feet from a structure",
+      "In areas that are accessible to children and pets",
+      "Near inaccessible runways frequently used by rodents"
+     ],
+     "answer": 1,
+     "ref": "p. 171, Review question 6",
+     "why": "Labels require locations not accessible to children, pets, wildlife, and domestic animals, or tamper-resistant bait stations."
+    },
+    {
+     "id": "c14-s26-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How often should you read a rodenticide label?",
+     "choices": [
+      "Each time you use the product",
+      "Once a year",
+      "Only the first time you use the product"
+     ],
+     "answer": 0,
+     "ref": "p. 168, 'Safety Guidelines'",
+     "why": "Labels are complex and often updated, even for the same product."
+    },
+    {
+     "id": "c14-s26-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "Where do rodenticide labels require extra-strong bait stations?",
+     "choices": [
+      "In areas open to hooved livestock, raccoons, or bears, or prone to vandalism",
+      "In every building basement",
+      "Wherever house mice are found"
+     ],
+     "answer": 0,
+     "ref": "p. 169, 'Safety Guidelines'",
+     "why": "Destructive animals or vandals could break an ordinary station."
+    },
+    {
+     "id": "c14-s26-t3",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "A coworker uses the same bait product the same way at every job. What does the manual say?",
+     "choices": [
+      "Baiting should never be automatic, because no single product is effective in all situations",
+      "That is fine as long as the bait is fresh",
+      "That is required by the EPA"
+     ],
+     "answer": 0,
+     "ref": "p. 168, 'Matching the Product to the Job'",
+     "why": "Match the product to the rodent species, formulation, site, application method, and speed of kill."
+    },
+    {
+     "id": "c14-s26-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT one of the factors listed for choosing a rodenticide product?",
+     "choices": [
+      "Color of the package",
+      "Rodent species to be controlled",
+      "Where it can be applied",
+      "Speed of kill"
+     ],
+     "answer": 0,
+     "ref": "p. 168, 'Matching the Product to the Job'",
+     "why": "The factors are species, formulation, where and how it is applied, and speed of kill."
+    }
+   ]
+  },
+  {
+   "id": "c14-s27",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Bait stations: purpose and placement",
+   "pages": [
+    169,
+    170
+   ],
+   "body": [
+    {
+     "h": "Bait Stations"
+    },
+    {
+     "p": [
+      "Bait stations help increase the effectiveness and safety of rodenticides in the following ways:"
+     ]
+    },
+    {
+     "list": [
+      "Protect the bait from environmental conditions, such as moisture and dust.",
+      "Offer a protected site where rodents can feed and feel more secure.",
+      "Protect children, pets, and other nontarget animals from contacting rodenticide baits.",
+      "Allow baits to be used where a child or nontarget animal could contact the bait."
+     ]
+    },
+    {
+     "p": [
+      "A **tamper-resistant bait station** is designed to keep children, pets, or other nontarget animals from accessing the enclosed rodenticide bait, but a rodent can.",
+      "These stations must be resistant to destruction by dogs, nontarget animals, and children **under six years of age**, along with preventing children from reaching into the bait station compartments to touch or take the bait.",
+      "Tamper-resistant stations differ in the type and quality of construction, but they are usually made of heavy plastic with a **locking lid**."
+     ]
+    },
+    {
+     "fig": "p169-stations"
+    },
+    {
+     "p": [
+      "**Outside and aboveground**, rodenticides must be in a secured tamper-resistant bait station whenever used in an accessible area.",
+      "In addition, bait stations must be placed **within 100 feet of buildings** when used outdoors.",
+      "However, bait stations placed more than 50 feet from a structure probably do not greatly increase control.",
+      "Instead, consider placement at areas where rodents travel, areas they will be attracted to, and points of entry to a building.",
+      "Place additional bait stations in the following areas, provided they are within 100 feet of a structure:"
+     ]
+    },
+    {
+     "list": [
+      "In areas of high rodent activity (indicated by burrows, tracks, droppings, sightings).",
+      "Near dumpsters and trash cans.",
+      "Near trash containers holding food.",
+      "In areas where rodents are harboring under thick vegetative covers."
+     ]
+    },
+    {
+     "p": [
+      "In some areas, outdoor bait stations may need to be placed discreetly to minimize tampering or theft.",
+      "Place them under bushes, out of sight from walkways, or hidden under lumber or other objects.",
+      "Bait stations designed to look like rocks are another option for these sites."
+     ]
+    },
+    {
+     "fig": "p169-rock"
+    },
+    {
+     "p": [
+      "Environmental factors can also influence the placement of bait stations due to their effects on rodenticides.",
+      "For example, bait blocks in **black plastic** bait stations exposed to the prolonged summer sun will likely melt off their anchoring posts.",
+      "Also, bait stations in low-lying, wet areas will have faster bait spoilage and possibly heavier bait loss to snails and slugs."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p169-stations",
+     "title": "Figure 14.30: These tamper-resistant bait stations are for mice (left) and rats (right). Both types have a locking lid and internal baffles.",
+     "page": "p. 169",
+     "imgFile": "p169-stations.jpg"
+    },
+    {
+     "id": "p169-rock",
+     "title": "Figure 14.31: Bait stations designed to look like rocks can be placed discreetly in highly visible areas to minimize tampering or theft.",
+     "page": "p. 169",
+     "imgFile": "p169-rock.jpg"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s27-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "How close to buildings must rodenticide bait stations used outdoors and aboveground be placed?",
+     "choices": [
+      "Within 100 feet",
+      "Within 150 feet",
+      "Within 200 feet"
+     ],
+     "answer": 0,
+     "ref": "p. 169, 'Bait Stations'",
+     "why": "Outdoors, bait stations must be within 100 feet of buildings."
+    },
+    {
+     "id": "c14-s27-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "What is a tamper-resistant bait station designed to do?",
+     "choices": [
+      "Keep children, pets, and nontarget animals from the bait while a rodent can reach it",
+      "Catch several live mice",
+      "Keep bait from being seen by customers"
+     ],
+     "answer": 0,
+     "ref": "p. 169, 'Bait Stations'",
+     "why": "It must resist destruction by dogs, nontarget animals, and children under six years of age."
+    },
+    {
+     "id": "c14-s27-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What happens to bait blocks in black plastic stations in prolonged summer sun?",
+     "choices": [
+      "They will likely melt off their anchoring posts",
+      "They become more attractive to rats",
+      "They dry out and turn to powder"
+     ],
+     "answer": 0,
+     "ref": "pp. 169-170, 'Bait Stations'",
+     "why": "The blocks contain wax, and black plastic heats up in the sun."
+    },
+    {
+     "id": "c14-s27-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "You plan bait stations around a restaurant. Which spot is best, if it is within 100 feet of the building?",
+     "choices": [
+      "Near the dumpsters",
+      "In the middle of an open lawn",
+      "In a low, wet ditch"
+     ],
+     "answer": 0,
+     "ref": "p. 169, 'Bait Stations'",
+     "why": "Extra stations go near dumpsters and trash cans, near burrows and droppings, and under thick cover."
+    },
+    {
+     "id": "c14-s27-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT a way that bait stations help?",
+     "choices": [
+      "They make the bait work faster",
+      "They protect the bait from moisture and dust",
+      "They give rodents a protected place to feed",
+      "They keep children and pets away from the bait"
+     ],
+     "answer": 0,
+     "ref": "p. 169, 'Bait Stations'",
+     "why": "Stations protect the bait, the rodent's feeding place, and nontarget animals. They do not change the speed of kill."
+    }
+   ]
+  },
+  {
+   "id": "c14-s28",
+   "chapter": "Chapter 14 · Rodent Management",
+   "title": "Bait stations indoors, securing them, and records",
+   "pages": [
+    170,
+    170
+   ],
+   "body": [
+    {
+     "h": "Bait Stations Indoors"
+    },
+    {
+     "p": [
+      "If used indoors, place bait stations in areas of rodent activity, preferably in **corners, behind equipment and appliances**, and in other protected areas.",
+      "When baiting for mice, use stations specifically designed for mice.",
+      "If there is evidence of mouse activity in ceiling voids, place bait stations in these areas.",
+      "Similarly, bait stations should be placed near **exterior doors** and other potential entry points if mice or rats are entering the structure from outside."
+     ]
+    },
+    {
+     "p": [
+      "Similar to placing traps for roof rats, bait stations may have to be fastened to walls, tree limbs, vines, pipes, cables, and conduits from a ladder to manage them.",
+      "However, in the case of most Norway rat infestations, bait stations can be placed on the ground."
+     ]
+    },
+    {
+     "h": "Securing Bait and Bait Stations"
+    },
+    {
+     "p": [
+      "Most rodent bait stations, primarily those used for rats, come with vertical and/or horizontal **rods** designed to hold block or soft baits.",
+      "Place packs can also be secured by threading or clipping them onto one of these rods."
+     ]
+    },
+    {
+     "p": [
+      "Often, tamper-resistant bait stations must be **anchored** if children, pets, or nontarget animals can access the bait by shaking it out of the station.",
+      "Some bait stations are designed with an internal compartment where a **concrete block** can be placed.",
+      "Bolts, screws, industrial-strength glue, or nails can be used to secure bait stations to concrete, masonry, or cement patio blocks.",
+      "When attaching a bait station to a fence, it should be connected in **two places** with a short chain or wire to prevent the bait station from being lifted and tilted."
+     ]
+    },
+    {
+     "fig": "p170-anchor"
+    },
+    {
+     "h": "Rodenticide Recordkeeping"
+    },
+    {
+     "p": [
+      "**Recordkeeping** is an essential part of proper rodenticide use.",
+      "Each bait station should have an assigned **unique number**, which is recorded, along with its location, on a diagram or floor plan of the structure or grounds, especially for commercial or large facilities.",
+      "In addition, attaching a sticker to the bait station allows the person servicing the account to initial and record the inspection date.",
+      "A regular routine should be followed when servicing bait stations."
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "id": "p170-anchor",
+     "title": "Figure 14.32: Many bait stations are designed with an internal compartment for placing a concrete block to anchor the station (A). These stations can have rods that secure bait blocks inside the tray (B).",
+     "page": "p. 170",
+     "imgFile": "p170-anchor.jpg",
+     "explain": [
+      "Once baited, the tray is placed on the concrete block and the clamshell lid encloses the entire bait station."
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c14-s28-t1",
+     "src": "test",
+     "kind": "mc",
+     "q": "Why must bait stations often be anchored?",
+     "choices": [
+      "So the bait cannot be shaken out of the station",
+      "So rodents can climb into them",
+      "So the bait stays cool"
+     ],
+     "answer": 0,
+     "ref": "p. 170, 'Securing Bait and Bait Stations'",
+     "why": "Children, pets, or nontarget animals could otherwise shake the bait out."
+    },
+    {
+     "id": "c14-s28-t2",
+     "src": "test",
+     "kind": "mc",
+     "q": "How should a bait station be attached to a fence?",
+     "choices": [
+      "In two places with a short chain or wire",
+      "In one place with a long chain",
+      "With tape around the lid"
+     ],
+     "answer": 0,
+     "ref": "p. 170, 'Securing Bait and Bait Stations'",
+     "why": "Two attachment points keep the station from being lifted and tilted."
+    },
+    {
+     "id": "c14-s28-t3",
+     "src": "test",
+     "kind": "mc",
+     "q": "What should each bait station have for recordkeeping?",
+     "choices": [
+      "A unique number recorded with its location on a diagram or floor plan",
+      "A copy of the applicator's license",
+      "A list of all rodents caught"
+     ],
+     "answer": 0,
+     "ref": "p. 170, 'Rodenticide Recordkeeping'",
+     "why": "Number and location go on the diagram, and a sticker on the station records inspections."
+    },
+    {
+     "id": "c14-s28-t4",
+     "src": "test",
+     "kind": "mc",
+     "style": "scenario",
+     "q": "Mice are entering a store from outside. Where should indoor bait stations go?",
+     "choices": [
+      "Near exterior doors and other potential entry points",
+      "In the middle of the sales floor",
+      "Only on the upper floor"
+     ],
+     "answer": 0,
+     "ref": "p. 170, 'Bait Stations'",
+     "why": "Stations belong near exterior doors and entry points, in corners, and behind equipment."
+    },
+    {
+     "id": "c14-s28-t5",
+     "src": "test",
+     "kind": "mc",
+     "style": "not",
+     "q": "Which of these is NOT listed as a way to secure a bait station to concrete or masonry?",
+     "choices": [
+      "Rope",
+      "Bolts",
+      "Industrial-strength glue",
+      "Screws"
+     ],
+     "answer": 0,
+     "ref": "p. 170, 'Securing Bait and Bait Stations'",
+     "why": "The manual lists bolts, screws, industrial-strength glue, or nails."
+    }
+   ]
+  }
+ ]
+}

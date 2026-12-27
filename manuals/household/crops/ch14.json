@@ -1,0 +1,372 @@
+[
+ {
+  "name": "p146-housemouse",
+  "photo": "55fbe35b-image.jpg",
+  "box": [
+   0.054,
+   0.478,
+   0.676,
+   0.7
+  ]
+ },
+ {
+  "name": "p147-mice",
+  "photo": "4e156dac-image.jpg",
+  "box": [
+   0.5,
+   0.285,
+   0.9,
+   0.5
+  ]
+ },
+ {
+  "name": "p147-norway",
+  "photo": "4e156dac-image.jpg",
+  "box": [
+   0.12,
+   0.545,
+   0.905,
+   0.685
+  ]
+ },
+ {
+  "name": "p147-roof",
+  "photo": "4e156dac-image.jpg",
+  "box": [
+   0.075,
+   0.7,
+   0.935,
+   0.805
+  ]
+ },
+ {
+  "name": "p149-opening",
+  "photo": "df7cc2e6-image.jpg",
+  "box": [
+   0.057,
+   0.215,
+   0.335,
+   0.43
+  ]
+ },
+ {
+  "name": "p149-range",
+  "photo": "df7cc2e6-image.jpg",
+  "box": [
+   0.42,
+   0.215,
+   0.79,
+   0.415
+  ]
+ },
+ {
+  "name": "p149-norwayrat",
+  "photo": "df7cc2e6-image.jpg",
+  "box": [
+   0.362,
+   0.47,
+   0.888,
+   0.617
+  ]
+ },
+ {
+  "name": "p150-nest",
+  "photo": "0a9cda77-image.jpg",
+  "box": [
+   0.155,
+   0.29,
+   0.707,
+   0.487
+  ]
+ },
+ {
+  "name": "p150-burrow",
+  "photo": "0a9cda77-image.jpg",
+  "box": [
+   0.095,
+   0.54,
+   0.7,
+   0.746
+  ]
+ },
+ {
+  "name": "p151-foundation",
+  "photo": "dcf4dcf1-image.jpg",
+  "box": [
+   0.41,
+   0.13,
+   0.926,
+   0.474
+  ]
+ },
+ {
+  "name": "p151-wires",
+  "photo": "dcf4dcf1-image.jpg",
+  "box": [
+   0.725,
+   0.518,
+   0.95,
+   0.683
+  ]
+ },
+ {
+  "name": "p152-deermouse",
+  "photo": "c9499acd-image.jpg",
+  "box": [
+   0.155,
+   0.182,
+   0.616,
+   0.322
+  ]
+ },
+ {
+  "name": "p152-deermouse2",
+  "photo": "c9499acd-image.jpg",
+  "box": [
+   0.625,
+   0.186,
+   0.96,
+   0.327
+  ]
+ },
+ {
+  "name": "p152-deernest",
+  "photo": "c9499acd-image.jpg",
+  "box": [
+   0.106,
+   0.356,
+   0.416,
+   0.646
+  ]
+ },
+ {
+  "name": "p153-roofrat",
+  "photo": "d366faaa-image.jpg",
+  "box": [
+   0.51,
+   0.655,
+   0.9,
+   0.79
+  ]
+ },
+ {
+  "name": "p154-droppings",
+  "photo": "5eb0f39b-image.jpg",
+  "box": [
+   0.115,
+   0.21,
+   0.415,
+   0.508
+  ]
+ },
+ {
+  "name": "p154-tracks",
+  "photo": "5eb0f39b-image.jpg",
+  "box": [
+   0.048,
+   0.58,
+   0.687,
+   0.78
+  ]
+ },
+ {
+  "name": "p155-rub",
+  "photo": "b28f582a-image.jpg",
+  "box": [
+   0.02,
+   0.139,
+   0.623,
+   0.368
+  ]
+ },
+ {
+  "name": "p155-mesh",
+  "photo": "b28f582a-image.jpg",
+  "box": [
+   0.616,
+   0.151,
+   0.854,
+   0.358
+  ]
+ },
+ {
+  "name": "p156-squeeze",
+  "photo": "e2bc1e04-image.jpg",
+  "box": [
+   0.115,
+   0.183,
+   0.692,
+   0.383
+  ]
+ },
+ {
+  "name": "p157-uv",
+  "photo": "411e3fab-image.jpg",
+  "box": [
+   0.376,
+   0.132,
+   0.886,
+   0.352
+  ]
+ },
+ {
+  "name": "p158-snaptraps",
+  "photo": "abde6ea4-image.jpg",
+  "box": [
+   0.063,
+   0.463,
+   0.688,
+   0.73
+  ]
+ },
+ {
+  "name": "p159-trap-a",
+  "photo": "a5725318-image.jpg",
+  "box": [
+   0.104,
+   0.194,
+   0.418,
+   0.41
+  ]
+ },
+ {
+  "name": "p159-trap-b",
+  "photo": "a5725318-image.jpg",
+  "box": [
+   0.443,
+   0.195,
+   0.886,
+   0.415
+  ]
+ },
+ {
+  "name": "p159-trap-c",
+  "photo": "a5725318-image.jpg",
+  "box": [
+   0.104,
+   0.415,
+   0.912,
+   0.603
+  ]
+ },
+ {
+  "name": "p160-multicatch",
+  "photo": "a237ec40-image.jpg",
+  "box": [
+   0.134,
+   0.203,
+   0.68,
+   0.377
+  ]
+ },
+ {
+  "name": "p160-glue",
+  "photo": "a237ec40-image.jpg",
+  "box": [
+   0.064,
+   0.413,
+   0.666,
+   0.764
+  ]
+ },
+ {
+  "name": "p165-spoiled",
+  "photo": "aa74f6cd-image.jpg",
+  "box": [
+   0.403,
+   0.202,
+   0.925,
+   0.44
+  ]
+ },
+ {
+  "name": "p165-block",
+  "photo": "aa74f6cd-image.jpg",
+  "box": [
+   0.712,
+   0.486,
+   0.943,
+   0.647
+  ]
+ },
+ {
+  "name": "p166-pellets",
+  "photo": "7849aef1-image.jpg",
+  "box": [
+   0.173,
+   0.228,
+   0.713,
+   0.425
+  ]
+ },
+ {
+  "name": "p166-packs",
+  "photo": "7849aef1-image.jpg",
+  "box": [
+   0.223,
+   0.488,
+   0.633,
+   0.781
+  ]
+ },
+ {
+  "name": "p167-soft",
+  "photo": "59cc917c-image.jpg",
+  "box": [
+   0.4,
+   0.313,
+   0.905,
+   0.538
+  ]
+ },
+ {
+  "name": "p167-liquid",
+  "photo": "59cc917c-image.jpg",
+  "box": [
+   0.405,
+   0.566,
+   0.685,
+   0.758
+  ]
+ },
+ {
+  "name": "p167-font",
+  "photo": "59cc917c-image.jpg",
+  "box": [
+   0.687,
+   0.563,
+   0.95,
+   0.75
+  ]
+ },
+ {
+  "name": "p169-stations",
+  "photo": "b5548fc2-image.jpg",
+  "box": [
+   0.395,
+   0.196,
+   0.91,
+   0.36
+  ]
+ },
+ {
+  "name": "p169-rock",
+  "photo": "b5548fc2-image.jpg",
+  "box": [
+   0.69,
+   0.417,
+   0.936,
+   0.66
+  ]
+ },
+ {
+  "name": "p170-anchor",
+  "photo": "10a81993-image.jpg",
+  "box": [
+   0.063,
+   0.522,
+   0.663,
+   0.767
+  ]
+ }
+]

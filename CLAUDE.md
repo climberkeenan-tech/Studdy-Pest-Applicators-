@@ -3,24 +3,64 @@
 Live study page (artifact): https://claude.ai/artifact/1uWpmvZdD47qMje9MtvAE6
 Republish to that URL every session. Never create a second artifact.
 
-## Second manual (started 2026-12-27): Household and Health Related
-The user **passed the Core exam on 2026-12-27** (they reported 74%). They now want "the exact same thing" for
-the category manual they call "Household and Health Related", and have about a week (they go back to college
-around 2027-01-03, and the next chance after that is summer). The exam slot was not booked yet when this was written.
-- Its content lives in `manuals/household/` with the same layout as `content/` (`study.json`, `chapters/`,
-  `figures/`, `images/`, later `answer-key.json`, `narration.json`, `flashcards.json`). Every rule below
-  applies to it unchanged: only from the user's photos, typed text, review questions first, `ref` on everything.
-- Build it with `MANUAL=household python3 tools/build.py` (page: `dist/household-study.html`). Record with
-  `MANUAL=household <venv python> tools/narrate.py` (audio: `dist/audio-household/`), check with
-  `MANUAL=household node tools/check_narration.js`. Without `MANUAL` everything means the Core manual.
-- **It gets its own artifact** (its own link and its own saved progress), so the Core page and the Core progress
-  are never touched by it. The rule "never create a second artifact" below is about the Core page. Put the new
-  page's URL here once it exists: (not published yet).
-- The same card ids (`c01-s01` ...) are fine there: the two pages do not share storage.
-- `study.json` there has the deadline 2027-01-03: on 2026-12-27 the user said the exam will "probably" be on
-  the 3rd, the day they leave. It was not booked yet, so ask again. The title is a placeholder: set it from the
-  cover photo.
-- With a week to go, publish chapter by chapter as each is typed, so studying starts on the first day.
+## Second manual (started 2026-12-27): Household and Health-Related Pests
+The user **passed the Core exam on 2026-12-27** (they reported 74%). They then asked for "the exact same thing" for
+"A Study Manual for Household and Health-Related Pests" (Penn State, Category 11). They said the exam will
+"probably" be on **2027-01-03**, the day they leave for college (a Sunday). The next chance after that is summer.
+**No exam slot was booked when this was written: ask.**
+
+- **Page (its own artifact, its own saved progress): https://claude.ai/artifact/RNs4X3BobbawiWU8Wnd5fa**,
+  slug `c568cc48-a556-4603-adc9-71e55916581d`. Always update this one. The Core page and Core progress are never
+  touched by it ("never create a second artifact" at the top is about the Core page).
+- **All 14 chapters are in** (2026-12-27): 179 cards, 907 questions, 79 of them the manual's own exercise questions
+  (the book test), 10 official sample questions from the state's exam guide, and 106 flashcards from the glossary.
+- Everything is under `manuals/household/`, laid out like `content/`. `manuals/household/README.md` says how a
+  chapter is typed. Every rule below applies unchanged: only from the user's photos, typed text, `ref` on everything.
+- `MANUAL=household` switches `tools/build.py` (page: `dist/household-study.html`), `tools/narrate.py` (audio:
+  `dist/audio-household/`), `tools/check_narration.js`, `tools/browser/book.js` and `tools/browser/flash.js`.
+  Without it everything means the Core manual. Browser tests want the page in their site folder as `pest-study.html`.
+- Card ids (`c01-s01` ...) repeat those of Core. That is fine: the two pages do not share storage.
+
+| Ch | Pages | Cards | Ch | Pages | Cards |
+|---|---|---|---|---|---|
+| 1 Integrated Pest Management | 1–15 | 21 | 8 Overwintering Pests, Nuisance Pests, and Spider Management | 71–79 | 12 |
+| 2 Health Risks Associated with Structural and Vertebrate Pests | 17–22 | 6 | 9 Stored Product (Pantry) and Fabric Pest Management | 81–89 | 10 |
+| 3 Insects and Their Relatives | 25–31 | 7 | 10 Stinging Insect Management | 91–98 | 9 |
+| 4 Ant Management | 33–41 | 13 | 11 Application Equipment | 101–110 | 9 |
+| 5 Blood-Feeding Pest Management | 43–51 | 13 | 12 Insecticides and Application Methods | 113–128 | 16 |
+| 6 Cockroach Management | 53–60 | 12 | 13 Pesticide Application in Sensitive Sites | 129–142 | 14 |
+| 7 Fly Management | 63–68 | 8 | 14 Rodent Management | 145–170 | 28 |
+(`ch00.json` is one starter card: what the manual and Category 11 cover.)
+
+**What the exam is** (state guide PPM-059, photographed by the user): closed book, 50 multiple-choice questions on
+this category only, 35 right (70%) to pass. About half comes from the pest chapters, with the emphasis on rodents.
+Ants, cockroaches, rodents: 4 to 5 questions each. Blood-feeding pests, flies, overwintering pests and spiders,
+stored product and fabric pests, stinging insects: 2 to 3 each. IPM and the insecticides chapter: 5 to 6. Health
+risks, insects and relatives, sensitive sites, application equipment: 3 to 4 each. Dates and places:
+www.paplants.pa.gov (Pesticide Programs, Certification Exam Locations) or pennsylvania.metrosignup.com.
+
+**Where the manual disagrees with itself** (tell the user when it comes up, never "fix" it silently):
+1. **Chapter 6, question 3**: the printed key (p. 184) has German and Oriental cockroach the wrong way round against
+   pp. 58 and 59. The cards teach the chapter text. Items 3B and 3C are ordinary test questions, not in the book test.
+2. *Beauveria* against bed bugs: 4 to 7 days (p. 49) or 4 to 10 days (p. 118).
+3. Figure 12.16: the attic height is 10 ft in the drawing, 20 ft in the calculation.
+4. Flour in tracking patches: p. 154 against p. 156.
+5. Bromethalin and cholecalciferol: the table against the text (Chapter 14).
+6. Cellar spider "9/23 inch" (p. 77): typed as printed, with a note on `c08-s10`.
+
+**What differs from Core in the files**
+- `answer-key.json`: per chapter a map of question number to letter (`"2": "C", "6A": "B"`; a matching question is
+  asked item by item). Checked against photos of pp. 184 to 186. The build fails if a question and the key disagree,
+  or if a key entry has no question. Review questions have ids `-r2`, `-r6a` and the ref "Review question 6A".
+- `study.json`: `planStart`, `deadline` and `cardsPlanned` draw the **day lines** on the progress bar (the user asked
+  for a line per day with its percentage). `tools/browser/dayplan.js` tests them. `flashExamples` is the text of the
+  flashcard panel. If the exam date moves, change `deadline` and update the page.
+- `tools/mk_household.py` turns a short typed form into chapter JSON, `tools/add_questions.py` adds questions to cards
+  that exist. Both were for the first typing. **Now edit the JSON directly.**
+- `tools/crop_household.py` cuts the pictures (`manuals/household/crops/chNN.json` holds the boxes).
+- Not needed, by the user's decision: the other packet papers (laws booklet, hypersensitivity and transport sheets).
+- Updating the page: `mcp__claude-artifacts__list_files`, then `publish_files` with `index.html` and the new
+  `audio/<card>.<p>.mp3` files (64 MiB per call). Files not named stay.
 
 ## Mission
 The user is studying for a pesticide applicator license. Deadline: about **January 11, 2027**.
@@ -266,7 +306,7 @@ plays that everywhere. A card starts reading when it opens. Do not remove this.
 - `tools/narrate.py`: records the narration and holds the pronunciation rules. `dist/audio/*.mp3` is its output (not in git).
 - `tools/check_narration.js`: the page and `narrate.py` must split every card into the same sentences and words.
 - `content/flashcards.json`: the basic terms for the flashcards (see "Flashcards").
-- `tools/browser/`: browser tests of the reader and of saved progress (`run.sh` runs all nine; each file says
+- `tools/browser/`: browser tests of the reader and of saved progress (`run.sh` runs all nine on the Core page; `dayplan.js` is for the household page; each file says
   what it covers). `progress.js` is the one for saving and the day streak, `gesture.js` the one for browsers
   that refuse sound without a tap, `book.js` the one for the book test, `flash.js` the one for the flashcards. `webkit.sh` + `webkit.js`: the same question in a real WebKit engine (optional).
 - `tools/check_join.js`: the rules for joining two copies of the saved progress (`joinProfiles` in the page).

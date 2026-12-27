@@ -17,8 +17,9 @@ around 2027-01-03, and the next chance after that is summer). The exam slot was 
   are never touched by it. The rule "never create a second artifact" below is about the Core page. Put the new
   page's URL here once it exists: (not published yet).
 - The same card ids (`c01-s01` ...) are fine there: the two pages do not share storage.
-- `study.json` there has a provisional deadline (2027-01-03) and a placeholder title: set both from the cover
-  photo and the booked exam date.
+- `study.json` there has the deadline 2027-01-03: on 2026-12-27 the user said the exam will "probably" be on
+  the 3rd, the day they leave. It was not booked yet, so ask again. The title is a placeholder: set it from the
+  cover photo.
 - With a week to go, publish chapter by chapter as each is typed, so studying starts on the first day.
 
 ## Mission

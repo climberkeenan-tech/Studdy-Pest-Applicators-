@@ -280,6 +280,15 @@ p{margin:0}
 .flashcard.back{text-align:left;justify-content:flex-start}
 .flashdef{font-size:20px;line-height:1.4;margin:0}
 .flashquote{margin:0;border-left:4px solid var(--line);padding:4px 0 4px 12px;font-size:15px}
+.pestart{background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:grid;place-items:center}
+.pestart img{display:block;max-width:100%;max-height:min(340px,44vh);width:auto;height:auto}
+.pestclue{margin:0;font-size:20px;line-height:1.45;border-left:5px solid var(--hi);padding:4px 0 4px 14px}
+.pestcmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:10px}
+.pestcmp figure{margin:0;border:1.5px solid var(--line);border-radius:10px;overflow:hidden;background:var(--paper);min-width:0}
+.pestcmp figure.ok{border-color:var(--ok)} .pestcmp figure.bad{border-color:var(--bad)}
+.pestcmp img{display:block;width:100%;height:170px;object-fit:contain;background:var(--card)}
+.pestcmp figcaption{padding:8px 10px;font-size:16px;line-height:1.45}
+.pestcmp .none{padding:10px;font-size:14px;color:var(--muted)}
 .bookby{width:100%;border-collapse:collapse;font-size:15px}
 .bookby td{padding:7px 4px;border-bottom:1px solid var(--line);text-align:left}
 .bookby td:last-child{text-align:right;white-space:nowrap}
@@ -1113,6 +1122,141 @@ function viewFlash() {
     <span class="hint">Press Enter for next.</span>` : `<span class="hint">Keys A to ${LET[m.opts.length - 1]} work too.</span>`}
   </section>
   ${R ? `<div class="row"><button class="btn small" data-act="open" data-sid="${esc(c.sid)}">Read the card this comes from</button></div>` : ''}
+  ${foot}</div>`;
+}
+/* ================= name the pest =================
+   A test of names (content/pestid.json): a photo from the manual, or a description made of a card's own sentences, and
+   four pests to pick from, the wrong ones being look-alikes. After the pick the page says what tells the right pest
+   from the one that was picked, with both photos. PEST_LEN questions to a test: first what was missed the last time,
+   then what was never asked. A miss comes back four questions later, but the score counts the first try only.
+   What is kept is P.attempts['@' + question id] in the shape the flashcards use, so nothing about saving, joining,
+   XP or the day streak is different: these answers give no XP and are not a study day. */
+const PESTS = ((C.pestid || {}).pests || []).filter(p => SEC[p.sid]);
+const PEST = Object.fromEntries(PESTS.map(p => [p.id, p]));
+const PITEMS = PESTS.flatMap(p => [...p.photos.map(x => ({ ...x, kind: 'photo', pest: p.id })), ...p.clues.map(x => ({ ...x, kind: 'desc', pest: p.id }))]);
+const PI = Object.fromEntries(PITEMS.map(x => [x.id, x]));
+const PEST_KEY = 'pas-pest-v1', PEST_LEN = 20, PEST_MODES = { both: 'Photos and descriptions', photo: 'Photos only', desc: 'Descriptions only' };
+const pestPool = (mode, grp) => PITEMS.filter(x => (mode === 'both' || x.kind === mode) && (grp === 'all' || PEST[x.pest].group === grp));
+const pestRight = list => list.filter(x => num(flashSt(x.id).last) > 0).length;
+function pestPhoto(x) {      // { src, cap, page } of a photo question
+  const f = ((SEC[x.sid] || {}).figures || []).find(f => f.id === x.fig) || {};
+  return { src: x.img || f.img || '', cap: f.title || '', page: f.page || '' };
+}
+const pestFace = p => { const x = p.photos.find(x => !x.ask) || p.photos[0]; return x ? pestPhoto(x) : null; };
+function pestTake(pool, n) {
+  const st = x => flashSt(x.id), miss = shuffle(pool.filter(x => st(x).n && !num(st(x).last)));
+  const rest = [...shuffle(pool.filter(x => !st(x).n)), ...shuffle(pool.filter(x => num(st(x).last) > 0)).sort((a, b) => st(a).last - st(b).last)];
+  const half = Math.max(Math.ceil(n / 2), n - rest.length);      // at most half of a test is old misses, as long as there is something else to ask
+  return [...miss.slice(0, half), ...rest].slice(0, n);
+}
+function pestDeck(mode, grp) {
+  let d;
+  if (mode === 'both') {
+    const ph = pestPool('photo', grp), de = pestPool('desc', grp), a = Math.min(ph.length, Math.max(PEST_LEN / 2, PEST_LEN - de.length));
+    d = [...pestTake(ph, a), ...pestTake(de, PEST_LEN - a)];
+  } else d = pestTake(pestPool(mode, grp), PEST_LEN);
+  d = shuffle(d);
+  for (let i = 1; i < d.length; i++) if (d[i].pest === d[i - 1].pest) { const j = d.findIndex((x, k) => k > i && x.pest !== d[i].pest); if (j > 0) [d[i], d[j]] = [d[j], d[i]]; }      // the answer before must not give this one away
+  return d.map(x => x.id);
+}
+function pestOpen(mode, grp, only) {
+  Reader.stop();
+  const was = lsGet(PEST_KEY), w = isMap(was) ? was : {};
+  mode = PEST_MODES[mode] ? mode : PEST_MODES[w.mode] ? w.mode : 'both';
+  grp = grp || w.grp || 'all';
+  if (!pestPool(mode, grp).length) grp = 'all';
+  const deck = only && only.length ? shuffle(only) : pestDeck(mode, grp);
+  if (!deck.length) { toast('No pests loaded yet.'); return; }
+  S.pest = { mode, grp, deck, n: deck.length, i: 0, cur: null, first: {}, back: {}, done: false };
+  pestAsk();
+  lsSet(PEST_KEY, { mode, grp });
+  go('pest');
+}
+function pestAsk() {
+  const f = S.pest, x = PI[f.deck[f.i]];
+  f.cur = { opts: shuffle([x.pest, ...shuffle((x.like || PEST[x.pest].like).filter(id => PEST[id])).slice(0, 3)]), picked: null, ok: false };
+}
+function pestPick(k) {
+  const f = S.pest; if (!f || f.done || !f.cur || f.cur.picked !== null || !(k >= 0 && k < f.cur.opts.length)) return;
+  const id = f.deck[f.i], ok = f.cur.opts[k] === PI[id].pest;
+  const st = isMap(P.attempts['@' + id]) ? P.attempts['@' + id] : (P.attempts['@' + id] = { n: 0, best: 0, last: 0 });
+  st.n = num(st.n) + 1;
+  if (ok) { st.best = num(st.best) + 1; st.last = num(st.last) + 1; } else st.last = 0;
+  f.cur.picked = k; f.cur.ok = ok;
+  if (f.first[id] === undefined) f.first[id] = ok;
+  if (!ok) { const n = f.back[id] || 0; if (n < 3) { f.back[id] = n + 1; f.deck.splice(Math.min(f.deck.length, f.i + 4), 0, id); } }
+  save();
+  beep(ok ? 'ok' : 'bad');
+  render();
+  const nx = $('#btn-pest-next'), band = $('#pestq .band');
+  if (nx) nx.focus({ preventScroll: true });
+  if (band && band.getBoundingClientRect().bottom > innerHeight - 160) band.scrollIntoView({ block: 'center' });      // under a photo and four choices the verdict would be off the screen
+}
+function pestNext() {
+  const f = S.pest; if (!f || f.done || !f.cur || f.cur.picked === null) return;
+  f.i++;
+  if (f.i >= f.deck.length) { f.done = true; f.cur = null; } else pestAsk();
+  render(); window.scrollTo(0, 0);
+}
+function pestFig(p, cls, lead) {
+  const ph = pestFace(p);
+  return `<figure class="${cls}">${ph ? `<img src="${ph.src}" alt="${esc(p.name)}">` : '<div class="none">The manual has no photo of this one.</div>'}<figcaption>${lead ? esc(lead) + ' ' : ''}<b>${esc(p.name)}</b>. ${esc(p.tell)}</figcaption></figure>`;
+}
+function viewPest() {
+  const f = S.pest; if (!f) return viewHome();
+  const pool = pestPool(f.mode, f.grp);
+  const bar = `<div class="flashbar">
+    <select id="sel-pest-mode" aria-label="Photos or descriptions">${Object.keys(PEST_MODES).map(k => `<option value="${k}"${f.mode === k ? ' selected' : ''}>${PEST_MODES[k]}</option>`).join('')}</select>
+    <select id="sel-pest-grp" aria-label="Which pests"><option value="all">All pests</option>${C.pestid.groups.map(g => `<option value="${esc(g)}"${f.grp === g ? ' selected' : ''}>${esc(g)}</option>`).join('')}</select>
+  </div>`;
+  const foot = `<p class="hint" id="pest-known">${pestRight(pool)} of ${pool.length} questions of this kind right the last time you were asked. This test gives no XP and does not count as a study day.</p>
+  <div class="row"><button class="btn small" data-act="home">${ICON.back} Home</button></div>`;
+  if (f.done) {
+    const ids = Object.keys(f.first), right = ids.filter(id => f.first[id]).length, missed = ids.filter(id => !f.first[id]), sc = pct(right, ids.length);
+    const by = k => { const a = ids.filter(id => PI[id].kind === k); return a.length ? `<tr class="${pct(a.filter(id => f.first[id]).length, a.length) >= BOOK_PASS ? 'ok' : 'bad'}"><td>${k === 'photo' ? 'From a photo' : 'From a description'}</td><td>${a.filter(id => f.first[id]).length} / ${a.length}</td></tr>` : ''; };
+    return `<div class="view"><section class="result" id="pest-result">
+      <span class="eyebrow">Name the pest · ${esc(f.grp === 'all' ? 'all pests' : f.grp)}</span>
+      <div class="bigscore">${right} / ${ids.length} · ${sc}%</div>
+      <p>${sc >= BOOK_PASS ? 'That is at or above the 70% the state exam asks for.' : 'That is below the 70% the state exam asks for.'} Only the first try on each question counts.</p>
+      <table class="bookby">${by('photo')}${by('desc')}</table>
+      ${missed.length ? `<ul class="misslist">${missed.map(id => { const x = PI[id], p = PEST[x.pest]; return `<li><span class="src">${x.kind === 'photo' ? 'Photo' : 'Description'}</span><b>${esc(p.name)}</b><span>${esc(x.why || p.tell)}</span></li>`; }).join('')}</ul>` : '<p>Every pest right the first time.</p>'}
+      <p class="hint" id="saved-line">${esc(syncText())}</p>
+      ${missed.length ? `<button class="btn primary big" data-act="pest-missed">Again: only the ${missed.length} I missed</button>` : ''}
+      <button class="btn${missed.length ? '' : ' primary big'}" data-act="pest-again">New test</button>
+      <button class="btn" data-act="home">Home</button>
+    </section></div>`;
+  }
+  const x = PI[f.deck[f.i]], p = PEST[x.pest], m = f.cur, R = m.picked !== null, ph = x.kind === 'photo' ? pestPhoto(x) : null;
+  const other = R && !m.ok ? PEST[m.opts[m.picked]] : null;
+  const card = SEC[x.kind === 'photo' ? x.sid || p.sid : Object.keys(x.src)[0]] || SEC[p.sid];
+  const words = ph ? ph.cap : Object.values(x.src).flat().join(' ');
+  const from = ph ? ph.page : Object.keys(x.src).map(k => pagesLabel(SEC[k])).filter((v, i, a) => a.indexOf(v) === i).join(', ');
+  return `<div class="view">
+  <div class="qhead"><span class="eyebrow">Name the pest · ${esc(f.grp === 'all' ? 'all pests' : f.grp)}</span><span class="mono">${f.i + 1} / ${f.deck.length}</span></div>
+  <div class="qbar" role="progressbar" aria-valuemin="0" aria-valuemax="${f.deck.length}" aria-valuenow="${f.i}"><i style="width:${pct(f.i + (R ? 1 : 0), f.deck.length)}%"></i></div>
+  ${bar}
+  <section class="qcard" id="pestq">
+    <div class="row" style="gap:6px"><span class="pill new">${ph ? 'Photo' : 'Description'}</span>${f.back[x.id] && !R ? '<span class="pill retry">Missed earlier</span>' : ''}</div>
+    ${ph ? `<div class="pestart"><img src="${ph.src}" alt="Picture from the manual. Name the pest."></div>${x.note ? `<span class="hint">${esc(x.note)}</span>` : ''}` : `<p class="pestclue">${esc(x.t)}</p>`}
+    <h2 class="qtext">${esc(x.ask || 'Which pest is this?')}</h2>
+    <div class="choices">${m.opts.map((id, pos) => {
+      let cls = 'choice';
+      if (R) { if (id === x.pest) cls += ' right'; else if (pos === m.picked) cls += ' wrong'; else cls += ' dim'; }
+      return `<button class="${cls}" data-act="pest-pick" data-k="${pos}" ${R ? 'disabled' : ''}><span class="k">${LET[pos]}</span><span>${esc(PEST[id].name)}</span></button>`;
+    }).join('')}</div>
+    ${R ? `<div class="band ${m.ok ? 'ok' : 'bad'}"><span>${m.ok ? 'Right' : 'Wrong'}</span></div>
+    <div class="fb" id="pest-fb">
+      ${m.ok ? '' : `<p class="ans">The answer is: ${esc(p.name)}</p>`}
+      ${x.why ? `<p>${esc(x.why)}</p>` : ''}
+      ${m.ok && ph ? `<p>${esc(p.tell)}</p>` : `<div class="pestcmp">${pestFig(p, 'ok', '')}${other ? pestFig(other, 'bad', 'You picked:') : ''}</div>`}
+      <p class="src">The manual's words:</p><blockquote class="flashquote">${esc(words)}</blockquote>
+      <p class="src">Source: ${esc(from)} · card "${esc(card.title)}"</p>
+      ${m.ok ? '' : '<p class="hint">This one comes back in a few questions.</p>'}
+    </div>
+    <button class="btn primary big" data-act="pest-next" id="btn-pest-next">${f.i + 1 >= f.deck.length ? 'See your score' : 'Next'} ${ICON.arrow}</button>
+    <span class="hint">Press Enter for next.</span>` : `<span class="hint">Keys A to ${LET[m.opts.length - 1]} work too.</span>`}
+  </section>
+  ${R ? `<div class="row"><button class="btn small" data-act="open" data-sid="${esc(card.id)}">Read the card this comes from</button></div>` : ''}
   ${foot}</div>`;
 }
 function sectionQuizIds(s) {
@@ -2171,7 +2315,7 @@ function render() {
   shownDay = dayKey();
   renderChips();
   const v = S.view;
-  const html = v === 'study' ? viewStudy() : v === 'flash' ? viewFlash() : v === 'quiz' ? viewQuiz() : v === 'result' ? viewResult() : v === 'summary' ? viewSummary() : viewHome();
+  const html = v === 'study' ? viewStudy() : v === 'flash' ? viewFlash() : v === 'pest' ? viewPest() : v === 'quiz' ? viewQuiz() : v === 'result' ? viewResult() : v === 'summary' ? viewSummary() : viewHome();
   const vb0 = $('#voicebar'), keep = v === 'study' && vb0 && vb0.contains(document.activeElement) ? document.activeElement.id : '';
   $('#app').innerHTML = html;
   document.body.dataset.view = v;
@@ -2229,6 +2373,12 @@ function viewHome() {
     ${mp.plan ? dayPanel(mp.plan) + todayGoal(mp.plan) + cardMap(mp.plan) : `<div class="meter" style="height:14px"><i style="width:${(mp.frac * 100).toFixed(1)}%"></i></div>
     <p class="muted" style="font-size:15px">${esc(mp.text)}${mp.total || (C.manual && C.manual.complete) ? (C.manual && C.manual.chapters ? ' across ' + C.manual.chapters + ' chapters.' : '.') : '. Total manual size not set yet.'}</p>`}
   </section>
+
+  ${PITEMS.length ? `<section class="panel" id="pest-panel">
+    <div class="row" style="justify-content:space-between"><h2>Name the pest</h2><span class="mono">${pestRight(PITEMS)} / ${PITEMS.length} right</span></div>
+    <p class="muted" style="font-size:15px">See a photo or read a description, then pick the pest. ${PITEMS.filter(x => x.kind === 'photo').length} photos and ${PITEMS.filter(x => x.kind === 'desc').length} descriptions from your manual, up to ${PEST_LEN} in each test. The wrong answers are look-alikes, and a miss shows you how to tell the two apart.</p>
+    <div class="row"><button class="btn primary" data-act="pest" data-mode="photo">Photos</button><button class="btn primary" data-act="pest" data-mode="desc">Descriptions</button><button class="btn" data-act="pest" data-mode="both">Both mixed</button></div>
+  </section>` : ''}
 
   ${BOOK.length ? (() => { const at = P.attempts[BOOK_AT], sv = bookSaved(); return `<section class="panel" id="book-panel">
     <div class="row" style="justify-content:space-between"><h2>Book test</h2>${at && at.n ? `<span class="mono">best ${at.best}% · last ${at.last}%</span>` : ''}</div>
@@ -2602,6 +2752,11 @@ const ACT = {
   'flash-again': () => flashOpen(S.flash && S.flash.ch, 'mc'),
   'flash-missed': () => { const f = S.flash; if (f) flashOpen(f.ch, 'mc', Object.keys(f.first).filter(id => !f.first[id])); },
   'flash-cards': () => flashOpen(S.flash && S.flash.ch, 'card'),
+  pest: b => pestOpen(b.dataset.mode, 'all'),
+  'pest-pick': b => pestPick(parseInt(b.dataset.k, 10)),
+  'pest-next': () => pestNext(),
+  'pest-again': () => pestOpen(S.pest && S.pest.mode, S.pest && S.pest.grp),
+  'pest-missed': () => { const f = S.pest; if (f) pestOpen(f.mode, f.grp, Object.keys(f.first).filter(id => !f.first[id])); },
   'book-test': () => startBook(false),
   'book-fresh': () => startBook(true),
   'next-section': () => goNext(),
@@ -2627,6 +2782,8 @@ document.addEventListener('submit', e => { if (e.target.matches('[data-form="sho
 document.addEventListener('change', e => {
   const id = e.target.id;
   if (id === 'sel-flash-ch') { flashOpen(e.target.value, S.flash ? S.flash.mode : 'card'); return; }
+  if (id === 'sel-pest-mode' && S.pest) { pestOpen(e.target.value, S.pest.grp); return; }
+  if (id === 'sel-pest-grp' && S.pest) { pestOpen(S.pest.mode, e.target.value); return; }
   if (id === 'sel-engine') {
     P.settings.engine = e.target.value; saveSettings();
     if (e.target.value === 'rec') recRetry(S.sid);
@@ -2665,6 +2822,10 @@ document.addEventListener('keydown', e => {
     } else if (e.key === 'ArrowRight') flashNext(1);
     else if (e.key === 'ArrowLeft') flashNext(-1);
     else if ((e.key === ' ' || e.key === 'Enter') && !(e.target.closest && e.target.closest('button'))) { e.preventDefault(); flashFlip(); }
+  } else if (S.view === 'pest' && S.pest && S.pest.cur) {
+    const m = S.pest.cur, k = e.key.toLowerCase();
+    if (m.picked === null) { let pos = 'abcd'.indexOf(k); if (pos < 0 && /^[1-4]$/.test(k)) pos = parseInt(k, 10) - 1; if (pos >= 0 && pos < m.opts.length) { e.preventDefault(); pestPick(pos); } }
+    else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pestNext(); }
   } else if (S.view === 'home' && e.target.matches && e.target.matches('#cardmap .sq')) {
     const to = REAL[REAL.findIndex(s => s.id === e.target.dataset.sid) + (e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0)];
     if (/^Arrow(Left|Right)$/.test(e.key) && to) { e.preventDefault(); mapPick(to.id); }

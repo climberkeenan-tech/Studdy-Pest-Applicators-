@@ -336,6 +336,89 @@ def add_flashcards(data):
     print(f"flashcards: {len(keep)} terms")
 
 
+def add_pestid(data):
+    """content/pestid.json (household manual only so far): "Name the pest", photos and descriptions to put a name to.
+    A description quotes its card's own sentences ("src", word for word), holds no number that is not in them and
+    does not say the pest's name. A photo is a figure of a card ("fig"), which gives the caption, the page and the card. Where
+    that figure shows two pests or part of a caption, "imgFile" is the picture shown instead. "like" are the pests offered as wrong answers: three at least, all look-alikes."""
+    path = CONTENT / "pestid.json"
+    if not path.exists():
+        return
+    try:
+        raw = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        err(f"pestid.json: invalid JSON: {e}")
+        return
+    lines, figs = {}, {}
+    for s in data["sections"]:
+        lines[s["id"]] = [x.replace("**", "") for b in s.get("body", []) for k in ("p", "list", "ol") if isinstance(b.get(k), list) for x in b[k]]
+        for f in s.get("figures", []):
+            figs.setdefault(f["id"], s["id"])
+    pests, groups, seen, keep = raw.get("pests", []), raw.get("groups", []), set(), []
+    names = {p.get("id"): p.get("name") for p in pests}
+    if len(set(names.values())) != len(pests):
+        err("pestid.json: two pests have the same id or name")
+
+    def likes(where, own, ids):
+        if len(set(ids)) < 3 or own in ids or any(i not in names for i in ids):
+            err(f"{where}: like must name three or more other pests of the file")
+
+    def new_id(where, i, pat):
+        if not re.fullmatch(pat, i or "") or i in seen:
+            err(f"{where}: bad or repeated id {i!r}")
+        seen.add(i)
+
+    for p in pests:
+        pid = p.get("id", "?")
+        where = f"pestid.json {pid}"
+        new_id(where, pid, r"pi-[a-z-]+")
+        if p.get("group") not in groups or p.get("sid") not in lines or not p.get("tell") or not (p.get("photos") or p.get("clues")):
+            err(f"{where}: needs a listed group, a study card (sid), a tell and at least one photo or clue")
+        likes(where, pid, p.get("like", []))
+        head = re.sub(r"\(.*?\)", "", p.get("name", "")).strip().lower()
+        out = {k: p.get(k) for k in ("id", "name", "group", "sid", "like", "tell")}
+        out["photos"], out["clues"] = [], []
+        for ph in p.get("photos", []):
+            w = f"{where} {ph.get('id')}"
+            new_id(w, ph.get("id"), re.escape(pid) + r"-p\d")
+            if "like" in ph:
+                likes(w, pid, ph["like"])
+            q = {k: ph[k] for k in ("id", "ask", "why", "note", "like") if k in ph}
+            if ph.get("fig") not in figs:
+                err(f"{w}: no card has the figure {ph.get('fig')!r}")
+            q.update(fig=ph.get("fig"), sid=figs.get(ph.get("fig")))
+            if "imgFile" in ph:
+                img = CONTENT / "images" / ph["imgFile"]
+                if not img.is_file() or img.suffix.lower() not in MIME:
+                    err(f"{w}: missing or unsupported image {ph['imgFile']}")
+                    continue
+                q["img"] = f"data:{MIME[img.suffix.lower()]};base64," + base64.b64encode(img.read_bytes()).decode()
+            if head in (ph.get("ask", "") + " " + ph.get("note", "")).lower():
+                err(f"{w}: the question names the pest")
+            out["photos"].append(q)
+        for c in p.get("clues", []):
+            w = f"{where} {c.get('id')}"
+            new_id(w, c.get("id"), re.escape(pid) + r"-d\d")
+            if "like" in c:
+                likes(w, pid, c["like"])
+            t, src = c.get("t", ""), c.get("src") or {}
+            for sid, qs in src.items():
+                for q in qs:
+                    if q not in lines.get(sid, []):
+                        err(f"{w}: this sentence is not in card {sid}, word for word: {q[:70]!r}")
+            said = " ".join(q for qs in src.values() for q in qs)
+            num = r"\d+(?:,\d{3})*(?:/\d+)?"
+            odd = set(re.findall(num, t)) - set(re.findall(num, said))
+            if not t or len(t) > 320 or not said or odd:
+                err(f"{w}: needs a text (320 characters at most) and src, and no number that src does not have {sorted(odd)}")
+            if head and head in t.lower():
+                err(f"{w}: the description names the pest ({head!r})")
+            out["clues"].append({k: c[k] for k in ("id", "t", "src", "like") if k in c})
+        keep.append(out)
+    data["pestid"] = {"groups": groups, "pests": keep}
+    print(f"name the pest: {len(keep)} pests, {sum(len(p['photos']) for p in keep)} photos, {sum(len(p['clues']) for p in keep)} descriptions")
+
+
 FRAME = ('<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover">'
          '<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}'
          'html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}'
@@ -350,6 +433,7 @@ def main():
     check(data)
     check_answer_key(data)
     add_flashcards(data)
+    add_pestid(data)
     if not errors:
         add_narration(data)
     for w in warnings:

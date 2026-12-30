@@ -1,0 +1,15 @@
+[
+  {"name": "id-woodroach", "photo": "dbff3c32-image.jpg", "box": [0.2699, 0.1686, 0.4408, 0.435]},
+  {"name": "id-brownbanded", "photo": "dbff3c32-image.jpg", "box": [0.2191, 0.5358, 0.4261, 0.867]},
+  {"name": "id-blackwidow", "photo": "e18b8a01-image.jpg", "box": [0.0798, 0.5902, 0.3368, 0.7177]},
+  {"name": "id-brownrecluse", "photo": "e18b8a01-image.jpg", "box": [0.3638, 0.5945, 0.6019, 0.7234]},
+  {"name": "id-sac-a", "photo": "e2a1b9f2-image.jpg", "box": [0.0926, 0.5237, 0.3482, 0.6619]},
+  {"name": "id-sac-b", "photo": "e2a1b9f2-image.jpg", "box": [0.3737, 0.5267, 0.9062, 0.6589]},
+  {"name": "id-yellowjacket", "photo": "74428c48-image.jpg", "box": [0.3614, 0.5993, 0.9048, 0.7485]},
+  {"name": "id-comb", "photo": "68677063-image.jpg", "box": [0.0819, 0.4912, 0.627, 0.6832]},
+  {"name": "id-aerialnest", "photo": "e775a341-image.jpg", "box": [0.0925, 0.4643, 0.6014, 0.7064]},
+  {"name": "id-drugstore", "photo": "87d10f6b-image.jpg", "box": [0.038, 0.5166, 0.608, 0.707]},
+  {"name": "id-grain", "photo": "f8f82c19-image.jpg", "box": [0.0481, 0.4705, 0.62, 0.7214]},
+  {"name": "id-cigarette", "photo": "00b37096-image.jpg", "box": [0.3716, 0.2268, 0.8594, 0.4383]},
+  {"name": "id-termite", "photo": "4194d483-image.jpg", "box": [0.303, 0.1649, 0.5801, 0.2366]}
+]

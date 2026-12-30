@@ -59,6 +59,21 @@ www.paplants.pa.gov (Pesticide Programs, Certification Exam Locations) or pennsy
   `cardMap` draws one square for each card, grouped by the day it is planned for (passed, listened, quiz not passed,
   not started, next). A tap names the card and offers to open it. Only drawn with a day plan, so Core is unchanged.
   The bar and the day lines count passed cards, the squares show which ones. `dayplan.js` tests this too.
+- **Name the pest** (2026-12-30, the user asked for a test with photos of the pests to identify, and one that
+  describes a pest so that they can say which it is). A panel on the home page: photos, descriptions or both mixed.
+  - Content: `manuals/household/pestid.json`, 46 pests, 54 photos, 88 descriptions. Edit the JSON directly. Rule 1
+    holds: a description comes with the card's own sentences (`src`), and `tools/build.py` fails if they are not in the
+    card word for word, if it holds a number they do not have, or if it names the pest. `tell` (one line: what gives the
+    pest away) is shown after the pick and is not checked by the build: keep it to what the cards say.
+  - `fig` is a figure of a card (caption, page, card come from it). `imgFile` replaces the picture where the figure shows
+    two pests or part of a caption (`id-*.jpg`, boxes in `crops/pestid.json`, cut with
+    `python3 tools/crop_household.py <photos> pestid`). `like` are the pests offered as wrong answers. Leave out a pest
+    the manual gives no way to tell apart (bed bug and bat bug in a description of the bed bug; the American
+    cockroach next to a photo of the wood cockroach; deer mouse next to house mouse droppings).
+  - Up to 20 questions a test (`PEST_LEN`): missed the last time first (half the test at most), then never asked. A miss
+    comes back four questions later, the score counts first tries. Kept as `P.attempts['@pi-...']` in the flashcards'
+    shape: no XP, no study day, no rule for saving or joining changed.
+  - `node tools/browser/pestid.js <site>` puts every question on the screen once and checks the rest (18 checks).
 - `tools/mk_household.py` turns a short typed form into chapter JSON, `tools/add_questions.py` adds questions to cards
   that exist. Both were for the first typing. **Now edit the JSON directly.**
 - `tools/crop_household.py` cuts the pictures (`manuals/household/crops/chNN.json` holds the boxes).
@@ -313,7 +328,7 @@ plays that everywhere. A card starts reading when it opens. Do not remove this.
 - `tools/narrate.py`: records the narration and holds the pronunciation rules. `dist/audio/*.mp3` is its output (not in git).
 - `tools/check_narration.js`: the page and `narrate.py` must split every card into the same sentences and words.
 - `content/flashcards.json`: the basic terms for the flashcards (see "Flashcards").
-- `tools/browser/`: browser tests of the reader and of saved progress (`run.sh` runs all nine on the Core page; `dayplan.js` is for the household page; each file says
+- `tools/browser/`: browser tests of the reader and of saved progress (`run.sh` runs all nine on the Core page; `dayplan.js` and `pestid.js` are for the household page; each file says
   what it covers). `progress.js` is the one for saving and the day streak, `gesture.js` the one for browsers
   that refuse sound without a tap, `book.js` the one for the book test, `flash.js` the one for the flashcards. `webkit.sh` + `webkit.js`: the same question in a real WebKit engine (optional).
 - `tools/check_join.js`: the rules for joining two copies of the saved progress (`joinProfiles` in the page).

@@ -7,7 +7,7 @@ Republish to that URL every session. Never create a second artifact.
 The user **passed the Core exam on 2026-12-27** (they reported 74%). They then asked for "the exact same thing" for
 "A Study Manual for Household and Health-Related Pests" (Penn State, Category 11). They said the exam will
 "probably" be on **2027-01-03**, the day they leave for college (a Sunday). The next chance after that is summer.
-**No exam slot was booked when this was written: ask.**
+**The user confirmed the date on 2027-01-01: Sunday, 2027-01-03. Do not ask about it again.**
 
 - **Page (its own artifact, its own saved progress): https://claude.ai/artifact/RNs4X3BobbawiWU8Wnd5fa**,
   slug `c568cc48-a556-4603-adc9-71e55916581d`. Always update this one. The Core page and Core progress are never
